@@ -112,9 +112,12 @@ def main():
         r = overpass(pf) or []
         new += r
         got |= {x["k"] for x in r}
-        if not any(x["k"] == "med" for x in r) and pf in PREF_CODE:
-            m = ksj_med(PREF_CODE[pf])
-            print(pf, "ksj med", len(m))
+        if pf in PREF_CODE:
+            # OSMの病院は登録が少ないので、国土数値情報で補う（近くに同じものがあれば足さない）
+            osm_med = [x for x in r if x["k"] == "med"]
+            m = [x for x in ksj_med(PREF_CODE[pf])
+                 if not any(abs(x["lat"] - o["lat"]) < 0.0008 and abs(x["lng"] - o["lng"]) < 0.001 for o in osm_med)]
+            print(pf, "ksj med added", len(m))
             new += m
             if m:
                 got.add("med")
