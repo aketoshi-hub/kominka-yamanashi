@@ -1,0 +1,1378 @@
+{
+ "site": {
+  "credit": "写真：中村建築設計工房・八ヶ岳「高根の舎 再生」",
+  "credit_url": "https://www.nakamura-arch.com/work/minkasaisei-takane.html",
+  "images": [
+   {
+    "file": "photos/_site/01.jpg",
+    "caption": "明治26年築の民家を再生した外観",
+    "plan": false,
+    "w": 1400,
+    "h": 634
+   },
+   {
+    "file": "photos/_site/02.jpg",
+    "caption": "",
+    "plan": false,
+    "w": 1400,
+    "h": 933
+   },
+   {
+    "file": "photos/_site/03.jpg",
+    "caption": "",
+    "plan": false,
+    "w": 1400,
+    "h": 933
+   },
+   {
+    "file": "photos/_site/04.jpg",
+    "caption": "",
+    "plan": false,
+    "w": 1400,
+    "h": 934
+   },
+   {
+    "file": "photos/_site/05.jpg",
+    "caption": "",
+    "plan": false,
+    "w": 999,
+    "h": 1498
+   },
+   {
+    "file": "photos/_site/06.jpg",
+    "caption": "",
+    "plan": false,
+    "w": 1000,
+    "h": 1498
+   },
+   {
+    "file": "photos/_site/07.jpg",
+    "caption": "",
+    "plan": false,
+    "w": 1000,
+    "h": 1498
+   },
+   {
+    "file": "photos/_site/08.jpg",
+    "caption": "",
+    "plan": false,
+    "w": 1000,
+    "h": 1500
+   },
+   {
+    "file": "photos/_site/09.jpg",
+    "caption": "",
+    "plan": false,
+    "w": 1400,
+    "h": 2097
+   }
+  ]
+ },
+ "props": {
+  "hokuto-sudama-anadaira": {
+   "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料",
+   "credit_url": "https://www.pref.yamanashi.jp/documents/110897/no28.pdf",
+   "images": [
+    {
+     "file": "photos/hokuto-sudama-anadaira/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 728,
+     "h": 546
+    },
+    {
+     "file": "photos/hokuto-sudama-anadaira/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 728,
+     "h": 546
+    },
+    {
+     "file": "photos/hokuto-sudama-anadaira/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 728,
+     "h": 546
+    },
+    {
+     "file": "photos/hokuto-sudama-anadaira/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 728,
+     "h": 546
+    },
+    {
+     "file": "photos/hokuto-sudama-anadaira/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 698,
+     "h": 545
+    },
+    {
+     "file": "photos/hokuto-sudama-anadaira/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 728,
+     "h": 546
+    },
+    {
+     "file": "photos/hokuto-sudama-anadaira/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 728,
+     "h": 546
+    },
+    {
+     "file": "photos/hokuto-sudama-anadaira/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 728,
+     "h": 546
+    },
+    {
+     "file": "photos/hokuto-sudama-anadaira/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 728,
+     "h": 546
+    },
+    {
+     "file": "photos/hokuto-sudama-anadaira/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 728,
+     "h": 546
+    }
+   ]
+  },
+  "hokuto-hakushu-daigahara": {
+   "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料",
+   "credit_url": "https://www.pref.yamanashi.jp/documents/110897/1128documents8.pdf",
+   "images": [
+    {
+     "file": "photos/hokuto-hakushu-daigahara/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 922,
+     "h": 554
+    },
+    {
+     "file": "photos/hokuto-hakushu-daigahara/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 762,
+     "h": 509
+    },
+    {
+     "file": "photos/hokuto-hakushu-daigahara/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 762,
+     "h": 509
+    },
+    {
+     "file": "photos/hokuto-hakushu-daigahara/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 762,
+     "h": 509
+    },
+    {
+     "file": "photos/hokuto-hakushu-daigahara/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 762,
+     "h": 509
+    },
+    {
+     "file": "photos/hokuto-hakushu-daigahara/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 762,
+     "h": 509
+    },
+    {
+     "file": "photos/hokuto-hakushu-daigahara/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 762,
+     "h": 509
+    },
+    {
+     "file": "photos/hokuto-hakushu-daigahara/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 762,
+     "h": 509
+    },
+    {
+     "file": "photos/hokuto-hakushu-daigahara/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 762,
+     "h": 509
+    },
+    {
+     "file": "photos/hokuto-hakushu-daigahara/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 762,
+     "h": 509
+    }
+   ]
+  },
+  "yamanashi-makioka-murobushi": {
+   "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料",
+   "credit_url": "https://www.pref.yamanashi.jp/documents/110897/no11.pdf",
+   "images": [
+    {
+     "file": "photos/yamanashi-makioka-murobushi/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1227,
+     "h": 855
+    },
+    {
+     "file": "photos/yamanashi-makioka-murobushi/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1195,
+     "h": 790
+    },
+    {
+     "file": "photos/yamanashi-makioka-murobushi/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 724,
+     "h": 592
+    },
+    {
+     "file": "photos/yamanashi-makioka-murobushi/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 688,
+     "h": 560
+    },
+    {
+     "file": "photos/yamanashi-makioka-murobushi/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 727,
+     "h": 597
+    },
+    {
+     "file": "photos/yamanashi-makioka-murobushi/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 684,
+     "h": 560
+    },
+    {
+     "file": "photos/yamanashi-makioka-murobushi/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 734,
+     "h": 602
+    },
+    {
+     "file": "photos/yamanashi-makioka-murobushi/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 682,
+     "h": 558
+    },
+    {
+     "file": "photos/yamanashi-makioka-murobushi/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 729,
+     "h": 548
+    },
+    {
+     "file": "photos/yamanashi-makioka-murobushi/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 683,
+     "h": 535
+    }
+   ]
+  },
+  "yamanashi-higashi": {
+   "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料",
+   "credit_url": "https://www.pref.yamanashi.jp/documents/110897/no30.pdf",
+   "images": [
+    {
+     "file": "photos/yamanashi-higashi/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 496,
+     "h": 372
+    },
+    {
+     "file": "photos/yamanashi-higashi/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 526,
+     "h": 397
+    },
+    {
+     "file": "photos/yamanashi-higashi/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 526,
+     "h": 290
+    },
+    {
+     "file": "photos/yamanashi-higashi/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 526,
+     "h": 297
+    },
+    {
+     "file": "photos/yamanashi-higashi/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 497,
+     "h": 281
+    },
+    {
+     "file": "photos/yamanashi-higashi/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 526,
+     "h": 389
+    },
+    {
+     "file": "photos/yamanashi-higashi/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 526,
+     "h": 386
+    },
+    {
+     "file": "photos/yamanashi-higashi/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 496,
+     "h": 365
+    },
+    {
+     "file": "photos/yamanashi-higashi/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 496,
+     "h": 364
+    },
+    {
+     "file": "photos/yamanashi-higashi/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 526,
+     "h": 386
+    }
+   ]
+  },
+  "minamialps-doudou": {
+   "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料",
+   "credit_url": "https://www.pref.yamanashi.jp/documents/110897/no13.pdf",
+   "images": [
+    {
+     "file": "photos/minamialps-doudou/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 549
+    },
+    {
+     "file": "photos/minamialps-doudou/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 733
+    },
+    {
+     "file": "photos/minamialps-doudou/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 650,
+     "h": 540
+    },
+    {
+     "file": "photos/minamialps-doudou/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 648,
+     "h": 540
+    },
+    {
+     "file": "photos/minamialps-doudou/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 650,
+     "h": 540
+    },
+    {
+     "file": "photos/minamialps-doudou/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 648,
+     "h": 540
+    },
+    {
+     "file": "photos/minamialps-doudou/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 650,
+     "h": 540
+    },
+    {
+     "file": "photos/minamialps-doudou/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 648,
+     "h": 540
+    },
+    {
+     "file": "photos/minamialps-doudou/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 653,
+     "h": 540
+    },
+    {
+     "file": "photos/minamialps-doudou/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 648,
+     "h": 540
+    }
+   ]
+  },
+  "tsuru-tokaichiba": {
+   "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料",
+   "credit_url": "https://www.pref.yamanashi.jp/documents/110897/documents110897no_19.pdf",
+   "images": [
+    {
+     "file": "photos/tsuru-tokaichiba/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 730,
+     "h": 601
+    },
+    {
+     "file": "photos/tsuru-tokaichiba/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 665,
+     "h": 576
+    },
+    {
+     "file": "photos/tsuru-tokaichiba/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 753,
+     "h": 567
+    },
+    {
+     "file": "photos/tsuru-tokaichiba/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 699,
+     "h": 529
+    },
+    {
+     "file": "photos/tsuru-tokaichiba/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 750,
+     "h": 564
+    },
+    {
+     "file": "photos/tsuru-tokaichiba/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 564,
+     "h": 749
+    },
+    {
+     "file": "photos/tsuru-tokaichiba/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 756,
+     "h": 566
+    },
+    {
+     "file": "photos/tsuru-tokaichiba/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 696,
+     "h": 521
+    },
+    {
+     "file": "photos/tsuru-tokaichiba/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 753,
+     "h": 564
+    },
+    {
+     "file": "photos/tsuru-tokaichiba/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 701,
+     "h": 527
+    }
+   ]
+  },
+  "minobu-kubo": {
+   "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料",
+   "credit_url": "https://www.pref.yamanashi.jp/documents/110897/no21.pdf",
+   "images": [
+    {
+     "file": "photos/minobu-kubo/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 559,
+     "h": 467
+    },
+    {
+     "file": "photos/minobu-kubo/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 559,
+     "h": 467
+    },
+    {
+     "file": "photos/minobu-kubo/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 559,
+     "h": 465
+    },
+    {
+     "file": "photos/minobu-kubo/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 559,
+     "h": 465
+    },
+    {
+     "file": "photos/minobu-kubo/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 578,
+     "h": 433
+    },
+    {
+     "file": "photos/minobu-kubo/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 559,
+     "h": 465
+    },
+    {
+     "file": "photos/minobu-kubo/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 559,
+     "h": 467
+    },
+    {
+     "file": "photos/minobu-kubo/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 559,
+     "h": 467
+    },
+    {
+     "file": "photos/minobu-kubo/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 578,
+     "h": 433
+    },
+    {
+     "file": "photos/minobu-kubo/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 578,
+     "h": 433
+    }
+   ]
+  },
+  "minobu-tokiwa": {
+   "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料",
+   "credit_url": "https://www.pref.yamanashi.jp/documents/110897/no29.pdf",
+   "images": [
+    {
+     "file": "photos/minobu-tokiwa/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 522,
+     "h": 319
+    },
+    {
+     "file": "photos/minobu-tokiwa/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 496,
+     "h": 367
+    },
+    {
+     "file": "photos/minobu-tokiwa/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 496,
+     "h": 367
+    },
+    {
+     "file": "photos/minobu-tokiwa/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 523,
+     "h": 369
+    },
+    {
+     "file": "photos/minobu-tokiwa/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 492,
+     "h": 350
+    },
+    {
+     "file": "photos/minobu-tokiwa/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 443,
+     "h": 337
+    },
+    {
+     "file": "photos/minobu-tokiwa/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 496,
+     "h": 379
+    },
+    {
+     "file": "photos/minobu-tokiwa/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 523,
+     "h": 379
+    },
+    {
+     "file": "photos/minobu-tokiwa/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 496,
+     "h": 378
+    },
+    {
+     "file": "photos/minobu-tokiwa/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 522,
+     "h": 400
+    }
+   ]
+  },
+  "kai-ryuji": {
+   "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料",
+   "credit_url": "https://www.pref.yamanashi.jp/documents/110897/no23-1.pdf",
+   "images": [
+    {
+     "file": "photos/kai-ryuji/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 731,
+     "h": 532
+    },
+    {
+     "file": "photos/kai-ryuji/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 772,
+     "h": 579
+    },
+    {
+     "file": "photos/kai-ryuji/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 731,
+     "h": 548
+    },
+    {
+     "file": "photos/kai-ryuji/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 775,
+     "h": 581
+    },
+    {
+     "file": "photos/kai-ryuji/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 731,
+     "h": 548
+    },
+    {
+     "file": "photos/kai-ryuji/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 775,
+     "h": 581
+    },
+    {
+     "file": "photos/kai-ryuji/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 731,
+     "h": 548
+    },
+    {
+     "file": "photos/kai-ryuji/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 775,
+     "h": 581
+    },
+    {
+     "file": "photos/kai-ryuji/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 731,
+     "h": 548
+    },
+    {
+     "file": "photos/kai-ryuji/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 775,
+     "h": 581
+    }
+   ]
+  },
+  "otsuki-nakahatsukari": {
+   "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料",
+   "credit_url": "https://www.pref.yamanashi.jp/documents/110897/no32.pdf",
+   "images": [
+    {
+     "file": "photos/otsuki-nakahatsukari/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 495
+    },
+    {
+     "file": "photos/otsuki-nakahatsukari/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 494
+    },
+    {
+     "file": "photos/otsuki-nakahatsukari/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 494
+    },
+    {
+     "file": "photos/otsuki-nakahatsukari/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 494
+    },
+    {
+     "file": "photos/otsuki-nakahatsukari/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 494
+    },
+    {
+     "file": "photos/otsuki-nakahatsukari/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 494
+    },
+    {
+     "file": "photos/otsuki-nakahatsukari/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 494
+    },
+    {
+     "file": "photos/otsuki-nakahatsukari/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 494
+    },
+    {
+     "file": "photos/otsuki-nakahatsukari/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 724,
+     "h": 543
+    },
+    {
+     "file": "photos/otsuki-nakahatsukari/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 747,
+     "h": 560
+    }
+   ]
+  },
+  "nirasaki-kamiyama-takeda": {
+   "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料",
+   "credit_url": "https://www.pref.yamanashi.jp/documents/110897/no33.pdf",
+   "images": [
+    {
+     "file": "photos/nirasaki-kamiyama-takeda/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1074
+    },
+    {
+     "file": "photos/nirasaki-kamiyama-takeda/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1045
+    },
+    {
+     "file": "photos/nirasaki-kamiyama-takeda/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 496,
+     "h": 371
+    },
+    {
+     "file": "photos/nirasaki-kamiyama-takeda/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 526,
+     "h": 403
+    },
+    {
+     "file": "photos/nirasaki-kamiyama-takeda/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 496,
+     "h": 380
+    },
+    {
+     "file": "photos/nirasaki-kamiyama-takeda/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 496,
+     "h": 387
+    },
+    {
+     "file": "photos/nirasaki-kamiyama-takeda/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 496,
+     "h": 379
+    },
+    {
+     "file": "photos/nirasaki-kamiyama-takeda/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 503,
+     "h": 383
+    },
+    {
+     "file": "photos/nirasaki-kamiyama-takeda/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 496,
+     "h": 367
+    },
+    {
+     "file": "photos/nirasaki-kamiyama-takeda/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 526,
+     "h": 389
+    }
+   ]
+  },
+  "hokuto-sudama-omamyuda": {
+   "credit": "写真：北杜市空き家バンク",
+   "credit_url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/34782.html",
+   "images": [
+    {
+     "file": "photos/hokuto-sudama-omamyuda/01.jpg",
+     "caption": "間取り",
+     "plan": true,
+     "w": 848,
+     "h": 1200
+    },
+    {
+     "file": "photos/hokuto-sudama-omamyuda/02.jpg",
+     "caption": "母屋外観",
+     "plan": false,
+     "w": 1200,
+     "h": 801
+    },
+    {
+     "file": "photos/hokuto-sudama-omamyuda/03.jpg",
+     "caption": "母屋玄関",
+     "plan": false,
+     "w": 1200,
+     "h": 801
+    },
+    {
+     "file": "photos/hokuto-sudama-omamyuda/04.jpg",
+     "caption": "母屋リビング",
+     "plan": false,
+     "w": 1200,
+     "h": 801
+    },
+    {
+     "file": "photos/hokuto-sudama-omamyuda/05.jpg",
+     "caption": "母屋和室",
+     "plan": false,
+     "w": 1200,
+     "h": 801
+    },
+    {
+     "file": "photos/hokuto-sudama-omamyuda/06.jpg",
+     "caption": "母屋台所",
+     "plan": false,
+     "w": 1200,
+     "h": 801
+    },
+    {
+     "file": "photos/hokuto-sudama-omamyuda/07.jpg",
+     "caption": "母屋2階",
+     "plan": false,
+     "w": 1200,
+     "h": 801
+    },
+    {
+     "file": "photos/hokuto-sudama-omamyuda/08.jpg",
+     "caption": "母屋2階からの眺望",
+     "plan": false,
+     "w": 1200,
+     "h": 801
+    },
+    {
+     "file": "photos/hokuto-sudama-omamyuda/09.jpg",
+     "caption": "離れ外観",
+     "plan": false,
+     "w": 1200,
+     "h": 801
+    },
+    {
+     "file": "photos/hokuto-sudama-omamyuda/10.jpg",
+     "caption": "母屋風呂",
+     "plan": false,
+     "w": 1200,
+     "h": 801
+    }
+   ]
+  },
+  "hokuto-nagasaka-tsukagawa": {
+   "credit": "写真：北杜市空き家バンク",
+   "credit_url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/32074.html",
+   "images": [
+    {
+     "file": "photos/hokuto-nagasaka-tsukagawa/01.jpg",
+     "caption": "間取り 1階",
+     "plan": true,
+     "w": 1153,
+     "h": 689
+    },
+    {
+     "file": "photos/hokuto-nagasaka-tsukagawa/02.jpg",
+     "caption": "間取り 2階",
+     "plan": true,
+     "w": 1109,
+     "h": 666
+    },
+    {
+     "file": "photos/hokuto-nagasaka-tsukagawa/03.jpg",
+     "caption": "外観",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/hokuto-nagasaka-tsukagawa/04.jpg",
+     "caption": "玄関",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/hokuto-nagasaka-tsukagawa/05.jpg",
+     "caption": "ダイニング",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/hokuto-nagasaka-tsukagawa/06.jpg",
+     "caption": "キッチン",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/hokuto-nagasaka-tsukagawa/07.jpg",
+     "caption": "和室1",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/hokuto-nagasaka-tsukagawa/08.jpg",
+     "caption": "和室4",
+     "plan": false,
+     "w": 480,
+     "h": 640
+    },
+    {
+     "file": "photos/hokuto-nagasaka-tsukagawa/09.jpg",
+     "caption": "和室3",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/hokuto-nagasaka-tsukagawa/10.jpg",
+     "caption": "庭",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    }
+   ]
+  },
+  "hokuto-sudama-higashimuki": {
+   "credit": "写真：北杜市空き家バンク",
+   "credit_url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/30409.html",
+   "images": [
+    {
+     "file": "photos/hokuto-sudama-higashimuki/01.jpg",
+     "caption": "間取り",
+     "plan": true,
+     "w": 1400,
+     "h": 990
+    },
+    {
+     "file": "photos/hokuto-sudama-higashimuki/02.jpg",
+     "caption": "外観",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/hokuto-sudama-higashimuki/03.jpg",
+     "caption": "玄関・土間",
+     "plan": false,
+     "w": 1400,
+     "h": 934
+    },
+    {
+     "file": "photos/hokuto-sudama-higashimuki/04.jpg",
+     "caption": "天井",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/hokuto-sudama-higashimuki/05.jpg",
+     "caption": "ダイニング",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/hokuto-sudama-higashimuki/06.jpg",
+     "caption": "キッチン",
+     "plan": false,
+     "w": 1400,
+     "h": 934
+    },
+    {
+     "file": "photos/hokuto-sudama-higashimuki/07.jpg",
+     "caption": "和室2",
+     "plan": false,
+     "w": 1400,
+     "h": 934
+    },
+    {
+     "file": "photos/hokuto-sudama-higashimuki/08.jpg",
+     "caption": "和室4",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/hokuto-sudama-higashimuki/09.jpg",
+     "caption": "縁側",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/hokuto-sudama-higashimuki/10.jpg",
+     "caption": "浴室",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    }
+   ]
+  },
+  "hokuto-akeno-kamite": {
+   "credit": "写真：北杜市空き家バンク",
+   "credit_url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/28020.html",
+   "images": [
+    {
+     "file": "photos/hokuto-akeno-kamite/01.jpg",
+     "caption": "間取り",
+     "plan": true,
+     "w": 1400,
+     "h": 962
+    },
+    {
+     "file": "photos/hokuto-akeno-kamite/02.jpg",
+     "caption": "外観",
+     "plan": false,
+     "w": 806,
+     "h": 676
+    },
+    {
+     "file": "photos/hokuto-akeno-kamite/03.jpg",
+     "caption": "玄関",
+     "plan": false,
+     "w": 806,
+     "h": 662
+    },
+    {
+     "file": "photos/hokuto-akeno-kamite/04.jpg",
+     "caption": "キッチン",
+     "plan": false,
+     "w": 806,
+     "h": 676
+    },
+    {
+     "file": "photos/hokuto-akeno-kamite/05.jpg",
+     "caption": "1階和室",
+     "plan": false,
+     "w": 806,
+     "h": 652
+    },
+    {
+     "file": "photos/hokuto-akeno-kamite/06.jpg",
+     "caption": "2階和室",
+     "plan": false,
+     "w": 806,
+     "h": 684
+    },
+    {
+     "file": "photos/hokuto-akeno-kamite/07.jpg",
+     "caption": "2階和室2",
+     "plan": false,
+     "w": 806,
+     "h": 671
+    },
+    {
+     "file": "photos/hokuto-akeno-kamite/08.jpg",
+     "caption": "倉",
+     "plan": false,
+     "w": 806,
+     "h": 660
+    },
+    {
+     "file": "photos/hokuto-akeno-kamite/09.jpg",
+     "caption": "庭",
+     "plan": false,
+     "w": 806,
+     "h": 650
+    },
+    {
+     "file": "photos/hokuto-akeno-kamite/10.jpg",
+     "caption": "浴室",
+     "plan": false,
+     "w": 806,
+     "h": 678
+    }
+   ]
+  },
+  "hokuto-sudama-hishi": {
+   "credit": "写真：北杜市空き家バンク",
+   "credit_url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/33280.html",
+   "images": [
+    {
+     "file": "photos/hokuto-sudama-hishi/01.jpg",
+     "caption": "間取り",
+     "plan": true,
+     "w": 1400,
+     "h": 990
+    },
+    {
+     "file": "photos/hokuto-sudama-hishi/02.jpg",
+     "caption": "外観",
+     "plan": false,
+     "w": 1400,
+     "h": 934
+    },
+    {
+     "file": "photos/hokuto-sudama-hishi/03.jpg",
+     "caption": "外観2",
+     "plan": false,
+     "w": 1400,
+     "h": 934
+    },
+    {
+     "file": "photos/hokuto-sudama-hishi/04.jpg",
+     "caption": "玄関",
+     "plan": false,
+     "w": 778,
+     "h": 519
+    },
+    {
+     "file": "photos/hokuto-sudama-hishi/05.jpg",
+     "caption": "ダイニングキッチン",
+     "plan": false,
+     "w": 776,
+     "h": 518
+    },
+    {
+     "file": "photos/hokuto-sudama-hishi/06.jpg",
+     "caption": "和室1",
+     "plan": false,
+     "w": 778,
+     "h": 520
+    },
+    {
+     "file": "photos/hokuto-sudama-hishi/07.jpg",
+     "caption": "和室3",
+     "plan": false,
+     "w": 776,
+     "h": 518
+    },
+    {
+     "file": "photos/hokuto-sudama-hishi/08.jpg",
+     "caption": "和室5",
+     "plan": false,
+     "w": 773,
+     "h": 516
+    },
+    {
+     "file": "photos/hokuto-sudama-hishi/09.jpg",
+     "caption": "縁側",
+     "plan": false,
+     "w": 774,
+     "h": 516
+    },
+    {
+     "file": "photos/hokuto-sudama-hishi/10.jpg",
+     "caption": "かまど",
+     "plan": false,
+     "w": 754,
+     "h": 503
+    }
+   ]
+  },
+  "hokuto-mukawa-mibuki": {
+   "credit": "写真：北杜市空き家バンク",
+   "credit_url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/33442.html",
+   "images": [
+    {
+     "file": "photos/hokuto-mukawa-mibuki/01.jpg",
+     "caption": "間取り",
+     "plan": true,
+     "w": 700,
+     "h": 650
+    },
+    {
+     "file": "photos/hokuto-mukawa-mibuki/02.jpg",
+     "caption": "外観",
+     "plan": false,
+     "w": 646,
+     "h": 485
+    },
+    {
+     "file": "photos/hokuto-mukawa-mibuki/03.jpg",
+     "caption": "キッチン",
+     "plan": false,
+     "w": 655,
+     "h": 491
+    },
+    {
+     "file": "photos/hokuto-mukawa-mibuki/04.jpg",
+     "caption": "和室1",
+     "plan": false,
+     "w": 645,
+     "h": 484
+    },
+    {
+     "file": "photos/hokuto-mukawa-mibuki/05.jpg",
+     "caption": "和室2",
+     "plan": false,
+     "w": 646,
+     "h": 485
+    },
+    {
+     "file": "photos/hokuto-mukawa-mibuki/06.jpg",
+     "caption": "和室3",
+     "plan": false,
+     "w": 649,
+     "h": 487
+    },
+    {
+     "file": "photos/hokuto-mukawa-mibuki/07.jpg",
+     "caption": "和室4",
+     "plan": false,
+     "w": 651,
+     "h": 488
+    },
+    {
+     "file": "photos/hokuto-mukawa-mibuki/08.jpg",
+     "caption": "倉庫",
+     "plan": false,
+     "w": 646,
+     "h": 485
+    },
+    {
+     "file": "photos/hokuto-mukawa-mibuki/09.jpg",
+     "caption": "浴室",
+     "plan": false,
+     "w": 638,
+     "h": 479
+    }
+   ]
+  },
+  "minobu-seto": {
+   "credit": "写真：身延町空き家バンク",
+   "credit_url": "https://www.town.minobu.lg.jp/akiya/ijyu/10838.html",
+   "images": [
+    {
+     "file": "photos/minobu-seto/01.jpg",
+     "caption": "外観",
+     "plan": false,
+     "w": 300,
+     "h": 222
+    },
+    {
+     "file": "photos/minobu-seto/02.jpg",
+     "caption": "外観2",
+     "plan": false,
+     "w": 300,
+     "h": 222
+    }
+   ]
+  }
+ }
+}
