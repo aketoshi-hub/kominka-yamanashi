@@ -1,0 +1,446 @@
+{
+ "site": {
+  "credit": "写真：中村建築設計工房・八ヶ岳「高根の舎 再生」",
+  "credit_url": "https://www.nakamura-arch.com/work/minkasaisei-takane.html",
+  "images": [
+   {
+    "url": "https://www.nakamura-arch.com/_src/21950/dsc_0541_20180414152640402.jpg",
+    "caption": "明治26年築の民家を再生した外観"
+   },
+   {
+    "url": "https://www.nakamura-arch.com/_src/21971/dsc_0505.jpg",
+    "caption": ""
+   },
+   {
+    "url": "https://www.nakamura-arch.com/_src/21975/dsc_0405%40.jpg",
+    "caption": ""
+   },
+   {
+    "url": "https://www.nakamura-arch.com/_src/21973/dsc_0330.jpg",
+    "caption": ""
+   },
+   {
+    "url": "https://www.nakamura-arch.com/_src/21958/dsc_0301%40.jpg",
+    "caption": ""
+   },
+   {
+    "url": "https://www.nakamura-arch.com/_src/21952/dsc_0382.jpg",
+    "caption": ""
+   },
+   {
+    "url": "https://www.nakamura-arch.com/_src/21954/dsc_0272_20180414153520849.jpg",
+    "caption": ""
+   },
+   {
+    "url": "https://www.nakamura-arch.com/_src/21956/dsc_0354.jpg",
+    "caption": ""
+   },
+   {
+    "url": "https://www.nakamura-arch.com/_src/21960/dsc_0410.jpg",
+    "caption": ""
+   }
+  ]
+ },
+ "props": {
+  "hokuto-sudama-anadaira": {
+   "pdf": "https://www.pref.yamanashi.jp/documents/110897/no28.pdf",
+   "credit_url": "https://www.pref.yamanashi.jp/documents/110897/no28.pdf",
+   "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料"
+  },
+  "hokuto-hakushu-daigahara": {
+   "pdf": "https://www.pref.yamanashi.jp/documents/110897/1128documents8.pdf",
+   "credit_url": "https://www.pref.yamanashi.jp/documents/110897/1128documents8.pdf",
+   "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料"
+  },
+  "yamanashi-makioka-murobushi": {
+   "pdf": "https://www.pref.yamanashi.jp/documents/110897/no11.pdf",
+   "credit_url": "https://www.pref.yamanashi.jp/documents/110897/no11.pdf",
+   "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料"
+  },
+  "yamanashi-higashi": {
+   "pdf": "https://www.pref.yamanashi.jp/documents/110897/no30.pdf",
+   "credit_url": "https://www.pref.yamanashi.jp/documents/110897/no30.pdf",
+   "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料"
+  },
+  "minamialps-doudou": {
+   "pdf": "https://www.pref.yamanashi.jp/documents/110897/no13.pdf",
+   "credit_url": "https://www.pref.yamanashi.jp/documents/110897/no13.pdf",
+   "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料"
+  },
+  "tsuru-tokaichiba": {
+   "pdf": "https://www.pref.yamanashi.jp/documents/110897/documents110897no_19.pdf",
+   "credit_url": "https://www.pref.yamanashi.jp/documents/110897/documents110897no_19.pdf",
+   "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料"
+  },
+  "minobu-kubo": {
+   "pdf": "https://www.pref.yamanashi.jp/documents/110897/no21.pdf",
+   "credit_url": "https://www.pref.yamanashi.jp/documents/110897/no21.pdf",
+   "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料"
+  },
+  "minobu-tokiwa": {
+   "pdf": "https://www.pref.yamanashi.jp/documents/110897/no29.pdf",
+   "credit_url": "https://www.pref.yamanashi.jp/documents/110897/no29.pdf",
+   "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料"
+  },
+  "kai-ryuji": {
+   "pdf": "https://www.pref.yamanashi.jp/documents/110897/no23-1.pdf",
+   "credit_url": "https://www.pref.yamanashi.jp/documents/110897/no23-1.pdf",
+   "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料"
+  },
+  "otsuki-nakahatsukari": {
+   "pdf": "https://www.pref.yamanashi.jp/documents/110897/no32.pdf",
+   "credit_url": "https://www.pref.yamanashi.jp/documents/110897/no32.pdf",
+   "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料"
+  },
+  "nirasaki-kamiyama-takeda": {
+   "pdf": "https://www.pref.yamanashi.jp/documents/110897/no33.pdf",
+   "credit_url": "https://www.pref.yamanashi.jp/documents/110897/no33.pdf",
+   "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料"
+  },
+  "hokuto-sudama-omamyuda": {
+   "images": [
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/4/7/_/____thumb.jpg",
+     "caption": "間取り",
+     "plan": true
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/3/5/_/01______thumb.jpg",
+     "caption": "母屋外観",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/3/6/_/02______thumb.jpg",
+     "caption": "母屋玄関",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/3/7/_/03________thumb.jpg",
+     "caption": "母屋リビング",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/3/8/_/04______thumb.jpg",
+     "caption": "母屋和室",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/4/2/_/08______thumb.jpg",
+     "caption": "母屋台所",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/4/3/_/09___2__thumb.jpg",
+     "caption": "母屋2階",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/4/4/_/10___2_______thumb.jpg",
+     "caption": "母屋2階からの眺望",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/4/5/_/11______thumb.jpg",
+     "caption": "離れ外観",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/5/0/2/2/4/1/_/07______thumb.jpg",
+     "caption": "母屋風呂",
+     "plan": false
+    }
+   ],
+   "credit_url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/34782.html",
+   "credit": "写真：北杜市空き家バンク"
+  },
+  "hokuto-nagasaka-tsukagawa": {
+   "images": [
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/7/2/2/0/8/_/__1F_thumb.jpg",
+     "caption": "間取り 1階",
+     "plan": true
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/7/2/2/0/9/_/___2F_thumb.jpg",
+     "caption": "間取り 2階",
+     "plan": true
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/7/2/2/0/7/_/___thumb.jpg",
+     "caption": "外観",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/7/2/2/1/0/_/___thumb.jpg",
+     "caption": "玄関",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/7/2/2/1/1/_/______thumb.jpg",
+     "caption": "ダイニング",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/7/2/2/1/2/_/_____thumb.jpg",
+     "caption": "キッチン",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/7/2/2/1/6/_/__1_thumb.jpg",
+     "caption": "和室1",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/7/2/2/1/8/_/__4_thumb.jpg",
+     "caption": "和室4",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/7/2/2/1/9/_/__3_thumb.jpg",
+     "caption": "和室3",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/7/2/2/2/1/_/__thumb.jpg",
+     "caption": "庭",
+     "plan": false
+    }
+   ],
+   "credit_url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/32074.html",
+   "credit": "写真：北杜市空き家バンク"
+  },
+  "hokuto-sudama-higashimuki": {
+   "images": [
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/1/7/_/____thumb.jpg",
+     "caption": "間取り",
+     "plan": true
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/1/6/_/___thumb.jpg",
+     "caption": "外観",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/1/8/_/______thumb.jpg",
+     "caption": "玄関・土間",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/2/8/_/___thumb.jpg",
+     "caption": "天井",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/2/3/_/______thumb.jpg",
+     "caption": "ダイニング",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/1/9/_/_____thumb.jpg",
+     "caption": "キッチン",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/2/4/_/__2_thumb.jpg",
+     "caption": "和室2",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/2/5/_/__4_thumb.jpg",
+     "caption": "和室4",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/2/7/_/___thumb.jpg",
+     "caption": "縁側",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/3/3/4/2/1/_/___thumb.jpg",
+     "caption": "浴室",
+     "plan": false
+    }
+   ],
+   "credit_url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/30409.html",
+   "credit": "写真：北杜市空き家バンク"
+  },
+  "hokuto-akeno-kamite": {
+   "images": [
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/2/3/6/4/6/_/__500________thumb.jpg",
+     "caption": "間取り",
+     "plan": true
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/2/3/6/4/4/_/___thumb.jpg",
+     "caption": "外観",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/2/3/6/4/7/_/___thumb.jpg",
+     "caption": "玄関",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/2/3/6/4/8/_/_____thumb.jpg",
+     "caption": "キッチン",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/2/3/6/5/1/_/1____thumb.jpg",
+     "caption": "1階和室",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/2/3/6/5/2/_/2____thumb.jpg",
+     "caption": "2階和室",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/2/3/6/5/3/_/2___2_thumb.jpg",
+     "caption": "2階和室2",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/2/3/6/5/4/_/__thumb.jpg",
+     "caption": "倉",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/2/3/6/5/5/_/__thumb.jpg",
+     "caption": "庭",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/2/3/6/4/9/_/___thumb.jpg",
+     "caption": "浴室",
+     "plan": false
+    }
+   ],
+   "credit_url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/28020.html",
+   "credit": "写真：北杜市空き家バンク"
+  },
+  "hokuto-sudama-hishi": {
+   "images": [
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/3/0/_/___________thumb.jpg",
+     "caption": "間取り",
+     "plan": true
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/2/9/_/___thumb.jpg",
+     "caption": "外観",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/3/1/_/__2_thumb.jpg",
+     "caption": "外観2",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/3/2/_/___thumb.jpg",
+     "caption": "玄関",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/3/3/_/__________thumb.jpg",
+     "caption": "ダイニングキッチン",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/3/6/_/__1_thumb.jpg",
+     "caption": "和室1",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/3/7/_/__3_thumb.jpg",
+     "caption": "和室3",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/3/9/_/__5_thumb.jpg",
+     "caption": "和室5",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/4/0/_/___thumb.jpg",
+     "caption": "縁側",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/4/4/1/_/____thumb.jpg",
+     "caption": "かまど",
+     "plan": false
+    }
+   ],
+   "credit_url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/33280.html",
+   "credit": "写真：北杜市空き家バンク"
+  },
+  "hokuto-mukawa-mibuki": {
+   "images": [
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/9/9/7/_/_____thumb.png",
+     "caption": "間取り",
+     "plan": true
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/9/9/8/_/___thumb.jpg",
+     "caption": "外観",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/9/6/9/9/9/_/_____thumb.jpg",
+     "caption": "キッチン",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/9/7/0/0/2/_/__1_thumb.jpg",
+     "caption": "和室1",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/9/7/0/0/3/_/__2-1_thumb.jpg",
+     "caption": "和室2",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/9/7/0/0/4/_/__3-1_thumb.jpg",
+     "caption": "和室3",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/9/7/0/0/5/_/__4_thumb.jpg",
+     "caption": "和室4",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/9/7/0/0/6/_/___thumb.jpg",
+     "caption": "倉庫",
+     "plan": false
+    },
+    {
+     "url": "https://www.city.hokuto.yamanashi.jp/fs/4/9/7/0/0/0/_/___thumb.jpg",
+     "caption": "浴室",
+     "plan": false
+    }
+   ],
+   "credit_url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/33442.html",
+   "credit": "写真：北杜市空き家バンク"
+  },
+  "minobu-seto": {
+   "images": [
+    {
+     "url": "https://www.town.minobu.lg.jp/uploaded/life/10838_33575_img.jpg",
+     "caption": "外観"
+    },
+    {
+     "url": "https://www.town.minobu.lg.jp/uploaded/life/10838_33576_img.jpg",
+     "caption": "外観2"
+    }
+   ],
+   "credit_url": "https://www.town.minobu.lg.jp/akiya/ijyu/10838.html",
+   "credit": "写真：身延町空き家バンク"
+  }
+ }
+}

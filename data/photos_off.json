@@ -1,0 +1,1 @@
+{"hide_sources": [], "hide_ids": [], "note": "削除要請が来たら、掲載元のキー（pref / hokuto / minobu / site）を hide_sources に、物件IDを hide_ids に足して push すると写真が消える"}

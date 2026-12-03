@@ -24,6 +24,33 @@ TODAY = date.today().isoformat()
 e = html.escape
 
 props = json.load(open(DATA / "properties.json", encoding="utf-8"))
+PH = json.load(open(DATA / "photos.json", encoding="utf-8")) if (DATA / "photos.json").exists() else {"site": {"images": []}, "props": {}}
+OFF = json.load(open(DATA / "photos_off.json", encoding="utf-8")) if (DATA / "photos_off.json").exists() else {}
+
+
+def photos_of(p):
+    """削除要請が来たら data/photos_off.json に掲載元キーか物件IDを足せば消える"""
+    if p["src"] in OFF.get("hide_sources", []) or p["id"] in OFF.get("hide_ids", []):
+        return None
+    d = PH["props"].get(p["id"])
+    return d if d and d["images"] else None
+
+
+def site_photos():
+    if "site" in OFF.get("hide_sources", []):
+        return None
+    d = PH.get("site")
+    return d if d and d.get("images") else None
+
+
+def main_photo(p):
+    d = photos_of(p)
+    if not d:
+        return None
+    for im in d["images"]:
+        if not im.get("plan"):
+            return im
+    return None
 M = json.load(open(DATA / "munis.json", encoding="utf-8"))
 MUNIS, REGIONS, SOURCES = M["munis"], M["regions"], M["sources"]
 REGION_OF = {m: r["name"] for r in REGIONS for m in r["munis"]}
@@ -161,6 +188,17 @@ ul.feat{padding-left:1.2em;margin:6px 0}
 footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 0 40px;font-size:12px;color:var(--ink2)}
 footer a{color:var(--ink2)}
 .prose{max-width:720px}.prose h2{font-size:22px}.prose p,.prose li{font-size:16px}
+.card .pic img,.pg-hero .pic img{width:100%;height:100%;object-fit:cover}
+.credit{font-size:12px;color:var(--ink2);margin:6px 0 0}.credit a{color:var(--ink2)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}
+.gal figure{margin:0}.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;border:1px solid var(--line);background:#fff}
+.gal figcaption{font-size:12px;color:var(--ink2);margin-top:2px}
+.hero-img{position:relative;border-radius:16px;overflow:hidden;margin:20px 0 0;aspect-ratio:21/9;background:var(--bg2)}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+@media(max-width:640px){.hero-img{aspect-ratio:4/3}}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0 0}
+.strip img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px}
+@media(max-width:640px){.strip{grid-template-columns:repeat(2,1fr)}}
 .empty{background:#fff;border:1px dashed var(--line);border-radius:14px;padding:18px;color:var(--ink2)}
 """
 
@@ -197,7 +235,7 @@ def card(p, rel):
     la = f'敷地{p["land_area"]:.0f}㎡' if p.get("land_area") else ""
     meta = " ・ ".join(x for x in [fa, la] if x)
     return f'''<a class="card" href="{rel}p/{p["id"]}/" data-region="{e(REGION_OF[p["muni"]])}" data-cond="{p["cond"]}" data-setting="{p["setting"]}" data-price="{p.get("price") or ""}" data-year="{p.get("year") or ""}">
-<div class="pic">{house_svg(p)}</div><div class="bd"><div class="loc">{e(p["muni"])} {e(p["place"])}</div>
+<div class="pic">{(f'<img src="{rel}static/{mp["file"]}" alt="{e(p["muni"]+p["place"])}の家" loading="lazy">' if (mp := main_photo(p)) else house_svg(p))}</div><div class="bd"><div class="loc">{e(p["muni"])} {e(p["place"])}</div>
 <h3>{e(era(p.get("year")))}{"" if not p.get("year") else "の家"} <small style="font-size:13px;font-weight:400">{e(age(p.get("year")))}</small></h3>
 <div class="meta">{price}　{e(meta)}</div>
 <div class="chips"><span class="chip c" style="background:{cc}">{cl}</span><span class="chip">{SETTING[p["setting"]]}</span>{'<span class="chip">蔵あり</span>' if "蔵" in p.get("annex","") or "倉" in p.get("annex","") else ""}{'<span class="chip">茅葺き</span>' if "茅" in p.get("roof","") else ""}{'<span class="chip">平屋</span>' if "平屋" in p.get("floors","") else ""}</div></div></a>'''
@@ -209,6 +247,19 @@ def hazard_url(p):
 
 def gsearch(p, what):
     return f"https://www.google.com/maps/search/{urllib.parse.quote(what)}/@{p['lat']},{p['lng']},14z"
+
+
+def credit_line(p, rel):
+    d = photos_of(p)
+    return f'<p class="credit">{e(d["credit"])}（<a href="{e(d["credit_url"])}" target="_blank" rel="noopener">元の掲載を見る</a>）</p>'
+
+
+def gallery(p, rel):
+    d = photos_of(p)
+    if not d or len(d["images"]) < 2:
+        return ""
+    items = "".join(f'<figure><a href="{rel}static/{im["file"]}" target="_blank" rel="noopener"><img src="{rel}static/{im["file"]}" alt="{e(im.get("caption") or "写真")}" loading="lazy"></a>{f"<figcaption>{e(im["caption"])}</figcaption>" if im.get("caption") else ""}</figure>' for im in d["images"])
+    return f'<h2>写真</h2><div class="gal">{items}</div>{credit_line(p, rel)}'
 
 
 def build_property(p):
@@ -257,9 +308,10 @@ def build_property(p):
 <section class="pg-hero"><div><div class="crumb">{e(REGION_OF[p["muni"]])}エリア ・ 掲載元：{e(src["name"])} {e(p["src_no"])}</div>
 <h1>{e(p["muni"])} {e(p["place"])}の<br>{e(title_of(p))}</h1>
 <div class="chips"><span class="chip c" style="background:{cc}">{cl}</span><span class="chip">{SETTING[p["setting"]]}</span>{"".join(f'<span class="chip">{e(x)}</span>' for x in (["蔵あり"] if "蔵" in p.get("annex","") or "倉" in p.get("annex","") else []) + (["茅葺き"] if "茅" in p.get("roof","") else []))}</div></div>
-<div class="pic">{house_svg(p, 480, 270)}</div></section>
-<p style="font-size:12px;color:var(--ink2);margin:4px 0 0">絵はイメージです。実際の写真は元の掲載ページでご覧ください。</p>
+<div class="pic">{(f'<img src="{rel}static/{mp["file"]}" alt="{e(p["muni"]+p["place"])}の家の写真">' if (mp := main_photo(p)) else house_svg(p, 480, 270))}</div></section>
+{credit_line(p, rel) if main_photo(p) else '<p style="font-size:12px;color:var(--ink2);margin:4px 0 0">絵はイメージです。実際の写真は元の掲載ページでご覧ください。</p>'}
 <div class="tiles">{"".join(tiles)}</div>
+{gallery(p, rel)}
 <div class="eye"><div class="t">改修目線の見立て</div><p>{e(p["eye"])}</p></div>
 {f'<h2>この家の見どころ</h2><ul class="feat">{feats}</ul>' if feats else ""}
 <h2>家と土地のこと</h2><dl class="spec">{"".join(rows)}</dl>
@@ -311,10 +363,18 @@ def build_index():
         regions += f'<div class="region"><h3>{e(r["name"])}</h3><p>{e(r["desc"])}</p>{links}</div>'
     reg_opts = "".join(f'<option value="{e(r["name"])}">{e(r["name"])}</option>' for r in REGIONS)
     pts = json.dumps([[p["lat"], p["lng"], p["id"], f'{p["muni"]}{p["place"]}・{title_of(p)}', COND[p["cond"]][1]] for p in props], ensure_ascii=False)
-    body = f'''<section class="hero"><h1>太い梁と柱が残る家を、<br>山梨で探す。</h1>
+    sp = site_photos()
+    hero_img = ""
+    strip = ""
+    if sp:
+        im0 = sp["images"][0]
+        hero_img = f'<div class="hero-img"><img src="static/{im0["file"]}" alt="{e(im0.get("caption") or "再生された古民家")}"></div><p class="credit">{e(sp["credit"])}（<a href="{e(sp["credit_url"])}" target="_blank" rel="noopener">掲載ページ</a>）。明治26年築の民家を、骨組みと瓦屋根を残して再生した例</p>'
+        strip = '<h2>古民家は、こう生まれ変わる</h2><p style="color:var(--ink2);margin-top:0">白い外壁に覆われ30年近く空き家だった明治の民家。壁を取り払い、太い梁を見せ、骨組みを洗って補修した。空き家バンクの家も、手を入れればここまで来る。</p><div class="strip">' + "".join(f'<img src="static/{im["file"]}" alt="再生された古民家の内部" loading="lazy">' for im in sp["images"][1:5]) + f'</div><p class="credit">{e(sp["credit"])}（<a href="{e(sp["credit_url"])}" target="_blank" rel="noopener">掲載ページ</a>）</p>'
+    body = f'''{hero_img}<section class="hero"><h1>太い梁と柱が残る家を、<br>山梨で探す。</h1>
 <p>県と市町村の空き家バンクには、築100年を超える家がひっそり混ざっている。一覧は探しにくく、資料はPDFの奥。だから古民家だけを抜き出して、改修する人の目で並べ直した。築年、梁と柱、傷み具合、災害の区域、集落の中か一軒家か。買う前に知りたいことを先に書いておく。</p>
 <div class="stats"><div><b>{len(props)}</b><span>掲載中の古民家</span></div><div><b>{n_old}</b><span>昭和初期より前の家</span></div><div><b>{len(munis_with)}</b><span>市町村</span></div><div><b>27</b><span>市町村の窓口を収録</span></div></div>
 <div class="notice">非公式のまとめサイトです。問い合わせ・申込は各物件ページの公式窓口（県・市町村）へ。情報は{TODAY}時点で、すでに契約済みのこともあります。</div></section>
+{strip}
 <h2 id="list">いま出ている古民家</h2>
 <div class="filters"><select id="f-region"><option value="">すべての地域</option>{reg_opts}</select>
 <select id="f-cond"><option value="">建物の状態</option><option value="1">手直しで住める</option><option value="2">部分的な修繕</option><option value="3">大がかりな再生</option></select>
@@ -376,8 +436,8 @@ def build_static_pages():
 <p>物件の情報の元は、山梨県と各市町村が公開している空き家バンク等です。申込、内覧、価格の確認、契約は、すべて元の窓口と所有者のあいだで行われます。このサイトは物件の仲介をしませんし、問い合わせも受け付けていません。各物件ページの「問い合わせ先」から公式の窓口へどうぞ。</p>
 <h2>何を載せているか</h2>
 <p>おおむね1950年以前に建てられた木造の家、または築年は不詳でも古民家として紹介されている家を選んでいます。築年・面積・状態などは元の資料に書かれた事実をもとにし、文章はこのサイトで書き起こしています。「改修目線の見立て」は公開資料から読み取った見方で、現地調査ではありません。</p>
-<h2>写真を載せていない理由</h2>
-<p>元の資料の写真には著作権があるため、転載していません。家の絵はこのサイトが描いたイメージです。実際の写真は、各物件ページのリンクから元の掲載ページでご覧ください。</p>
+<h2>写真について</h2>
+<p>物件の写真は、各物件の元の掲載（県・市町村の空き家バンク等）から引用し、写真の下に出典と元の掲載へのリンクを付けています。写真のない物件は、このサイトが描いたイメージの絵を載せています。トップの再生事例の写真は、中村建築設計工房・八ヶ岳の許可を得て掲載しています。掲載元の方で写真の掲載を望まれない場合は、運営会社までご連絡ください。すぐに取り下げます。</p>
 <h2>情報の鮮度</h2>
 <p>空き家バンクの物件は、契約が決まると掲載が終わります。このサイトは定期的に元の情報を確認して更新していますが、行き違いはあります。必ず元の窓口で最新の状況を確かめてください。</p>
 <h2>出典</h2><ul>{srcs}<li><a href="https://www.pref.yamanashi.jp/ju-taisaku/keikaku/akiyabankumadoguchi.html" target="_blank" rel="noopener">市町村空き家バンク相談窓口（山梨県）</a></li><li>地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">国土地理院 地理院タイル</a>、位置：国土地理院 住所検索</li></ul>

@@ -1,0 +1,91 @@
+"""data/photo_sources.json の写真を取り込み、site/static/photos/ と data/photos.json を作る（GitHub Actions で実行）。
+北杜市は _thumb を外した原寸を先に試す。県の物件資料はPDFから画像を抜き出す。
+"""
+import io, json, sys, time, urllib.request
+from pathlib import Path
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "site" / "static" / "photos"
+UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36"}
+
+
+def get(url):
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return r.read()
+
+
+def save(data, path, maxw=1400):
+    im = Image.open(io.BytesIO(data))
+    im = im.convert("RGB")
+    if im.width < 240 or im.height < 160:
+        return None
+    if im.width > maxw:
+        im = im.resize((maxw, round(im.height * maxw / im.width)), Image.LANCZOS)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    im.save(path, "JPEG", quality=80, optimize=True, progressive=True)
+    return im.size
+
+
+def fetch_list(key, images):
+    out = []
+    for i, img in enumerate(images, 1):
+        urls = [img["url"]]
+        if "_thumb." in img["url"]:
+            urls.insert(0, img["url"].replace("_thumb.", "."))
+        for u in urls:
+            try:
+                size = save(get(u), OUT / key / f"{i:02d}.jpg")
+                if size:
+                    out.append({"file": f"photos/{key}/{i:02d}.jpg", "caption": img.get("caption", ""), "plan": bool(img.get("plan")), "w": size[0], "h": size[1]})
+                    break
+            except Exception as ex:
+                print("skip", u, ex, file=sys.stderr)
+        time.sleep(1)
+    return out
+
+
+def fetch_pdf(key, url, limit=10):
+    import fitz
+    doc = fitz.open(stream=get(url), filetype="pdf")
+    out, seen, n = [], set(), 0
+    for page in doc:
+        for x in page.get_images(full=True):
+            xref = x[0]
+            if xref in seen:
+                continue
+            seen.add(xref)
+            try:
+                pix = fitz.Pixmap(doc, xref)
+                if pix.n - pix.alpha >= 4:
+                    pix = fitz.Pixmap(fitz.csRGB, pix)
+                if pix.width < 400 or pix.height < 280:
+                    continue
+                n += 1
+                size = save(pix.tobytes("png"), OUT / key / f"{n:02d}.jpg")
+                if size:
+                    out.append({"file": f"photos/{key}/{n:02d}.jpg", "caption": "", "plan": False, "w": size[0], "h": size[1]})
+            except Exception as ex:
+                print("skip pdf img", key, ex, file=sys.stderr)
+            if len(out) >= limit:
+                return out
+    return out
+
+
+def main():
+    src = json.load(open(ROOT / "data" / "photo_sources.json", encoding="utf-8"))
+    res = {"site": {"credit": src["site"]["credit"], "credit_url": src["site"]["credit_url"], "images": fetch_list("_site", src["site"]["images"])}, "props": {}}
+    for key, s in src["props"].items():
+        try:
+            imgs = fetch_pdf(key, s["pdf"]) if s.get("pdf") else fetch_list(key, s["images"])
+        except Exception as ex:
+            print("fail", key, ex, file=sys.stderr)
+            imgs = []
+        res["props"][key] = {"credit": s["credit"], "credit_url": s["credit_url"], "images": imgs}
+        print(key, len(imgs))
+    json.dump(res, open(ROOT / "data" / "photos.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+if __name__ == "__main__":
+    main()
