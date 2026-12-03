@@ -241,7 +241,7 @@ def page(path, title, body, desc, depth, extra_head="", scripts=""):
 <footer><div class="wrap">
 <p>{SITE_NAME}は、全国の自治体が公開している空き家バンク等の情報から古民家だけを選び、改修する人の目で整理したサイトです。自治体が運営するものではありません。物件の申込・内覧・契約は、各物件ページにある窓口（県・市町村）へ。このサイトでは物件のお問い合わせを受け付けていません。</p>
 <p>掲載情報は確認日時点のものです。契約済み・掲載終了になっている場合や、内容が変わっている場合があります。必ず元の窓口で最新の情報を確かめてください。</p>
-<p>運営：未来エージェンシー株式会社　｜　<a href="{rel}about/">このサイトについて</a>　｜　地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">国土地理院</a></p>
+<p>運営：未来エージェンシー株式会社・一級建築士事務所 有限会社ATA企画　｜　<a href="{rel}about/">このサイトについて</a>　｜　地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">国土地理院</a></p>
 </div></footer>{scripts}</body></html>"""
     out = OUT / path
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -413,7 +413,7 @@ def build_index():
     strip = ""
     if sp:
         im0 = sp["images"][0]
-        cover = f'''<section class="cover"><img src="static/{im0["file"]}" alt="再生された古民家（イメージ）"><div class="tx"><div class="nm">{SITE_NAME}</div><h1>太い梁と柱が残る家を、<br>全国から探す。</h1><p>空き家バンクに眠る古民家を、改修する人の目で並べ直す。</p></div><div class="cr">写真はイメージ：<a href="{e(sp["credit_url"])}" target="_blank" rel="noopener">中村建築設計工房・八ヶ岳</a></div></section>'''
+        cover = f'''<section class="cover"><img src="static/{im0["file"]}" alt="再生された古民家（イメージ）"><div class="tx"><div class="nm">{SITE_NAME}<span style="font-size:11px;letter-spacing:.1em;margin-left:8px;opacity:.85">こみんかちょう</span></div><h1>太い梁と柱が残る家を、<br>全国から探す。</h1><p>空き家バンクに眠る古民家を、改修する人の目で並べ直す。</p></div><div class="cr">写真はイメージ：<a href="{e(sp["credit_url"])}" target="_blank" rel="noopener">中村建築設計工房・八ヶ岳</a></div></section>'''
         strip = '<h2>古民家は、こう生まれ変わる</h2><p style="color:var(--ink2);margin-top:0">白い外壁に覆われ30年近く空き家だった明治26年築の民家。壁を取り払い、太い梁を見せ、骨組みを洗って補修した。空き家バンクの家も、手を入れればここまで来る。</p><div class="strip">' + "".join(f'<img src="static/{im["file"]}" alt="再生された古民家の内部" loading="lazy">' for im in sp["images"][1:5]) + f'</div><p class="credit">{e(sp["credit"])}（<a href="{e(sp["credit_url"])}" target="_blank" rel="noopener">掲載ページ</a>）</p>'
     else:
         cover = f'<section class="hero"><h1>太い梁と柱が残る家を、<br>全国から探す。</h1></section>'
@@ -486,6 +486,7 @@ def build_static_pages():
     srcs = "".join(f'<li><a href="{e(s["url"])}" target="_blank" rel="noopener">{e(s["name"])}</a>（確認日 {e(s["checked"])}）</li>' for s in SOURCES.values())
     about = f'''<div class="prose"><div class="crumb" style="margin-top:24px"><a href="../">トップ</a> › このサイトについて</div>
 <h1 style="font-size:32px">このサイトについて</h1>
+<h2>名前のこと</h2><p>{SITE_NAME}（こみんかちょう）。「帖」は、書きとめて綴じた帳面のこと。全国に散らばった古民家を、一冊の帳面のように集めて残していく、という意味でつけました。</p>
 <p>{SITE_NAME}は、全国で買える・借りられる古民家を、古民家を改修して暮らしたい人、店や宿にしたい人のために見やすく並べ直したサイトです。山梨県から始め、順に全国へ広げています。</p>
 <h2>物件の窓口は自治体</h2>
 <p>物件の情報の元は、県や市町村が公開している空き家バンク等です。このサイトは自治体が運営・監修するものではありません。申込、内覧、価格の確認、契約は、すべて元の窓口と所有者のあいだで行われます。このサイトは物件の仲介をしませんし、問い合わせも受け付けていません。各物件ページの「問い合わせ先」から公式の窓口へどうぞ。</p>
@@ -498,7 +499,7 @@ def build_static_pages():
 <h2>出典</h2><ul>{srcs}<li><a href="https://www.pref.yamanashi.jp/ju-taisaku/keikaku/akiyabankumadoguchi.html" target="_blank" rel="noopener">市町村空き家バンク相談窓口（山梨県）</a></li><li>地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">国土地理院 地理院タイル</a>、位置：国土地理院 住所検索</li></ul>
 <h2>掲載の修正・削除</h2>
 <p>物件の所有者の方、自治体のご担当の方で、掲載内容の修正や削除をご希望の場合は、運営会社までご連絡ください。</p>
-<h2>運営</h2><p>未来エージェンシー株式会社</p></div>'''
+<h2>運営</h2><p>未来エージェンシー株式会社<br>一級建築士事務所 有限会社ATA企画</p><p>古民家の改修に携わる建築士事務所と、地域の情報を届ける会社が一緒に運営しています。</p></div>'''
     page("about/index.html", "このサイトについて", about, f"{SITE_NAME}は全国の空き家バンク等の公開情報から古民家を選び、改修する人の目で整理したサイトです。", 1)
     page("404.html", "ページが見つかりません", '<h1 style="margin-top:40px">ページが見つかりません</h1><p>物件の掲載が終わった可能性があります。<a href="/">トップへ</a></p>', "", 0)
 
