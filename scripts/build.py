@@ -4,6 +4,7 @@
   python3 scripts/build.py --private   # noindex
 """
 from __future__ import annotations
+import sys as _sys; _sys.path.insert(0, str(__import__("pathlib").Path(__file__).parent)); import nearby
 
 import html
 import json
@@ -196,7 +197,7 @@ ul.feat{padding-left:1.2em;margin:6px 0}
 .btns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
 .btn{display:inline-block;border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none;border-radius:99px;padding:6px 14px;font-size:14px}
 .contact .btn{border-color:#fff;color:var(--ink)}
-#mini{height:260px;border-radius:12px;border:1px solid var(--line);z-index:0}
+#mini{height:320px;border-radius:12px;border:1px solid var(--line);z-index:0}
 footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 0 40px;font-size:12px;color:var(--ink2)}
 footer a{color:var(--ink2)}
 .prose{max-width:720px}.prose h2{font-size:22px}.prose p,.prose li{font-size:16px}
@@ -242,6 +243,7 @@ footer a{color:var(--ink2)}
 @media(max-width:640px){.proc{grid-template-columns:repeat(2,1fr)}}
 .empty{background:#fff;border:1px dashed var(--line);border-radius:14px;padding:18px;color:var(--ink2)}
 """
+CSS += nearby.CSS
 
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Shippori+Mincho:wght@700&display=swap" rel="stylesheet">'
 
@@ -304,6 +306,8 @@ def gallery(p, rel):
 
 
 def build_property(p):
+    nb_html, nb_marks = nearby.render(p["lat"], p["lng"])
+    nb_js_call = nearby.JS + f"(m,{nb_marks});"
     src = SOURCES[p["src"]]
     rel = "../../"
     cl, cc = COND[p["cond"]]
@@ -356,8 +360,10 @@ def build_property(p):
 <div class="eye"><div class="t">改修目線の見立て</div><p>{e(p["eye"])}</p></div>
 {f'<h2>この家の見どころ</h2><ul class="feat">{feats}</ul>' if feats else ""}
 <h2>家と土地のこと</h2><dl class="spec">{"".join(rows)}</dl>
-<h2>まわりを調べる</h2><div id="mini"></div>
-<p style="font-size:13px;color:var(--ink2)">地図の位置は地区（大字）の中心で、物件の場所そのものではありません。</p>
+<h2>まわりの暮らし</h2><div id="mini"></div>
+<p style="font-size:13px;color:var(--ink2)">赤い円は地区（大字）の中心で、物件の場所そのものではありません。距離はそこからの直線距離なので、道のりはもう少し長くなります。一覧をタップすると地図がその場所に寄ります。</p>
+{nb_html}
+<p class="nb-note">施設の情報：© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors。閉店や新しい店が反映されていないことがあります。</p>
 <div class="btns">{near}</div>
 <section class="contact"><h2>この物件の問い合わせ先</h2>
 <p style="margin:0 0 6px">{e(src["office"])}</p><div class="tel"><a href="tel:{mtel}">{e(src["tel"])}</a></div>
@@ -369,6 +375,7 @@ def build_property(p):
 var m=L.map('mini',{{scrollWheelZoom:false}}).setView([{p["lat"]},{p["lng"]}],13);
 L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{{z}}/{{x}}/{{y}}.png',{{maxZoom:18,attribution:'<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank">国土地理院</a>'}}).addTo(m);
 L.circle([{p["lat"]},{p["lng"]}],{{radius:600,color:'#a8432a',fillOpacity:.12}}).addTo(m);
+{nb_js_call}
 </script>
 <div class="lbx" id="lbx" role="dialog" aria-label="写真"><div class="bar"><span id="lbn"></span><button id="lbc" aria-label="閉じる">✕</button></div><div class="tr" id="lbt"></div><button class="nv pv" id="lbp" aria-label="前の写真">‹</button><button class="nv nx" id="lbq" aria-label="次の写真">›</button><div class="hint">左右にスワイプ、または ‹ › で次の写真</div></div>
 <script>
