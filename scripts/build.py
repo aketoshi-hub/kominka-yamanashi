@@ -203,6 +203,20 @@ footer a{color:var(--ink2)}
 .card .pic img,.pg-hero .pic img{width:100%;height:100%;object-fit:cover}
 .credit{font-size:12px;color:var(--ink2);margin:6px 0 0}.credit a{color:var(--ink2)}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}
+.gal a{display:block;cursor:zoom-in}.lb-main{display:block;cursor:zoom-in}
+.lbx{position:fixed;inset:0;z-index:9999;background:#0e0c0a;display:none;flex-direction:column;color:#fff;touch-action:pan-x}
+.lbx.on{display:flex}
+.lbx .tr{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.lbx .tr::-webkit-scrollbar{display:none}
+.lbx .sl{flex:0 0 100%;scroll-snap-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:8px}
+.lbx .sl img{max-width:100%;max-height:calc(100vh - 120px);object-fit:contain;border-radius:4px;background:#fff1}
+.lbx .sl p{font-size:13px;opacity:.85;margin:8px 0 0;min-height:1.4em;text-align:center}
+.lbx .bar{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;font-size:14px}
+.lbx button{background:none;border:0;color:#fff;font-size:26px;line-height:1;cursor:pointer;padding:6px 10px}
+.lbx .nv{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.35);border-radius:50%;width:48px;height:48px;font-size:22px}
+.lbx .pv{left:10px}.lbx .nx{right:10px}
+.lbx .hint{font-size:12px;opacity:.6;text-align:center;padding:0 0 14px}
+@media(hover:none){.lbx .nv{display:none}}
 .gal figure{margin:0}.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;border:1px solid var(--line);background:#fff}
 .gal figcaption{font-size:12px;color:var(--ink2);margin-top:2px}
 .cover{position:relative;border-radius:18px;overflow:hidden;margin:18px 0 0;min-height:440px;display:flex;align-items:flex-end;background:#2a2621}
@@ -285,7 +299,7 @@ def gallery(p, rel):
     d = photos_of(p)
     if not d or len(d["images"]) < 2:
         return ""
-    items = "".join(f'<figure><a href="{rel}static/{im["file"]}" target="_blank" rel="noopener"><img src="{rel}static/{im["file"]}" alt="{e(im.get("caption") or "写真")}" loading="lazy"></a>{f"<figcaption>{e(im["caption"])}</figcaption>" if im.get("caption") else ("<figcaption>間取り図</figcaption>" if im.get("plan") else "")}</figure>' for im in sorted(d["images"], key=lambda im: bool(im.get("plan"))))
+    items = "".join(f'<figure><a class="lb" href="{rel}static/{im["file"]}" data-cap="{e(im.get("caption") or ("間取り図" if im.get("plan") else ""))}"><img src="{rel}static/{im["file"]}" alt="{e(im.get("caption") or "写真")}" loading="lazy"></a>{f"<figcaption>{e(im["caption"])}</figcaption>" if im.get("caption") else ("<figcaption>間取り図</figcaption>" if im.get("plan") else "")}</figure>' for im in sorted(d["images"], key=lambda im: bool(im.get("plan"))))
     return f'<h2>写真</h2><div class="gal">{items}</div>{credit_line(p, rel)}'
 
 
@@ -335,7 +349,7 @@ def build_property(p):
 <section class="pg-hero"><div><div class="crumb">{e(p["pref"])} {e(REGION_OF[p["muni"]])}エリア ・ 掲載元：{e(src["name"])} {e(p["src_no"])}</div>
 <h1>{e(p["muni"])} {e(p["place"])}の<br>{e(title_of(p))}</h1>
 <div class="chips"><span class="chip c" style="background:{cc}">{cl}</span><span class="chip">{SETTING[p["setting"]]}</span>{"".join(f'<span class="chip">{e(x)}</span>' for x in (["蔵あり"] if "蔵" in p.get("annex","") or "倉" in p.get("annex","") else []) + (["茅葺き"] if "茅" in p.get("roof","") else []))}</div></div>
-<div class="pic">{(f'<img src="{rel}static/{mp["file"]}" alt="{e(p["muni"]+p["place"])}の家の写真">' if (mp := main_photo(p)) else house_svg(p, 480, 270))}</div></section>
+<div class="pic">{(f'<a class="lb-main" href="{rel}static/{mp["file"]}"><img src="{rel}static/{mp["file"]}" alt="{e(p["muni"]+p["place"])}の家の写真"></a>' if (mp := main_photo(p)) else house_svg(p, 480, 270))}</div></section>
 {credit_line(p, rel) if main_photo(p) else '<p style="font-size:12px;color:var(--ink2);margin:4px 0 0">絵はイメージです。実際の写真は元の掲載ページでご覧ください。</p>'}
 <div class="tiles">{"".join(tiles)}</div>
 {gallery(p, rel)}
@@ -355,6 +369,28 @@ def build_property(p):
 var m=L.map('mini',{{scrollWheelZoom:false}}).setView([{p["lat"]},{p["lng"]}],13);
 L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{{z}}/{{x}}/{{y}}.png',{{maxZoom:18,attribution:'<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank">国土地理院</a>'}}).addTo(m);
 L.circle([{p["lat"]},{p["lng"]}],{{radius:600,color:'#a8432a',fillOpacity:.12}}).addTo(m);
+</script>
+<div class="lbx" id="lbx" role="dialog" aria-label="写真"><div class="bar"><span id="lbn"></span><button id="lbc" aria-label="閉じる">✕</button></div><div class="tr" id="lbt"></div><button class="nv pv" id="lbp" aria-label="前の写真">‹</button><button class="nv nx" id="lbq" aria-label="次の写真">›</button><div class="hint">左右にスワイプ、または ‹ › で次の写真</div></div>
+<script>
+(function(){{var as=[].slice.call(document.querySelectorAll('.gal a.lb'));var mn=document.querySelector('a.lb-main');
+if(!as.length&&!mn)return;if(!as.length)as=[mn];
+var bx=document.getElementById('lbx'),tr=document.getElementById('lbt'),n=document.getElementById('lbn');
+as.forEach(function(a){{var d=document.createElement('div');d.className='sl';var im=document.createElement('img');im.dataset.src=a.getAttribute('href');im.alt=a.dataset.cap||'写真';var p=document.createElement('p');p.textContent=a.dataset.cap||'';d.appendChild(im);d.appendChild(p);tr.appendChild(d);}});
+var sl=tr.children;function cur(){{return Math.round(tr.scrollLeft/tr.clientWidth)}}
+function load(i){{[i-1,i,i+1,i+2].forEach(function(k){{var im=sl[k]&&sl[k].firstChild;if(im&&!im.src)im.src=im.dataset.src;}});}}
+function upd(){{var i=cur();n.textContent=(i+1)+' / '+sl.length;load(i);}}
+function go(i){{i=Math.max(0,Math.min(sl.length-1,i));tr.scrollTo({{left:i*tr.clientWidth,behavior:'smooth'}});}}
+function open(i){{bx.classList.add('on');document.body.style.overflow='hidden';load(i);tr.scrollLeft=i*tr.clientWidth;upd();history.pushState({{lb:1}},'');}}
+function close(){{if(!bx.classList.contains('on'))return;bx.classList.remove('on');document.body.style.overflow='';}}
+as.forEach(function(a,i){{a.addEventListener('click',function(ev){{ev.preventDefault();open(i);}});}});
+if(mn&&as[0]!==mn)mn.addEventListener('click',function(ev){{ev.preventDefault();var h=mn.getAttribute('href'),k=0;as.forEach(function(a,i){{if(a.getAttribute('href')===h)k=i;}});open(k);}});
+tr.addEventListener('scroll',function(){{clearTimeout(tr._t);tr._t=setTimeout(upd,60);}});
+document.getElementById('lbc').onclick=function(){{history.back();}};
+document.getElementById('lbp').onclick=function(){{go(cur()-1)}};document.getElementById('lbq').onclick=function(){{go(cur()+1)}};
+window.addEventListener('popstate',close);
+document.addEventListener('keydown',function(ev){{if(!bx.classList.contains('on'))return;if(ev.key==='Escape')history.back();if(ev.key==='ArrowRight')go(cur()+1);if(ev.key==='ArrowLeft')go(cur()-1);}});
+window.addEventListener('resize',function(){{if(bx.classList.contains('on'))tr.scrollLeft=cur()*tr.clientWidth;}});
+}})();
 </script>'''
     desc = f'{p["muni"]}{p["place"]}、{p["built"]}の古民家。{p["price_text"]}。{p["eye"][:60]}…'
     page(f'p/{p["id"]}/index.html', f'{p["muni"]}{p["place"]}の{title_of(p)}', body, desc, 2, head, scripts)
