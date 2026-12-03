@@ -16,7 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "public"
 DATA = ROOT / "data"
-SITE_URL = "https://kominka-yamanashi.pages.dev"
+SITE_URL = "https://kominkacho.pages.dev"
 SITE_NAME = "古民家帖"
 TAGLINE = "梁と柱で選ぶ、全国の古民家"
 PUBLIC = "--private" not in sys.argv
@@ -504,7 +504,22 @@ def build_static_pages():
     page("404.html", "ページが見つかりません", '<h1 style="margin-top:40px">ページが見つかりません</h1><p>物件の掲載が終わった可能性があります。<a href="/">トップへ</a></p>', "", 0)
 
 
+def build_redirect_only():
+    """旧アドレス（kominka-yamanashi.pages.dev）のビルドでは、全ページを新アドレスへ301転送するだけにする"""
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    OUT.mkdir()
+    (OUT / "_redirects").write_text(f"/* {SITE_URL}/:splat 301\n", encoding="utf-8")
+    (OUT / "index.html").write_text(f'<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url={SITE_URL}/"><link rel="canonical" href="{SITE_URL}/"><a href="{SITE_URL}/">古民家帖は新しいアドレスに移りました</a>', encoding="utf-8")
+    for f in (ROOT / "site").glob("google*.html"):
+        shutil.copy(f, OUT / f.name)
+    print("redirect-only build ->", SITE_URL)
+
+
 def main():
+    import os
+    if "kominka-yamanashi" in os.environ.get("CF_PAGES_URL", ""):
+        return build_redirect_only()
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
