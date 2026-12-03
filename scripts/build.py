@@ -363,7 +363,7 @@ def build_property(p):
 <h2>まわりの暮らし</h2><div id="mini"></div>
 <p style="font-size:13px;color:var(--ink2)">赤い円は地区（大字）の中心で、物件の場所そのものではありません。距離はそこからの直線距離なので、道のりはもう少し長くなります。一覧をタップすると地図がその場所に寄ります。</p>
 {nb_html}
-<p class="nb-note">施設の情報：© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors。閉店や新しい店が反映されていないことがあります。</p>
+<p class="nb-note">施設の情報：© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors{"、国土数値情報（医療機関）国土交通省" if nearby.has_ksj() else ""}。閉店や新しい店が反映されていないことがあります。</p>
 <div class="btns">{near}</div>
 <section class="contact"><h2>この物件の問い合わせ先</h2>
 <p style="margin:0 0 6px">{e(src["office"])}</p><div class="tel"><a href="tel:{mtel}">{e(src["tel"])}</a></div>

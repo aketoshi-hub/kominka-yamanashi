@@ -34,6 +34,10 @@ def pois():
     return _POIS
 
 
+def has_ksj():
+    return any(p.get("src") == "ksj" for p in pois())
+
+
 def dist_m(a, b, c, d):
     r = 6371000
     p1, p2 = math.radians(a), math.radians(c)
