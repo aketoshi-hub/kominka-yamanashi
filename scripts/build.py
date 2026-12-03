@@ -1,0 +1,411 @@
+"""data/*.json から静的サイトを public/ に作る。
+
+  python3 scripts/build.py             # 一般公開（検索に載せる）
+  python3 scripts/build.py --private   # noindex
+"""
+from __future__ import annotations
+
+import html
+import json
+import shutil
+import sys
+import urllib.parse
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "public"
+DATA = ROOT / "data"
+SITE_URL = "https://kominka-yamanashi.pages.dev"
+SITE_NAME = "山梨古民家帖"
+TAGLINE = "梁と柱で選ぶ、山梨の古民家"
+PUBLIC = "--private" not in sys.argv
+TODAY = date.today().isoformat()
+e = html.escape
+
+props = json.load(open(DATA / "properties.json", encoding="utf-8"))
+M = json.load(open(DATA / "munis.json", encoding="utf-8"))
+MUNIS, REGIONS, SOURCES = M["munis"], M["regions"], M["sources"]
+REGION_OF = {m: r["name"] for r in REGIONS for m in r["munis"]}
+
+SETTING = {"village": "集落の中", "town": "町なか・旧街道", "field": "田園にひらけた", "woods": "林の中の一軒家"}
+COND = {0: ("資料で確認", "#9a9285"), 1: ("手直しで住める", "#3d7a4f"), 2: ("部分的な修繕", "#c28a2c"), 3: ("大がかりな再生", "#a8432a")}
+
+
+def era(y):
+    if not y:
+        return "古民家"
+    if y < 1868:
+        return "江戸"
+    if y < 1912:
+        return "明治"
+    if y < 1926:
+        return "大正"
+    if y < 1945:
+        return "昭和初期"
+    return "昭和中期"
+
+
+def title_of(p):
+    return f"{era(p.get('year'))}の家" if p.get("year") else "古民家"
+
+
+def age(y):
+    return f"築約{2026 - y}年" if y else "築年不詳"
+
+
+def house_svg(p, w=320, h=180):
+    roof = p.get("roof", "")
+    kaya = "茅" in roof
+    western = "洋" in p.get("structure", "")
+    big = (p.get("floor_area") or 0) > 280
+    two = "2階" in p.get("floors", "") or "階と小屋裏" in p.get("floors", "")
+    c = COND[p["cond"]][1]
+    hue = {"village": "#e9e2d3", "town": "#e4dccd", "field": "#e6e7d2", "woods": "#dfe5d6"}[p["setting"]]
+    bw = 210 if big else 170
+    x0 = (w - bw) / 2
+    base = 150
+    wall_h = 62 if two else 44
+    top = base - wall_h
+    parts = [f'<rect width="{w}" height="{h}" fill="{hue}"/>',
+             f'<path d="M0 {base+4} Q{w*0.3} {base-6} {w*0.55} {base+2} T{w} {base-2} V{h} H0Z" fill="#d6ccb8" opacity=".7"/>',
+             f'<path d="M{w*0.05} {base-30} L{w*0.2} {base-78} L{w*0.36} {base-30}Z" fill="#cfc6b1" opacity=".55"/>' if p["setting"] != "town" else ""]
+    parts.append(f'<rect x="{x0}" y="{top}" width="{bw}" height="{wall_h}" fill="#f7f3ea" stroke="#3a332b" stroke-width="2"/>')
+    # 柱
+    n = 6 if big else 5
+    for i in range(1, n):
+        xx = x0 + bw * i / n
+        parts.append(f'<line x1="{xx}" y1="{top}" x2="{xx}" y2="{base}" stroke="#3a332b" stroke-width="2.2"/>')
+    if two:
+        parts.append(f'<line x1="{x0}" y1="{top + wall_h/2}" x2="{x0+bw}" y2="{top + wall_h/2}" stroke="#3a332b" stroke-width="2.6"/>')
+    # 屋根
+    ov = 22
+    if kaya:
+        parts.append(f'<path d="M{x0-ov} {top+4} L{w/2} {top-62} L{x0+bw+ov} {top+4}Z" fill="#8a7a5a" stroke="#3a332b" stroke-width="2"/>')
+        parts.append(f'<path d="M{w/2-26} {top-42} L{w/2} {top-62} L{w/2+26} {top-42}" fill="none" stroke="#3a332b" stroke-width="2"/>')
+    elif western:
+        parts.append(f'<path d="M{x0-10} {top+2} L{x0+30} {top-34} L{x0+bw-30} {top-34} L{x0+bw+10} {top+2}Z" fill="#6f7b6e" stroke="#3a332b" stroke-width="2"/>')
+    else:
+        parts.append(f'<path d="M{x0-ov} {top+6} Q{w/2} {top-8} {x0+bw+ov} {top+6} L{x0+bw-18} {top-34} L{x0+18} {top-34}Z" fill="#4a4741" stroke="#3a332b" stroke-width="2"/>')
+        parts.append(f'<line x1="{x0+14}" y1="{top-34}" x2="{x0+bw-14}" y2="{top-34}" stroke="#2a2621" stroke-width="5" stroke-linecap="round"/>')
+    if p.get("annex") and "蔵" in p.get("annex", ""):
+        kx = x0 + bw + 26 if x0 + bw + 70 < w else x0 - 70
+        parts.append(f'<rect x="{kx}" y="{base-48}" width="40" height="48" fill="#fbf8f1" stroke="#3a332b" stroke-width="2"/>'
+                     f'<path d="M{kx-6} {base-46} L{kx+20} {base-64} L{kx+46} {base-46}Z" fill="#4a4741" stroke="#3a332b" stroke-width="2"/>'
+                     f'<rect x="{kx+14}" y="{base-38}" width="12" height="12" fill="#3a332b"/>')
+    parts.append(f'<circle cx="{w-22}" cy="22" r="8" fill="{c}"/>')
+    return f'<svg viewBox="0 0 {w} {h}" role="img" aria-label="{e(p["muni"] + p["place"])}の家のイメージ図" preserveAspectRatio="xMidYMid slice">{"".join(parts)}</svg>'
+
+
+CSS = """
+:root{--bg:#fbf9f4;--bg2:#f2ede3;--ink:#2a2621;--ink2:#6b6358;--line:#e2dbcd;--acc:#a8432a;--acc2:#3d5a4a;--card:#fff}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Sans",sans-serif;line-height:1.8;font-size:16px}
+a{color:var(--acc2)}img,svg{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.mincho,h1,h2,h3,.logo{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:700;letter-spacing:.04em}
+header.top{border-bottom:1px solid var(--line);background:var(--bg)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.logo{font-size:22px;color:var(--ink);text-decoration:none}.logo small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:400;font-size:11px;color:var(--ink2);letter-spacing:.02em}
+nav.g a{color:var(--ink);text-decoration:none;font-size:14px;margin-left:14px}
+.badge-unof{display:inline-block;font-size:11px;border:1px solid var(--ink2);color:var(--ink2);border-radius:99px;padding:0 8px;margin-left:6px;vertical-align:2px}
+.hero{padding:56px 0 36px}
+.hero h1{font-size:clamp(28px,6vw,46px);line-height:1.35;margin:0 0 14px}
+.hero p{max-width:640px;color:var(--ink2);margin:0}
+.stats{display:flex;gap:28px;margin:26px 0 0;flex-wrap:wrap}.stats b{font-family:"Shippori Mincho",serif;font-size:30px;display:block;line-height:1.1}.stats span{font-size:12px;color:var(--ink2)}
+.notice{background:var(--bg2);border-radius:10px;padding:10px 14px;font-size:13px;color:var(--ink2);margin:18px 0}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 8px}
+.filters select{font:inherit;font-size:14px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin:14px 0 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:transform .15s}
+.card:hover{transform:translateY(-2px)}
+.card .pic{aspect-ratio:16/9;overflow:hidden}.card .pic svg{width:100%;height:100%}
+.card .bd{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card .loc{font-size:12px;color:var(--ink2)}.card h3{margin:0;font-size:18px;line-height:1.4}
+.card .meta{font-size:13px;color:var(--ink2)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.chip{font-size:11px;border-radius:99px;padding:1px 9px;background:var(--bg2);color:var(--ink)}
+.chip.c{color:#fff}
+.price{font-weight:700}
+h2{font-size:24px;margin:44px 0 12px}
+.regions{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.region{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}
+.region h3{margin:0 0 2px;font-size:18px}.region p{margin:0 0 8px;font-size:12px;color:var(--ink2)}
+.region a{display:inline-block;font-size:14px;margin:0 10px 4px 0;text-decoration:none;color:var(--ink)}
+.region a b{color:var(--acc)}
+#map{height:420px;border-radius:14px;border:1px solid var(--line);margin:10px 0 0;z-index:0}
+.pg-hero{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center;padding:30px 0 10px}
+@media(max-width:760px){.pg-hero{grid-template-columns:1fr}}
+.pg-hero .pic{border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/9}.pg-hero .pic svg{width:100%;height:100%}
+.pg-hero h1{font-size:clamp(24px,5vw,36px);margin:4px 0 8px;line-height:1.35}
+.crumb{font-size:12px;color:var(--ink2)}.crumb a{color:var(--ink2)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0}
+.tile{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.tile .k{font-size:11px;color:var(--ink2)}.tile .v{font-weight:700;line-height:1.45}.tile .v small{font-weight:400;font-size:12px;color:var(--ink2);display:block}
+.eye{background:#fff;border-left:4px solid var(--acc);border-radius:0 12px 12px 0;padding:16px 18px;margin:18px 0}
+.eye .t{font-size:12px;color:var(--acc);font-weight:700;letter-spacing:.08em}
+.eye p{margin:6px 0 0;font-family:"Shippori Mincho",serif;font-size:17px;line-height:1.9}
+dl.spec{display:grid;grid-template-columns:150px 1fr;margin:0;border-top:1px solid var(--line)}
+dl.spec dt,dl.spec dd{padding:10px 0;border-bottom:1px solid var(--line);margin:0}
+dl.spec dt{font-size:13px;color:var(--ink2)}
+@media(max-width:560px){dl.spec{grid-template-columns:1fr}dl.spec dt{border-bottom:0;padding-bottom:0}}
+.meter{display:flex;gap:4px;margin-top:4px}.meter i{flex:1;height:7px;border-radius:4px;background:var(--line)}.meter i.on{background:var(--acc2)}
+ul.feat{padding-left:1.2em;margin:6px 0}
+.contact{background:var(--acc2);color:#fff;border-radius:14px;padding:18px;margin:26px 0}
+.contact a{color:#fff}.contact h2{margin:0 0 6px;font-size:20px;color:#fff}
+.contact .tel{font-size:22px;font-weight:700;font-family:"Shippori Mincho",serif}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.btn{display:inline-block;border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none;border-radius:99px;padding:6px 14px;font-size:14px}
+.contact .btn{border-color:#fff;color:var(--ink)}
+#mini{height:260px;border-radius:12px;border:1px solid var(--line);z-index:0}
+footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 0 40px;font-size:12px;color:var(--ink2)}
+footer a{color:var(--ink2)}
+.prose{max-width:720px}.prose h2{font-size:22px}.prose p,.prose li{font-size:16px}
+.empty{background:#fff;border:1px dashed var(--line);border-radius:14px;padding:18px;color:var(--ink2)}
+"""
+
+FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Shippori+Mincho:wght@700&display=swap" rel="stylesheet">'
+
+
+def page(path, title, body, desc, depth, extra_head="", scripts=""):
+    rel = "../" * depth
+    full_title = f"{title}｜{SITE_NAME}" if title != SITE_NAME else f"{SITE_NAME}｜{TAGLINE}"
+    robots = "" if PUBLIC else '<meta name="robots" content="noindex,nofollow">'
+    canon = SITE_URL + "/" + path.replace("index.html", "")
+    doc = f"""<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(full_title)}</title><meta name="description" content="{e(desc)}">{robots}
+<link rel="canonical" href="{canon}"><meta property="og:title" content="{e(full_title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{canon}"><meta property="og:site_name" content="{SITE_NAME}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232a2621'/%3E%3Cpath d='M4 16L16 6l12 10' stroke='%23fbf9f4' stroke-width='3' fill='none'/%3E%3Cpath d='M9 15v11M16 15v11M23 15v11' stroke='%23fbf9f4' stroke-width='2.5'/%3E%3C/svg%3E">
+{FONTS}<style>{CSS}</style>{extra_head}</head><body>
+<header class="top"><div class="wrap"><a class="logo" href="{rel or './'}">{SITE_NAME}<span class="badge-unof">非公式</span><small>{TAGLINE}</small></a>
+<nav class="g"><a href="{rel}#list">物件</a><a href="{rel}#area">市町村</a><a href="{rel}guide/">古民家の見方</a><a href="{rel}about/">このサイトについて</a></nav></div></header>
+<main class="wrap">{body}</main>
+<footer><div class="wrap">
+<p>{SITE_NAME}は、山梨県と県内市町村が公開している空き家バンク等の情報をもとに、古民家だけを選んで見やすく整理した非公式のサイトです。物件の公式情報・申込・内覧・契約は、各物件ページにある元の窓口（県・市町村）へ。このサイトには物件のお問い合わせを受け付ける窓口はありません。</p>
+<p>掲載情報は確認日時点のものです。契約済み・掲載終了になっている場合や、内容が変わっている場合があります。必ず元の窓口で最新の情報を確かめてください。</p>
+<p>運営：未来エージェンシー株式会社　｜　<a href="{rel}about/">このサイトについて</a>　｜　地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">国土地理院</a></p>
+</div></footer>{scripts}</body></html>"""
+    out = OUT / path
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(doc, encoding="utf-8")
+
+
+def card(p, rel):
+    cl, cc = COND[p["cond"]]
+    price = f'<span class="price">{e(p["price_text"])}</span>' if p.get("price") else '<span>価格は窓口で確認</span>'
+    fa = f'延床{p["floor_area"]:.0f}㎡' if p.get("floor_area") else ""
+    la = f'敷地{p["land_area"]:.0f}㎡' if p.get("land_area") else ""
+    meta = " ・ ".join(x for x in [fa, la] if x)
+    return f'''<a class="card" href="{rel}p/{p["id"]}/" data-region="{e(REGION_OF[p["muni"]])}" data-cond="{p["cond"]}" data-setting="{p["setting"]}" data-price="{p.get("price") or ""}" data-year="{p.get("year") or ""}">
+<div class="pic">{house_svg(p)}</div><div class="bd"><div class="loc">{e(p["muni"])} {e(p["place"])}</div>
+<h3>{e(era(p.get("year")))}{"" if not p.get("year") else "の家"} <small style="font-size:13px;font-weight:400">{e(age(p.get("year")))}</small></h3>
+<div class="meta">{price}　{e(meta)}</div>
+<div class="chips"><span class="chip c" style="background:{cc}">{cl}</span><span class="chip">{SETTING[p["setting"]]}</span>{'<span class="chip">蔵あり</span>' if "蔵" in p.get("annex","") or "倉" in p.get("annex","") else ""}{'<span class="chip">茅葺き</span>' if "茅" in p.get("roof","") else ""}{'<span class="chip">平屋</span>' if "平屋" in p.get("floors","") else ""}</div></div></a>'''
+
+
+def hazard_url(p):
+    return f"https://disaportal.gsi.go.jp/maps/?ll={p['lat']},{p['lng']}&z=15&base=pale&vs=c1j0l0u0t0h0z0"
+
+
+def gsearch(p, what):
+    return f"https://www.google.com/maps/search/{urllib.parse.quote(what)}/@{p['lat']},{p['lng']},14z"
+
+
+def build_property(p):
+    src = SOURCES[p["src"]]
+    rel = "../../"
+    cl, cc = COND[p["cond"]]
+    tiles = []
+
+    def tile(k, v, sub=""):
+        tiles.append(f'<div class="tile"><div class="k">{k}</div><div class="v">{v}{f"<small>{sub}</small>" if sub else ""}</div></div>')
+    tile("建てられた時期", e(p["built"]), e(age(p.get("year"))) if p.get("year") else "")
+    tile("価格", e(p["price_text"]), e(p["deal"]))
+    if p.get("floor_area"):
+        tile("延床面積", f'{p["floor_area"]:.0f}㎡', f'約{p["floor_area"]/3.306:.0f}坪')
+    if p.get("land_area"):
+        tile("敷地面積", f'{p["land_area"]:.0f}㎡', f'約{p["land_area"]/3.306:.0f}坪')
+    tile("建物の状態", f'<span style="color:{cc}">{cl}</span>')
+    tile("まわりの環境", SETTING[p["setting"]], e(p.get("setting_note", "")))
+
+    ease = p.get("ease", 0)
+    meter = "".join(f'<i class="{"on" if i < ease else ""}"></i>' for i in range(5))
+    rows = []
+
+    def row(k, v):
+        if v:
+            rows.append(f"<dt>{k}</dt><dd>{v}</dd>")
+    row("構造", e(p["structure"]))
+    row("屋根", e(p.get("roof", "")))
+    row("階数", e(p.get("floors", "")))
+    row("間取り", e(p.get("rooms", "")))
+    row("梁・柱・造り", e(p.get("beams", "")))
+    row("状態の詳しいところ", e(p.get("cond_note", "")))
+    row("改装のしやすさ", (f'<div class="meter">{meter}</div>' if ease else "") + e(p.get("ease_note", "")))
+    row("付属の建物・土地", e(p.get("annex", "")))
+    row("敷地のメモ", e(p.get("land_note", "")))
+    row("設備", e(p.get("utilities", "")))
+    row("道・交通", e(p.get("access", "")))
+    row("法規のメモ", e(p.get("law", "")))
+    row("災害の区域", e(p.get("hazard", "")) + f'<br><a href="{hazard_url(p)}" target="_blank" rel="noopener">重ねるハザードマップでこの付近を見る（国土地理院）</a>')
+    feats = "".join(f"<li>{e(f)}</li>" for f in p.get("features", []))
+    src_link = p.get("pdf") or p.get("url")
+    src_label = "県の物件資料（PDF）を開く" if p.get("pdf") else "元の掲載ページを開く"
+    mtel = src["tel"].replace("-", "")
+    near = "".join(f'<a class="btn" href="{gsearch(p, w)}" target="_blank" rel="noopener">{w}</a>' for w in ["スーパー", "コンビニ", "病院", "小学校", "駅", "温泉", "ホームセンター"])
+    body = f'''<div class="crumb"><a href="{rel}">トップ</a> › <a href="{rel}m/{MUNIS[p["muni"]]["slug"]}/">{e(p["muni"])}</a> › {e(p["place"])}</div>
+<section class="pg-hero"><div><div class="crumb">{e(REGION_OF[p["muni"]])}エリア ・ 掲載元：{e(src["name"])} {e(p["src_no"])}</div>
+<h1>{e(p["muni"])} {e(p["place"])}の<br>{e(title_of(p))}</h1>
+<div class="chips"><span class="chip c" style="background:{cc}">{cl}</span><span class="chip">{SETTING[p["setting"]]}</span>{"".join(f'<span class="chip">{e(x)}</span>' for x in (["蔵あり"] if "蔵" in p.get("annex","") or "倉" in p.get("annex","") else []) + (["茅葺き"] if "茅" in p.get("roof","") else []))}</div></div>
+<div class="pic">{house_svg(p, 480, 270)}</div></section>
+<p style="font-size:12px;color:var(--ink2);margin:4px 0 0">絵はイメージです。実際の写真は元の掲載ページでご覧ください。</p>
+<div class="tiles">{"".join(tiles)}</div>
+<div class="eye"><div class="t">改修目線の見立て</div><p>{e(p["eye"])}</p></div>
+{f'<h2>この家の見どころ</h2><ul class="feat">{feats}</ul>' if feats else ""}
+<h2>家と土地のこと</h2><dl class="spec">{"".join(rows)}</dl>
+<h2>まわりを調べる</h2><div id="mini"></div>
+<p style="font-size:13px;color:var(--ink2)">地図の位置は地区（大字）の中心で、物件の場所そのものではありません。</p>
+<div class="btns">{near}</div>
+<section class="contact"><h2>この物件の問い合わせ先</h2>
+<p style="margin:0 0 6px">{e(src["office"])}</p><div class="tel"><a href="tel:{mtel}">{e(src["tel"])}</a></div>
+<p style="font-size:14px;margin:8px 0">{e(src["how"])}</p>
+<div class="btns"><a class="btn" href="{e(src_link)}" target="_blank" rel="noopener">{src_label}</a><a class="btn" href="{e(src["url"])}" target="_blank" rel="noopener">{e(src["name"])}</a></div>
+<p style="font-size:12px;margin:8px 0 0;opacity:.9">{SITE_NAME}は非公式のまとめサイトです。このサイトでは問い合わせを受け付けていません。最新の状況（契約済みかどうか、価格、内覧の条件）は上の窓口で確かめてください。情報確認日：{e(src["checked"])}</p></section>'''
+    head = f'<link rel="stylesheet" href="{rel}static/leaflet/leaflet.css">'
+    scripts = f'''<script src="{rel}static/leaflet/leaflet.js"></script><script>
+var m=L.map('mini',{{scrollWheelZoom:false}}).setView([{p["lat"]},{p["lng"]}],13);
+L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{{z}}/{{x}}/{{y}}.png',{{maxZoom:18,attribution:'<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank">国土地理院</a>'}}).addTo(m);
+L.circle([{p["lat"]},{p["lng"]}],{{radius:600,color:'#a8432a',fillOpacity:.12}}).addTo(m);
+</script>'''
+    desc = f'{p["muni"]}{p["place"]}、{p["built"]}の古民家。{p["price_text"]}。{p["eye"][:60]}…'
+    page(f'p/{p["id"]}/index.html', f'{p["muni"]}{p["place"]}の{title_of(p)}', body, desc, 2, head, scripts)
+
+
+def build_muni(name):
+    mi = MUNIS[name]
+    rel = "../../"
+    items = [p for p in props if p["muni"] == name]
+    cards = "".join(card(p, rel) for p in items) or f'<div class="empty">いま{SITE_NAME}で紹介できる古民家はありません。古民家はほかの空き家と一緒に、市町村の空き家バンクに出ることがあります。下の窓口で直接たずねてみてください。</div>'
+    if mi.get("url"):
+        bank = f'''<section class="contact"><h2>{e(name)}の空き家の窓口（公式）</h2><p style="margin:0">{e(mi["bank"])}　{e(mi.get("office",""))}</p>
+<div class="tel"><a href="tel:{mi["tel"].split("（")[0].replace("-","")}">{e(mi["tel"])}</a></div>{f'<p style="font-size:14px;margin:6px 0 0">{e(mi["note"])}</p>' if mi.get("note") else ""}
+<div class="btns"><a class="btn" href="{e(mi["url"])}" target="_blank" rel="noopener">{e(name)}の空き家バンクを開く</a></div></section>'''
+    else:
+        bank = f'<section class="contact"><h2>{e(name)}の空き家の窓口</h2><p style="margin:0">山梨県がまとめた市町村空き家バンクの窓口一覧（2026年12月確認）に、{e(name)}の掲載はありません。空き家を探すときは役場の移住・定住の担当へ直接たずねてください。</p><div class="btns"><a class="btn" href="https://www.pref.yamanashi.jp/ju-taisaku/keikaku/akiyabankumadoguchi.html" target="_blank" rel="noopener">県の窓口一覧</a></div></section>'
+    body = f'''<div class="crumb" style="margin-top:24px"><a href="{rel}">トップ</a> › {e(REGION_OF[name])} › {e(name)}</div>
+<h1 style="font-size:32px;margin:6px 0">{e(name)}の古民家</h1><p style="color:var(--ink2);margin:0">{len(items)}件を掲載中（{TODAY}時点）</p>
+<div class="grid">{cards}</div>{bank}
+<p style="font-size:13px;color:var(--ink2)">県の「やまなし空き古民家・レトロ建築バンク」にも、県内各地の古民家が出ます。<a href="https://www.pref.yamanashi.jp/ju-taisaku/oh_bank_list.html" target="_blank" rel="noopener">県の物件一覧</a></p>'''
+    page(f'm/{mi["slug"]}/index.html', f'{name}の古民家', body, f'{name}で買える・借りられる古民家（空き家バンク等の公開情報から）と、{name}の空き家バンクの窓口。', 2)
+
+
+def build_index():
+    rel = ""
+    n_old = sum(1 for p in props if p.get("year") and p["year"] < 1930)
+    munis_with = sorted({p["muni"] for p in props})
+    props_sorted = sorted(props, key=lambda p: (p.get("year") or 1990))
+    cards = "".join(card(p, rel) for p in props_sorted)
+    regions = ""
+    for r in REGIONS:
+        links = "".join(f'<a href="m/{MUNIS[m]["slug"]}/">{e(m)}{f" <b>{c}</b>" if (c := sum(1 for p in props if p["muni"] == m)) else ""}</a>' for m in r["munis"])
+        regions += f'<div class="region"><h3>{e(r["name"])}</h3><p>{e(r["desc"])}</p>{links}</div>'
+    reg_opts = "".join(f'<option value="{e(r["name"])}">{e(r["name"])}</option>' for r in REGIONS)
+    pts = json.dumps([[p["lat"], p["lng"], p["id"], f'{p["muni"]}{p["place"]}・{title_of(p)}', COND[p["cond"]][1]] for p in props], ensure_ascii=False)
+    body = f'''<section class="hero"><h1>太い梁と柱が残る家を、<br>山梨で探す。</h1>
+<p>県と市町村の空き家バンクには、築100年を超える家がひっそり混ざっている。一覧は探しにくく、資料はPDFの奥。だから古民家だけを抜き出して、改修する人の目で並べ直した。築年、梁と柱、傷み具合、災害の区域、集落の中か一軒家か。買う前に知りたいことを先に書いておく。</p>
+<div class="stats"><div><b>{len(props)}</b><span>掲載中の古民家</span></div><div><b>{n_old}</b><span>昭和初期より前の家</span></div><div><b>{len(munis_with)}</b><span>市町村</span></div><div><b>27</b><span>市町村の窓口を収録</span></div></div>
+<div class="notice">非公式のまとめサイトです。問い合わせ・申込は各物件ページの公式窓口（県・市町村）へ。情報は{TODAY}時点で、すでに契約済みのこともあります。</div></section>
+<h2 id="list">いま出ている古民家</h2>
+<div class="filters"><select id="f-region"><option value="">すべての地域</option>{reg_opts}</select>
+<select id="f-cond"><option value="">建物の状態</option><option value="1">手直しで住める</option><option value="2">部分的な修繕</option><option value="3">大がかりな再生</option></select>
+<select id="f-set"><option value="">まわりの環境</option>{"".join(f'<option value="{k}">{v}</option>' for k, v in SETTING.items())}</select>
+<select id="f-age"><option value="">建てられた時期</option><option value="1868">江戸</option><option value="1926">大正まで</option><option value="1945">戦前まで</option></select>
+<select id="f-price"><option value="">価格</option><option value="500">500万円以下</option><option value="1000">1,000万円以下</option><option value="ask">価格は窓口で確認</option></select></div>
+<div class="grid" id="grid">{cards}</div>
+<h2>地図で見る</h2><div id="map"></div><p style="font-size:12px;color:var(--ink2)">点は地区（大字）の中心です。物件の正確な場所は元の窓口で確認してください。</p>
+<h2 id="area">市町村から探す</h2><p style="color:var(--ink2);margin-top:0">全27市町村の空き家バンクの窓口をまとめた。数字は掲載中の古民家の件数。</p>
+<div class="regions">{regions}</div>
+<h2>はじめての古民家なら</h2><p>見に行く前に読んでおくと、内覧で見るべき場所が変わる。<a href="guide/">古民家の見方 ― 改修する側から</a></p>'''
+    head = '<link rel="stylesheet" href="static/leaflet/leaflet.css">'
+    scripts = f'''<script src="static/leaflet/leaflet.js"></script><script>
+var P={pts};var m=L.map('map',{{scrollWheelZoom:false}}).setView([35.65,138.6],9);
+L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{{z}}/{{x}}/{{y}}.png',{{maxZoom:18,attribution:'<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank">国土地理院</a>'}}).addTo(m);
+P.forEach(function(p){{L.circleMarker([p[0],p[1]],{{radius:8,color:'#2a2621',weight:1.5,fillColor:p[4],fillOpacity:.9}}).bindPopup('<a href="p/'+p[2]+'/">'+p[3]+'</a>').addTo(m)}});
+var sel=['f-region','f-cond','f-set','f-age','f-price'].map(function(i){{return document.getElementById(i)}});
+function f(){{var r=sel[0].value,c=sel[1].value,s=sel[2].value,a=sel[3].value,pr=sel[4].value;
+document.querySelectorAll('#grid .card').forEach(function(el){{var d=el.dataset,ok=true;
+if(r&&d.region!==r)ok=false;if(c&&d.cond!==c)ok=false;if(s&&d.setting!==s)ok=false;
+if(a&&!(d.year&&+d.year<+a))ok=false;if(pr==='ask'&&d.price)ok=false;if(pr&&pr!=='ask'&&!(d.price&&+d.price<=+pr))ok=false;
+el.style.display=ok?'':'none'}})}}
+sel.forEach(function(s){{s.addEventListener('change',f)}});
+</script>'''
+    page("index.html", SITE_NAME, body, "山梨県と市町村の空き家バンクから、築100年級の古民家だけを選んで市町村別に整理。築年・梁と柱・傷み・災害区域・集落の様子を改修目線で。非公式サイト、問い合わせは公式窓口へ。", 0, head, scripts)
+
+
+def build_static_pages():
+    guide = f'''<div class="prose"><div class="crumb" style="margin-top:24px"><a href="../">トップ</a> › 古民家の見方</div>
+<h1 style="font-size:32px">古民家の見方 ― 改修する側から</h1>
+<p>写真で惚れて、現地で迷う。古民家探しはだいたいそうなる。古い家を直して住んでいる側から、最初に見ておけばよかったと思うことを書いておく。</p>
+<h2>「古民家」はどこからか</h2>
+<p>決まった定義はない。目安としてよく使われるのは、建築基準法ができた1950年より前に、伝統的な木組みで建てられた家。このサイトもそれを軸にしている。ただ、それより少し新しくても、真壁や差鴨居の造りが残る家は載せている。逆に古くても、新建材で全面的に覆われた家は外している。</p>
+<h2>柱の太さは、もう買えない</h2>
+<p>欅の大黒柱が30cm角を超えていたら、それだけで家の格がわかる。差鴨居（さしがもい）は、柱と柱を太い横材でつないで壁なしで大空間をつくる仕組みで、間取りを大きく変えたい人には味方になる。逆に、壁で支えている家は、壁を抜くたびに補強がいる。</p>
+<h2>2階が養蚕室だった家</h2>
+<p>山梨の古民家には、2階や3階が蚕を飼う部屋だった家が多い。天井が低く窓が多い独特の空間で、そのまま寝室にするより、床を抜いて吹き抜けにする、アトリエにするなど、使い方を発想し直したほうが化ける。</p>
+<h2>茅葺きにトタン</h2>
+<p>茅の屋根を鉄板で覆った家は、雨は防げているが、中の茅の状態はわからない。トタンを残して塗り直すか、はがして茅を葺き直すか、瓦や鋼板に替えるか。かかる金額が一桁ずつ変わる。最初に方針を決めること。</p>
+<h2>屋根から雨が入っている家は、時間との勝負</h2>
+<p>床が抜けていても直せる。柱が傾いていても起こせる。ただ、屋根から入った雨は、柱の足元と梁の継ぎ目を毎年確実に腐らせる。雨漏りのある家を買うなら、最初の予算は屋根に全部回す。</p>
+<h2>水回りは「新設」と思っておく</h2>
+<p>古民家の台所・風呂・トイレは、後から増築された部分にあることが多い。そこが一番傷んでいる。浄化槽、下水の接続、汲み取りかどうか、井戸かどうか。ここが見積もりを大きく左右する。</p>
+<h2>災害の区域は、敷地のどこにかかるか</h2>
+<p>山あいの古民家は、土砂災害警戒区域（イエロー）や特別警戒区域（レッド）にかかっていることがある。レッドの中では建て替えや増築に制限がかかる。区域が敷地の端なのか建物の上なのかで意味がまるで違うので、各物件ページの「重ねるハザードマップ」で地図を開き、最後は窓口で確かめる。</p>
+<h2>集落の中か、ぽつりと一軒か</h2>
+<p>集落の中の家は、水路の掃除、道の草刈り、お祭り、組の付き合いが一緒についてくる。それを面倒と思うか、助け合える関係と思うかで、選ぶ家は変わる。ぽつりと一軒の家は自由だが、冬の雪かきも、何かあったときも自分で動くことになる。</p>
+<h2>都市計画の「線引き」</h2>
+<p>山梨の農村部の多くは「非線引区域」で、建て替えや用途の変更の自由度が比較的高い。一方、市街化調整区域や文化財の範囲にかかる家は、使い方に条件がつく。宿やお店にしたいなら、買う前に窓口と建築士に相談すること。</p>
+<h2>最後に</h2>
+<p>このサイトの「改修目線の見立て」は、公開資料に書かれた事実から読み取った見方で、現地を見たものではない。家の本当の状態は、内覧で、できれば建築士や大工と一緒に確かめてほしい。</p></div>'''
+    page("guide/index.html", "古民家の見方 ― 改修する側から", guide, "山梨の古民家を買う・借りる前に、改修する側の目で見ておきたいこと。柱と差鴨居、養蚕の2階、茅葺きとトタン、雨漏り、水回り、災害区域、集落の付き合い。", 1)
+
+    srcs = "".join(f'<li><a href="{e(s["url"])}" target="_blank" rel="noopener">{e(s["name"])}</a>（確認日 {e(s["checked"])}）</li>' for s in SOURCES.values())
+    about = f'''<div class="prose"><div class="crumb" style="margin-top:24px"><a href="../">トップ</a> › このサイトについて</div>
+<h1 style="font-size:32px">このサイトについて</h1>
+<p>{SITE_NAME}は、山梨県内で買える・借りられる古民家を、改修する人と移住を考える人のために見やすく並べ直した非公式のサイトです。山梨県や市町村が運営・監修しているものではありません。</p>
+<h2>公式は自治体、ここは非公式</h2>
+<p>物件の情報の元は、山梨県と各市町村が公開している空き家バンク等です。申込、内覧、価格の確認、契約は、すべて元の窓口と所有者のあいだで行われます。このサイトは物件の仲介をしませんし、問い合わせも受け付けていません。各物件ページの「問い合わせ先」から公式の窓口へどうぞ。</p>
+<h2>何を載せているか</h2>
+<p>おおむね1950年以前に建てられた木造の家、または築年は不詳でも古民家として紹介されている家を選んでいます。築年・面積・状態などは元の資料に書かれた事実をもとにし、文章はこのサイトで書き起こしています。「改修目線の見立て」は公開資料から読み取った見方で、現地調査ではありません。</p>
+<h2>写真を載せていない理由</h2>
+<p>元の資料の写真には著作権があるため、転載していません。家の絵はこのサイトが描いたイメージです。実際の写真は、各物件ページのリンクから元の掲載ページでご覧ください。</p>
+<h2>情報の鮮度</h2>
+<p>空き家バンクの物件は、契約が決まると掲載が終わります。このサイトは定期的に元の情報を確認して更新していますが、行き違いはあります。必ず元の窓口で最新の状況を確かめてください。</p>
+<h2>出典</h2><ul>{srcs}<li><a href="https://www.pref.yamanashi.jp/ju-taisaku/keikaku/akiyabankumadoguchi.html" target="_blank" rel="noopener">市町村空き家バンク相談窓口（山梨県）</a></li><li>地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">国土地理院 地理院タイル</a>、位置：国土地理院 住所検索</li></ul>
+<h2>掲載の修正・削除</h2>
+<p>物件の所有者の方、自治体のご担当の方で、掲載内容の修正や削除をご希望の場合は、運営会社までご連絡ください。</p>
+<h2>運営</h2><p>未来エージェンシー株式会社</p></div>'''
+    page("about/index.html", "このサイトについて", about, f"{SITE_NAME}は山梨県と市町村の空き家バンク等の公開情報から古民家を選んで整理した非公式サイトです。", 1)
+    page("404.html", "ページが見つかりません", '<h1 style="margin-top:40px">ページが見つかりません</h1><p>物件の掲載が終わった可能性があります。<a href="/">トップへ</a></p>', "", 0)
+
+
+def main():
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    OUT.mkdir()
+    shutil.copytree(ROOT / "site" / "static", OUT / "static")
+    for p in props:
+        build_property(p)
+    for name in MUNIS:
+        build_muni(name)
+    build_index()
+    build_static_pages()
+    urls = [""] + ["guide/", "about/"] + [f"m/{MUNIS[n]['slug']}/" for n in MUNIS] + [f"p/{p['id']}/" for p in props]
+    (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{SITE_URL}/{u}</loc><lastmod>{TODAY}</lastmod></url>" for u in urls) + "</urlset>\n", encoding="utf-8")
+    (OUT / "robots.txt").write_text(("User-agent: *\nAllow: /\n" if PUBLIC else "User-agent: *\nDisallow: /\n") + f"Sitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
+    for f in (ROOT / "site").glob("google*.html"):
+        shutil.copy(f, OUT / f.name)
+    print(f"built {len(props)} properties, {len(MUNIS)} munis -> {OUT}")
+
+
+if __name__ == "__main__":
+    main()

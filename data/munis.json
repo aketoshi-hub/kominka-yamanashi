@@ -1,0 +1,42 @@
+{
+  "regions": [
+    {"name": "中北", "desc": "八ヶ岳・南アルプス・甲府盆地の北と西", "munis": ["北杜市", "韮崎市", "南アルプス市", "甲斐市", "甲府市", "中央市", "昭和町"]},
+    {"name": "峡東", "desc": "果樹とワインの盆地東部", "munis": ["山梨市", "笛吹市", "甲州市"]},
+    {"name": "峡南", "desc": "富士川沿いの山あいと身延山", "munis": ["身延町", "早川町", "南部町", "富士川町", "市川三郷町"]},
+    {"name": "富士・東部", "desc": "富士山麓と郡内、東京に近い山里", "munis": ["都留市", "大月市", "上野原市", "富士吉田市", "富士河口湖町", "山中湖村", "忍野村", "鳴沢村", "西桂町", "道志村", "小菅村", "丹波山村"]}
+  ],
+  "munis": {
+    "甲府市": {"slug": "kofu", "bank": "甲府市空き家バンク制度", "url": "http://www.city.kofu.yamanashi.jp/nanboku/machi/sumai/kekaku/aki.html", "office": "空き家対策課", "tel": "055-237-5350"},
+    "富士吉田市": {"slug": "fujiyoshida", "bank": "空き家・空き店舗バンク", "url": "https://www.city.fujiyoshida.yamanashi.jp/Info/1993", "office": "地域振興・移住定住課", "tel": "0555-22-1111（内線296）"},
+    "都留市": {"slug": "tsuru", "bank": "都留市空き家バンク", "url": "https://www.city.tsuru.yamanashi.jp/teiju/step2/9682.html", "office": "企画課", "tel": "0554-43-1111（内線243）"},
+    "山梨市": {"slug": "yamanashi", "bank": "山梨市空き家バンク", "url": "http://www.city.yamanashi.yamanashi.jp/citizen/docs/bank.html", "office": "地域資源開発課", "tel": "0553-22-1111（内線2375）"},
+    "大月市": {"slug": "otsuki", "bank": "大月市空き家バンク制度", "url": "http://www.city.otsuki.yamanashi.jp/shisei/shisaku_keikaku/akiyabanku.html", "office": "企画財政課", "tel": "0554-23-5011"},
+    "韮崎市": {"slug": "nirasaki", "bank": "韮崎市空き家バンク制度", "url": "https://www.city.nirasaki.lg.jp/kurashi_tetsuzuki/sumai_iju/2/index.html", "office": "デジタル戦略課", "tel": "0551-22-1111（内線359）"},
+    "南アルプス市": {"slug": "minamialps", "bank": "南アルプス市空き家バンク", "url": "https://www.city.minami-alps.yamanashi.jp/docs/1795.html", "office": "ふるさと振興課", "tel": "055-282-6073"},
+    "北杜市": {"slug": "hokuto", "bank": "北杜市空き家バンク", "url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/", "office": "土地政策課 住宅対策担当", "tel": "0551-42-1361", "note": "内覧には空き家バンクの利用登録が必要"},
+    "甲斐市": {"slug": "kai", "bank": "甲斐市空き家バンク制度", "url": "https://www.city.kai.yamanashi.jp/soshikinogoannai/shokokankoka/shokorodogakari/6/1/6089.html", "office": "商工観光課", "tel": "055-278-1708"},
+    "笛吹市": {"slug": "fuefuki", "bank": "笛吹市空き家バンク", "url": "http://www.city.fuefuki.yamanashi.jp/shisei/info.php?cat_id=117", "office": "企画課", "tel": "055-267-8970"},
+    "上野原市": {"slug": "uenohara", "bank": "上野原市空き家・空き店舗バンク", "url": "https://www.city.uenohara.yamanashi.jp/gyosei/docs/akiyabank-bukken.html", "office": "政策秘書課", "tel": "0554-62-3191"},
+    "甲州市": {"slug": "koshu", "bank": "甲州市空き家情報バンク", "url": "https://www.city.koshu.yamanashi.jp/iju/akiya/", "office": "政策秘書課 地域創生推進室", "tel": "0553-32-5037"},
+    "中央市": {"slug": "chuo", "bank": "中央市空き家バンク", "url": "https://www.city.chuo.yamanashi.jp/purposemenu/juutaku/1535.html", "office": "政策秘書課", "tel": "055-274-8512"},
+    "市川三郷町": {"slug": "ichikawamisato", "bank": "市川三郷町空き家バンク", "url": "http://www.town.ichikawamisato.yamanashi.jp/40administration/05kensetsu/2019-0331-1249-23.html", "office": "まちづくり推進課", "tel": "055-272-1136"},
+    "身延町": {"slug": "minobu", "bank": "身延町空き家バンク", "url": "https://www.town.minobu.lg.jp/akiya/", "office": "企画政策課", "tel": "0556-42-4801", "note": "詳細資料の閲覧には利用登録が必要"},
+    "南部町": {"slug": "nanbu", "bank": "南部町空き家バンク制度", "url": "http://www.town.nanbu.yamanashi.jp/kakuka/kikaku/akiyabanku_seido.html", "office": "企画課", "tel": "0556-66-3402"},
+    "富士川町": {"slug": "fujikawa", "bank": "富士川町空き家バンク", "url": "https://www.town.fujikawa.yamanashi.jp/life/jutaku/akiya/akiya_top.html", "office": "政策秘書課", "tel": "0556-22-7216"},
+    "道志村": {"slug": "doshi", "bank": "道志村空き家バンク", "url": "http://www.vill.doshi.lg.jp/akiyabank/", "office": "ふるさと振興課", "tel": "0554-52-2115"},
+    "山中湖村": {"slug": "yamanakako", "bank": "山中湖村空き家・空き店舗バンク", "url": "https://www.vill.yamanakako.lg.jp/Info/502", "office": "総合政策課", "tel": "0555-62-9971"},
+    "富士河口湖町": {"slug": "fujikawaguchiko", "bank": "富士河口湖町空き家情報", "url": "https://www.town.fujikawaguchiko.lg.jp/ka/info.php?if_id=67&ka_id=25", "office": "政策企画課", "tel": "0555-72-1129"},
+    "丹波山村": {"slug": "tabayama", "bank": "丹波山村空き家バンク", "url": "https://www.vill.tabayama.yamanashi.jp/gyousei/akiya/", "office": "振興課", "tel": "0428-88-0211"},
+    "早川町": {"slug": "hayakawa"},
+    "昭和町": {"slug": "showa"},
+    "西桂町": {"slug": "nishikatsura"},
+    "忍野村": {"slug": "oshino"},
+    "鳴沢村": {"slug": "narusawa"},
+    "小菅村": {"slug": "kosuge"}
+  },
+  "sources": {
+    "pref": {"name": "やまなし空き古民家・レトロ建築バンク（山梨県）", "url": "https://www.pref.yamanashi.jp/ju-taisaku/oh_bank_list.html", "office": "山梨県 県土整備部 建築住宅課（住宅対策室）", "tel": "055-223-1731", "how": "県の「利活用希望申込書（様式6）」を提出。所有者が承諾すれば連絡先が届き、内覧や条件は所有者と直接話す流れ", "checked": "2026-12-03"},
+    "hokuto": {"name": "北杜市空き家バンク", "url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/", "office": "北杜市 土地政策課 住宅対策担当", "tel": "0551-42-1361", "how": "空き家バンクの利用登録をしてから、電話かメールで内覧を申し込む", "checked": "2026-12-03"},
+    "minobu": {"name": "身延町空き家バンク", "url": "https://www.town.minobu.lg.jp/akiya/", "office": "身延町 企画政策課", "tel": "0556-42-4801", "how": "空き家バンクの利用登録をすると詳細資料が見られ、内覧を申し込める", "checked": "2026-12-03"}
+  }
+}
