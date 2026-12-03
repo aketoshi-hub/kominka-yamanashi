@@ -28,6 +28,14 @@ def save(data, path, maxw=1400):
     return im.size
 
 
+def is_plan(path):
+    from PIL import ImageStat
+    im = Image.open(path).convert("RGB").resize((64, 64))
+    st = ImageStat.Stat(im)
+    white = sum(1 for px in im.getdata() if min(px) > 230) / 4096
+    return white > 0.6
+
+
 def fetch_list(key, images):
     out = []
     for i, img in enumerate(images, 1):
@@ -46,7 +54,7 @@ def fetch_list(key, images):
     return out
 
 
-def fetch_pdf(key, url, limit=10):
+def fetch_pdf(key, url, limit=14):
     import fitz
     doc = fitz.open(stream=get(url), filetype="pdf")
     out, seen, n = [], set(), 0
@@ -65,7 +73,7 @@ def fetch_pdf(key, url, limit=10):
                 n += 1
                 size = save(pix.tobytes("png"), OUT / key / f"{n:02d}.jpg")
                 if size:
-                    out.append({"file": f"photos/{key}/{n:02d}.jpg", "caption": "", "plan": False, "w": size[0], "h": size[1]})
+                    out.append({"file": f"photos/{key}/{n:02d}.jpg", "caption": "", "plan": is_plan(OUT / key / f"{n:02d}.jpg"), "w": size[0], "h": size[1]})
             except Exception as ex:
                 print("skip pdf img", key, ex, file=sys.stderr)
             if len(out) >= limit:

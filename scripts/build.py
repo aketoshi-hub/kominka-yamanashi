@@ -258,7 +258,7 @@ def gallery(p, rel):
     d = photos_of(p)
     if not d or len(d["images"]) < 2:
         return ""
-    items = "".join(f'<figure><a href="{rel}static/{im["file"]}" target="_blank" rel="noopener"><img src="{rel}static/{im["file"]}" alt="{e(im.get("caption") or "写真")}" loading="lazy"></a>{f"<figcaption>{e(im["caption"])}</figcaption>" if im.get("caption") else ""}</figure>' for im in d["images"])
+    items = "".join(f'<figure><a href="{rel}static/{im["file"]}" target="_blank" rel="noopener"><img src="{rel}static/{im["file"]}" alt="{e(im.get("caption") or "写真")}" loading="lazy"></a>{f"<figcaption>{e(im["caption"])}</figcaption>" if im.get("caption") else ("<figcaption>間取り図</figcaption>" if im.get("plan") else "")}</figure>' for im in sorted(d["images"], key=lambda im: bool(im.get("plan"))))
     return f'<h2>写真</h2><div class="gal">{items}</div>{credit_line(p, rel)}'
 
 
