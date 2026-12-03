@@ -219,6 +219,13 @@ footer a{color:var(--ink2)}
 .strip{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0 0}
 .strip img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px}
 @media(max-width:640px){.strip{grid-template-columns:repeat(2,1fr)}}
+.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 0}
+.proc figure{margin:0}
+.proc img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;display:block}
+.proc figcaption{font-size:13px;font-weight:600;margin-top:6px;line-height:1.5}
+.proc figcaption b{display:inline-block;width:20px;height:20px;line-height:20px;text-align:center;border-radius:50%;background:var(--ink);color:#fff;font-size:11px;margin-right:6px}
+.proc figcaption span{display:block;font-weight:400;color:var(--ink2);font-size:12px}
+@media(max-width:640px){.proc{grid-template-columns:repeat(2,1fr)}}
 .empty{background:#fff;border:1px dashed var(--line);border-radius:14px;padding:18px;color:var(--ink2)}
 """
 
@@ -414,7 +421,9 @@ def build_index():
     if sp:
         im0 = sp["images"][0]
         cover = f'''<section class="cover"><img src="static/{im0["file"]}" alt="再生された古民家（イメージ）"><div class="tx"><div class="nm">{SITE_NAME}<span style="font-size:11px;letter-spacing:.1em;margin-left:8px;opacity:.85">こみんかちょう</span></div><h1>太い梁と柱が残る家を、<br>全国から探す。</h1><p>空き家バンクに眠る古民家を、改修する人の目で並べ直す。</p></div><div class="cr">写真はイメージ：<a href="{e(sp["credit_url"])}" target="_blank" rel="noopener">中村建築設計工房・八ヶ岳</a></div></section>'''
-        strip = '<h2>古民家は、こう生まれ変わる</h2><p style="color:var(--ink2);margin-top:0">白い外壁に覆われ30年近く空き家だった明治26年築の民家。壁を取り払い、太い梁を見せ、骨組みを洗って補修した。空き家バンクの家も、手を入れればここまで来る。</p><div class="strip">' + "".join(f'<img src="static/{im["file"]}" alt="再生された古民家の内部" loading="lazy">' for im in sp["images"][1:5]) + f'</div><p class="credit">{e(sp["credit"])}（<a href="{e(sp["credit_url"])}" target="_blank" rel="noopener">掲載ページ</a>）</p>'
+        steps = [("改修前", "戦後に手を入れられた外観。外から見ると、古民家には見えない"), ("はがしてみる", "白壁の下から、明治の家の柱と板壁が出てきた"), ("梁を見せる", "壁を取り払うと、太い梁がそのまま残っていた"), ("骨組みで残す", "骨組みだけを残して洗い、傷んだところを補修")]
+        proc = "".join(f'<figure><img src="static/photos/_site/process/{i:02d}.jpg" alt="{e(t)}" loading="lazy"><figcaption><b>{i}</b>{e(t)}<span>{e(d)}</span></figcaption></figure>' for i, (t, d) in enumerate(steps, 1))
+        strip = '<h2>古民家は、こう生まれ変わる</h2><p style="color:var(--ink2);margin-top:0">白い外壁に覆われ、30年近く空き家だった明治26年築の民家。見た目はふつうの古い家でも、皮を一枚はがすと梁と柱が待っている。空き家バンクの写真を見るときは、この「下に何が残っているか」を想像してほしい。</p><div class="proc">' + proc + '</div><h3 style="margin:22px 0 0">そして、こうなった</h3><div class="strip">' + "".join(f'<img src="static/{im["file"]}" alt="再生された古民家の内部" loading="lazy">' for im in sp["images"][1:5]) + f'</div><p class="credit">{e(sp["credit"])}（<a href="{e(sp["credit_url"])}" target="_blank" rel="noopener">掲載ページ</a>）</p>'
     else:
         cover = f'<section class="hero"><h1>太い梁と柱が残る家を、<br>全国から探す。</h1></section>'
     pref_opts = "".join(f'<option value="{e(pf)}">{e(pf)}</option>' for pf in prefs_with)
