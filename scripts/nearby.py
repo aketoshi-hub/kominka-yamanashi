@@ -61,10 +61,18 @@ def find(lat, lng):
         for p in pois():
             if p["k"] != k:
                 continue
+            nm = p["name"]
+            if nm.startswith("旧") or "閉店" in nm or "跡" in nm[-2:]:
+                continue
+            if k == "med" and ("歯科" in nm or "デンタル" in nm):
+                continue
             m = dist_m(lat, lng, p["lat"], p["lng"])
             if m > km * 1000:
                 continue
-            cand.append({**p, "m": m})
+            c = {**p, "m": m}
+            if k == "station" and not nm.endswith("駅"):
+                c["name"] = nm + "駅"
+            cand.append(c)
         cand.sort(key=lambda x: x["m"])
         picked = []
         for c in cand:
