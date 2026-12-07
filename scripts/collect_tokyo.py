@@ -128,3 +128,51 @@ def stage2():
 
 if __name__ == "__main__" and "--stage2" in sys.argv:
     stage2()
+
+
+def stage3():
+    """多摩・島しょの空き家バンクの一覧と物件ページ（PDF含む）を集める"""
+    seeds = {
+        "奥多摩町": "https://www.town.okutama.tokyo.jp/kosodate/index.html",
+        "大島町": "https://www.oshima-akiya.jp/",
+        "新島村": "https://www.niijima.com/teijyu/bukken.html",
+        "あきる野市": "https://www.city.akiruno.tokyo.jp/0000013942.html",
+        "青梅市": "https://www.city.ome.tokyo.jp/site/ome-style/1420.html",
+        "日の出町": "https://www.town.hinode.tokyo.jp/category/14-10-5-0-0-0-0-0-0-0.html",
+        "八王子市": "https://www.city.hachioji.tokyo.jp/kurashi/life/003/001/akiya/p031286.html",
+        "神津島村": "https://www.vill.kouzushima.tokyo.jp/",
+    }
+    out = {}
+    for name, u in seeds.items():
+        try:
+            top = page_rec(u)
+        except Exception as ex:
+            out[name] = {"url": u, "error": str(ex)}
+            continue
+        subs = []
+        host = urllib.parse.urlparse(top["url"]).netloc
+        for t, h in top.get("links", []):
+            if len(subs) >= 40:
+                break
+            if urllib.parse.urlparse(h).netloc != host or h == top["url"]:
+                continue
+            if re.search(r"物件|空き?家|bukken|akiya|No\.?\d|番号|売買|賃貸|\.pdf$", t + " " + h, re.I):
+                try:
+                    if h.lower().endswith(".pdf"):
+                        _, _, txt = pdf_text(h)
+                        subs.append({"text": t, "url": h, "pdf": True, "body": re.sub(r"\s+", " ", txt)[:5000]})
+                    else:
+                        r = page_rec(h, t)
+                        r["links"] = [l for l in r.get("links", []) if re.search(r"物件|bukken|\.pdf$|\.(jpe?g|png)$", l[0] + l[1], re.I)][:60]
+                        subs.append(r)
+                except Exception as ex:
+                    subs.append({"text": t, "url": h, "error": str(ex)})
+                time.sleep(0.7)
+        top["links"] = top.get("links", [])[:300]
+        out[name] = {"top": top, "subs": subs}
+        print(name, len(subs))
+    (OUT / "stage3.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+if __name__ == "__main__" and "--stage3" in sys.argv:
+    stage3()
