@@ -4756,7 +4756,7 @@
     {
      "file": "photos/kyoto-ca0470/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 800,
      "h": 565
     }
@@ -4776,7 +4776,7 @@
     {
      "file": "photos/kyoto-ca0659/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 800,
      "h": 565
     }
@@ -4796,7 +4796,7 @@
     {
      "file": "photos/kyoto-ca0159/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 800,
      "h": 565
     }
@@ -4816,7 +4816,7 @@
     {
      "file": "photos/kyoto-ca0653/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 800,
      "h": 565
     }
@@ -4836,7 +4836,7 @@
     {
      "file": "photos/kyoto-ca0654/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 800,
      "h": 565
     }
@@ -4856,7 +4856,7 @@
     {
      "file": "photos/kyoto-ca0552/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 800,
      "h": 565
     }
@@ -4876,7 +4876,7 @@
     {
      "file": "photos/kyoto-ca0521/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 800,
      "h": 565
     }
@@ -4896,7 +4896,7 @@
     {
      "file": "photos/kyoto-ca0513/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 800,
      "h": 565
     }
@@ -4916,7 +4916,7 @@
     {
      "file": "photos/kyoto-ca0665/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 800,
      "h": 565
     }
@@ -4936,7 +4936,7 @@
     {
      "file": "photos/kyoto-ca0574/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 800,
      "h": 565
     }
@@ -4956,7 +4956,7 @@
     {
      "file": "photos/kyoto-ca0566/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 800,
      "h": 565
     }

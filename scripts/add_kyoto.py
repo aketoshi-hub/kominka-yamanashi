@@ -200,6 +200,9 @@ def main():
         imgs = [u for u in imgs if "150x150" not in u]  # 150px の小さな画像は使わない
         imgs = [{"url": u.replace("/webp-express/webp-images/uploads/", "/uploads/").replace(".jpg.webp", ".jpg").replace(".png.webp", ".png").replace(".jpeg.webp", ".jpeg"),
                  "caption": "", **({"plan": True} if re.search(r"madori|間取|zumen", u, re.I) else {})} for u in imgs if "area_" not in u]
+        if muni == "南丹市":  # 南丹市は2枚目が間取りと写真をまとめた一覧表
+            for im in imgs[1:]:
+                im["plan"] = True
         if imgs:
             phs["props"][pid] = {"images": imgs[:12], "credit": "写真：京都府公式移住・定住情報サイト「京都移住コンシェルジュ」空家バンクの物件ページ", "credit_url": x["url"]}
         added += 1
