@@ -3,9 +3,6 @@ on:
   workflow_dispatch:
     inputs:
       script: {description: '実行するスクリプト', default: collect_kyoto}
-  push:
-    branches: [main]
-    paths: [scripts/collect_*.py]
 permissions:
   contents: write
 jobs:
