@@ -140,8 +140,62 @@ def main():
                 KYOTO_CITY_PDFS.insert(0, akiya[0])
         except Exception as ex:
             print("page fail", u, ex)
-    save_pdf(KYOTO_CITY_PDFS[0], "kyoto_city")
-    iju()
+    if "--iju" not in __import__("sys").argv:
+        save_pdf(KYOTO_CITY_PDFS[0], "kyoto_city")
+    iju_bank()
+
+
+def detail(url):
+    b, f, _ = get(url)
+    s = BeautifulSoup(b, "html.parser")
+    main = s.find("main") or s.find("article") or s.body
+    rows = {}
+    for tr in main.find_all("tr"):
+        th, td = tr.find(["th"]), tr.find("td")
+        if th and td:
+            rows[th.get_text(" ", strip=True)] = td.get_text(" ", strip=True)
+    for dl in main.find_all("dl"):
+        for dt in dl.find_all("dt"):
+            dd = dt.find_next_sibling("dd")
+            if dd:
+                rows[dt.get_text(" ", strip=True)] = dd.get_text(" ", strip=True)
+    imgs = [urllib.parse.urljoin(f, i.get("src") or i.get("data-src") or "") for i in main.find_all("img")]
+    links = [(a.get_text(" ", strip=True)[:60], urllib.parse.urljoin(f, a["href"])) for a in main.find_all("a", href=True)]
+    return {"url": f, "title": (s.title.string or "").strip() if s.title else "", "rows": rows,
+            "text": re.sub(r"\s+", " ", main.get_text(" ", strip=True))[:6000],
+            "imgs": [i for i in imgs if "/uploads/" in i], "links": links[:60]}
+
+
+def iju_bank():
+    """京都府公式移住サイト（京都移住コンシェルジュ）の空家バンクを全件集める"""
+    agree = page_rec("https://www.kyoto-iju.jp/akiya_agree/")
+    (OUT / "iju_agree.txt").write_text(agree.get("body", ""), encoding="utf-8")
+    items, seen = [], set()
+    for n in range(1, 80):
+        url = "https://www.kyoto-iju.jp/akiya_bank/" + (f"page/{n}/" if n > 1 else "")
+        try:
+            r = page_rec(url)
+        except Exception as ex:
+            print("list end", n, ex)
+            break
+        got = 0
+        for t, h in r.get("links", []):
+            if re.search(r"/akiya_bank/[^/?]+/$", h) and "/page/" not in h and h not in seen and "所有者希望" in t:
+                seen.add(h)
+                items.append({"list_text": t, "url": h})
+                got += 1
+        print("list", n, got)
+        if not got:
+            break
+        time.sleep(1)
+    for it in items:
+        try:
+            it.update(detail(it["url"]))
+        except Exception as ex:
+            it["error"] = str(ex)
+        time.sleep(0.7)
+    (OUT / "iju_bank.json").write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("iju items", len(items))
 
 
 def page_rec(url, text=""):
