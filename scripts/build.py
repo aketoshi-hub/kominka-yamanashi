@@ -211,6 +211,7 @@ ul.feat{padding-left:1.2em;margin:6px 0}
 .contact{background:var(--acc2);color:#fff;border-radius:14px;padding:18px;margin:26px 0}
 .contact a{color:#fff}.contact h2{margin:0 0 6px;font-size:20px;color:#fff}
 .contact .tel{font-size:22px;font-weight:700;font-family:"Shippori Mincho",serif}
+.linknote{font-size:13px;margin:10px 0 0;padding-left:1.2em;opacity:.95}.linknote li{margin:3px 0}
 .btns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
 .btn{display:inline-block;border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none;border-radius:99px;padding:6px 14px;font-size:14px}
 .contact .btn{border-color:#fff;color:var(--ink)}
@@ -364,6 +365,15 @@ def build_property(p):
     feats = "".join(f"<li>{e(f)}</li>" for f in p.get("features", []))
     src_link = p.get("pdf") or p.get("url")
     src_label = "県の物件資料（PDF）を開く" if p.get("pdf") else "元の掲載ページを開く"
+    sno = p.get("src_no", "")
+    sno_txt = f"（{sno}）" if sno and not sno.startswith("ページID") else ""
+    if p.get("pdf"):
+        first = f"「{src_label}」を押すと、{src['name']}がこの物件について出している資料{sno_txt}がPDFで別のタブに開きます。写真や間取り図の原本はこちらです。"
+    else:
+        first = f"「{src_label}」を押すと、{src['name']}にあるこの物件のページ{sno_txt}が別のタブで開きます。写真や間取りの原本、最新の状況はこちらで見られます。"
+    if sno_txt:
+        first += f"窓口に問い合わせるときは、この番号{sno_txt}を伝えると話が早いです。"
+    src_note = f"<li>{e(first)}</li><li>{e('「' + src['name'] + '」を押すと、掲載元の空き家バンクのトップが開きます。同じ地域のほかの物件も探せます。')}</li>"
     office, otel, how = p.get("office") or src["office"], p.get("tel") or src["tel"], p.get("how") or src["how"]
     mtel = otel.split("（")[0].split(" ")[0].replace("-", "")
     gmap = f"https://www.google.com/maps/search/?api=1&query={p['lat']},{p['lng']}"
@@ -388,6 +398,7 @@ def build_property(p):
 <section class="contact"><h2>この物件の問い合わせ先</h2>
 <p style="margin:0 0 6px">{e(office)}</p><div class="tel"><a href="tel:{mtel}">{e(otel)}</a></div>
 <p style="font-size:14px;margin:8px 0">{e(how)}</p>
+<ul class="linknote">{src_note}</ul>
 <div class="btns"><a class="btn" href="{e(src_link)}" target="_blank" rel="noopener">{src_label}</a><a class="btn" href="{e(src["url"])}" target="_blank" rel="noopener">{e(src["name"])}</a></div>
 <p style="font-size:12px;margin:8px 0 0;opacity:.9">このサイトでは物件の問い合わせを受け付けていません。最新の状況（契約済みかどうか、価格、内覧の条件）は上の窓口で確かめてください。情報確認日：{e(p.get("checked") or src["checked"])}</p></section>'''
     head = f'<link rel="stylesheet" href="{rel}static/leaflet/leaflet.css">'
@@ -430,7 +441,9 @@ def build_muni(pref, name):
     items = [p for p in props if p["muni"] == name and p["pref"] == pref]
     cards = "".join(card(p, rel) for p in items) or f'<div class="empty">いま{SITE_NAME}で紹介できる古民家はありません。古民家はほかの空き家と一緒に、市町村の空き家バンクに出ることがあります。下の窓口で直接たずねてみてください。</div>'
     if mi.get("tel"):
-        link = f'<div class="btns"><a class="btn" href="{e(mi["url"])}" target="_blank" rel="noopener">{e(mi.get("url_label") or name + "の空き家バンクを開く")}</a></div>' if mi.get("url") else ""
+        lnote = (f"下のボタンを押すと、{mi['url_label'].replace('で探す', '')}が別のタブで開きます。{name}の物件は、そこで市町村を選ぶと一覧で出ます。"
+                 if mi.get("url_label") else f"下のボタンを押すと、{name}の空き家バンクのページが別のタブで開きます。登録されている物件の一覧や、利用の申し込み方法が載っています。")
+        link = f'<p style="font-size:13px;margin:10px 0 0">{e(lnote)}</p><div class="btns"><a class="btn" href="{e(mi["url"])}" target="_blank" rel="noopener">{e(mi.get("url_label") or name + "の空き家バンクを開く")}</a></div>' if mi.get("url") else ""
         bank = f'''<section class="contact"><h2>{e(name)}の空き家の窓口（公式）</h2><p style="margin:0">{e(mi.get("bank",""))}　{e(mi.get("office",""))}</p>
 <div class="tel"><a href="tel:{mi["tel"].split("（")[0].split(" ")[0].replace("-","")}">{e(mi["tel"])}</a></div>{f'<p style="font-size:14px;margin:6px 0 0">{e(mi["note"])}</p>' if mi.get("note") else ""}
 {link}</section>'''
