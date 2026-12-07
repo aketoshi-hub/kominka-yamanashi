@@ -134,13 +134,47 @@ def main():
             pdfs = [urllib.parse.urljoin(f, a["href"]) for a in s.find_all("a", href=True) if a["href"].lower().endswith(".pdf")]
             (OUT / "kyoto_city_page.json").write_text(json.dumps({"url": f, "pdfs": pdfs,
                 "body": re.sub(r"\s+", " ", s.get_text(" ", strip=True))[:8000]}, ensure_ascii=False, indent=1), encoding="utf-8")
+            pdfs = [x.replace("/page/cmsfiles/", "/cmsfiles/") for x in pdfs]
             akiya = [p for p in pdfs if "akiya" in p.lower()]
             if akiya:
                 KYOTO_CITY_PDFS.insert(0, akiya[0])
         except Exception as ex:
             print("page fail", u, ex)
     save_pdf(KYOTO_CITY_PDFS[0], "kyoto_city")
-    crawl()
+    iju()
+
+
+def page_rec(url, text=""):
+    b, f, ct = get(url)
+    rec = {"text": text, "url": f, "ct": ct}
+    if ct == "text/html":
+        s = BeautifulSoup(b, "html.parser")
+        rec["title"] = (s.title.string or "").strip() if s.title else ""
+        rec["body"] = re.sub(r"\s+", " ", s.get_text(" ", strip=True))[:8000]
+        rec["links"] = [(x.get_text(" ", strip=True)[:60], urllib.parse.urljoin(f, x["href"])) for x in s.find_all("a", href=True)][:300]
+    return rec
+
+
+def iju():
+    """府の移住サイトの空家バンク一覧から、各市町村のバンクのページをたどる"""
+    top = page_rec("https://www.kyoto-iju.jp/akiya_bank/")
+    res = {"top": top, "munis": []}
+    seen = set()
+    for t, h in top.get("links", []):
+        host = urllib.parse.urlparse(h).netloc
+        if "kyoto-iju.jp" in host or not h.startswith("http") or h in seen:
+            continue
+        if any(x in host for x in ("facebook", "twitter", "instagram", "youtube", "line.me", "x.com")):
+            continue
+        seen.add(h)
+        try:
+            r = page_rec(h, t)
+        except Exception as ex:
+            r = {"text": t, "url": h, "error": str(ex)}
+        res["munis"].append(r)
+        print("iju", t, h, r.get("title", r.get("error", ""))[:40])
+        time.sleep(1)
+    (OUT / "iju.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 if __name__ == "__main__":
