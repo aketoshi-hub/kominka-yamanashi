@@ -64,7 +64,7 @@ def find(lat, lng):
             nm = p["name"]
             if nm.startswith("旧") or "閉店" in nm or "跡" in nm[-2:]:
                 continue
-            if k == "med" and ("歯科" in nm or "デンタル" in nm):
+            if k == "med" and ("歯科" in nm or "デンタル" in nm or "医務室" in nm or "ホーム" in nm or "矯正" in nm):
                 continue
             m = dist_m(lat, lng, p["lat"], p["lng"])
             if m > km * 1000:

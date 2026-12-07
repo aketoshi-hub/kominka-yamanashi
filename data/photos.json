@@ -1696,14 +1696,14 @@
     {
      "file": "photos/nagano-419677/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 412,
      "h": 440
     },
     {
      "file": "photos/nagano-419677/03.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 391,
      "h": 419
     },
@@ -1800,7 +1800,7 @@
     {
      "file": "photos/nagano-434505/04.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 640
     },
@@ -1890,7 +1890,7 @@
     {
      "file": "photos/nagano-428258/04.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 640
     },
@@ -1980,7 +1980,7 @@
     {
      "file": "photos/nagano-418012/04.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 640
     },
@@ -2146,7 +2146,7 @@
     {
      "file": "photos/nagano-459852/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 599
     },
@@ -2312,96 +2312,6 @@
     }
    ]
   },
-  "nagano-443456": {
-   "credit": "写真：楽園信州空き家バンク（長野県・長野県宅地建物取引業協会）の物件ページ",
-   "credit_url": "https://rakuen-akiya.jp/bukken/443456/",
-   "images": [
-    {
-     "file": "photos/nagano-443456/01.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 638,
-     "h": 480
-    },
-    {
-     "file": "photos/nagano-443456/02.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 411,
-     "h": 480
-    },
-    {
-     "file": "photos/nagano-443456/03.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 638,
-     "h": 480
-    },
-    {
-     "file": "photos/nagano-443456/04.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 638,
-     "h": 480
-    },
-    {
-     "file": "photos/nagano-443456/05.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 638,
-     "h": 480
-    },
-    {
-     "file": "photos/nagano-443456/06.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 638,
-     "h": 480
-    },
-    {
-     "file": "photos/nagano-443456/07.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 638,
-     "h": 480
-    },
-    {
-     "file": "photos/nagano-443456/08.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 638,
-     "h": 480
-    },
-    {
-     "file": "photos/nagano-443456/09.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 638,
-     "h": 480
-    },
-    {
-     "file": "photos/nagano-443456/10.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 638,
-     "h": 480
-    },
-    {
-     "file": "photos/nagano-443456/11.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 638,
-     "h": 480
-    },
-    {
-     "file": "photos/nagano-443456/12.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 638,
-     "h": 480
-    }
-   ]
-  },
   "nagano-441806": {
    "credit": "写真：楽園信州空き家バンク（長野県・長野県宅地建物取引業協会）の物件ページ",
    "credit_url": "https://rakuen-akiya.jp/bukken/441806/",
@@ -2416,7 +2326,7 @@
     {
      "file": "photos/nagano-441806/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 356
     },
@@ -2596,7 +2506,7 @@
     {
      "file": "photos/nagano-437604/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 512,
      "h": 640
     },
@@ -2686,7 +2596,7 @@
     {
      "file": "photos/nagano-454772/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 582,
      "h": 640
     },
@@ -2762,96 +2672,6 @@
     }
    ]
   },
-  "nagano-439748": {
-   "credit": "写真：楽園信州空き家バンク（長野県・長野県宅地建物取引業協会）の物件ページ",
-   "credit_url": "https://rakuen-akiya.jp/bukken/439748/",
-   "images": [
-    {
-     "file": "photos/nagano-439748/01.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 640,
-     "h": 481
-    },
-    {
-     "file": "photos/nagano-439748/02.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 640,
-     "h": 626
-    },
-    {
-     "file": "photos/nagano-439748/03.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 640,
-     "h": 481
-    },
-    {
-     "file": "photos/nagano-439748/04.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 640,
-     "h": 481
-    },
-    {
-     "file": "photos/nagano-439748/05.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 640,
-     "h": 481
-    },
-    {
-     "file": "photos/nagano-439748/06.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 640,
-     "h": 481
-    },
-    {
-     "file": "photos/nagano-439748/07.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 640,
-     "h": 481
-    },
-    {
-     "file": "photos/nagano-439748/08.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 640,
-     "h": 481
-    },
-    {
-     "file": "photos/nagano-439748/09.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 640,
-     "h": 481
-    },
-    {
-     "file": "photos/nagano-439748/10.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 640,
-     "h": 481
-    },
-    {
-     "file": "photos/nagano-439748/11.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 640,
-     "h": 481
-    },
-    {
-     "file": "photos/nagano-439748/12.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 640,
-     "h": 481
-    }
-   ]
-  },
   "nagano-448825": {
    "credit": "写真：楽園信州空き家バンク（長野県・長野県宅地建物取引業協会）の物件ページ",
    "credit_url": "https://rakuen-akiya.jp/bukken/448825/",
@@ -2866,7 +2686,7 @@
     {
      "file": "photos/nagano-448825/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 433
     },
@@ -3046,7 +2866,7 @@
     {
      "file": "photos/nagano-439442/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 239
     },
@@ -3136,7 +2956,7 @@
     {
      "file": "photos/nagano-457215/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 458
     },
@@ -3233,14 +3053,14 @@
     {
      "file": "photos/nagano-452597/03.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 555
     },
     {
      "file": "photos/nagano-452597/04.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 343,
      "h": 430
     },
@@ -3406,7 +3226,7 @@
     {
      "file": "photos/nagano-454002/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 413
     },
@@ -3503,7 +3323,7 @@
     {
      "file": "photos/nagano-431312/03.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 464,
      "h": 494
     },
@@ -3766,7 +3586,7 @@
     {
      "file": "photos/nagano-455361/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 635
     },
@@ -3981,7 +3801,7 @@
     {
      "file": "photos/nagano-432631/07.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 460
     },
@@ -4334,7 +4154,7 @@
     {
      "file": "photos/nagano-431937/06.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 624,
      "h": 640
     },
@@ -4396,14 +4216,14 @@
     {
      "file": "photos/nagano-458076/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 453
     },
     {
      "file": "photos/nagano-458076/03.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 453
     },
@@ -4639,7 +4459,7 @@
     {
      "file": "photos/nagano-399005/11.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 480
     },
@@ -4701,7 +4521,7 @@
     {
      "file": "photos/nagano-459705/07.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 452,
      "h": 640
     },
@@ -4763,7 +4583,7 @@
     {
      "file": "photos/nagano-418106/03.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 402,
      "h": 413
     },
@@ -4846,7 +4666,7 @@
     {
      "file": "photos/nagano-460431/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 319
     },

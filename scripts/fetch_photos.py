@@ -46,7 +46,7 @@ def fetch_list(key, images):
             try:
                 size = save(get(u), OUT / key / f"{i:02d}.jpg")
                 if size:
-                    out.append({"file": f"photos/{key}/{i:02d}.jpg", "caption": img.get("caption", ""), "plan": bool(img.get("plan")), "w": size[0], "h": size[1]})
+                    out.append({"file": f"photos/{key}/{i:02d}.jpg", "caption": img.get("caption", ""), "plan": bool(img.get("plan")) or is_plan(OUT / key / f"{i:02d}.jpg"), "w": size[0], "h": size[1]})
                     break
             except Exception as ex:
                 print("skip", u, ex, file=sys.stderr)

@@ -141,6 +141,9 @@ PICK = {
    eye="築年不詳、延床200㎡の家が100万円を切る。犀川を見下ろす七二会の斜面の集落で、眺めはいい。区域が建物にかかるかどうかを地図で確かめてから見に行くこと。", ease_note="状態は内覧で")),
 }
 
+# 写真に「只今商談中につき内覧いただけません」と出ている物件は外す（12/7確認）
+SKIP = {"443456", "439748"}
+
 ERA = [(1868, "明治", 1867), (1912, "大正", 1911), (1926, "昭和", 1925)]
 
 
@@ -168,6 +171,8 @@ def main():
     added, gone = 0, []
     for bid, (muni, place, geo_q, ov) in PICK.items():
         x = raw.get(bid)
+        if bid in SKIP:
+            continue
         if not x:
             gone.append(bid)
             continue
