@@ -53,9 +53,26 @@ def main_photo(p):
             return im
     return None
 M = json.load(open(DATA / "munis.json", encoding="utf-8"))
-MUNIS, REGIONS, SOURCES = M["munis"], M["regions"], M["sources"]
-REGION_OF = {m: r["name"] for r in REGIONS for m in r["munis"]}
-PREF_SLUG = {"山梨県": "yamanashi"}
+SOURCES = dict(M["sources"])
+# 都道府県ごとの設定。山梨は data/munis.json、ほかは data/prefs/<slug>.json を足すだけで増える
+PREFS = {"山梨県": {
+    "pref": "山梨県", "slug": "yamanashi", "regions": M["regions"], "munis": M["munis"], "center": [35.65, 138.6], "zoom": 9,
+    "lead": "八ヶ岳の麓、甲府盆地、富士川沿い、富士山麓。養蚕の2階をもつ大きな農家と、甲州街道の宿場の家が多い。",
+    "muni_intro": "全27市町村の空き家バンクの窓口をまとめた。数字は掲載中の古民家の件数。",
+    "extra_note": '県の「やまなし空き古民家・レトロ建築バンク」にも県内各地の古民家が出る。<a href="https://www.pref.yamanashi.jp/ju-taisaku/oh_bank_list.html" target="_blank" rel="noopener">県の物件一覧</a>',
+    "nobank": '山梨県がまとめた市町村空き家バンクの窓口一覧（2026年12月確認）に、{name}の掲載はありません。空き家を探すときは役場の移住・定住の担当へ直接たずねてください。',
+    "nobank_url": "https://www.pref.yamanashi.jp/ju-taisaku/keikaku/akiyabankumadoguchi.html", "nobank_label": "県の窓口一覧",
+    "desc": "山梨県で買える・借りられる古民家を市町村別に。県の古民家バンクと市町村の空き家バンクから、築年・梁と柱・傷み・災害区域を改修目線で整理。",
+    "refs": [["市町村空き家バンク相談窓口（山梨県）", "https://www.pref.yamanashi.jp/ju-taisaku/keikaku/akiyabankumadoguchi.html"]],
+}}
+for _f in sorted((DATA / "prefs").glob("*.json")):
+    _c = json.load(open(_f, encoding="utf-8"))
+    PREFS[_c["pref"]] = _c
+    SOURCES.update(_c.get("sources", {}))
+PREF_SLUG = {k: v["slug"] for k, v in PREFS.items()}
+REGION_OF = {(pf, m): r["name"] for pf, c in PREFS.items() for r in c["regions"] for m in r["munis"]}
+# 位置がまだ付いていない物件（取り込み直後）は出さない
+props = [p for p in props if p.get("lat")]
 JP = [("北海道・東北", ["北海道", "青森県", "岩手県", "宮城県", "秋田県", "山形県", "福島県"]),
       ("関東", ["茨城県", "栃木県", "群馬県", "埼玉県", "千葉県", "東京都", "神奈川県"]),
       ("甲信越・北陸", ["山梨県", "長野県", "新潟県", "富山県", "石川県", "福井県"]),
@@ -65,8 +82,8 @@ JP = [("北海道・東北", ["北海道", "青森県", "岩手県", "宮城県"
       ("九州・沖縄", ["福岡県", "佐賀県", "長崎県", "熊本県", "大分県", "宮崎県", "鹿児島県", "沖縄県"])]
 
 
-def muni_path(name):
-    return f'{PREF_SLUG["山梨県"]}/{MUNIS[name]["slug"]}/'
+def muni_path(pref, name):
+    return f'{PREF_SLUG[pref]}/{PREFS[pref]["munis"][name]["slug"]}/'
 
 SETTING = {"village": "集落の中", "town": "町なか・旧街道", "field": "田園にひらけた", "woods": "林の中の一軒家"}
 COND = {0: ("資料で確認", "#9a9285"), 1: ("手直しで住める", "#3d7a4f"), 2: ("部分的な修繕", "#c28a2c"), 3: ("大がかりな再生", "#a8432a")}
@@ -277,7 +294,7 @@ def card(p, rel):
     fa = f'延床{p["floor_area"]:.0f}㎡' if p.get("floor_area") else ""
     la = f'敷地{p["land_area"]:.0f}㎡' if p.get("land_area") else ""
     meta = " ・ ".join(x for x in [fa, la] if x)
-    return f'''<a class="card" href="{rel}p/{p["id"]}/" data-region="{e(REGION_OF[p["muni"]])}" data-pref="{e(p["pref"])}" data-cond="{p["cond"]}" data-setting="{p["setting"]}" data-price="{p.get("price") or ""}" data-year="{p.get("year") or ""}">
+    return f'''<a class="card" href="{rel}p/{p["id"]}/" data-region="{e(REGION_OF[(p["pref"], p["muni"])])}" data-pref="{e(p["pref"])}" data-cond="{p["cond"]}" data-setting="{p["setting"]}" data-price="{p.get("price") or ""}" data-year="{p.get("year") or ""}">
 <div class="pic">{(f'<img src="{rel}static/{mp["file"]}" alt="{e(p["muni"]+p["place"])}の家" loading="lazy">' if (mp := main_photo(p)) else house_svg(p))}</div><div class="bd"><div class="loc">{e(p["muni"])} {e(p["place"])}</div>
 <h3>{e(era(p.get("year")))}{"" if not p.get("year") else "の家"} <small style="font-size:13px;font-weight:400">{e(age(p.get("year")))}</small></h3>
 <div class="meta">{price}　{e(meta)}</div>
@@ -347,10 +364,12 @@ def build_property(p):
     feats = "".join(f"<li>{e(f)}</li>" for f in p.get("features", []))
     src_link = p.get("pdf") or p.get("url")
     src_label = "県の物件資料（PDF）を開く" if p.get("pdf") else "元の掲載ページを開く"
-    mtel = src["tel"].replace("-", "")
+    office, otel, how = p.get("office") or src["office"], p.get("tel") or src["tel"], p.get("how") or src["how"]
+    mtel = otel.split("（")[0].split(" ")[0].replace("-", "")
+    gmap = f"https://www.google.com/maps/search/?api=1&query={p['lat']},{p['lng']}"
     near = "".join(f'<a class="btn" href="{gsearch(p, w)}" target="_blank" rel="noopener">{w}</a>' for w in ["スーパー", "コンビニ", "病院", "小学校", "駅", "温泉", "ホームセンター"])
-    body = f'''<div class="crumb"><a href="{rel}">トップ</a> › <a href="{rel}{PREF_SLUG[p["pref"]]}/">{e(p["pref"])}</a> › <a href="{rel}{muni_path(p["muni"])}">{e(p["muni"])}</a> › {e(p["place"])}</div>
-<section class="pg-hero"><div><div class="crumb">{e(p["pref"])} {e(REGION_OF[p["muni"]])}エリア ・ 掲載元：{e(src["name"])} {e(p["src_no"])}</div>
+    body = f'''<div class="crumb"><a href="{rel}">トップ</a> › <a href="{rel}{PREF_SLUG[p["pref"]]}/">{e(p["pref"])}</a> › <a href="{rel}{muni_path(p["pref"], p["muni"])}">{e(p["muni"])}</a> › {e(p["place"])}</div>
+<section class="pg-hero"><div><div class="crumb">{e(p["pref"])} {e(REGION_OF[(p["pref"], p["muni"])])}エリア ・ 掲載元：{e(src["name"])} {e(p["src_no"])}</div>
 <h1>{e(p["muni"])} {e(p["place"])}の<br>{e(title_of(p))}</h1>
 <div class="chips"><span class="chip c" style="background:{cc}">{cl}</span><span class="chip">{SETTING[p["setting"]]}</span>{"".join(f'<span class="chip">{e(x)}</span>' for x in (["蔵あり"] if "蔵" in p.get("annex","") or "倉" in p.get("annex","") else []) + (["茅葺き"] if "茅" in p.get("roof","") else []))}</div></div>
 <div class="pic">{(f'<a class="lb-main" href="{rel}static/{mp["file"]}"><img src="{rel}static/{mp["file"]}" alt="{e(p["muni"]+p["place"])}の家の写真"></a>' if (mp := main_photo(p)) else house_svg(p, 480, 270))}</div></section>
@@ -361,15 +380,16 @@ def build_property(p):
 {f'<h2>この家の見どころ</h2><ul class="feat">{feats}</ul>' if feats else ""}
 <h2>家と土地のこと</h2><dl class="spec">{"".join(rows)}</dl>
 <h2>まわりの暮らし</h2><div id="mini"></div>
+<div class="btns" style="margin-top:10px"><a class="btn" href="{gmap}" target="_blank" rel="noopener">Googleマップで見る（おおよその場所）</a></div>
 <p style="font-size:13px;color:var(--ink2)">赤い円は地区（大字）の中心で、物件の場所そのものではありません。距離はそこからの直線距離なので、道のりはもう少し長くなります。一覧をタップすると地図がその場所に寄ります。</p>
 {nb_html}
 <p class="nb-note">施設の情報：© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors{"、国土数値情報（医療機関）国土交通省" if nearby.has_ksj() else ""}。閉店や新しい店が反映されていないことがあります。</p>
 <div class="btns">{near}</div>
 <section class="contact"><h2>この物件の問い合わせ先</h2>
-<p style="margin:0 0 6px">{e(src["office"])}</p><div class="tel"><a href="tel:{mtel}">{e(src["tel"])}</a></div>
-<p style="font-size:14px;margin:8px 0">{e(src["how"])}</p>
+<p style="margin:0 0 6px">{e(office)}</p><div class="tel"><a href="tel:{mtel}">{e(otel)}</a></div>
+<p style="font-size:14px;margin:8px 0">{e(how)}</p>
 <div class="btns"><a class="btn" href="{e(src_link)}" target="_blank" rel="noopener">{src_label}</a><a class="btn" href="{e(src["url"])}" target="_blank" rel="noopener">{e(src["name"])}</a></div>
-<p style="font-size:12px;margin:8px 0 0;opacity:.9">このサイトでは物件の問い合わせを受け付けていません。最新の状況（契約済みかどうか、価格、内覧の条件）は上の窓口で確かめてください。情報確認日：{e(src["checked"])}</p></section>'''
+<p style="font-size:12px;margin:8px 0 0;opacity:.9">このサイトでは物件の問い合わせを受け付けていません。最新の状況（契約済みかどうか、価格、内覧の条件）は上の窓口で確かめてください。情報確認日：{e(p.get("checked") or src["checked"])}</p></section>'''
     head = f'<link rel="stylesheet" href="{rel}static/leaflet/leaflet.css">'
     scripts = f'''<script src="{rel}static/leaflet/leaflet.js"></script><script>
 var m=L.map('mini',{{scrollWheelZoom:false}}).setView([{p["lat"]},{p["lng"]}],13);
@@ -403,22 +423,24 @@ window.addEventListener('resize',function(){{if(bx.classList.contains('on'))tr.s
     page(f'p/{p["id"]}/index.html', f'{p["muni"]}{p["place"]}の{title_of(p)}', body, desc, 2, head, scripts)
 
 
-def build_muni(name):
-    mi = MUNIS[name]
+def build_muni(pref, name):
+    c = PREFS[pref]
+    mi = c["munis"][name]
     rel = "../../"
-    items = [p for p in props if p["muni"] == name]
+    items = [p for p in props if p["muni"] == name and p["pref"] == pref]
     cards = "".join(card(p, rel) for p in items) or f'<div class="empty">いま{SITE_NAME}で紹介できる古民家はありません。古民家はほかの空き家と一緒に、市町村の空き家バンクに出ることがあります。下の窓口で直接たずねてみてください。</div>'
-    if mi.get("url"):
-        bank = f'''<section class="contact"><h2>{e(name)}の空き家の窓口（公式）</h2><p style="margin:0">{e(mi["bank"])}　{e(mi.get("office",""))}</p>
-<div class="tel"><a href="tel:{mi["tel"].split("（")[0].replace("-","")}">{e(mi["tel"])}</a></div>{f'<p style="font-size:14px;margin:6px 0 0">{e(mi["note"])}</p>' if mi.get("note") else ""}
-<div class="btns"><a class="btn" href="{e(mi["url"])}" target="_blank" rel="noopener">{e(name)}の空き家バンクを開く</a></div></section>'''
+    if mi.get("tel"):
+        link = f'<div class="btns"><a class="btn" href="{e(mi["url"])}" target="_blank" rel="noopener">{e(mi.get("url_label") or name + "の空き家バンクを開く")}</a></div>' if mi.get("url") else ""
+        bank = f'''<section class="contact"><h2>{e(name)}の空き家の窓口（公式）</h2><p style="margin:0">{e(mi.get("bank",""))}　{e(mi.get("office",""))}</p>
+<div class="tel"><a href="tel:{mi["tel"].split("（")[0].split(" ")[0].replace("-","")}">{e(mi["tel"])}</a></div>{f'<p style="font-size:14px;margin:6px 0 0">{e(mi["note"])}</p>' if mi.get("note") else ""}
+{link}</section>'''
     else:
-        bank = f'<section class="contact"><h2>{e(name)}の空き家の窓口</h2><p style="margin:0">山梨県がまとめた市町村空き家バンクの窓口一覧（2026年12月確認）に、{e(name)}の掲載はありません。空き家を探すときは役場の移住・定住の担当へ直接たずねてください。</p><div class="btns"><a class="btn" href="https://www.pref.yamanashi.jp/ju-taisaku/keikaku/akiyabankumadoguchi.html" target="_blank" rel="noopener">県の窓口一覧</a></div></section>'
-    body = f'''<div class="crumb" style="margin-top:24px"><a href="{rel}">トップ</a> › <a href="{rel}yamanashi/">山梨県</a> › {e(name)}</div>
+        bank = f'<section class="contact"><h2>{e(name)}の空き家の窓口</h2><p style="margin:0">{e(c["nobank"].format(name=name))}</p><div class="btns"><a class="btn" href="{e(c["nobank_url"])}" target="_blank" rel="noopener">{e(c["nobank_label"])}</a></div></section>'
+    body = f'''<div class="crumb" style="margin-top:24px"><a href="{rel}">トップ</a> › <a href="{rel}{c["slug"]}/">{e(pref)}</a> › {e(name)}</div>
 <h1 style="font-size:32px;margin:6px 0">{e(name)}の古民家</h1><p style="color:var(--ink2);margin:0">{len(items)}件を掲載中（{TODAY}時点）</p>
 <div class="grid">{cards}</div>{bank}
-<p style="font-size:13px;color:var(--ink2)">県の「やまなし空き古民家・レトロ建築バンク」にも、県内各地の古民家が出ます。<a href="https://www.pref.yamanashi.jp/ju-taisaku/oh_bank_list.html" target="_blank" rel="noopener">県の物件一覧</a></p>'''
-    page(f'{muni_path(name)}index.html', f'山梨県{name}の古民家', body, f'{name}で買える・借りられる古民家（空き家バンク等の公開情報から）と、{name}の空き家バンクの窓口。', 2)
+<p style="font-size:13px;color:var(--ink2)">{c["extra_note"]}</p>'''
+    page(f'{muni_path(pref, name)}index.html', f'{pref}{name}の古民家', body, f'{name}で買える・借りられる古民家（空き家バンク等の公開情報から）と、{name}の空き家バンクの窓口。', 2)
 
 
 def filters_html(region_opts):
@@ -475,7 +497,7 @@ def build_index():
 <div class="stats"><div><b>{len(props)}</b><span>掲載中の古民家</span></div><div><b>{n_old}</b><span>昭和初期より前の家</span></div><div><b>{len(prefs_with)}</b><span>都道府県</span></div></div>
 <div class="notice">物件の申込・問い合わせは、各物件ページにある自治体の窓口へ。情報は{TODAY}時点で、すでに契約済みのこともあります。</div></section>
 {strip}
-<h2 id="area">都道府県から探す</h2><p style="color:var(--ink2);margin-top:0">山梨県から始めて、順に広げている。数字は掲載中の古民家の件数。</p>
+<h2 id="area">都道府県から探す</h2><p style="color:var(--ink2);margin-top:0">山梨県から始めて、長野県、京都府、東京都と順に広げている。数字は掲載中の古民家の件数。</p>
 <div class="prefs">{pref_blocks}</div>
 <h2 id="list">いま出ている古民家</h2>
 {filters_html(("すべての都道府県", pref_opts))}
@@ -486,27 +508,28 @@ def build_index():
     page("index.html", SITE_NAME, body, "全国の空き家バンクから、築100年級の古民家だけを選んで整理。築年・梁と柱・傷み・災害区域・集落の様子を、古民家を改修したい人の目で。問い合わせは各自治体の窓口へ。", 0, head, map_script(rel, props, (36.2, 138.3), 6, "pref"))
 
 
-def build_pref_yamanashi():
+def build_pref(pref):
+    c = PREFS[pref]
     rel = "../"
-    items = sorted([p for p in props if p["pref"] == "山梨県"], key=lambda p: (p.get("year") or 1990))
+    items = sorted([p for p in props if p["pref"] == pref], key=lambda p: (p.get("year") or 1990))
     cards = "".join(card(p, rel) for p in items)
     regions = ""
-    for r in REGIONS:
-        links = "".join(f'<a href="{rel}{muni_path(m)}">{e(m)}{f" <b>{c}</b>" if (c := sum(1 for p in items if p["muni"] == m)) else ""}</a>' for m in r["munis"])
+    for r in c["regions"]:
+        links = "".join(f'<a href="{rel}{muni_path(pref, m)}">{e(m)}{f" <b>{n}</b>" if (n := sum(1 for p in items if p["muni"] == m)) else ""}</a>' for m in r["munis"])
         regions += f'<div class="region"><h3>{e(r["name"])}</h3><p>{e(r["desc"])}</p>{links}</div>'
-    reg_opts = "".join(f'<option value="{e(r["name"])}">{e(r["name"])}</option>' for r in REGIONS)
-    body = f'''<div class="crumb" style="margin-top:24px"><a href="{rel}">トップ</a> › 山梨県</div>
-<h1 style="font-size:34px;margin:6px 0">山梨県の古民家</h1>
-<p style="color:var(--ink2);margin:0">{len(items)}件を掲載中（{TODAY}時点）。八ヶ岳の麓、甲府盆地、富士川沿い、富士山麓。養蚕の2階をもつ大きな農家と、甲州街道の宿場の家が多い。</p>
-<h2>市町村から探す</h2><p style="color:var(--ink2);margin-top:0">全27市町村の空き家バンクの窓口をまとめた。数字は掲載中の古民家の件数。</p>
+    reg_opts = "".join(f'<option value="{e(r["name"])}">{e(r["name"])}</option>' for r in c["regions"])
+    body = f'''<div class="crumb" style="margin-top:24px"><a href="{rel}">トップ</a> › {e(pref)}</div>
+<h1 style="font-size:34px;margin:6px 0">{e(pref)}の古民家</h1>
+<p style="color:var(--ink2);margin:0">{len(items)}件を掲載中（{TODAY}時点）。{e(c["lead"])}</p>
+<h2>市町村から探す</h2><p style="color:var(--ink2);margin-top:0">{e(c["muni_intro"])}</p>
 <div class="regions">{regions}</div>
-<h2 id="list">山梨県でいま出ている古民家</h2>
+<h2 id="list">{e(pref)}でいま出ている古民家</h2>
 {filters_html(("すべての地域", reg_opts))}
 <div class="grid" id="grid">{cards}</div>
 <h2>地図で見る</h2><div id="map"></div>
-<p style="font-size:13px;color:var(--ink2)">県の「やまなし空き古民家・レトロ建築バンク」にも県内各地の古民家が出る。<a href="https://www.pref.yamanashi.jp/ju-taisaku/oh_bank_list.html" target="_blank" rel="noopener">県の物件一覧</a></p>'''
+<p style="font-size:13px;color:var(--ink2)">{c["extra_note"]}</p>'''
     head = f'<link rel="stylesheet" href="{rel}static/leaflet/leaflet.css">'
-    page("yamanashi/index.html", "山梨県の古民家", body, "山梨県で買える・借りられる古民家を市町村別に。県の古民家バンクと市町村の空き家バンクから、築年・梁と柱・傷み・災害区域を改修目線で整理。", 1, head, map_script(rel, items, (35.65, 138.6), 9, "region"))
+    page(f"{c['slug']}/index.html", f"{pref}の古民家", body, c["desc"], 1, head, map_script(rel, items, c["center"], c["zoom"], "region"))
 
 
 def build_static_pages():
@@ -548,7 +571,7 @@ def build_static_pages():
 <p>物件の写真は、各物件の元の掲載（県・市町村の空き家バンク等）から引用し、写真の下に出典と元の掲載へのリンクを付けています。写真のない物件は、このサイトが描いたイメージの絵を載せています。トップの再生事例の写真は、中村建築設計工房・八ヶ岳の許可を得て掲載しています。掲載元の方で写真の掲載を望まれない場合は、運営会社までご連絡ください。すぐに取り下げます。</p>
 <h2>情報の鮮度</h2>
 <p>空き家バンクの物件は、契約が決まると掲載が終わります。このサイトは定期的に元の情報を確認して更新していますが、行き違いはあります。必ず元の窓口で最新の状況を確かめてください。</p>
-<h2>出典</h2><ul>{srcs}<li><a href="https://www.pref.yamanashi.jp/ju-taisaku/keikaku/akiyabankumadoguchi.html" target="_blank" rel="noopener">市町村空き家バンク相談窓口（山梨県）</a></li><li>地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">国土地理院 地理院タイル</a>、位置：国土地理院 住所検索</li></ul>
+<h2>出典</h2><ul>{srcs}{"".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(t)}</a></li>' for c in PREFS.values() for t, u in c.get("refs", []))}<li>地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">国土地理院 地理院タイル</a>、位置：国土地理院 住所検索</li></ul>
 <h2>掲載の修正・削除</h2>
 <p>物件の所有者の方、自治体のご担当の方で、掲載内容の修正や削除をご希望の場合は、運営会社までご連絡ください。</p>
 <h2>運営</h2><p>未来エージェンシー株式会社<br>一級建築士事務所 有限会社ATA企画</p><p>古民家の改修に携わる建築士事務所と、地域の情報を届ける会社が一緒に運営しています。</p></div>'''
@@ -578,18 +601,20 @@ def main():
     shutil.copytree(ROOT / "site" / "static", OUT / "static")
     for p in props:
         build_property(p)
-    for name in MUNIS:
-        build_muni(name)
+    for pf, c in PREFS.items():
+        for name in c["munis"]:
+            build_muni(pf, name)
+        build_pref(pf)
     build_index()
-    build_pref_yamanashi()
-    (OUT / "_redirects").write_text("".join(f"/m/{MUNIS[n]['slug']}/ /{muni_path(n)} 301\n" for n in MUNIS), encoding="utf-8")
+    ym = PREFS["山梨県"]["munis"]
+    (OUT / "_redirects").write_text("".join(f"/m/{ym[n]['slug']}/ /{muni_path('山梨県', n)} 301\n" for n in ym), encoding="utf-8")
     build_static_pages()
-    urls = [""] + ["guide/", "about/"] + ["yamanashi/"] + [muni_path(n) for n in MUNIS] + [f"p/{p['id']}/" for p in props]
+    urls = [""] + ["guide/", "about/"] + [c["slug"] + "/" for c in PREFS.values()] + [muni_path(pf, n) for pf, c in PREFS.items() for n in c["munis"]] + [f"p/{p['id']}/" for p in props]
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{SITE_URL}/{u}</loc><lastmod>{TODAY}</lastmod></url>" for u in urls) + "</urlset>\n", encoding="utf-8")
     (OUT / "robots.txt").write_text(("User-agent: *\nAllow: /\n" if PUBLIC else "User-agent: *\nDisallow: /\n") + f"Sitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
     for f in (ROOT / "site").glob("google*.html"):
         shutil.copy(f, OUT / f.name)
-    print(f"built {len(props)} properties, {len(MUNIS)} munis -> {OUT}")
+    print(f"built {len(props)} properties, {sum(len(c['munis']) for c in PREFS.values())} munis, {len(PREFS)} prefs -> {OUT}")
 
 
 if __name__ == "__main__":

@@ -84,7 +84,12 @@ def fetch_pdf(key, url, limit=14):
 def main():
     src = json.load(open(ROOT / "data" / "photo_sources.json", encoding="utf-8"))
     res = {"site": {"credit": src["site"]["credit"], "credit_url": src["site"]["credit_url"], "images": fetch_list("_site", src["site"]["images"])}, "props": {}}
+    prev = json.load(open(ROOT / "data" / "photos.json", encoding="utf-8")).get("props", {}) if (ROOT / "data" / "photos.json").exists() else {}
     for key, s in src["props"].items():
+        old = prev.get(key)
+        if old and old.get("images") and all((ROOT / "site" / "static" / im["file"]).exists() for im in old["images"]):
+            res["props"][key] = old
+            continue
         try:
             imgs = fetch_pdf(key, s["pdf"]) if s.get("pdf") else fetch_list(key, s["images"])
         except Exception as ex:
