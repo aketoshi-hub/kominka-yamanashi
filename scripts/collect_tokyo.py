@@ -60,5 +60,71 @@ def main():
     (OUT / "crawl.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-if __name__ == "__main__":
+if __name__ == "__main__" and "--stage2" not in sys.argv and "--iju" not in sys.argv:
     main()
+
+
+def pdf_text(url):
+    import fitz
+    b, _, _ = get(url, 90)
+    doc = fitz.open(stream=b, filetype="pdf")
+    return b, doc, "\n".join(pg.get_text("text") for pg in doc)
+
+
+def stage2():
+    """都の区市町村窓口一覧からバンクのURLを拾い、檜原村・新島村などの物件資料を落とす"""
+    import fitz
+    out = {}
+    try:
+        _, doc, txt = pdf_text("https://www.juutakuseisaku.metro.tokyo.lg.jp/documents/d/juutakuseisaku/kushityouson_madoguti_250905")
+        links = []
+        for pg in doc:
+            links += [l.get("uri") for l in pg.get_links() if l.get("uri")]
+        out["madoguti"] = {"text": txt[:30000], "links": links}
+    except Exception as ex:
+        out["madoguti"] = {"error": str(ex)}
+    for nm, u in [("okutama_sitemap", "https://www.town.okutama.tokyo.jp/sitemap.html"),
+                  ("okutama_iju", "https://www.town.okutama.tokyo.jp/kurashi/sumai/index.html"),
+                  ("niijima_bank", "https://www.niijima.com/teijyu/index.html"),
+                  ("hinohara_list", "https://www.vill.hinohara.tokyo.jp/0000000581.html")]:
+        try:
+            out[nm] = page_rec(u)
+        except Exception as ex:
+            out[nm] = {"url": u, "error": str(ex)}
+    # 檜原村の物件PDF：文字と画像
+    d = OUT / "hinohara"
+    d.mkdir(parents=True, exist_ok=True)
+    pdfs = [h for t, h in out["hinohara_list"].get("links", []) if h.lower().endswith(".pdf")]
+    items = []
+    for u in pdfs:
+        try:
+            b, doc, txt = pdf_text(u)
+        except Exception as ex:
+            items.append({"url": u, "error": str(ex)})
+            continue
+        stem = Path(urllib.parse.urlparse(u).path).stem
+        (d / f"{stem}.pdf").write_bytes(b)
+        doc[0].get_pixmap(dpi=60).save(str(d / f"{stem}_p1.png"))
+        imgs = []
+        for i, pg in enumerate(doc):
+            for j, info in enumerate(pg.get_image_info(xrefs=True)):
+                try:
+                    pix = fitz.Pixmap(doc, info["xref"])
+                    if pix.n - pix.alpha >= 4:
+                        pix = fitz.Pixmap(fitz.csRGB, pix)
+                    if pix.width < 200:
+                        continue
+                    fn = f"{stem}_{i}_{j}.jpg"
+                    pix.save(str(d / fn), jpg_quality=82)
+                    imgs.append(fn)
+                except Exception as ex:
+                    print("img", ex)
+        items.append({"url": u, "text": txt, "imgs": imgs})
+        time.sleep(1)
+    out["hinohara_items"] = items
+    (OUT / "stage2.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("stage2 done", len(items))
+
+
+if __name__ == "__main__" and "--stage2" in sys.argv:
+    stage2()
