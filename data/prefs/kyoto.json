@@ -1,0 +1,32 @@
+{
+ "pref": "京都府",
+ "slug": "kyoto",
+ "center": [35.35, 135.35],
+ "zoom": 8,
+ "lead": "美山や上林の茅葺きの里、丹後半島の海辺の集落、京都市内から通える亀岡や日吉。登記に「草葺」と残る家が多く、鉄板の下に茅の屋根を抱えている。",
+ "muni_intro": "いま古民家が出ている市町村だけを並べた。数字は掲載中の古民家の件数。ほかの市町村の空き家は、京都府の移住サイトの空家バンクで探せる。",
+ "extra_note": "京都府の空き家は、府の公式移住サイト<a href=\"https://www.kyoto-iju.jp/akiya_bank/\" target=\"_blank\" rel=\"noopener\">京都移住コンシェルジュの空家バンク</a>に、移住促進特別区域の市町村の物件がまとめて出ている。府は交渉や契約には関わらず、問い合わせ先は物件ごとの市町村の窓口になる。",
+ "nobank": "{name}の物件は、京都府の移住サイトの空家バンクで探せます。",
+ "nobank_url": "https://www.kyoto-iju.jp/akiya_bank/",
+ "nobank_label": "京都府の空家バンク",
+ "desc": "京都府で買える古民家を市町村別に。府の公式移住サイトの空家バンクから、茅葺き（草葺）の家を中心に、傷み・災害区域・改修のしやすさを整理。",
+ "refs": [],
+ "regions": [
+  {"name": "丹後", "desc": "丹後半島の海辺の集落と、天橋立の北の山里", "munis": ["京丹後市", "宮津市", "与謝野町"]},
+  {"name": "中丹", "desc": "綾部の上林・志賀郷の茅葺き、舞鶴の湾の集落", "munis": ["綾部市", "舞鶴市"]},
+  {"name": "南丹", "desc": "美山の茅葺きの里、日吉・京丹波の谷、京都市内に近い亀岡", "munis": ["南丹市", "京丹波町", "亀岡市"]}
+ ],
+ "munis": {
+  "南丹市": {"slug": "nantan", "bank": "南丹市空き家バンク（南丹市定住促進サイト なんたん暮らし）", "office": "地域振興部 地域振興課", "tel": "0771-68-0019", "url": "https://www.nancla.jp/"},
+  "綾部市": {"slug": "ayabe", "bank": "綾部市空き家バンク（移住立国あやべ）", "office": "あやべ定住サポート相談窓口（定住交流部 定住・地域政策課）", "tel": "0773-42-4270", "url": "https://ijurikkoku.com/"},
+  "京丹波町": {"slug": "kyotamba", "bank": "京丹波町空き家バンク", "office": "総務部 企画情報課", "tel": "0771-82-3801", "url": "https://www.town.kyotamba.kyoto.jp/"},
+  "京丹後市": {"slug": "kyotango", "bank": "京丹後市空き家バンク", "office": "市長公室 地域コミュニティ・にぎわいづくり課", "tel": "0772-69-1050", "url": "https://kyotango-akiya.jp/"},
+  "宮津市": {"slug": "miyazu", "bank": "宮津市空き家バンク（京都府北部連携都市圏の空き家情報）", "office": "みやづ移住コンシェルジュ", "tel": "050-5482-3345", "url": "https://kyotohokuburenkei.jp/"},
+  "与謝野町": {"slug": "yosano", "bank": "与謝野町空き家バンク（京都府北部連携都市圏の空き家情報）", "office": "よさの移住・定住サポート総合窓口", "tel": "0772-43-9012", "url": "https://kyotohokuburenkei.jp/"},
+  "亀岡市": {"slug": "kameoka", "bank": "亀岡市空き家バンク", "office": "まちづくり推進部 建築住宅課", "tel": "0771-56-8520", "url": "https://www.city.kameoka.kyoto.jp/soshiki/36/80729.html"},
+  "舞鶴市": {"slug": "maizuru", "bank": "舞鶴市空き家バンク（舞鶴移住ナビ）", "office": "産業振興部 ふるさと応援課", "tel": "0773-66-1085", "url": "https://maizuru-iju.com/"}
+ },
+ "sources": {
+  "kyotoiju": {"name": "京都府 空家バンク（京都移住コンシェルジュ）", "url": "https://www.kyoto-iju.jp/akiya_bank/", "office": "各物件の市町村窓口", "tel": "", "how": "上の窓口へ電話かメール。内覧や条件は市町村の窓口が案内する。宅建業者が仲介する物件は仲介手数料がかかる", "checked": "2026-12-07"}
+ }
+}
