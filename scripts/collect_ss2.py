@@ -32,7 +32,7 @@ LISTS = {
   "北部地域": "https://www.city.kumagaya.lg.jp/kurashi/seikatsu/1002295/1002298.html",
  },
 }
-PAT = re.compile(r"物件|No\.?\s*\d|番号|売買|賃貸|売却|万円|estate|property|bukken|rent/|sale/|\.pdf$|akiya.*\d", re.I)
+PAT = re.compile(r"登録番号|/property/\d|/info/\d|No\.?\s*\d|番号|売買|賃貸|売却|万円|estate|property|bukken|rent/|sale/|\.pdf$|akiya.*\d", re.I)
 NAV = re.compile(r"要綱|申込|申請|様式|登録したい|所有者|チラシ|補助|制度|流れ|よくある|お問い合わせ|プライバシー|サイトマップ|ログイン|faq|contact|seller|news", re.I)
 
 
@@ -66,7 +66,7 @@ def crawl(name, url):
     # ページ送り
     for a in s.find_all("a", href=True):
         h = urllib.parse.urljoin(f, a["href"])
-        if re.search(r"/page/\d+/?$|[?&]page=\d+|pageID=\d+", h) and urllib.parse.urlparse(h).netloc == host and len(pages) < 6:
+        if re.search(r"/page/\d+/?$|[?&]page=\d+|pageID=\d+|[?&]paged=\d+", h) and urllib.parse.urlparse(h).netloc == host and len(pages) < 12 and h not in [x[1] for x in pages]:
             try:
                 s2, f2, _ = soup(h)
                 pages.append((s2, f2))
@@ -87,7 +87,7 @@ def crawl(name, url):
             if not PAT.search(t + " " + h) or NAV.search(t):
                 continue
             seen.add(h)
-            if len(out) > 70:
+            if len(out) > 120:
                 break
             try:
                 if h.lower().endswith(".pdf"):
@@ -108,9 +108,17 @@ def crawl(name, url):
     return out
 
 
+LISTS2 = {"saitama2": {
+  "秩父地域": "https://chichibuakiyabank.com/property",
+  "ときがわ町": "https://www.town.tokigawa.lg.jp/info/1012",
+  "飯能市": "https://www.city.hanno.lg.jp/kurashi_seikatsukankyo/akiya_reform/akiyabank/3962.html",
+}}
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    for pref, d in LISTS.items():
+    lists = LISTS2 if "--two" in sys.argv else LISTS
+    for pref, d in lists.items():
         res = {}
         for name, url in d.items():
             res[name] = crawl(name, url)
