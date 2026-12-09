@@ -16,9 +16,24 @@ FIELDS = ["所在地", "価格", "賃料", "建物構造", "築年月(築年数)
           "土地面積(土地面積計測方式)", "交通", "地目", "現況", "引き渡し状況", "取引態様", "備考"]
 
 
+WAIT = 7
+STOP = {"n": 0}
+
+
 def soup(url):
-    b, f, _ = get(url, 60)
-    return BeautifulSoup(b, "lxml"), f
+    """ゆっくり読む。中身が空なら60秒おいて1回だけ読み直し、続けて空なら打ち切る"""
+    for i in range(2):
+        time.sleep(WAIT)
+        b, f, _ = get(url, 60)
+        s = BeautifulSoup(b, "lxml")
+        if len(s.get_text(strip=True)) > 500:
+            STOP["n"] = 0
+            return s, f
+        time.sleep(60)
+    STOP["n"] += 1
+    if STOP["n"] >= 3:
+        raise RuntimeError("STOP 空のページが続いたので打ち切り")
+    return s, f
 
 
 REGIONS = ["hokkaido", "tohoku", "hokkaido_tohoku", "kanto", "shutoken", "koshinetsu", "hokuriku", "tokai", "kansai", "kinki", "chugoku", "shikoku", "kyushu", "kyushu_okinawa"]
@@ -65,7 +80,6 @@ def list_all(pref):
         if not new:
             break
         page += 1
-        time.sleep(0.8)
     return rows
 
 
@@ -113,6 +127,14 @@ def main():
                     print(u, ex)
         return
     for p in prefs:
+        try:
+            run(p)
+        except RuntimeError as ex:
+            print(p, ex)
+
+
+def run(p):
+    if True:
         rows = list_all(p)
         out = {"pref": p, "count": len(rows), "rows": rows, "details": []}
         for r in rows:
@@ -120,6 +142,9 @@ def main():
                 continue
             try:
                 d = detail(r["url"])
+            except RuntimeError:
+                (OUT / f"{p}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+                raise
             except Exception as ex:
                 print("detail fail", r["url"], ex)
                 continue
@@ -130,7 +155,7 @@ def main():
                 continue
             out["details"].append(d)
             print(p, y2, d.get("title", "")[:40], flush=True)
-            time.sleep(0.8)
+            (OUT / f"{p}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
         (OUT / f"{p}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
