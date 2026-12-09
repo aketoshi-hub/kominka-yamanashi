@@ -267,6 +267,12 @@ CSS += nearby.CSS
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Shippori+Mincho:wght@700&display=swap" rel="stylesheet">'
 
 
+LANG_NAV = ""
+if (ROOT / "data" / "i18n").exists():
+    _ls = [(f.stem, json.load(open(f, encoding="utf-8"))["label"]) for f in sorted((ROOT / "data" / "i18n").glob("*.json"))]
+    LANG_NAV = '<div class="lang" style="display:flex;gap:6px;flex-wrap:wrap;font-size:13px;margin:6px 0 0"><span style="border:1px solid var(--ink);background:var(--ink);color:#fff;border-radius:99px;padding:3px 10px">日本語</span>' + "".join(f'<a href="/{k}/" hreflang="{k}" style="border:1px solid var(--line);border-radius:99px;padding:3px 10px;text-decoration:none;color:var(--ink);background:#fff">{lab}</a>' for k, lab in _ls) + "</div>"
+
+
 def page(path, title, body, desc, depth, extra_head="", scripts=""):
     rel = "../" * depth
     full_title = f"{title}｜{SITE_NAME}" if title != SITE_NAME else f"{SITE_NAME}｜{TAGLINE}"
@@ -278,7 +284,7 @@ def page(path, title, body, desc, depth, extra_head="", scripts=""):
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232a2621'/%3E%3Cpath d='M4 16L16 6l12 10' stroke='%23fbf9f4' stroke-width='3' fill='none'/%3E%3Cpath d='M9 15v11M16 15v11M23 15v11' stroke='%23fbf9f4' stroke-width='2.5'/%3E%3C/svg%3E">
 {FONTS}<style>{CSS}</style>{extra_head}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="{rel or './'}">{SITE_NAME}<small>{TAGLINE}</small></a>
-<nav class="g"><a href="{rel}#list">物件</a><a href="{rel}#area">都道府県</a><a href="{rel}guide/">古民家の見方</a><a href="{rel}about/">このサイトについて</a></nav></div></header>
+<nav class="g"><a href="{rel}#list">物件</a><a href="{rel}#area">都道府県</a><a href="{rel}guide/">古民家の見方</a><a href="{rel}about/">このサイトについて</a></nav>{LANG_NAV}</div></header>
 <main class="wrap">{body}</main>
 <footer><div class="wrap">
 <p>{SITE_NAME}は、全国の自治体が公開している空き家バンク等の情報から古民家だけを選び、改修する人の目で整理したサイトです。自治体が運営するものではありません。物件の申込・内覧・契約は、各物件ページにある窓口（県・市町村）へ。このサイトでは物件のお問い合わせを受け付けていません。</p>
@@ -654,6 +660,9 @@ def main():
     (OUT / "robots.txt").write_text(("User-agent: *\nAllow: /\n" if PUBLIC else "User-agent: *\nDisallow: /\n") + f"Sitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
     for f in (ROOT / "site").glob("google*.html"):
         shutil.copy(f, OUT / f.name)
+    import build_i18n
+    nl = build_i18n.build_all()
+    print(f"i18n {nl} langs")
     print(f"built {len(props)} properties, {sum(len(c['munis']) for c in PREFS.values())} munis, {len(PREFS)} prefs -> {OUT}")
 
 
