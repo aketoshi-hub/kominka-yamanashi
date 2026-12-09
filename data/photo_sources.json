@@ -2758,6 +2758,185 @@
    "pdf": "https://www.vill.hinohara.tokyo.jp/cmsfiles/contents/0000000/581/mitsugou19.pdf",
    "credit": "写真：檜原村 空家登録物件の資料",
    "credit_url": "https://www.vill.hinohara.tokyo.jp/cmsfiles/contents/0000000/581/mitsugou19.pdf"
+  },
+  "shizuoka-ikawa10": {
+   "pdf": "https://www.city.shizuoka.lg.jp/documents/51152/ikawa10_buken.pdf",
+   "credit": "写真：静岡市 中山間地域空き家情報バンクの物件資料",
+   "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/ikawa10_buken.pdf"
+  },
+  "shizuoka-ikawa13": {
+   "pdf": "https://www.city.shizuoka.lg.jp/documents/51152/ikawa13_bukenjoho.pdf",
+   "credit": "写真：静岡市 中山間地域空き家情報バンクの物件資料",
+   "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/ikawa13_bukenjoho.pdf"
+  },
+  "shizuoka-tamakawa31": {
+   "pdf": "https://www.city.shizuoka.lg.jp/documents/51152/tamakawa31_bukenjoho.pdf",
+   "credit": "写真：静岡市 中山間地域空き家情報バンクの物件資料",
+   "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/tamakawa31_bukenjoho.pdf"
+  },
+  "shizuoka-okawa5": {
+   "pdf": "https://www.city.shizuoka.lg.jp/documents/51152/okawa5_bukkenjoho.pdf",
+   "credit": "写真：静岡市 中山間地域空き家情報バンクの物件資料",
+   "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/okawa5_bukkenjoho.pdf"
+  },
+  "shizuoka-okawa7": {
+   "pdf": "https://www.city.shizuoka.lg.jp/documents/51152/86f46ac0f1c546510a0d5417850908c756e8b820.pdf",
+   "credit": "写真：静岡市 中山間地域空き家情報バンクの物件資料",
+   "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/86f46ac0f1c546510a0d5417850908c756e8b820.pdf"
+  },
+  "shizuoka-okawa8": {
+   "pdf": "https://www.city.shizuoka.lg.jp/documents/51152/70ee706051bca40b59f768128bb0f157f9bb4142.pdf",
+   "credit": "写真：静岡市 中山間地域空き家情報バンクの物件資料",
+   "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/70ee706051bca40b59f768128bb0f157f9bb4142.pdf"
+  },
+  "shizuoka-okochi1": {
+   "pdf": "https://www.city.shizuoka.lg.jp/documents/51152/84db34a12c4ff0e1f68dfd391fc1620194cbead7.pdf",
+   "credit": "写真：静岡市 中山間地域空き家情報バンクの物件資料",
+   "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/84db34a12c4ff0e1f68dfd391fc1620194cbead7.pdf"
+  },
+  "shizuoka-sonota33": {
+   "pdf": "https://www.city.shizuoka.lg.jp/documents/51152/sonota33_bukkenjoho.pdf",
+   "credit": "写真：静岡市 中山間地域空き家情報バンクの物件資料",
+   "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/sonota33_bukkenjoho.pdf"
+  },
+  "shizuoka-mori-130": {
+   "pdf": "https://www.town.morimachi.shizuoka.jp/material/files/group/10/130_tanoubukkennsyousai.pdf",
+   "credit": "写真：森町 空き家・空き地バンクの物件資料",
+   "credit_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/10/130_tanoubukkennsyousai.pdf"
+  },
+  "shizuoka-matsuzaki-160": {
+   "images": [
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2026/11/160_1_compressed-1024x768.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2026/11/160_2_compressed-1024x768.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2026/11/160_3_compressed-1024x724.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2026/11/160_4_compressed-1024x768.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2026/11/160_5_compressed-1024x768.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：松崎町 空き家情報バンク（西伊豆松崎町移住ポータルサイト）の物件ページ",
+   "credit_url": "https://izu-iju.jp/sell/3972/"
+  },
+  "shizuoka-matsuzaki-159": {
+   "images": [
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2026/11/159_1_compressed-1024x768.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2026/11/159_2_compressed-1024x768.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2026/11/159_3_compressed-1024x768.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2026/11/159_4_compressed-1024x768.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2026/11/159_5_compressed-1024x768.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2026/11/159_6_compressed-1024x768.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2026/11/159_7_compressed-1024x724.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2026/11/159_8_compressed-1024x768.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：松崎町 空き家情報バンク（西伊豆松崎町移住ポータルサイト）の物件ページ",
+   "credit_url": "https://izu-iju.jp/sell/3961/"
+  },
+  "shizuoka-matsuzaki-105": {
+   "images": [
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2024/01/105-1_compressed.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2024/01/105-2_compressed.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2024/01/105-3_compressed.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2024/01/105-plan_compressed.jpg",
+     "caption": "",
+     "plan": true
+    },
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2024/01/105-plan_2_compressed.jpg",
+     "caption": "",
+     "plan": true
+    }
+   ],
+   "credit": "写真：松崎町 空き家情報バンク（西伊豆松崎町移住ポータルサイト）の物件ページ",
+   "credit_url": "https://izu-iju.jp/sell/2707/"
+  },
+  "shizuoka-matsuzaki-133": {
+   "images": [
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2021/03/3O5A6903.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2021/03/3O5A6900.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2021/03/3O5A6917.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2021/03/3O5A6907.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2021/03/3O5A6908.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2021/03/3O5A6909.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2021/03/3O5A6910.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2021/03/3O5A6911.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://izu-iju.jp/wp/wp-content/uploads/2021/03/3O5A6913.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：松崎町 空き家情報バンク（西伊豆松崎町移住ポータルサイト）の物件ページ",
+   "credit_url": "https://izu-iju.jp/sell/542/"
   }
  }
 }

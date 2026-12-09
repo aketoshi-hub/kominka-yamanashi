@@ -1,0 +1,29 @@
+{
+ "pref": "静岡県",
+ "slug": "shizuoka",
+ "center": [35.05, 138.3],
+ "zoom": 9,
+ "lead": "安倍川をさかのぼったオクシズの茶の山、遠州の奥の三倉、西伊豆の海辺の町。明治・大正の家が、1万円台の家賃で借りられることもある県。",
+ "muni_intro": "いま古民家が出ている市町だけを並べた。数字は掲載中の古民家の件数。県内のほかの空き家は、県のページにある市町の空き家バンク一覧から探せる。",
+ "extra_note": "静岡県の空き家バンクは市町ごと。県は<a href=\"https://www.pref.shizuoka.jp/kurashikankyo/kenchiku/garden/1043290.html\" target=\"_blank\" rel=\"noopener\">ふじのくに空き家バンク</a>のページで各市町のバンクをまとめて案内している。",
+ "nobank": "{name}の空き家は、町の窓口にたずねてください。",
+ "nobank_url": "https://www.pref.shizuoka.jp/kurashikankyo/kenchiku/garden/1043290.html",
+ "nobank_label": "静岡県 ふじのくに空き家バンク",
+ "desc": "静岡県で買える・借りられる古民家を市町別に。静岡市オクシズ・森町・松崎町の空き家バンクから、築年・傷み・道と水を改修目線で整理。",
+ "refs": [],
+ "regions": [
+  {"name": "中部", "desc": "静岡市の奥、安倍川・藁科川・興津川の山あい（オクシズ）", "munis": ["静岡市"]},
+  {"name": "西部", "desc": "遠州の森町、太田川の上流", "munis": ["森町"]},
+  {"name": "伊豆", "desc": "西伊豆の松崎町、なまこ壁と海の町", "munis": ["松崎町"]}
+ ],
+ "munis": {
+  "静岡市": {"slug": "shizuoka-shi", "bank": "静岡市中山間地域空き家情報バンク", "office": "都市局建築部 住宅政策課 住まい支援係", "tel": "054-221-1590", "url": "https://www.city.shizuoka.lg.jp/okushizuoka/s013262.html", "note": "中山間地への移住の相談は中山間地振興課でも受け付けている"},
+  "森町": {"slug": "mori", "bank": "森町空き家・空き地バンク", "office": "定住推進課 移住交流係", "tel": "0538-85-6321", "url": "https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/teijusuishinka/ijukoryugakari/2/2/380.html"},
+  "松崎町": {"slug": "matsuzaki", "bank": "松崎町 空き家情報バンク（西伊豆松崎町移住ポータルサイト）", "office": "各物件の不動産会社（物件ページの問い合わせフォーム）", "tel": "", "url": "https://izu-iju.jp/real-estate/"}
+ },
+ "sources": {
+  "okushizuoka": {"name": "静岡市 中山間地域空き家情報バンク", "url": "https://www.city.shizuoka.lg.jp/okushizuoka/s013262.html", "office": "静岡市 住宅政策課 住まい支援係", "tel": "054-221-1590", "how": "市の窓口へ電話。物件ごとに地域情報（自治会費・行事）の資料もある", "checked": "2026-12-09"},
+  "mori": {"name": "森町 空き家・空き地バンク", "url": "https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/teijusuishinka/ijukoryugakari/2/2/380.html", "office": "森町 定住推進課 移住交流係", "tel": "0538-85-6321", "how": "町の窓口へ電話。利用登録のあと内覧", "checked": "2026-12-09"},
+  "matsuzaki": {"name": "松崎町 空き家情報バンク", "url": "https://izu-iju.jp/real-estate/", "office": "各物件の不動産会社", "tel": "", "how": "物件ページ下の問い合わせフォームから。案内と契約は不動産会社", "checked": "2026-12-09"}
+ }
+}

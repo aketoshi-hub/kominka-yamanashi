@@ -365,7 +365,7 @@ def build_property(p):
     row("災害の区域", e(p.get("hazard", "")) + f'<br><a href="{hazard_url(p)}" target="_blank" rel="noopener">重ねるハザードマップでこの付近を見る（国土地理院）</a>')
     feats = "".join(f"<li>{e(f)}</li>" for f in p.get("features", []))
     src_link = p.get("pdf") or p.get("url")
-    src_label = "県の物件資料（PDF）を開く" if p.get("pdf") else "元の掲載ページを開く"
+    src_label = ("県の物件資料（PDF）を開く" if p.get("src") == "pref" else "物件資料（PDF）を開く") if p.get("pdf") else "元の掲載ページを開く"
     sno = p.get("src_no", "")
     sno_txt = f"（{sno}）" if sno and not sno.startswith("ページID") else ""
     if p.get("pdf"):
@@ -397,7 +397,7 @@ def build_property(p):
 <p class="nb-note">施設の情報：© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors{"、国土数値情報（医療機関）国土交通省" if nearby.has_ksj() else ""}。閉店や新しい店が反映されていないことがあります。</p>
 <div class="btns">{near}</div>
 <section class="contact"><h2>この物件の問い合わせ先</h2>
-<p style="margin:0 0 6px">{e(office)}</p><div class="tel"><a href="tel:{mtel}">{e(otel)}</a></div>
+<p style="margin:0 0 6px">{e(office)}</p>{f'<div class="tel"><a href="tel:{mtel}">{e(otel)}</a></div>' if otel else ""}
 <p style="font-size:14px;margin:8px 0">{e(how)}</p>
 <ul class="linknote">{src_note}</ul>
 <div class="btns"><a class="btn" href="{e(src_link)}" target="_blank" rel="noopener">{src_label}</a><a class="btn" href="{e(src["url"])}" target="_blank" rel="noopener">{e(src["name"])}</a></div>
