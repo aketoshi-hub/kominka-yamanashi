@@ -57,6 +57,18 @@ def source_text(p):
     return u, text, None
 
 
+def with_list(p, t):
+    """番号が一覧表にしか出ない掲載（長南町のPDFなど）は、一覧ページの文字も足して照らす"""
+    if not p.get("list_url") or t is None:
+        return t
+    try:
+        from bs4 import BeautifulSoup
+        lb, _, _ = get(p["list_url"], 60)
+        return t + " 一覧: " + BeautifulSoup(lb, "html.parser").get_text(" ", strip=True)
+    except Exception:
+        return t
+
+
 def num_forms(x):
     x = float(x)
     out = {f"{x:g}", f"{x:.2f}", f"{x:.1f}"}
@@ -92,10 +104,15 @@ def check(p, t):
             if yen:
                 c["price"] = str(yen) in nt or f"{yen / 10000:g}万" in nt
         elif re.search(r"月(\d+)円", norm(p.get("price_text", ""))):
-            c["price"] = re.search(r"月(\d+)円", norm(p["price_text"])).group(1) in nt
+            yen = int(re.search(r"月(\d+)円", norm(p["price_text"])).group(1))
+            c["price"] = str(yen) in nt or f"{yen / 10000:g}万" in nt
     for k in ("floor_area", "land_area"):
         if p.get(k):
             c[k] = any(f in nt for f in num_forms(p[k]))
+    if p.get("floor_area") and not c["floor_area"]:
+        # 階ごとに書かれた面積（1F:56.7m2、2F:38.88m2 など）の合計で照らす
+        a = [float(x) for x in re.findall(r"(\d+(?:\.\d+)?)(?:m2|㎡|平方メートル)", nt)]
+        c["floor_area"] = any(abs(a[i] + a[j] - p["floor_area"]) < 0.015 for i in range(len(a)) for j in range(i + 1, len(a)))
     if p.get("year"):
         c["year"] = any(f in nt for f in era_forms(p["year"]))
         if not c["year"]:
@@ -114,7 +131,7 @@ def check(p, t):
         c["src_no"] = nn in nt or (bool(digits) and all(d in nt for d in digits))
     pl = norm(re.sub(r"（.*?）|\(.*?\)", "", p.get("place", "")).split(" ")[-1])
     pl = re.sub(r"^(葵区|清水区)", "", pl)
-    if pl:
+    if pl and pl != "市内":
         c["place"] = pl in nt or pl.replace("大字", "") in nt
     return c
 
@@ -138,8 +155,10 @@ def main():
             r["status"] = "gone" if re.match(r"HTTP (404|410)", err) else "error"
             r["error"] = err
         else:
-            r["checks"] = check(p, t)
-            g = GONE.search(unicodedata.normalize("NFKC", t))
+            r["checks"] = check(p, with_list(p, t))
+            nt0 = unicodedata.normalize("NFKC", t)
+            # 検索の絞り込み欄（交渉状況 指定なし 受付中 契約交渉中 … 契約済）の言葉は数えない
+            g = next((m for m in GONE.finditer(nt0) if not re.search(r"指定なし|受付停止中|絞り込|検索", nt0[max(0, m.start() - 60): m.end() + 40])), None)
             r["status"] = "ok" if all(v for v in r["checks"].values()) else "mismatch"
             if r["status"] == "mismatch":
                 d = ROOT / "data" / "verify_src"

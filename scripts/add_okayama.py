@@ -84,6 +84,11 @@ H = {
 }
 
 
+# 高梁市の掲載で間取り図になっている画像（12/10 目で確かめた）
+PLAN_FILES = {"267-09.jpg", "06-4.jpg", "06-1.jpg", "08-1.jpg", "687-007.jpg", "510-007.jpg", "484-007.jpg", "484-008.jpg",
+              "678-008.jpg", "565-008.jpg", "627-007.jpg", "627-008.jpg"}
+
+
 def main():
     raw = {k: vb.load(k) for k in SRC}
     allp = json.loads(PROPS.read_text(encoding="utf-8"))
@@ -132,7 +137,7 @@ def main():
              "eye": eye, "ease": ease, "ease_note": easen, "beams": "", "land_note": "", "law": "", "checked": C}
         p["lat"], p["lng"] = old.get(pid, {}).get("lat"), old.get(pid, {}).get("lng")
         props.append(p)
-        phs["props"][pid] = {"images": [{"url": u, "caption": ""} for u in vb.photos(rec)],
+        phs["props"][pid] = {"images": [{"url": u, "caption": "間取り図", "plan": True} if u.rsplit("/", 1)[1] in PLAN_FILES else {"url": u, "caption": ""} for u in vb.photos(rec)],
                              "credit": f"写真：{city}の空き家バンクの物件情報", "credit_url": url, "geo_q": p["geo_q"]}
         n += 1
     PROPS.write_text(json.dumps(props, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

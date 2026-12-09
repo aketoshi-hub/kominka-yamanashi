@@ -11171,8 +11171,8 @@
     },
     {
      "file": "photos/okayama-takahashi-267/09.jpg",
-     "caption": "",
-     "plan": false,
+     "caption": "間取り図",
+     "plan": true,
      "w": 600,
      "h": 474
     }
@@ -11219,8 +11219,8 @@
     },
     {
      "file": "photos/okayama-takahashi-733/06.jpg",
-     "caption": "",
-     "plan": false,
+     "caption": "間取り図",
+     "plan": true,
      "w": 600,
      "h": 474
     }
@@ -11267,8 +11267,8 @@
     },
     {
      "file": "photos/okayama-takahashi-739/06.jpg",
-     "caption": "",
-     "plan": false,
+     "caption": "間取り図",
+     "plan": true,
      "w": 600,
      "h": 450
     }
@@ -11329,8 +11329,8 @@
     },
     {
      "file": "photos/okayama-takahashi-488/08.jpg",
-     "caption": "",
-     "plan": false,
+     "caption": "間取り図",
+     "plan": true,
      "w": 600,
      "h": 424
     }
@@ -11536,7 +11536,7 @@
     },
     {
      "file": "photos/okayama-takahashi-687/07.jpg",
-     "caption": "",
+     "caption": "間取り図",
      "plan": true,
      "w": 600,
      "h": 435
@@ -11591,8 +11591,8 @@
     },
     {
      "file": "photos/okayama-takahashi-510/07.jpg",
-     "caption": "",
-     "plan": false,
+     "caption": "間取り図",
+     "plan": true,
      "w": 600,
      "h": 425
     }
@@ -11646,14 +11646,14 @@
     },
     {
      "file": "photos/okayama-takahashi-484/07.jpg",
-     "caption": "",
+     "caption": "間取り図",
      "plan": true,
      "w": 600,
      "h": 424
     },
     {
      "file": "photos/okayama-takahashi-484/08.jpg",
-     "caption": "",
+     "caption": "間取り図",
      "plan": true,
      "w": 600,
      "h": 424
@@ -11715,8 +11715,8 @@
     },
     {
      "file": "photos/okayama-takahashi-678/08.jpg",
-     "caption": "",
-     "plan": false,
+     "caption": "間取り図",
+     "plan": true,
      "w": 600,
      "h": 435
     }
@@ -11880,8 +11880,8 @@
     },
     {
      "file": "photos/okayama-takahashi-565/08.jpg",
-     "caption": "",
-     "plan": false,
+     "caption": "間取り図",
+     "plan": true,
      "w": 600,
      "h": 464
     }
@@ -11935,15 +11935,15 @@
     },
     {
      "file": "photos/okayama-takahashi-627/07.jpg",
-     "caption": "",
-     "plan": false,
+     "caption": "間取り図",
+     "plan": true,
      "w": 600,
      "h": 456
     },
     {
      "file": "photos/okayama-takahashi-627/08.jpg",
-     "caption": "",
-     "plan": false,
+     "caption": "間取り図",
+     "plan": true,
      "w": 600,
      "h": 456
     }
@@ -12762,6 +12762,13 @@
      "plan": false,
      "w": 794,
      "h": 595
+    },
+    {
+     "file": "photos/osaka-yao-1-005/plan-p3.jpg",
+     "caption": "間取り図（空家バンク登録台帳 別紙2）",
+     "plan": true,
+     "w": 1800,
+     "h": 1273
     }
    ]
   },
