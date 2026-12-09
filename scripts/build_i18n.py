@@ -9,6 +9,7 @@ from pathlib import Path
 import build as B
 
 e = B.e
+B.ids = {p["id"] for p in B.props}
 I18N = B.ROOT / "data" / "i18n"
 LANGS = {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in sorted(I18N.glob("*.json"))} if I18N.exists() else {}
 CSS2 = """.lang{display:flex;gap:6px;flex-wrap:wrap;font-size:13px;margin:8px 0 0}
@@ -31,10 +32,10 @@ def page(lang, path, title, body, desc, path_for, extra_head="", scripts=""):
     u = L["ui"]
     full = f'{title} | {u["site"]}' if title != u["site"] else f'{u["site"]} | {u["tagline"]}'
     doc = f"""<!doctype html><html lang="{L["html_lang"]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(full)}</title><meta name="description" content="{e(desc)}"><meta name="robots" content="noindex,nofollow">
+<title>{e(full)}</title><meta name="description" content="{e(desc)}">{"" if B.PUBLIC else '<meta name="robots" content="noindex,nofollow">'}<link rel="canonical" href="{B.SITE_URL}/{lang}/{path.replace("index.html", "")}">
 {hreflang_tags(path_for)}{B.FONTS}<style>{B.CSS}{CSS2}</style>{extra_head}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="/{lang}/">{e(u["site"])}<small>{e(u["tagline"])}</small></a>{switcher(lang, path_for)}</div></header>
-<main class="wrap">{body}<p class="sample">{e(u["sample"])}</p></main>
+<main class="wrap">{body}<p class="sample">{e(u["sample"].format(n=len([i for i in L["props"] if i in B.ids]), total=len(B.props)))}</p></main>
 <footer><div class="wrap"><p>{e(u["not_official"])}</p><p>{e(u["footer"])}</p></div></footer>{scripts}</body></html>"""
     out = B.OUT / lang / path
     out.parent.mkdir(parents=True, exist_ok=True)

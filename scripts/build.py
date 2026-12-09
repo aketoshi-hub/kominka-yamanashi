@@ -8,6 +8,7 @@ import sys as _sys; _sys.path.insert(0, str(__import__("pathlib").Path(__file__)
 
 import html
 import json
+import re
 import shutil
 import sys
 import urllib.parse
@@ -285,8 +286,11 @@ FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="p
 
 
 LANG_NAV = ""
+I18N_IDS = {}  # 言語 → 訳のある物件ID（日本語ページの hreflang と sitemap 用）
 if (ROOT / "data" / "i18n").exists():
-    _ls = [(f.stem, json.load(open(f, encoding="utf-8"))["label"]) for f in sorted((ROOT / "data" / "i18n").glob("*.json"))]
+    _lj = {f.stem: json.load(open(f, encoding="utf-8")) for f in sorted((ROOT / "data" / "i18n").glob("*.json"))}
+    I18N_IDS = {k: (v["html_lang"], set(v["props"])) for k, v in _lj.items()}
+    _ls = [(k, v["label"]) for k, v in _lj.items()]
     LANG_NAV = '<div class="lang" style="display:flex;gap:6px;flex-wrap:wrap;font-size:13px;margin:6px 0 0"><span style="border:1px solid var(--ink);background:var(--ink);color:#fff;border-radius:99px;padding:3px 10px">日本語</span>' + "".join(f'<a href="/{k}/" hreflang="{k}" style="border:1px solid var(--line);border-radius:99px;padding:3px 10px;text-decoration:none;color:var(--ink);background:#fff">{lab}</a>' for k, lab in _ls) + "</div>"
 
 
@@ -295,6 +299,11 @@ def page(path, title, body, desc, depth, extra_head="", scripts=""):
     full_title = f"{title}｜{SITE_NAME}" if title != SITE_NAME else f"{SITE_NAME}｜{TAGLINE}"
     robots = "" if PUBLIC else '<meta name="robots" content="noindex,nofollow">'
     canon = SITE_URL + "/" + path.replace("index.html", "")
+    sub = path.replace("index.html", "")
+    m = re.match(r"p/([^/]+)/$", sub)
+    alts = [(hl, f"{SITE_URL}/{k}/" + (f"p/{m.group(1)}/" if m else "")) for k, (hl, ids) in I18N_IDS.items() if sub == "" or (m and m.group(1) in ids)]
+    if alts:
+        extra_head = f'<link rel="alternate" hreflang="ja" href="{canon}">' + "".join(f'<link rel="alternate" hreflang="{hl}" href="{u}">' for hl, u in alts) + extra_head
     doc = f"""<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(full_title)}</title><meta name="description" content="{e(desc)}">{robots}
 <link rel="canonical" href="{canon}"><meta property="og:title" content="{e(full_title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{canon}"><meta property="og:site_name" content="{SITE_NAME}">
@@ -736,6 +745,8 @@ def main():
     (OUT / "_redirects").write_text("".join(f"/m/{ym[n]['slug']}/ /{muni_path('山梨県', n)} 301\n" for n in ym), encoding="utf-8")
     build_static_pages()
     urls = [""] + ["guide/", "about/", "partners/", "policy/"] + [c["slug"] + "/" for c in PREFS.values()] + [muni_path(pf, n) for pf, c in PREFS.items() for n in c["munis"]] + [f"p/{p['id']}/" for p in props]
+    pids = {p["id"] for p in props}
+    urls += [u for k, (_, ids) in I18N_IDS.items() for u in [f"{k}/"] + [f"{k}/p/{i}/" for i in sorted(ids) if i in pids]]
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{SITE_URL}/{u}</loc><lastmod>{TODAY}</lastmod></url>" for u in urls) + "</urlset>\n", encoding="utf-8")
     (OUT / "robots.txt").write_text(("User-agent: *\nAllow: /\n" if PUBLIC else "User-agent: *\nDisallow: /\n") + f"Sitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
     for f in (ROOT / "site").glob("google*.html"):
