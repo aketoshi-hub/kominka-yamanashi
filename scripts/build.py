@@ -249,6 +249,7 @@ footer a{color:var(--ink2)}
 .reno .rg{grid-template-columns:1fr;gap:14px;margin:14px 0}.reno .rg img{aspect-ratio:4/3}
 .reno .rps{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin:18px 0}
 .reno .rp{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}.reno .rp b{font-size:22px;color:#a0662f}.reno .rp h3{font-size:16px;margin:4px 0 6px;line-height:1.5}.reno .rp p{margin:0;font-size:14px}
+.reno .rwarn{margin:12px 0;padding:10px 14px;border:2px solid #b5562b;border-radius:10px;background:#fff;color:#7a3317;font-size:15px;font-weight:700;line-height:1.6}
 .reno .rnote{font-size:12px;color:var(--ink2);margin:10px 0 0}.chip.rc{background:#2b2520;color:#fff}
 .gal figure.plan{grid-column:1/-1}.gal figure.plan img{aspect-ratio:auto;object-fit:contain;max-height:640px}
 .gal figcaption{font-size:12px;color:var(--ink2);margin-top:2px}
@@ -316,19 +317,37 @@ def card(p, rel):
 <div class="chips"><span class="chip c" style="background:{cc}">{cl}</span><span class="chip">{SETTING[p["setting"]]}</span>{'<span class="chip">蔵あり</span>' if "蔵" in p.get("annex","") or "倉" in p.get("annex","") else ""}{'<span class="chip">茅葺き</span>' if "茅" in p.get("roof","") else ""}{'<span class="chip">平屋</span>' if "平屋" in p.get("floors","") else ""}{'<span class="chip rc">施工後イメージあり</span>' if p["id"] in RENO else ""}</div></div></a>'''
 
 
+RENO_NOTE = '<p class="rwarn">※間取り図（改修計画図）と完成イメージは、すべて別案のイメージで、正式な設計案ではありません。実際の物件の写真でもありません。物件の状態や費用は、元の掲載と窓口で確かめてください。</p>'
+
+
+def reno_cap(im, L):
+    c = im["caption"]
+    if im.get("plan"):
+        return f"改修計画図・案{L}" + c.replace("改修計画図", "", 1)
+    if c.startswith("改修の流れ"):
+        return c.replace("イメージ：", f"イメージ（案{L}）：", 1)
+    return f"施工後イメージ{L}：{c}"
+
+
 def reno_section(p, rel):
-    r = RENO.get(p["id"])
-    if not r:
+    rs = RENO.get(p["id"])
+    if not rs:
         return ""
-    fig = lambda im, cls="": f'<figure class="{cls}"><a class="lb" href="{rel}static/{im["file"]}" data-cap="{e(im["caption"])}"><img src="{rel}static/{im["file"]}" alt="{e(im["caption"])}" loading="lazy"></a><figcaption>{e(im["caption"])}</figcaption></figure>'
+    rs = rs if isinstance(rs, list) else [rs]
+    return "".join(reno_one(r, rel, "ABCDEFGH"[i], i == 0, i == len(rs) - 1) for i, r in enumerate(rs))
+
+
+def reno_one(r, rel, L, first, last):
+    fig = lambda im, cls="": f'<figure class="{cls}"><a class="lb" href="{rel}static/{im["file"]}" data-cap="{e(reno_cap(im, L))}"><img src="{rel}static/{im["file"]}" alt="{e(reno_cap(im, L))}" loading="lazy"></a><figcaption>{e(reno_cap(im, L))}</figcaption></figure>'
     pts = "".join(f'<div class="rp"><b>{e(x["no"])}</b><h3>{e(x["title"])}</h3><p>{e(x["text"])}</p></div>' for x in r["points"])
-    return f'''<section class="reno" id="reno"><div class="rl">施工後イメージ（改修案）</div>
+    return f'''<section class="reno"{' id="reno"' if first else ""}><div class="rl">施工後イメージ{L}（改修案）</div>
+<p class="rwarn">ここに載せた間取り図（改修計画図）と完成イメージは、すべて別案のイメージです。正式な設計案ではありません。</p>
 <h2>{e(r["title"])}</h2><p class="sub">{e(r["sub"])}</p>
 <div class="gal rg">{"".join(fig(im, "wide") for im in r["main"])}</div>
 <p>{e(r["intro"])}</p><p class="use">{e(r["use"])}</p>
 <div class="rps">{pts}</div>
 <div class="gal rg">{"".join(fig(im, "wide" + (" plan" if im.get("plan") else "")) for im in r["more"])}{fig(r["process"], "wide") if r.get("process") else ""}</div>
-<p class="rnote">※ここに載せた完成イメージと改修計画図は、この物件のいまの図面と構造をもとにした改修の提案です。実際の物件の写真ではありません。物件の状態や費用は、元の掲載と窓口で確かめてください。<br>{e(r.get("credit", ""))}</p></section>'''
+{RENO_NOTE if last else ""}<p class="rnote">{e(r.get("credit", ""))}</p></section>'''
 
 
 def hazard_url(p):
