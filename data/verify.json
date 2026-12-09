@@ -1,19 +1,19 @@
 {
  "hokuto-sudama-anadaira": {
   "url": "https://www.pref.yamanashi.jp/documents/110897/no28.pdf",
-  "checked": "2026-12-09 18:10",
+  "checked": "2026-12-09 18:28",
   "checks": {
    "floor_area": true,
    "land_area": true,
-   "year": false,
+   "year": true,
    "src_no": true,
    "place": true
   },
-  "status": "mismatch"
+  "status": "ok"
  },
  "hokuto-hakushu-daigahara": {
   "url": "https://www.pref.yamanashi.jp/documents/110897/1128documents8.pdf",
-  "checked": "2026-12-09 18:10",
+  "checked": "2026-12-09 18:28",
   "checks": {
    "src_no": true,
    "place": false
@@ -22,15 +22,15 @@
  },
  "yamanashi-makioka-murobushi": {
   "url": "https://www.pref.yamanashi.jp/documents/110897/no11.pdf",
-  "checked": "2026-12-09 18:10",
+  "checked": "2026-12-09 18:28",
   "checks": {
    "floor_area": true,
    "land_area": true,
-   "year": false,
+   "year": true,
    "src_no": true,
    "place": true
   },
-  "status": "mismatch"
+  "status": "ok"
  },
  "yamanashi-higashi": {
   "url": "https://www.pref.yamanashi.jp/documents/110897/no30.pdf",
@@ -46,51 +46,51 @@
  },
  "minamialps-doudou": {
   "url": "https://www.pref.yamanashi.jp/documents/110897/no13.pdf",
-  "checked": "2026-12-09 18:10",
+  "checked": "2026-12-09 18:28",
   "checks": {
    "floor_area": true,
    "land_area": true,
-   "year": false,
+   "year": true,
    "src_no": true,
    "place": true
   },
-  "status": "mismatch"
+  "status": "ok"
  },
  "tsuru-tokaichiba": {
   "url": "https://www.pref.yamanashi.jp/documents/110897/documents110897no_19.pdf",
-  "checked": "2026-12-09 18:10",
+  "checked": "2026-12-09 18:28",
   "checks": {
    "floor_area": true,
    "land_area": true,
-   "year": false,
+   "year": true,
    "src_no": true,
    "place": true
   },
-  "status": "mismatch"
+  "status": "ok"
  },
  "minobu-kubo": {
   "url": "https://www.pref.yamanashi.jp/documents/110897/no21.pdf",
-  "checked": "2026-12-09 18:10",
+  "checked": "2026-12-09 18:28",
   "checks": {
    "floor_area": true,
    "land_area": true,
-   "year": false,
+   "year": true,
    "src_no": true,
    "place": true
   },
-  "status": "mismatch"
+  "status": "ok"
  },
  "minobu-tokiwa": {
   "url": "https://www.pref.yamanashi.jp/documents/110897/no29.pdf",
-  "checked": "2026-12-09 18:11",
+  "checked": "2026-12-09 18:28",
   "checks": {
    "floor_area": true,
    "land_area": true,
-   "year": false,
+   "year": true,
    "src_no": true,
    "place": true
   },
-  "status": "mismatch"
+  "status": "ok"
  },
  "kai-ryuji": {
   "url": "https://www.pref.yamanashi.jp/documents/110897/no23-1.pdf",
@@ -106,14 +106,14 @@
  },
  "otsuki-nakahatsukari": {
   "url": "https://www.pref.yamanashi.jp/documents/110897/no32.pdf",
-  "checked": "2026-12-09 18:11",
+  "checked": "2026-12-09 18:28",
   "checks": {
    "floor_area": true,
-   "year": false,
+   "year": true,
    "src_no": true,
    "place": true
   },
-  "status": "mismatch"
+  "status": "ok"
  },
  "nirasaki-kamiyama-takeda": {
   "url": "https://www.pref.yamanashi.jp/documents/110897/no33.pdf",
@@ -142,79 +142,79 @@
  },
  "hokuto-nagasaka-tsukagawa": {
   "url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/32074.html",
-  "checked": "2026-12-09 18:11",
-  "checks": {
-   "price": true,
-   "floor_area": true,
-   "land_area": true,
-   "year": false,
-   "src_no": true,
-   "place": false
-  },
-  "status": "mismatch"
- },
- "hokuto-sudama-higashimuki": {
-  "url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/30409.html",
-  "checked": "2026-12-09 18:11",
-  "checks": {
-   "price": true,
-   "floor_area": true,
-   "land_area": true,
-   "src_no": true,
-   "place": false
-  },
-  "status": "mismatch"
- },
- "hokuto-akeno-kamite": {
-  "url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/28020.html",
-  "checked": "2026-12-09 18:11",
+  "checked": "2026-12-09 18:28",
   "checks": {
    "price": true,
    "floor_area": true,
    "land_area": true,
    "year": true,
-   "src_no": true,
-   "place": false
-  },
-  "status": "mismatch"
- },
- "hokuto-sudama-hishi": {
-  "url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/33280.html",
-  "checked": "2026-12-09 18:11",
-  "checks": {
-   "price": true,
-   "floor_area": true,
-   "land_area": true,
-   "src_no": true,
-   "place": false
-  },
-  "status": "mismatch"
- },
- "hokuto-mukawa-mibuki": {
-  "url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/33442.html",
-  "checked": "2026-12-09 18:11",
-  "checks": {
-   "price": true,
-   "floor_area": true,
-   "land_area": true,
-   "year": true,
-   "src_no": true,
-   "place": false
-  },
-  "status": "mismatch"
- },
- "minobu-seto": {
-  "url": "https://www.town.minobu.lg.jp/akiya/ijyu/10838.html",
-  "checked": "2026-12-09 18:11",
-  "checks": {
-   "price": true,
-   "floor_area": true,
-   "land_area": true,
-   "year": false,
    "src_no": true,
    "place": true
   },
-  "status": "mismatch"
+  "status": "ok"
+ },
+ "hokuto-sudama-higashimuki": {
+  "url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/30409.html",
+  "checked": "2026-12-09 18:28",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hokuto-akeno-kamite": {
+  "url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/28020.html",
+  "checked": "2026-12-09 18:28",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hokuto-sudama-hishi": {
+  "url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/33280.html",
+  "checked": "2026-12-09 18:28",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hokuto-mukawa-mibuki": {
+  "url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/33442.html",
+  "checked": "2026-12-09 18:28",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "minobu-seto": {
+  "url": "https://www.town.minobu.lg.jp/akiya/ijyu/10838.html",
+  "checked": "2026-12-09 18:28",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
  },
  "nagano-419677": {
   "url": "https://rakuen-akiya.jp/bukken/419677/",
@@ -482,7 +482,7 @@
  },
  "nagano-455361": {
   "url": "https://rakuen-akiya.jp/bukken/455361/",
-  "checked": "2026-12-09 18:11",
+  "checked": "2026-12-09 18:28",
   "checks": {
    "price": false,
    "floor_area": false,
@@ -491,7 +491,9 @@
    "src_no": false,
    "place": false
   },
-  "status": "mismatch"
+  "status": "mismatch",
+  "gone_word": "存在しないか、現在公開されていません",
+  "gone_ctx": "クとは 空き家・空き地を提供 補助金・支援制度 市町村・不動産会社を探す ホーム > 空き家・空き地をさがす その物件は存在しないか、現在公開されていません。 Toggle navigation HO"
  },
  "nagano-450771": {
   "url": "https://rakuen-akiya.jp/bukken/450771/",
@@ -1223,16 +1225,16 @@
  },
  "shizuoka-matsuzaki-159": {
   "url": "https://izu-iju.jp/sell/3961/",
-  "checked": "2026-12-09 18:11",
+  "checked": "2026-12-09 18:28",
   "checks": {
    "price": true,
    "floor_area": true,
    "land_area": true,
    "year": true,
    "src_no": true,
-   "place": false
+   "place": true
   },
-  "status": "mismatch"
+  "status": "ok"
  },
  "shizuoka-matsuzaki-105": {
   "url": "https://izu-iju.jp/sell/2707/",
