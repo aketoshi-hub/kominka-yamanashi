@@ -7110,8 +7110,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-10",
-  "lat": null,
-  "lng": null
+  "lat": 43.857128,
+  "lng": 141.523972
  },
  {
   "id": "hokkaido-otofuke-3059",
@@ -7155,7 +7155,7 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-10",
-  "lat": null,
-  "lng": null
+  "lat": 42.953197,
+  "lng": 143.202469
  }
 ]
