@@ -5,7 +5,7 @@ PDF：「間取」「平面図」などの文字があるページを丸ごと�
 確定分は site/static/photos/{id}/plan-N.jpg、判断が要るものは data/raw/plans/review/ に置き、
 人が目で確かめるための一覧画像を data/raw/plans/sheets/ に作る。結果は data/raw/plans/report.json。
 """
-import io, json, re, sys, time, urllib.request
+import io, json, re, sys, time, urllib.error, urllib.request
 from pathlib import Path
 from urllib.parse import urljoin
 from PIL import Image, ImageDraw
@@ -21,8 +21,16 @@ SKIP_IMG = re.compile(r"logo|icon|banner|btn|button|arrow|sns|line|twitter|faceb
 
 def get(url):
     req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read(), r.headers.get("Content-Type", "")
+    for n in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=90) as r:
+                return r.read(), r.headers.get("Content-Type", "")
+        except urllib.error.HTTPError:
+            raise
+        except Exception:
+            if n == 2:
+                raise
+            time.sleep(5)
 
 
 def save(im, path, maxw=1800):
@@ -50,12 +58,12 @@ def pdf_pages(key, data, tag, out):
         if PLAN_TXT.search(t):
             hits.append(i)
     rec = {"pages": len(doc), "hit_pages": [h + 1 for h in hits], "text_chars": texts}
-    pages = hits if hits else list(range(min(len(doc), 6)))
-    for i in pages[:6]:
+    extra = [i for i in range(min(len(doc), 8)) if i not in hits] if len(hits) <= 1 else []
+    for i in (hits + extra)[:8]:
         pix = doc[i].get_pixmap(dpi=170)
         im = Image.open(io.BytesIO(pix.tobytes("png")))
         name = f"{tag}-p{i + 1}.jpg"
-        if hits:
+        if i in hits:
             out["plans"].append({"tmp": str(RAW / "review" / key / name), "page": i + 1, "src": tag, "how": "pdf-text"})
         else:
             out["cands"].append({"tmp": str(RAW / "review" / key / name), "page": i + 1, "src": tag, "how": "pdf-page"})
