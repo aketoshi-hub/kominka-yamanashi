@@ -391,7 +391,7 @@ def build_property(p):
 <h2>家と土地のこと</h2><dl class="spec">{"".join(rows)}</dl>
 <h2>まわりの暮らし</h2><div id="mini"></div>
 <div class="btns" style="margin-top:10px"><a class="btn" href="{gmap}" target="_blank" rel="noopener">Googleマップで見る（おおよその場所）</a></div>
-<p style="font-size:13px;color:var(--ink2)">赤い円は地区（大字）の中心で、物件の場所そのものではありません。距離はそこからの直線距離なので、道のりはもう少し長くなります。一覧をタップすると地図がその場所に寄ります。</p>
+<p style="font-size:13px;color:var(--ink2)">{e(p.get("loc_note") or "赤い円は地区（大字）の中心で、物件の場所そのものではありません。距離はそこからの直線距離なので、道のりはもう少し長くなります。")}一覧をタップすると地図がその場所に寄ります。</p>
 {nb_html}
 <p class="nb-note">施設の情報：© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors{"、国土数値情報（医療機関）国土交通省" if nearby.has_ksj() else ""}。閉店や新しい店が反映されていないことがあります。</p>
 <div class="btns">{near}</div>
