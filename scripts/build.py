@@ -72,7 +72,9 @@ for _f in sorted((DATA / "prefs").glob("*.json")):
 PREF_SLUG = {k: v["slug"] for k, v in PREFS.items()}
 REGION_OF = {(pf, m): r["name"] for pf, c in PREFS.items() for r in c["regions"] for m in r["munis"]}
 # 位置がまだ付いていない物件（取り込み直後）は出さない
-props = [p for p in props if p.get("lat")]
+VERIFY = json.load(open(DATA / "verify.json", encoding="utf-8")) if (DATA / "verify.json").exists() else {}
+# 元の掲載で成約・掲載終了・ページなしと確かめた物件は出さない
+props = [p for p in props if p.get("lat") and VERIFY.get(p["id"], {}).get("status") != "gone"]
 JP = [("北海道・東北", ["北海道", "青森県", "岩手県", "宮城県", "秋田県", "山形県", "福島県"]),
       ("関東", ["茨城県", "栃木県", "群馬県", "埼玉県", "千葉県", "東京都", "神奈川県"]),
       ("甲信越・北陸", ["山梨県", "長野県", "新潟県", "富山県", "石川県", "福井県"]),

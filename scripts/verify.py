@@ -15,11 +15,12 @@ ROOT = Path(__file__).resolve().parent.parent
 PROPS = ROOT / "data" / "properties.json"
 OUT = ROOT / "data" / "verify.json"
 JST = timezone(timedelta(hours=9))
-GONE = re.compile(r"成約済|成約しました|契約済|売約済|商談中|掲載(は)?終了|募集(は)?終了|この物件は(現在)?(公開|掲載)されていません|お探しのページ(は|が)見つかりません")
+GONE = re.compile(r"成約済|成約しました|契約済|売約済|商談中|掲載(は)?終了|募集(は)?終了|この物件は(現在)?(公開|掲載)されていません|お探しのページ(は|が)見つかりません|存在しないか、?現在公開されていません")
 
 
 def norm(t):
     t = unicodedata.normalize("NFKC", t or "")
+    t = t.translate(str.maketrans("櫻澤濱嶋邊邉髙﨑", "桜沢浜島辺辺高崎"))
     return re.sub(r"\s+", "", t).replace(",", "").replace("，", "")
 
 
@@ -41,7 +42,19 @@ def source_text(p):
     s = BeautifulSoup(b, "html.parser")
     for t in s(["script", "style"]):
         t.decompose()
-    return u, s.get_text(" ", strip=True), None
+    text = s.get_text(" ", strip=True)
+    if "city.hokuto.yamanashi.jp" in u:
+        # 北杜市の物件ページには大字がなく、一覧ページの行にだけ所在地がある
+        try:
+            lb, _, _ = get(u.rsplit("/", 1)[0] + "/", 60)
+            ls = BeautifulSoup(lb, "html.parser")
+            num = u.rsplit("/", 1)[-1]
+            for a in ls.find_all("a", href=re.compile(re.escape(num))):
+                row = a.find_parent(["li", "tr", "div"]) or a
+                text += " 一覧: " + row.get_text(" ", strip=True)
+        except Exception:
+            pass
+    return u, text, None
 
 
 def num_forms(x):
@@ -85,6 +98,15 @@ def check(p, t):
             c[k] = any(f in nt for f in num_forms(p[k]))
     if p.get("year"):
         c["year"] = any(f in nt for f in era_forms(p["year"]))
+        if not c["year"]:
+            # 推定・伝聞の築年は掲載の言い方（築約130年、1820〜1830、明治初〜中期など）で照らす
+            b = norm(re.sub(r"（.*?）|\(.*?\)", "", p.get("built", "")))
+            nums = [n for n in re.findall(r"\d{2,4}", b)]
+            eras = re.findall(r"江戸|明治|大正|昭和|戦前", b)
+            if nums:
+                c["year"] = all(n in nt for n in nums)
+            elif eras:
+                c["year"] = any(e in nt for e in eras)
     no = re.sub(r"^(物件番号|登録番号|物件登録番号|ページID)\s*", "", p.get("src_no", ""))
     if no and not no.startswith("ページ"):
         nn = norm(no)
