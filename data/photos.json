@@ -5531,7 +5531,43 @@
   "shizuoka-tamakawa31": {
    "credit": "写真：静岡市 中山間地域空き家情報バンクの物件資料",
    "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/tamakawa31_bukenjoho.pdf",
-   "images": []
+   "images": [
+    {
+     "file": "photos/shizuoka-tamakawa31/page-p5.jpg",
+     "caption": "物件写真（静岡市の資料 5ページ）",
+     "plan": false,
+     "w": 1057,
+     "h": 913
+    },
+    {
+     "file": "photos/shizuoka-tamakawa31/page-p6.jpg",
+     "caption": "物件写真（静岡市の資料 6ページ）",
+     "plan": false,
+     "w": 1057,
+     "h": 1252
+    },
+    {
+     "file": "photos/shizuoka-tamakawa31/page-p7.jpg",
+     "caption": "物件写真（静岡市の資料 7ページ）",
+     "plan": false,
+     "w": 1057,
+     "h": 1198
+    },
+    {
+     "file": "photos/shizuoka-tamakawa31/page-p8.jpg",
+     "caption": "物件写真（静岡市の資料 8ページ）",
+     "plan": false,
+     "w": 1058,
+     "h": 1309
+    },
+    {
+     "file": "photos/shizuoka-tamakawa31/plan-p2.jpg",
+     "caption": "間取図（元資料 2ページ）",
+     "plan": true,
+     "w": 1405,
+     "h": 1989
+    }
+   ]
   },
   "shizuoka-okawa5": {
    "credit": "写真：静岡市 中山間地域空き家情報バンクの物件資料",
