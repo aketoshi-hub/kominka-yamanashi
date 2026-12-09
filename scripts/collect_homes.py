@@ -23,19 +23,13 @@ def soup(url):
 
 def list_all(pref):
     seen, rows, page = set(), [], 1
-    while page < 80:
-        u = BASE + PREF[pref] + "/" + (f"list/?page={page}" if page > 1 else "list/")
+    while page < 120:
+        u = BASE + PREF[pref] + (f"?page={page}" if page > 1 else "/")
         try:
             s, f = soup(u)
         except Exception as ex:
-            if page == 1:
-                try:
-                    s, f = soup(BASE + PREF[pref] + "/")
-                except Exception as ex2:
-                    print("list fail", pref, ex, ex2)
-                    break
-            else:
-                break
+            print("list fail", pref, page, ex)
+            break
         new = 0
         for a in s.find_all("a", href=re.compile(r"/akiyabank/b-\d+")):
             h = urllib.parse.urljoin(f, a["href"]).split("?")[0].split("#")[0]
@@ -106,8 +100,7 @@ def main():
         rows = list_all(p)
         out = {"pref": p, "count": len(rows), "rows": rows, "details": []}
         for r in rows:
-            y = year_of(r["card"])
-            if y and y > 1955:
+            if re.match(r"(売買|賃貸)土地", r["card"]) or re.search(r"^\S*\s*(売買|賃貸)土地", r["card"]):
                 continue
             try:
                 d = detail(r["url"])
