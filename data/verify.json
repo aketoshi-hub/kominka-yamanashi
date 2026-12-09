@@ -1562,5 +1562,469 @@
    "place": true
   },
   "status": "ok"
+ },
+ "hiroshima-takehara-219": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cmx43n6w40w30cvt1ikm7q77l",
+  "checked": "2026-12-10 00:11",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "交通 - 学区 - 備考 仲介業者:平原建設株式会社 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-hatsukaichi-r4b-15": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cm8sbdz7w01ol3dukr09dunoz",
+  "checked": "2026-12-10 00:11",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "畑46m2・裏山(農地)については別途相談 VR内覧 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-miyoshi-284": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cmweoexu004sycvt1fm15wwsi",
+  "checked": "2026-12-10 00:11",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "く情報です。 距離等はあくまでも目安です。 VR内覧 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-akitakata-686": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cmx5itgvt0xpdcvt1chzs7u9y",
+  "checked": "2026-12-10 00:11",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "吉田中学校 備考 修理必要(買主負担) 駐車 5台可 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-miyoshi-286": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cmwletsn10ayxcvt12thre1m8",
+  "checked": "2026-12-10 00:11",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "く情報です。 距離等はあくまでも目安です。 VR内覧 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-akitakata-666": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cmsy6o0at0ma7hdtu3fll4gxn",
+  "checked": "2026-12-10 00:11",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "校:吉田中学校 備考 修理必要(買主負担) VR内覧 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-mihara-325": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cmgsyk0a0069i1oqbikg5ud2l",
+  "checked": "2026-12-10 00:11",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "区 三原市立大和小学校 三原市立大和中学校 備考 - 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-kitahiroshima-369": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cmu0tfn830moi451s573mxlaw",
+  "checked": "2026-12-10 00:11",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "です。 都市計画区域外/土砂災害警戒区域外 VR内覧 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-takehara-225": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cmvyo2y590f2avn90jjiaoo1w",
+  "checked": "2026-12-10 00:11",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "東広島不動産株式会社 一部リフォーム済み(増築部分) 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-miyoshi-233": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cme0xedtn00p2r1y2y3d07lz5",
+  "checked": "2026-12-10 00:11",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "づく情報です。 距離等はあくまでも目安です VR内覧 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-miyoshi-261": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cmla4p43u0ffzdccrjeyubak5",
+  "checked": "2026-12-10 00:11",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "く情報です。 距離等はあくまでも目安です。 VR内覧 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-kitahiroshima-568": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cmu27o76s0oe8451s42689iju",
+  "checked": "2026-12-10 00:11",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "区域内/土砂災害警戒区域内/浸水想定区域内 VR内覧 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-mihara-335": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cmgt0hgdq06du1oqb6s7yzgn3",
+  "checked": "2026-12-10 00:11",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "第四中学校 備考 土砂災害警戒区域指定あり VR内覧 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-higashihiroshima-b26-017": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cmttmiopo0ebc451s36xkx1t8",
+  "checked": "2026-12-10 00:11",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "停(極楽寺)まで800m 学区 造賀小学校 備考 - 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-mihara-315": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cmgsx3ltw067h1oqbwi8aafxl",
+  "checked": "2026-12-10 00:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "区 三原市立久井小学校 三原市立久井中学校 備考 - 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-kitahiroshima-559": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cmritknrg0eak12b80kb9e8ch",
+  "checked": "2026-12-10 00:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "用できません。 井戸ボーリングが必要です。 VR内覧 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-kitahiroshima-541": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cmpdje9jk0gnf743rknen8end",
+  "checked": "2026-12-10 00:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "で譲ります。 水道は上水と山水の併用です。 VR内覧 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-kitahiroshima-558": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cmro79w8p0jul12b8v00ia36m",
+  "checked": "2026-12-10 00:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "ています。 備考 都市計画区域外/土砂災害警戒区域外 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-miyoshi-168": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cmqeqj6h90hl542ymexxyu78u",
+  "checked": "2026-12-10 00:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "く情報です。 距離等はあくまでも目安です。 VR内覧 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-kitahiroshima-516": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cmo29k66k0jj3x3cjy9kpyzn7",
+  "checked": "2026-12-10 00:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "区域外/土砂災害警戒区域外 接道:除雪有り VR内覧 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-miyoshi-276": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cmow8v3ji1ilzx3cjtxm98eu2",
+  "checked": "2026-12-10 00:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "く情報です。 距離等はあくまでも目安です。 VR内覧 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-miyoshi-240": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cme0xppgp00rbr1y2ofyf9o5q",
+  "checked": "2026-12-10 00:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "く情報です。 距離等はあくまでも目安です。 VR内覧 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-miyoshi-190": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cm8sb51um00lb3duk94d5b4ax",
+  "checked": "2026-12-10 00:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "く情報です。 距離等はあくまでも目安です。 VR内覧 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-miyoshi-215": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cm8sb0j1500373dukmi5vib5c",
+  "checked": "2026-12-10 00:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "く情報です。 距離等はあくまでも目安です。 VR内覧 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-sera-6-12": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cmmub3imj0nbms5w8j4bu56mg",
+  "checked": "2026-12-10 00:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "要です。<詳細情報>より市町ページをご確認ください。 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-kitahiroshima-527": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cmk4r95mk0fh056crlo03hhah",
+  "checked": "2026-12-10 00:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "昭和4年の建築、その後水廻り等リフォーム。 VR内覧 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-kitahiroshima-496": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cmeap83zz04benyz76mpn3rth",
+  "checked": "2026-12-10 00:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": " 備考 都市計画区域外/土砂災害警戒区域外 VR内覧 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-akitakata-116": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cm8sbkh3k02oy3dukmgw8hy5b",
+  "checked": "2026-12-10 00:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "6-42-3331 FAX 0826-42-3445 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-takehara-131": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cm8sbjb5f029c3duk8z7jhhd6",
+  "checked": "2026-12-10 00:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "建築年数は未定(明治に建築、戦後に改修)仲介業者なし 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-akiota-334": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cm8sbcgnb01iy3dukxttgs8up",
+  "checked": "2026-12-10 00:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "学区 - 備考 家財は買手が決まり次第撤去 VR内覧 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hiroshima-takehara-169": {
+  "url": "https://minto-hiroshima.jp/akiya/details/?id=cm8sbagbr01c43dukdzetvcwp",
+  "checked": "2026-12-10 00:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "済。 進入路が無いため、歩行者・自転車以外の通行不可 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
  }
 }
