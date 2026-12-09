@@ -5467,7 +5467,7 @@
     {
      "file": "photos/shizuoka-ikawa10/01.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 648,
      "h": 612
     }
@@ -5514,13 +5514,6 @@
    "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/70ee706051bca40b59f768128bb0f157f9bb4142.pdf",
    "images": [
     {
-     "file": "photos/shizuoka-okawa8/01.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 497,
-     "h": 394
-    },
-    {
      "file": "photos/shizuoka-okawa8/02.jpg",
      "caption": "",
      "plan": true,
@@ -5534,13 +5527,6 @@
    "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/84db34a12c4ff0e1f68dfd391fc1620194cbead7.pdf",
    "images": [
     {
-     "file": "photos/shizuoka-okochi1/01.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 565,
-     "h": 450
-    },
-    {
      "file": "photos/shizuoka-okochi1/02.jpg",
      "caption": "",
      "plan": true,
@@ -5552,40 +5538,18 @@
   "shizuoka-sonota33": {
    "credit": "写真：静岡市 中山間地域空き家情報バンクの物件資料",
    "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/sonota33_bukkenjoho.pdf",
-   "images": [
-    {
-     "file": "photos/shizuoka-sonota33/01.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 417,
-     "h": 473
-    }
-   ]
+   "images": []
   },
   "shizuoka-mori-130": {
    "credit": "写真：森町 空き家・空き地バンクの物件資料",
    "credit_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/10/130_tanoubukkennsyousai.pdf",
    "images": [
     {
-     "file": "photos/shizuoka-mori-130/01.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 861,
-     "h": 515
-    },
-    {
      "file": "photos/shizuoka-mori-130/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 779,
      "h": 511
-    },
-    {
-     "file": "photos/shizuoka-mori-130/03.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 756,
-     "h": 517
     },
     {
      "file": "photos/shizuoka-mori-130/04.jpg",
@@ -6119,18 +6083,18 @@
    "credit_url": "https://chichibuakiyabank.com/property/19669",
    "images": [
     {
-     "file": "photos/saitama-chichibu-19669/01.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 1024,
-     "h": 768
-    },
-    {
      "file": "photos/saitama-chichibu-19669/02.jpg",
      "caption": "",
      "plan": false,
      "w": 768,
      "h": 1024
+    },
+    {
+     "file": "photos/saitama-chichibu-19669/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 768
     },
     {
      "file": "photos/saitama-chichibu-19669/03.jpg",
