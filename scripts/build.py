@@ -283,7 +283,7 @@ def page(path, title, body, desc, depth, extra_head="", scripts=""):
 <footer><div class="wrap">
 <p>{SITE_NAME}は、全国の自治体が公開している空き家バンク等の情報から古民家だけを選び、改修する人の目で整理したサイトです。自治体が運営するものではありません。物件の申込・内覧・契約は、各物件ページにある窓口（県・市町村）へ。このサイトでは物件のお問い合わせを受け付けていません。</p>
 <p>掲載情報は確認日時点のものです。契約済み・掲載終了になっている場合や、内容が変わっている場合があります。必ず元の窓口で最新の情報を確かめてください。</p>
-<p>運営：未来エージェンシー株式会社・一級建築士事務所 有限会社ATA企画　｜　<a href="{rel}about/">このサイトについて</a>　｜　地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">国土地理院</a></p>
+<p>運営：未来エージェンシー株式会社・一級建築士事務所 有限会社ATA企画　｜　<a href="{rel}about/">このサイトについて</a>　｜　<a href="{rel}partners/">空き家バンクご担当の方へ</a>　｜　地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">国土地理院</a></p>
 </div></footer>{scripts}</body></html>"""
     out = OUT / path
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -591,6 +591,31 @@ def build_static_pages():
 <p>物件の所有者の方、自治体のご担当の方で、掲載内容の修正や削除をご希望の場合は、運営会社までご連絡ください。</p>
 <h2>運営</h2><p>未来エージェンシー株式会社<br>一級建築士事務所 有限会社ATA企画</p><p>古民家の改修に携わる建築士事務所と、地域の情報を届ける会社が一緒に運営しています。</p></div>'''
     page("about/index.html", "このサイトについて", about, f"{SITE_NAME}は全国の空き家バンク等の公開情報から古民家を選び、改修する人の目で整理したサイトです。", 1)
+    rows = "".join(f'<tr><td>{e(pf)}</td><td>{e(n)}</td><td style="text-align:right">{k}件</td><td><a href="../{muni_path(pf, n)}">{SITE_URL}/{muni_path(pf, n)}</a></td></tr>'
+                   for pf, c in PREFS.items() for n in c["munis"] if (k := sum(1 for p in props if p["pref"] == pf and p["muni"] == n)))
+    banner = f'<a href="{SITE_URL}/" target="_blank" rel="noopener" style="display:inline-block;padding:10px 16px;border:1px solid #6b4f3a;border-radius:8px;background:#faf6ef;color:#3b2a1d;text-decoration:none;font-size:14px;line-height:1.5"><b style="font-size:17px">古民家帖</b><br>全国の空き家バンクから古民家だけを集めたサイト</a>'
+    partners = f'''<div class="prose"><div class="crumb" style="margin-top:24px"><a href="../">トップ</a> › 空き家バンクご担当の方へ</div>
+<h1 style="font-size:30px">空き家バンクご担当の方へ</h1>
+<p>{SITE_NAME}は、県や市町村の空き家バンクに登録された物件のうち、古民家にあたる家を選んで紹介しているサイトです。古民家を探して改修したい人は、町の名前より先に「古民家」で探します。そういう人を、古民家のある町の空き家バンクへ送り届けるのがこのサイトの役目です。</p>
+<h2>問い合わせは、すべて元の窓口へ</h2>
+<p>{SITE_NAME}は仲介をしませんし、物件の問い合わせも受けません。物件ページには、空き家バンクの窓口の名前と電話番号、元の掲載ページへのボタンを載せています。見た人は、そのまま貴自治体の空き家バンクへ進みます。</p>
+<h2>いま紹介している自治体</h2>
+<p>自治体ごとのページがあります。貴自治体のページのアドレスは、下の表で探せます。</p>
+<div style="overflow-x:auto"><table style="border-collapse:collapse;font-size:13px;width:100%"><thead><tr><th style="text-align:left">都道府県</th><th style="text-align:left">市町村</th><th>古民家</th><th style="text-align:left">ページ</th></tr></thead><tbody>{rows}</tbody></table></div>
+<h2>リンクをいただけるとうれしいです</h2>
+<p>空き家バンクのページや移住のページの「関連リンク」に、{SITE_NAME}を載せていただけると、古民家を探している人が貴自治体の物件にたどり着きやすくなります。トップでも、貴自治体のページでもかまいません。文字のリンクでも、下の小さな案内枠でも使えます。</p>
+<p>文字のリンクの例</p>
+<pre style="white-space:pre-wrap;font-size:12px;background:#f4efe6;padding:10px;border-radius:6px">&lt;a href="{SITE_URL}/"&gt;古民家帖（全国の空き家バンクの古民家）&lt;/a&gt;</pre>
+<p>案内枠の見本</p>
+<p>{banner}</p>
+<pre style="white-space:pre-wrap;font-size:12px;background:#f4efe6;padding:10px;border-radius:6px">{e(banner)}</pre>
+<h2>新しい古民家が登録されたら</h2>
+<p>古民家にあたる物件が新しく空き家バンクに登録されたら、お知らせいただければ早めに載せます。掲載が終わった物件も、知らせていただければすぐ外します。</p>
+<h2>写真と掲載内容について</h2>
+<p>写真は元の掲載から引用し、出典とリンクを付けています。写真を外してほしい、内容を直してほしい、掲載をやめてほしい、というご希望には、すぐ対応します。</p>
+<h2>連絡先</h2>
+<p>未来エージェンシー株式会社（{SITE_NAME} 運営）<br>メール：info@mirai-agency.com</p></div>'''
+    page("partners/index.html", "空き家バンクご担当の方へ", partners, f"{SITE_NAME}は空き家バンクの古民家を紹介し、問い合わせはすべて元の窓口へ送っています。自治体ごとのページ、リンクのお願い、写真や掲載の修正の連絡先。", 1)
     page("404.html", "ページが見つかりません", '<h1 style="margin-top:40px">ページが見つかりません</h1><p>物件の掲載が終わった可能性があります。<a href="/">トップへ</a></p>', "", 0)
 
 
@@ -624,7 +649,7 @@ def main():
     ym = PREFS["山梨県"]["munis"]
     (OUT / "_redirects").write_text("".join(f"/m/{ym[n]['slug']}/ /{muni_path('山梨県', n)} 301\n" for n in ym), encoding="utf-8")
     build_static_pages()
-    urls = [""] + ["guide/", "about/"] + [c["slug"] + "/" for c in PREFS.values()] + [muni_path(pf, n) for pf, c in PREFS.items() for n in c["munis"]] + [f"p/{p['id']}/" for p in props]
+    urls = [""] + ["guide/", "about/", "partners/"] + [c["slug"] + "/" for c in PREFS.values()] + [muni_path(pf, n) for pf, c in PREFS.items() for n in c["munis"]] + [f"p/{p['id']}/" for p in props]
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{SITE_URL}/{u}</loc><lastmod>{TODAY}</lastmod></url>" for u in urls) + "</urlset>\n", encoding="utf-8")
     (OUT / "robots.txt").write_text(("User-agent: *\nAllow: /\n" if PUBLIC else "User-agent: *\nDisallow: /\n") + f"Sitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
     for f in (ROOT / "site").glob("google*.html"):
