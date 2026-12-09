@@ -75,6 +75,7 @@ REGION_OF = {(pf, m): r["name"] for pf, c in PREFS.items() for r in c["regions"]
 VERIFY = json.load(open(DATA / "verify.json", encoding="utf-8")) if (DATA / "verify.json").exists() else {}
 # 元の掲載で成約・掲載終了・ページなしと確かめた物件は出さない
 RENO = json.load(open(DATA / "renovation.json", encoding="utf-8")) if (DATA / "renovation.json").exists() else {}
+MON = json.load(open(DATA / "monetize.json", encoding="utf-8")) if (DATA / "monetize.json").exists() else {}
 HOLD = json.load(open(DATA / "hold.json", encoding="utf-8")) if (DATA / "hold.json").exists() else {}
 # 商談中など、人が確かめて一時的に出さない物件は data/hold.json に理由つきで書く
 props = [p for p in props if p.get("lat") and VERIFY.get(p["id"], {}).get("status") != "gone" and p["id"] not in HOLD]
@@ -251,6 +252,8 @@ footer a{color:var(--ink2)}
 .reno .rp{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}.reno .rp b{font-size:22px;color:#a0662f}.reno .rp h3{font-size:16px;margin:4px 0 6px;line-height:1.5}.reno .rp p{margin:0;font-size:14px}
 .reno .rwarn{margin:12px 0;padding:10px 14px;border:2px solid #b5562b;border-radius:10px;background:#fff;color:#7a3317;font-size:15px;font-weight:700;line-height:1.6}
 .reno .rnote{font-size:12px;color:var(--ink2);margin:10px 0 0}.chip.rc{background:#2b2520;color:#fff}
+.adbox{margin:28px 0;padding:10px;border:1px dashed #d8d0c2;border-radius:10px;min-height:120px}.adl{font-size:11px;color:var(--ink2);margin-bottom:4px}
+.refer{margin:28px 0;padding:16px 18px;border:1px solid #e3dccf;border-radius:14px;background:#fff}.refer h2{margin-top:0;font-size:18px}.refer .pr{font-size:11px;border:1px solid var(--ink2);color:var(--ink2);border-radius:4px;padding:0 5px;margin-left:8px;vertical-align:middle;font-family:sans-serif}.refer ul{list-style:none;padding:0;margin:0}.refer li{padding:8px 0;border-bottom:1px solid #f0ebe2}.refer li a{font-weight:600}.refer li span{display:block;font-size:13px;color:var(--ink2)}.refer p{font-size:12px;color:var(--ink2);margin:10px 0 0}
 .gal figure.plan{grid-column:1/-1}.gal figure.plan img{aspect-ratio:auto;object-fit:contain;max-height:640px}
 .gal figcaption{font-size:12px;color:var(--ink2);margin-top:2px}
 .cover{position:relative;border-radius:18px;overflow:hidden;margin:18px 0 0;min-height:440px;display:flex;align-items:flex-end;background:#2a2621}
@@ -290,18 +293,35 @@ def page(path, title, body, desc, depth, extra_head="", scripts=""):
 <title>{e(full_title)}</title><meta name="description" content="{e(desc)}">{robots}
 <link rel="canonical" href="{canon}"><meta property="og:title" content="{e(full_title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{canon}"><meta property="og:site_name" content="{SITE_NAME}">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232a2621'/%3E%3Cpath d='M4 16L16 6l12 10' stroke='%23fbf9f4' stroke-width='3' fill='none'/%3E%3Cpath d='M9 15v11M16 15v11M23 15v11' stroke='%23fbf9f4' stroke-width='2.5'/%3E%3C/svg%3E">
-{FONTS}<style>{CSS}</style>{extra_head}</head><body>
+{FONTS}<style>{CSS}</style>{extra_head}{(f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={e(MON["adsense_client"])}" crossorigin="anonymous"></script>' if MON.get("adsense_client") else "")}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="{rel or './'}">{SITE_NAME}<small>{TAGLINE}</small></a>
 <nav class="g"><a href="{rel}#list">物件</a><a href="{rel}#area">都道府県</a><a href="{rel}guide/">古民家の見方</a><a href="{rel}about/">このサイトについて</a></nav></div></header>
 <main class="wrap">{body}</main>
 <footer><div class="wrap">
 <p>{SITE_NAME}は、全国の自治体が公開している空き家バンク等の情報から古民家だけを選び、改修する人の目で整理したサイトです。自治体が運営するものではありません。物件の申込・内覧・契約は、各物件ページにある窓口（県・市町村）へ。このサイトでは物件のお問い合わせを受け付けていません。</p>
 <p>掲載情報は確認日時点のものです。契約済み・掲載終了になっている場合や、内容が変わっている場合があります。必ず元の窓口で最新の情報を確かめてください。</p>
-<p>運営：未来エージェンシー株式会社・一級建築士事務所 有限会社ATA企画　｜　<a href="{rel}about/">このサイトについて</a>　｜　<a href="{rel}partners/">空き家バンクご担当の方へ</a>　｜　地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">国土地理院</a></p>
+<p>運営：未来エージェンシー株式会社・一級建築士事務所 有限会社ATA企画　｜　<a href="{rel}about/">このサイトについて</a>　｜　<a href="{rel}partners/">空き家バンクご担当の方へ</a>　｜　<a href="{rel}policy/">プライバシーと広告</a>　｜　地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">国土地理院</a></p>
 </div></footer>{scripts}</body></html>"""
     out = OUT / path
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(doc, encoding="utf-8")
+
+
+def ad_slot(where):
+    """広告枠。monetize.json の adsense_client と slots[where] が入っているときだけ出す（写真・間取りより前には置かない）"""
+    cl, sl = MON.get("adsense_client", ""), MON.get("slots", {}).get(where, "")
+    if not (cl and sl):
+        return ""
+    return f'<aside class="adbox"><div class="adl">広告</div><ins class="adsbygoogle" style="display:block" data-ad-client="{e(cl)}" data-ad-slot="{e(sl)}" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script></aside>'
+
+
+def refer_box(p, rel):
+    """紹介リンク枠（PR）。url が空のものは出さない"""
+    ls = [x for x in MON.get("links", []) if x.get("url")]
+    if not ls:
+        return ""
+    items = "".join(f'<li><a href="{e(x["url"])}" target="_blank" rel="noopener sponsored">{e(x["label"])}</a><span>{e(x.get("desc", ""))}</span></li>' for x in ls)
+    return f'<section class="refer"><h2>この家を検討するときに<span class="pr">PR</span></h2><ul>{items}</ul><p>外部サービスへの紹介リンクです。申し込みがあると{SITE_NAME}に紹介料が入ることがあります。物件そのものの問い合わせは上の窓口へ。<a href="{rel}policy/">広告と紹介リンクについて</a></p></section>'
 
 
 def card(p, rel):
@@ -449,7 +469,8 @@ def build_property(p):
 <p style="font-size:14px;margin:8px 0">{e(how)}</p>
 <ul class="linknote">{src_note}</ul>
 <div class="btns"><a class="btn" href="{e(src_link)}" target="_blank" rel="noopener">{src_label}</a><a class="btn" href="{e(src["url"])}" target="_blank" rel="noopener">{e(src["name"])}</a></div>
-<p style="font-size:12px;margin:8px 0 0;opacity:.9">このサイトでは物件の問い合わせを受け付けていません。最新の状況（契約済みかどうか、価格、内覧の条件）は上の窓口で確かめてください。情報確認日：{e(p.get("checked") or src["checked"])}</p></section>'''
+<p style="font-size:12px;margin:8px 0 0;opacity:.9">このサイトでは物件の問い合わせを受け付けていません。最新の状況（契約済みかどうか、価格、内覧の条件）は上の窓口で確かめてください。情報確認日：{e(p.get("checked") or src["checked"])}</p></section>
+{refer_box(p, rel)}{ad_slot("property")}'''
     head = f'<link rel="stylesheet" href="{rel}static/leaflet/leaflet.css">'
     scripts = f'''<script src="{rel}static/leaflet/leaflet.js"></script><script>
 var m=L.map('mini',{{scrollWheelZoom:false}}).setView([{p["lat"]},{p["lng"]}],13);
@@ -565,6 +586,7 @@ def build_index():
 <h2 id="list">いま出ている古民家</h2>
 {filters_html(("すべての都道府県", pref_opts))}
 <div class="grid" id="grid">{cards}</div>
+{ad_slot("list")}
 <h2>地図で見る</h2><div id="map"></div><p style="font-size:12px;color:var(--ink2)">点は地区（大字）の中心です。物件の正確な場所は元の窓口で確認してください。</p>
 <h2>はじめての古民家なら</h2><p>見に行く前に読んでおくと、内覧で見るべき場所が変わる。<a href="guide/">古民家の見方 ― 改修する側から</a></p>'''
     head = '<link rel="stylesheet" href="static/leaflet/leaflet.css">'
@@ -589,6 +611,7 @@ def build_pref(pref):
 <h2 id="list">{e(pref)}でいま出ている古民家</h2>
 {filters_html(("すべての地域", reg_opts))}
 <div class="grid" id="grid">{cards}</div>
+{ad_slot("list")}
 <h2>地図で見る</h2><div id="map"></div>
 <p style="font-size:13px;color:var(--ink2)">{c["extra_note"]}</p>'''
     head = f'<link rel="stylesheet" href="{rel}static/leaflet/leaflet.css">'
@@ -663,6 +686,15 @@ def build_static_pages():
 <p>写真は元の掲載から引用し、出典とリンクを付けています。写真を外してほしい、内容を直してほしい、掲載をやめてほしい、というご希望には、すぐ対応します。</p>
 <h2>連絡先</h2>
 <p>未来エージェンシー株式会社（{SITE_NAME} 運営）<br>メール：info@mirai-agency.com</p></div>'''
+    policy = f'''<div class="prose"><div class="crumb" style="margin-top:24px"><a href="../">トップ</a> › プライバシーと広告</div>
+<h1 style="font-size:32px">プライバシーと広告について</h1>
+<h2>運営者</h2><p>未来エージェンシー株式会社・一級建築士事務所 有限会社ATA企画。連絡先 info@mirai-agency.com</p>
+<h2>アクセスの計測</h2><p>閲覧数を知るために Cloudflare Web Analytics を使っています。Cookie を使わず、個人を特定する情報は集めていません。</p>
+<h2>広告</h2><p>{SITE_NAME}は運営費をまかなうため、第三者配信の広告サービス（Google アドセンス）を使うことがあります。広告配信事業者は、Cookie を使って、このサイトや他のサイトへの過去のアクセスにもとづく広告を表示することがあります。パーソナライズ広告は <a href="https://adssettings.google.com/" target="_blank" rel="noopener">Google の広告設定</a> で無効にできます。詳しくは <a href="https://policies.google.com/technologies/ads?hl=ja" target="_blank" rel="noopener">Google の広告に関するポリシー</a> をご覧ください。広告には「広告」と表示し、物件の写真や間取り図より前には置きません。</p>
+<h2>紹介リンク（アフィリエイト）</h2><p>物件ページの「この家を検討するときに」には、建物診断・リフォームの見積もり・引越し・保険・宿などの外部サービスへの紹介リンクを置くことがあります。「PR」と表示し、申し込みがあると{SITE_NAME}に紹介料が入ることがあります。紹介料の有無で物件の並び順や見立ての内容を変えることはありません。</p>
+<h2>物件の情報</h2><p>物件の情報は、自治体の空き家バンク等が公開している資料から作っています。物件の問い合わせはこのサイトでは受け付けず、各物件ページの窓口へご案内しています。</p>
+<h2>改定</h2><p>この内容は必要に応じて改めます。最終更新 {TODAY}</p></div>'''
+    page("policy/index.html", "プライバシーと広告について", policy, f"{SITE_NAME}のアクセス計測、広告（Google アドセンス）、紹介リンク（PR）の扱いについて。", 1)
     page("partners/index.html", "空き家バンクご担当の方へ", partners, f"{SITE_NAME}は空き家バンクの古民家を紹介し、問い合わせはすべて元の窓口へ送っています。自治体ごとのページ、リンクのお願い、写真や掲載の修正の連絡先。", 1)
     page("404.html", "ページが見つかりません", '<h1 style="margin-top:40px">ページが見つかりません</h1><p>物件の掲載が終わった可能性があります。<a href="/">トップへ</a></p>', "", 0)
 
@@ -697,7 +729,7 @@ def main():
     ym = PREFS["山梨県"]["munis"]
     (OUT / "_redirects").write_text("".join(f"/m/{ym[n]['slug']}/ /{muni_path('山梨県', n)} 301\n" for n in ym), encoding="utf-8")
     build_static_pages()
-    urls = [""] + ["guide/", "about/", "partners/"] + [c["slug"] + "/" for c in PREFS.values()] + [muni_path(pf, n) for pf, c in PREFS.items() for n in c["munis"]] + [f"p/{p['id']}/" for p in props]
+    urls = [""] + ["guide/", "about/", "partners/", "policy/"] + [c["slug"] + "/" for c in PREFS.values()] + [muni_path(pf, n) for pf, c in PREFS.items() for n in c["munis"]] + [f"p/{p['id']}/" for p in props]
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{SITE_URL}/{u}</loc><lastmod>{TODAY}</lastmod></url>" for u in urls) + "</urlset>\n", encoding="utf-8")
     (OUT / "robots.txt").write_text(("User-agent: *\nAllow: /\n" if PUBLIC else "User-agent: *\nDisallow: /\n") + f"Sitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
     for f in (ROOT / "site").glob("google*.html"):
