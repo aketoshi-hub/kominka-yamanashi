@@ -74,6 +74,7 @@ REGION_OF = {(pf, m): r["name"] for pf, c in PREFS.items() for r in c["regions"]
 # 位置がまだ付いていない物件（取り込み直後）は出さない
 VERIFY = json.load(open(DATA / "verify.json", encoding="utf-8")) if (DATA / "verify.json").exists() else {}
 # 元の掲載で成約・掲載終了・ページなしと確かめた物件は出さない
+RENO = json.load(open(DATA / "renovation.json", encoding="utf-8")) if (DATA / "renovation.json").exists() else {}
 HOLD = json.load(open(DATA / "hold.json", encoding="utf-8")) if (DATA / "hold.json").exists() else {}
 # 商談中など、人が確かめて一時的に出さない物件は data/hold.json に理由つきで書く
 props = [p for p in props if p.get("lat") and VERIFY.get(p["id"], {}).get("status") != "gone" and p["id"] not in HOLD]
@@ -242,6 +243,13 @@ footer a{color:var(--ink2)}
 .lbx .hint{font-size:12px;opacity:.6;text-align:center;padding:0 0 14px}
 @media(hover:none){.lbx .nv{display:none}}
 .gal figure{margin:0}.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;border:1px solid var(--line);background:#fff}
+.reno{margin:34px 0 10px;padding:22px 18px;border:1px solid var(--line);border-radius:16px;background:#fbf7ef}
+.reno .rl{display:inline-block;font-size:12px;letter-spacing:.08em;background:#2b2520;color:#fff;border-radius:99px;padding:3px 12px}
+.reno h2{margin:12px 0 4px;line-height:1.45}.reno .sub{margin:0 0 14px;color:var(--ink2)}.reno .use{font-size:14px;color:var(--ink2)}
+.reno .rg{grid-template-columns:1fr;gap:14px;margin:14px 0}.reno .rg img{aspect-ratio:4/3}
+.reno .rps{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin:18px 0}
+.reno .rp{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}.reno .rp b{font-size:22px;color:#a0662f}.reno .rp h3{font-size:16px;margin:4px 0 6px;line-height:1.5}.reno .rp p{margin:0;font-size:14px}
+.reno .rnote{font-size:12px;color:var(--ink2);margin:10px 0 0}.chip.rc{background:#2b2520;color:#fff}
 .gal figure.plan{grid-column:1/-1}.gal figure.plan img{aspect-ratio:auto;object-fit:contain;max-height:640px}
 .gal figcaption{font-size:12px;color:var(--ink2);margin-top:2px}
 .cover{position:relative;border-radius:18px;overflow:hidden;margin:18px 0 0;min-height:440px;display:flex;align-items:flex-end;background:#2a2621}
@@ -305,7 +313,22 @@ def card(p, rel):
 <div class="pic">{(f'<img src="{rel}static/{mp["file"]}" alt="{e(p["muni"]+p["place"])}の家" loading="lazy">' if (mp := main_photo(p)) else house_svg(p))}</div><div class="bd"><div class="loc">{e(p["muni"])} {e(p["place"])}</div>
 <h3>{e(era(p.get("year")))}{"" if not p.get("year") else "の家"} <small style="font-size:13px;font-weight:400">{e(age(p.get("year")))}</small></h3>
 <div class="meta">{price}　{e(meta)}</div>
-<div class="chips"><span class="chip c" style="background:{cc}">{cl}</span><span class="chip">{SETTING[p["setting"]]}</span>{'<span class="chip">蔵あり</span>' if "蔵" in p.get("annex","") or "倉" in p.get("annex","") else ""}{'<span class="chip">茅葺き</span>' if "茅" in p.get("roof","") else ""}{'<span class="chip">平屋</span>' if "平屋" in p.get("floors","") else ""}</div></div></a>'''
+<div class="chips"><span class="chip c" style="background:{cc}">{cl}</span><span class="chip">{SETTING[p["setting"]]}</span>{'<span class="chip">蔵あり</span>' if "蔵" in p.get("annex","") or "倉" in p.get("annex","") else ""}{'<span class="chip">茅葺き</span>' if "茅" in p.get("roof","") else ""}{'<span class="chip">平屋</span>' if "平屋" in p.get("floors","") else ""}{'<span class="chip rc">施工後イメージあり</span>' if p["id"] in RENO else ""}</div></div></a>'''
+
+
+def reno_section(p, rel):
+    r = RENO.get(p["id"])
+    if not r:
+        return ""
+    fig = lambda im, cls="": f'<figure class="{cls}"><a class="lb" href="{rel}static/{im["file"]}" data-cap="{e(im["caption"])}"><img src="{rel}static/{im["file"]}" alt="{e(im["caption"])}" loading="lazy"></a><figcaption>{e(im["caption"])}</figcaption></figure>'
+    pts = "".join(f'<div class="rp"><b>{e(x["no"])}</b><h3>{e(x["title"])}</h3><p>{e(x["text"])}</p></div>' for x in r["points"])
+    return f'''<section class="reno" id="reno"><div class="rl">施工後イメージ（改修案）</div>
+<h2>{e(r["title"])}</h2><p class="sub">{e(r["sub"])}</p>
+<div class="gal rg">{"".join(fig(im, "wide") for im in r["main"])}</div>
+<p>{e(r["intro"])}</p><p class="use">{e(r["use"])}</p>
+<div class="rps">{pts}</div>
+<div class="gal rg">{"".join(fig(im, "wide" + (" plan" if im.get("plan") else "")) for im in r["more"])}{fig(r["process"], "wide") if r.get("process") else ""}</div>
+<p class="rnote">※ここに載せた完成イメージと改修計画図は、この物件のいまの図面と構造をもとにした改修の提案です。実際の物件の写真ではありません。物件の状態や費用は、元の掲載と窓口で確かめてください。<br>{e(r.get("credit", ""))}</p></section>'''
 
 
 def hazard_url(p):
@@ -393,6 +416,7 @@ def build_property(p):
 <div class="tiles">{"".join(tiles)}</div>
 {gallery(p, rel)}
 <div class="eye"><div class="t">改修目線の見立て</div><p>{e(p["eye"])}</p></div>
+{reno_section(p, rel)}
 {f'<h2>この家の見どころ</h2><ul class="feat">{feats}</ul>' if feats else ""}
 <h2>家と土地のこと</h2><dl class="spec">{"".join(rows)}</dl>
 <h2>まわりの暮らし</h2><div id="mini"></div>
