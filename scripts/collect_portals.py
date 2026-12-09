@@ -11,9 +11,19 @@ OUT = Path(__file__).resolve().parent.parent / "data" / "raw" / "portal"
 OLD = 1955
 
 
+import http.cookiejar, urllib.request
+_JAR = http.cookiejar.CookieJar()
+_OP = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(_JAR))
+_OP.addheaders = [("User-Agent", "Mozilla/5.0 (compatible; kominkacho-site-builder/1.0)")]
+
+
 def soup(u):
     time.sleep(0.8)
-    b, f, ct = get(u, 60)
+    try:
+        b, f, ct = get(u, 60)
+    except Exception:
+        with _OP.open(u, timeout=60) as r:
+            b, f = r.read(), r.geturl()
     return BeautifulSoup(b, "lxml"), f
 
 
@@ -91,8 +101,18 @@ def hiroshima():
 def hokkaido():
     seen, cards = set(), []
     for page in range(1, 60):
-        u = "https://www.hokkaido-akiya.com/table?mode=reset" if page == 1 else f"https://www.hokkaido-akiya.com/table?usePage=1&page={page}"
-        s, f = soup(u)
+        if page == 1:
+            soup("https://www.hokkaido-akiya.com/")
+        u = "https://www.hokkaido-akiya.com/table?mode=reset" if page == 1 else f"https://www.hokkaido-akiya.com/table?page={page}"
+        try:
+            with _OP.open(u, timeout=60) as r:
+                s, f = BeautifulSoup(r.read(), "lxml"), r.geturl()
+            time.sleep(0.8)
+        except Exception as ex:
+            print("hokkaido list fail", u, ex)
+            if page == 1:
+                (OUT / "hokkaido_top.html").write_text(str(soup("https://www.hokkaido-akiya.com/")[0]), encoding="utf-8")
+            break
         new = 0
         for a in s.find_all("a", href=re.compile(r"detail\?id=\d+")):
             h = urllib.parse.urljoin(f, a["href"])
@@ -155,7 +175,7 @@ def osaka():
 
 def okayama():
     s, f = soup("https://www.okayama-iju.jp/info-municipality/info-municipality.html")
-    munis = sorted({urllib.parse.urljoin(f, a["href"]) for a in s.find_all("a", href=re.compile(r"info-municipality/\d\d[a-z]+\.html$"))})
+    munis = sorted({urllib.parse.urljoin(f, a["href"]) for a in s.find_all("a", href=re.compile(r"\d\d[a-z]+\.html$"))})
     out = {"munis": []}
     for m in munis:
         try:
