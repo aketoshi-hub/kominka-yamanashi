@@ -234,3 +234,24 @@ def stage4():
 
 if __name__ == "__main__" and "--stage4" in sys.argv:
     stage4()
+
+
+def stage5():
+    """檜原村のバス停の位置（OSM）。物件のおおよその位置を決めるため"""
+    q = '[out:json][timeout:60];area["name"="檜原村"]->.a;(node["highway"="bus_stop"](area.a);node["public_transport"="platform"](area.a););out;'
+    body = urllib.parse.urlencode({"data": q}).encode()
+    for ep in ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]:
+        try:
+            import urllib.request
+            req = urllib.request.Request(ep, data=body, headers={"User-Agent": "kominkacho-site-builder/1.0"})
+            j = json.loads(urllib.request.urlopen(req, timeout=120).read())
+            stops = sorted({(e["tags"].get("name", ""), round(e["lat"], 5), round(e["lon"], 5)) for e in j["elements"]})
+            (OUT / "hinohara_stops.json").write_text(json.dumps(stops, ensure_ascii=False, indent=0), encoding="utf-8")
+            print("stops", len(stops))
+            return
+        except Exception as ex:
+            print("fail", ep, ex)
+
+
+if __name__ == "__main__" and "--stage5" in sys.argv:
+    stage5()
