@@ -1,0 +1,33 @@
+{
+ "pref": "広島県",
+ "slug": "hiroshima",
+ "center": [34.6, 132.75],
+ "zoom": 9,
+ "lead": "中国山地の三次・北広島・安芸高田に、明治・大正の農家が蔵と田畑ごと残る。瀬戸内側には竹原の町並みと海辺の家。100万円台の古民家が多く、県が空き家バンクをひとつにまとめている。",
+ "muni_intro": "いま古民家が出ている市町だけを並べた。物件はすべて県の「ひろしま空き家バンク みんと。」に市町が登録したもので、見学や交渉は各市町の窓口が受け付けている。",
+ "extra_note": "広島県は県が<a href=\"https://minto-hiroshima.jp/akiya/\" target=\"_blank\" rel=\"noopener\">ひろしま空き家バンク みんと。</a>を運営し、県内の市町の空き家をまとめて載せている。「古民家」で絞り込むこともできる。",
+ "nobank": "{name}の空き家は、ひろしま空き家バンク みんと。か市町の窓口で探してください。",
+ "nobank_url": "https://minto-hiroshima.jp/akiya/",
+ "nobank_label": "ひろしま空き家バンク みんと。",
+ "desc": "広島県で買える古民家を市町別に。県のひろしま空き家バンク みんと。から、三次・北広島・安芸高田・竹原などの戦前の家を、築年・傷み・水まわりの改修目線で整理。",
+ "refs": [],
+ "regions": [
+  {"name": "備北", "desc": "中国山地の盆地。三次市", "munis": ["三次市"]},
+  {"name": "芸北", "desc": "北広島町・安芸高田市・安芸太田町。雪の多い山の町", "munis": ["北広島町", "安芸高田市", "安芸太田町"]},
+  {"name": "瀬戸内と県央", "desc": "竹原市・東広島市・三原市・世羅町・廿日市市", "munis": ["竹原市", "東広島市", "三原市", "世羅町", "廿日市市"]}
+ ],
+ "munis": {
+  "三次市": {"slug": "miyoshi", "bank": "三次市 空き家バンク（みんと。に掲載）", "office": "まちづくり交通課", "tel": "0824-62-6129", "url": "https://minto-hiroshima.jp/akiya/", "url_label": "みんと。の物件一覧", "note": "三次市の登録には、築年が1869年とそろえて書かれた古い家が多い。明治の初めかそれ以前の家を表す書き方とみられる"},
+  "北広島町": {"slug": "kitahiroshima", "bank": "北広島町 空き家バンク（みんと。に掲載）", "office": "まちづくり推進課", "tel": "0826-72-7358", "url": "https://minto-hiroshima.jp/akiya/", "url_label": "みんと。の物件一覧", "note": "冬は雪の多い地域。物件ごとに建物の状態の説明がていねいに書かれている"},
+  "安芸高田市": {"slug": "akitakata", "bank": "安芸高田市 空き家バンク（みんと。に掲載）", "office": "政策企画課", "tel": "0826-42-5612", "url": "https://minto-hiroshima.jp/akiya/", "url_label": "みんと。の物件一覧", "note": "田畑や山林を一緒に売る物件が多い"},
+  "安芸太田町": {"slug": "akiota", "bank": "安芸太田町 空き家バンク（みんと。に掲載）", "office": "地域協働課", "tel": "0826-28-2116", "url": "https://minto-hiroshima.jp/akiya/", "url_label": "みんと。の物件一覧"},
+  "竹原市": {"slug": "takehara", "bank": "竹原市 空き家バンク（みんと。に掲載）", "office": "都市整備課", "tel": "0846-22-7749", "url": "https://minto-hiroshima.jp/akiya/", "url_label": "みんと。の物件一覧", "note": "町並み保存地区（重要伝統的建造物群保存地区）の中の物件もある"},
+  "東広島市": {"slug": "higashihiroshima", "bank": "東広島市 空き家バンク（みんと。に掲載）", "office": "住宅課", "tel": "082-420-0946", "url": "https://minto-hiroshima.jp/akiya/", "url_label": "みんと。の物件一覧"},
+  "三原市": {"slug": "mihara", "bank": "三原市 空き家バンク（みんと。に掲載）", "office": "地域企画課", "tel": "0848-67-6011", "url": "https://minto-hiroshima.jp/akiya/", "url_label": "みんと。の物件一覧"},
+  "世羅町": {"slug": "sera", "bank": "世羅町 空き家バンク（みんと。に掲載）", "office": "企画課 地域支援係", "tel": "0847-22-3206", "url": "https://minto-hiroshima.jp/akiya/", "url_label": "みんと。の物件一覧", "note": "見学と詳しい所在地の確認には町の利用登録が必要"},
+  "廿日市市": {"slug": "hatsukaichi", "bank": "廿日市市 空き家バンク（みんと。に掲載）", "office": "住宅政策課", "tel": "0829-30-9187", "url": "https://minto-hiroshima.jp/akiya/", "url_label": "みんと。の物件一覧"}
+ },
+ "sources": {
+  "minto": {"name": "ひろしま空き家バンク みんと。（広島県）", "url": "https://minto-hiroshima.jp/akiya/", "office": "各物件の市町の窓口", "tel": "", "how": "物件ページの問い合わせ先（市町の担当課）へ電話かメール。見学に利用登録が要る市町もある", "checked": "2026-12-10"}
+ }
+}

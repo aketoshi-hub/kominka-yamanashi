@@ -173,11 +173,12 @@ def main():
         known = {i["url"] for i in s.get("images", [])}
         out = {"plans": [], "cands": []}
         try:
-            if s.get("pdf"):
-                d, _ = get(s["pdf"])
-                out["pdf"] = [{"url": s["pdf"], **pdf_pages(key, d, "pdf1", out)}]
+            if s.get("pdf") or s.get("plan_pdf"):
+                u = s.get("pdf") or s["plan_pdf"]
+                d, _ = get(u)
+                out["pdf"] = [{"url": u, **pdf_pages(key, d, "pdf1", out)}]
             urls = [u for u in [p.get("url"), s.get("credit_url")] if u and not u.lower().endswith(".pdf")]
-            if urls and not s.get("pdf"):
+            if urls and not s.get("pdf") and not s.get("plan_pdf"):
                 from_html(key, urls[0], known, out)
         except Exception as ex:
             out["error"] = str(ex)
