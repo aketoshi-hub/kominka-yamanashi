@@ -72,7 +72,11 @@ for _f in sorted((DATA / "prefs").glob("*.json")):
 PREF_SLUG = {k: v["slug"] for k, v in PREFS.items()}
 REGION_OF = {(pf, m): r["name"] for pf, c in PREFS.items() for r in c["regions"] for m in r["munis"]}
 # 位置がまだ付いていない物件（取り込み直後）は出さない
-props = [p for p in props if p.get("lat")]
+VERIFY = json.load(open(DATA / "verify.json", encoding="utf-8")) if (DATA / "verify.json").exists() else {}
+# 元の掲載で成約・掲載終了・ページなしと確かめた物件は出さない
+HOLD = json.load(open(DATA / "hold.json", encoding="utf-8")) if (DATA / "hold.json").exists() else {}
+# 商談中など、人が確かめて一時的に出さない物件は data/hold.json に理由つきで書く
+props = [p for p in props if p.get("lat") and VERIFY.get(p["id"], {}).get("status") != "gone" and p["id"] not in HOLD]
 JP = [("北海道・東北", ["北海道", "青森県", "岩手県", "宮城県", "秋田県", "山形県", "福島県"]),
       ("関東", ["茨城県", "栃木県", "群馬県", "埼玉県", "千葉県", "東京都", "神奈川県"]),
       ("甲信越・北陸", ["山梨県", "長野県", "新潟県", "富山県", "石川県", "福井県"]),
@@ -238,6 +242,7 @@ footer a{color:var(--ink2)}
 .lbx .hint{font-size:12px;opacity:.6;text-align:center;padding:0 0 14px}
 @media(hover:none){.lbx .nv{display:none}}
 .gal figure{margin:0}.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;border:1px solid var(--line);background:#fff}
+.gal figure.plan{grid-column:1/-1}.gal figure.plan img{aspect-ratio:auto;object-fit:contain;max-height:640px}
 .gal figcaption{font-size:12px;color:var(--ink2);margin-top:2px}
 .cover{position:relative;border-radius:18px;overflow:hidden;margin:18px 0 0;min-height:440px;display:flex;align-items:flex-end;background:#2a2621}
 .cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -326,7 +331,7 @@ def gallery(p, rel):
     d = photos_of(p)
     if not d or len(d["images"]) < 2:
         return ""
-    items = "".join(f'<figure><a class="lb" href="{rel}static/{im["file"]}" data-cap="{e(im.get("caption") or ("間取り図" if im.get("plan") else ""))}"><img src="{rel}static/{im["file"]}" alt="{e(im.get("caption") or "写真")}" loading="lazy"></a>{f"<figcaption>{e(im["caption"])}</figcaption>" if im.get("caption") else ("<figcaption>間取り図</figcaption>" if im.get("plan") else "")}</figure>' for im in sorted(d["images"], key=lambda im: bool(im.get("plan"))))
+    items = "".join(f'<figure{' class="plan"' if im.get("plan") else ''}><a class="lb" href="{rel}static/{im["file"]}" data-cap="{e(im.get("caption") or ("間取り図" if im.get("plan") else ""))}"><img src="{rel}static/{im["file"]}" alt="{e(im.get("caption") or "写真")}" loading="lazy"></a>{f"<figcaption>{e(im["caption"])}</figcaption>" if im.get("caption") else ("<figcaption>間取り図</figcaption>" if im.get("plan") else "")}</figure>' for im in sorted(d["images"], key=lambda im: bool(im.get("plan"))))
     return f'<h2>写真</h2><div class="gal">{items}</div>{credit_line(p, rel)}'
 
 

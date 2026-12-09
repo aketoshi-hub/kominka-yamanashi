@@ -170,6 +170,13 @@
      "plan": false,
      "w": 728,
      "h": 546
+    },
+    {
+     "file": "photos/hokuto-sudama-anadaira/plan-p3.jpg",
+     "caption": "間取図（元資料 3ページ）",
+     "plan": true,
+     "w": 1406,
+     "h": 1988
     }
    ]
   },
@@ -177,13 +184,6 @@
    "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料",
    "credit_url": "https://www.pref.yamanashi.jp/documents/110897/1128documents8.pdf",
    "images": [
-    {
-     "file": "photos/hokuto-hakushu-daigahara/01.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 922,
-     "h": 554
-    },
     {
      "file": "photos/hokuto-hakushu-daigahara/02.jpg",
      "caption": "",
@@ -274,6 +274,13 @@
      "plan": false,
      "w": 753,
      "h": 503
+    },
+    {
+     "file": "photos/hokuto-hakushu-daigahara/plan-p3.jpg",
+     "caption": "間取図（元資料 3ページ）",
+     "plan": true,
+     "w": 1528,
+     "h": 2161
     }
    ]
   },
@@ -281,20 +288,6 @@
    "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料",
    "credit_url": "https://www.pref.yamanashi.jp/documents/110897/no11.pdf",
    "images": [
-    {
-     "file": "photos/yamanashi-makioka-murobushi/01.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1227,
-     "h": 855
-    },
-    {
-     "file": "photos/yamanashi-makioka-murobushi/02.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1195,
-     "h": 790
-    },
     {
      "file": "photos/yamanashi-makioka-murobushi/03.jpg",
      "caption": "",
@@ -378,6 +371,13 @@
      "plan": false,
      "w": 681,
      "h": 511
+    },
+    {
+     "file": "photos/yamanashi-makioka-murobushi/plan-p3.jpg",
+     "caption": "間取図（元資料 3ページ）",
+     "plan": true,
+     "w": 1528,
+     "h": 2161
     }
    ]
   },
@@ -482,6 +482,13 @@
      "plan": false,
      "w": 526,
      "h": 393
+    },
+    {
+     "file": "photos/yamanashi-higashi/plan-p3.jpg",
+     "caption": "間取図（元資料 3ページ）",
+     "plan": true,
+     "w": 1406,
+     "h": 1988
     }
    ]
   },
@@ -489,20 +496,6 @@
    "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料",
    "credit_url": "https://www.pref.yamanashi.jp/documents/110897/no13.pdf",
    "images": [
-    {
-     "file": "photos/minamialps-doudou/01.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 549
-    },
-    {
-     "file": "photos/minamialps-doudou/02.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 733
-    },
     {
      "file": "photos/minamialps-doudou/03.jpg",
      "caption": "",
@@ -586,6 +579,13 @@
      "plan": false,
      "w": 648,
      "h": 540
+    },
+    {
+     "file": "photos/minamialps-doudou/plan-p3.jpg",
+     "caption": "間取図（元資料 3ページ）",
+     "plan": true,
+     "w": 1449,
+     "h": 2050
     }
    ]
   },
@@ -593,20 +593,6 @@
    "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料",
    "credit_url": "https://www.pref.yamanashi.jp/documents/110897/documents110897no_19.pdf",
    "images": [
-    {
-     "file": "photos/tsuru-tokaichiba/01.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 730,
-     "h": 601
-    },
-    {
-     "file": "photos/tsuru-tokaichiba/02.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 665,
-     "h": 576
-    },
     {
      "file": "photos/tsuru-tokaichiba/03.jpg",
      "caption": "",
@@ -690,6 +676,20 @@
      "plan": false,
      "w": 701,
      "h": 527
+    },
+    {
+     "file": "photos/tsuru-tokaichiba/plan-p3.jpg",
+     "caption": "間取図（元資料 3ページ）",
+     "plan": true,
+     "w": 1527,
+     "h": 2162
+    },
+    {
+     "file": "photos/tsuru-tokaichiba/plan-p4.jpg",
+     "caption": "間取図（元資料 4ページ）",
+     "plan": true,
+     "w": 1527,
+     "h": 2162
     }
    ]
   },
@@ -794,6 +794,13 @@
      "plan": false,
      "w": 559,
      "h": 467
+    },
+    {
+     "file": "photos/minobu-kubo/plan-p3.jpg",
+     "caption": "間取図（元資料 3ページ）",
+     "plan": true,
+     "w": 1406,
+     "h": 1988
     }
    ]
   },
@@ -898,6 +905,13 @@
      "plan": false,
      "w": 523,
      "h": 399
+    },
+    {
+     "file": "photos/minobu-tokiwa/plan-p3.jpg",
+     "caption": "間取図（元資料 3ページ）",
+     "plan": true,
+     "w": 1405,
+     "h": 1989
     }
    ]
   },
@@ -1002,6 +1016,13 @@
      "plan": false,
      "w": 775,
      "h": 581
+    },
+    {
+     "file": "photos/kai-ryuji/plan-p3.jpg",
+     "caption": "間取図（元資料 3ページ）",
+     "plan": true,
+     "w": 1406,
+     "h": 1988
     }
    ]
   },
@@ -1009,62 +1030,6 @@
    "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料",
    "credit_url": "https://www.pref.yamanashi.jp/documents/110897/no32.pdf",
    "images": [
-    {
-     "file": "photos/otsuki-nakahatsukari/01.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 495
-    },
-    {
-     "file": "photos/otsuki-nakahatsukari/02.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 494
-    },
-    {
-     "file": "photos/otsuki-nakahatsukari/03.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 494
-    },
-    {
-     "file": "photos/otsuki-nakahatsukari/04.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 494
-    },
-    {
-     "file": "photos/otsuki-nakahatsukari/05.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 494
-    },
-    {
-     "file": "photos/otsuki-nakahatsukari/06.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 494
-    },
-    {
-     "file": "photos/otsuki-nakahatsukari/07.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 494
-    },
-    {
-     "file": "photos/otsuki-nakahatsukari/08.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 494
-    },
     {
      "file": "photos/otsuki-nakahatsukari/09.jpg",
      "caption": "",
@@ -1106,6 +1071,20 @@
      "plan": false,
      "w": 703,
      "h": 527
+    },
+    {
+     "file": "photos/otsuki-nakahatsukari/plan-p3.jpg",
+     "caption": "間取図（元資料 3ページ）",
+     "plan": true,
+     "w": 1406,
+     "h": 1988
+    },
+    {
+     "file": "photos/otsuki-nakahatsukari/plan-p4.jpg",
+     "caption": "間取図（元資料 4ページ）",
+     "plan": true,
+     "w": 1406,
+     "h": 1988
     }
    ]
   },
@@ -1113,20 +1092,6 @@
    "credit": "写真：やまなし空き古民家・レトロ建築バンク（山梨県）の物件資料",
    "credit_url": "https://www.pref.yamanashi.jp/documents/110897/no33.pdf",
    "images": [
-    {
-     "file": "photos/nirasaki-kamiyama-takeda/01.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 1074
-    },
-    {
-     "file": "photos/nirasaki-kamiyama-takeda/02.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 1045
-    },
     {
      "file": "photos/nirasaki-kamiyama-takeda/03.jpg",
      "caption": "",
@@ -1210,6 +1175,13 @@
      "plan": false,
      "w": 492,
      "h": 367
+    },
+    {
+     "file": "photos/nirasaki-kamiyama-takeda/plan-p3.jpg",
+     "caption": "間取図（元資料 3ページ）",
+     "plan": true,
+     "w": 1435,
+     "h": 2029
     }
    ]
   },
@@ -1679,6 +1651,13 @@
      "plan": false,
      "w": 300,
      "h": 222
+    },
+    {
+     "file": "photos/minobu-seto/plan-1.jpg",
+     "caption": "間取図（町の資料より）",
+     "plan": true,
+     "w": 1800,
+     "h": 650
     }
    ]
   },
@@ -2129,6 +2108,13 @@
      "plan": false,
      "w": 640,
      "h": 427
+    },
+    {
+     "file": "photos/nagano-459119/plan-1.jpg",
+     "caption": "間取図（掲載元より）",
+     "plan": true,
+     "w": 452,
+     "h": 640
     }
    ]
   },
@@ -2236,7 +2222,7 @@
     {
      "file": "photos/nagano-459513/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 347
     },
@@ -2423,7 +2409,7 @@
     {
      "file": "photos/nagano-421648/03.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 358
     },
@@ -2783,7 +2769,7 @@
     {
      "file": "photos/nagano-435118/03.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 585
     },
@@ -3136,7 +3122,7 @@
     {
      "file": "photos/nagano-416466/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 541
     },
@@ -3316,13 +3302,13 @@
     {
      "file": "photos/nagano-431312/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 461
     },
     {
      "file": "photos/nagano-431312/03.jpg",
-     "caption": "",
+     "caption": "公図（土地の形）",
      "plan": true,
      "w": 464,
      "h": 494
@@ -3669,7 +3655,7 @@
     {
      "file": "photos/nagano-450771/01.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 464,
      "h": 640
     },
@@ -3884,7 +3870,7 @@
     {
      "file": "photos/nagano-454643/06.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 353
     },
@@ -3974,7 +3960,7 @@
     {
      "file": "photos/nagano-456778/06.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 634,
      "h": 637
     },
@@ -4064,7 +4050,7 @@
     {
      "file": "photos/nagano-441825/06.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 400
     },
@@ -4362,7 +4348,7 @@
     {
      "file": "photos/nagano-384706/10.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 640,
      "h": 228
     },
@@ -4514,13 +4500,13 @@
     {
      "file": "photos/nagano-459705/06.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 399,
      "h": 640
     },
     {
      "file": "photos/nagano-459705/07.jpg",
-     "caption": "",
+     "caption": "物件資料（掲載元より）",
      "plan": true,
      "w": 452,
      "h": 640
@@ -4531,34 +4517,6 @@
      "plan": false,
      "w": 452,
      "h": 640
-    },
-    {
-     "file": "photos/nagano-459705/09.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 640,
-     "h": 640
-    },
-    {
-     "file": "photos/nagano-459705/10.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 640,
-     "h": 490
-    },
-    {
-     "file": "photos/nagano-459705/11.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 640,
-     "h": 450
-    },
-    {
-     "file": "photos/nagano-459705/12.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 640,
-     "h": 427
     }
    ]
   },
@@ -4582,7 +4540,7 @@
     },
     {
      "file": "photos/nagano-418106/03.jpg",
-     "caption": "",
+     "caption": "公図（土地の形）",
      "plan": true,
      "w": 402,
      "h": 413
@@ -5019,6 +4977,13 @@
      "plan": false,
      "w": 800,
      "h": 432
+    },
+    {
+     "file": "photos/kyoto-ba0810/plan-1.jpg",
+     "caption": "間取図（掲載元より）",
+     "plan": true,
+     "w": 1631,
+     "h": 881
     }
    ]
   },
@@ -5039,6 +5004,13 @@
      "plan": false,
      "w": 800,
      "h": 818
+    },
+    {
+     "file": "photos/kyoto-ba0814/plan-1.jpg",
+     "caption": "間取図（掲載元より）",
+     "plan": true,
+     "w": 860,
+     "h": 879
     }
    ]
   },
@@ -5059,6 +5031,13 @@
      "plan": false,
      "w": 800,
      "h": 751
+    },
+    {
+     "file": "photos/kyoto-ba0791/plan-1.jpg",
+     "caption": "間取図（掲載元より）",
+     "plan": true,
+     "w": 1800,
+     "h": 1690
     }
    ]
   },
@@ -5119,6 +5098,13 @@
      "plan": false,
      "w": 640,
      "h": 538
+    },
+    {
+     "file": "photos/kyoto-ba0797/plan-1.jpg",
+     "caption": "間取図（掲載元より）",
+     "plan": true,
+     "w": 640,
+     "h": 538
     }
    ]
   },
@@ -5139,6 +5125,13 @@
      "plan": false,
      "w": 800,
      "h": 519
+    },
+    {
+     "file": "photos/kyoto-ba0747/plan-1.jpg",
+     "caption": "間取図（掲載元より）",
+     "plan": true,
+     "w": 1339,
+     "h": 868
     }
    ]
   },
@@ -5172,6 +5165,20 @@
      "plan": false,
      "w": 356,
      "h": 270
+    },
+    {
+     "file": "photos/kyoto-ca0635/plan-1.jpg",
+     "caption": "間取図（京丹波町の物件資料より）",
+     "plan": true,
+     "w": 810,
+     "h": 480
+    },
+    {
+     "file": "photos/kyoto-ca0635/sheet-1.jpg",
+     "caption": "物件資料（京丹波町）",
+     "plan": true,
+     "w": 1406,
+     "h": 1988
     }
    ]
   },
@@ -5185,6 +5192,20 @@
      "plan": false,
      "w": 466,
      "h": 351
+    },
+    {
+     "file": "photos/kyoto-ca0629/plan-1.jpg",
+     "caption": "間取図（京丹波町の物件資料より）",
+     "plan": true,
+     "w": 1180,
+     "h": 930
+    },
+    {
+     "file": "photos/kyoto-ca0629/sheet-1.jpg",
+     "caption": "物件資料（京丹波町）",
+     "plan": true,
+     "w": 1406,
+     "h": 1988
     }
    ]
   },
@@ -5375,6 +5396,13 @@
      "plan": false,
      "w": 1400,
      "h": 967
+    },
+    {
+     "file": "photos/tokyo-hinohara-32/plan-p2.jpg",
+     "caption": "間取図（元資料 2ページ）",
+     "plan": true,
+     "w": 1406,
+     "h": 1988
     }
    ]
   },
@@ -5409,6 +5437,13 @@
      "plan": false,
      "w": 1400,
      "h": 1257
+    },
+    {
+     "file": "photos/tokyo-hinohara-31/plan-p2.jpg",
+     "caption": "間取図（元資料 2ページ）",
+     "plan": true,
+     "w": 1406,
+     "h": 1988
     }
    ]
   },
@@ -5457,6 +5492,13 @@
      "plan": false,
      "w": 836,
      "h": 425
+    },
+    {
+     "file": "photos/tokyo-hinohara-19/plan-p2.jpg",
+     "caption": "間取図（元資料 2ページ）",
+     "plan": true,
+     "w": 1406,
+     "h": 1988
     }
    ]
   },
@@ -5465,11 +5507,11 @@
    "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/ikawa10_buken.pdf",
    "images": [
     {
-     "file": "photos/shizuoka-ikawa10/01.jpg",
-     "caption": "",
+     "file": "photos/shizuoka-ikawa10/plan-p2.jpg",
+     "caption": "間取図（元資料 2ページ）",
      "plan": true,
-     "w": 648,
-     "h": 612
+     "w": 1405,
+     "h": 1989
     }
    ]
   },
@@ -5478,47 +5520,91 @@
    "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/ikawa13_bukenjoho.pdf",
    "images": [
     {
-     "file": "photos/shizuoka-ikawa13/01.jpg",
-     "caption": "",
+     "file": "photos/shizuoka-ikawa13/plan-p2.jpg",
+     "caption": "間取図（元資料 2ページ）",
      "plan": true,
-     "w": 731,
-     "h": 449
+     "w": 1405,
+     "h": 1989
     }
    ]
   },
   "shizuoka-tamakawa31": {
    "credit": "写真：静岡市 中山間地域空き家情報バンクの物件資料",
    "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/tamakawa31_bukenjoho.pdf",
-   "images": []
+   "images": [
+    {
+     "file": "photos/shizuoka-tamakawa31/page-p5.jpg",
+     "caption": "物件写真（静岡市の資料 5ページ）",
+     "plan": false,
+     "w": 1057,
+     "h": 913
+    },
+    {
+     "file": "photos/shizuoka-tamakawa31/page-p6.jpg",
+     "caption": "物件写真（静岡市の資料 6ページ）",
+     "plan": false,
+     "w": 1057,
+     "h": 1252
+    },
+    {
+     "file": "photos/shizuoka-tamakawa31/page-p7.jpg",
+     "caption": "物件写真（静岡市の資料 7ページ）",
+     "plan": false,
+     "w": 1057,
+     "h": 1198
+    },
+    {
+     "file": "photos/shizuoka-tamakawa31/page-p8.jpg",
+     "caption": "物件写真（静岡市の資料 8ページ）",
+     "plan": false,
+     "w": 1058,
+     "h": 1309
+    },
+    {
+     "file": "photos/shizuoka-tamakawa31/plan-p2.jpg",
+     "caption": "間取図（元資料 2ページ）",
+     "plan": true,
+     "w": 1405,
+     "h": 1989
+    }
+   ]
   },
   "shizuoka-okawa5": {
    "credit": "写真：静岡市 中山間地域空き家情報バンクの物件資料",
    "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/okawa5_bukkenjoho.pdf",
    "images": [
     {
-     "file": "photos/shizuoka-okawa5/01.jpg",
-     "caption": "",
+     "file": "photos/shizuoka-okawa5/plan-p2.jpg",
+     "caption": "間取図（元資料 2ページ）",
      "plan": true,
-     "w": 731,
-     "h": 481
+     "w": 1405,
+     "h": 1989
     }
    ]
   },
   "shizuoka-okawa7": {
    "credit": "写真：静岡市 中山間地域空き家情報バンクの物件資料",
    "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/86f46ac0f1c546510a0d5417850908c756e8b820.pdf",
-   "images": []
+   "images": [
+    {
+     "file": "photos/shizuoka-okawa7/plan-p3.jpg",
+     "caption": "間取図（元資料 3ページ）",
+     "plan": true,
+     "w": 1406,
+     "h": 1988
+    }
+   ]
   },
   "shizuoka-okawa8": {
    "credit": "写真：静岡市 中山間地域空き家情報バンクの物件資料",
    "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/70ee706051bca40b59f768128bb0f157f9bb4142.pdf",
    "images": [
     {
-     "file": "photos/shizuoka-okawa8/02.jpg",
-     "caption": "",
+     "file": "photos/shizuoka-okawa8/plan-p3.jpg",
+     "caption": "間取図（元資料 3ページ）",
      "plan": true,
-     "w": 433,
-     "h": 310
+     "w": 1406,
+     "h": 1988
     }
    ]
   },
@@ -5527,11 +5613,11 @@
    "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/84db34a12c4ff0e1f68dfd391fc1620194cbead7.pdf",
    "images": [
     {
-     "file": "photos/shizuoka-okochi1/02.jpg",
-     "caption": "",
+     "file": "photos/shizuoka-okochi1/plan-p3.jpg",
+     "caption": "間取図（元資料 3ページ）",
      "plan": true,
-     "w": 504,
-     "h": 379
+     "w": 1405,
+     "h": 1989
     }
    ]
   },
@@ -5545,6 +5631,13 @@
      "plan": false,
      "w": 417,
      "h": 473
+    },
+    {
+     "file": "photos/shizuoka-sonota33/plan-p2.jpg",
+     "caption": "間取図（元資料 2ページ）",
+     "plan": true,
+     "w": 1405,
+     "h": 1989
     }
    ]
   },
@@ -5552,13 +5645,6 @@
    "credit": "写真：森町 空き家・空き地バンクの物件資料",
    "credit_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/10/130_tanoubukkennsyousai.pdf",
    "images": [
-    {
-     "file": "photos/shizuoka-mori-130/02.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 779,
-     "h": 511
-    },
     {
      "file": "photos/shizuoka-mori-130/04.jpg",
      "caption": "",
@@ -5600,6 +5686,13 @@
      "plan": false,
      "w": 736,
      "h": 540
+    },
+    {
+     "file": "photos/shizuoka-mori-130/plan-p3.jpg",
+     "caption": "間取図（元資料 3ページ）",
+     "plan": true,
+     "w": 1406,
+     "h": 1988
     }
    ]
   },
@@ -5917,6 +6010,13 @@
      "plan": false,
      "w": 400,
      "h": 300
+    },
+    {
+     "file": "photos/saitama-hanno-s6-13/plan-p2.jpg",
+     "caption": "間取図（元資料 2ページ）",
+     "plan": true,
+     "w": 1275,
+     "h": 1842
     }
    ]
   },
@@ -5930,13 +6030,6 @@
      "plan": false,
      "w": 640,
      "h": 480
-    },
-    {
-     "file": "photos/saitama-hanno-s5-19/02.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 793,
-     "h": 545
     },
     {
      "file": "photos/saitama-hanno-s5-19/03.jpg",
@@ -6021,6 +6114,13 @@
      "plan": false,
      "w": 640,
      "h": 480
+    },
+    {
+     "file": "photos/saitama-hanno-s5-19/plan-p2.jpg",
+     "caption": "間取図（元資料 2ページ）",
+     "plan": true,
+     "w": 1275,
+     "h": 1842
     }
    ]
   },
@@ -6373,6 +6473,13 @@
      "plan": false,
      "w": 1400,
      "h": 227
+    },
+    {
+     "file": "photos/aichi-toyota-asahi-123/plan-p6.jpg",
+     "caption": "間取図（元資料 6ページ）",
+     "plan": true,
+     "w": 1406,
+     "h": 1988
     }
    ]
   },
@@ -6472,11 +6579,11 @@
      "h": 480
     },
     {
-     "file": "photos/aichi-toyota-asahi-126/14.jpg",
-     "caption": "",
+     "file": "photos/aichi-toyota-asahi-126/plan-p6.jpg",
+     "caption": "間取図（元資料 6ページ）",
      "plan": true,
-     "w": 1400,
-     "h": 541
+     "w": 1406,
+     "h": 1988
     }
    ]
   },
@@ -6541,20 +6648,6 @@
      "h": 482
     },
     {
-     "file": "photos/aichi-toyota-asahi-122/09.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 611
-    },
-    {
-     "file": "photos/aichi-toyota-asahi-122/10.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 305
-    },
-    {
      "file": "photos/aichi-toyota-asahi-122/11.jpg",
      "caption": "",
      "plan": false,
@@ -6562,11 +6655,11 @@
      "h": 857
     },
     {
-     "file": "photos/aichi-toyota-asahi-122/12.jpg",
-     "caption": "",
+     "file": "photos/aichi-toyota-asahi-122/plan-p5.jpg",
+     "caption": "間取図（元資料 5ページ）",
      "plan": true,
-     "w": 1400,
-     "h": 427
+     "w": 1406,
+     "h": 1988
     }
    ]
   },
@@ -6596,25 +6689,11 @@
      "h": 483
     },
     {
-     "file": "photos/aichi-toyota-asahi-125/04.jpg",
-     "caption": "",
+     "file": "photos/aichi-toyota-asahi-125/plan-p6.jpg",
+     "caption": "間取図（元資料 6ページ）",
      "plan": true,
-     "w": 1400,
-     "h": 342
-    },
-    {
-     "file": "photos/aichi-toyota-asahi-125/05.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 690
-    },
-    {
-     "file": "photos/aichi-toyota-asahi-125/06.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 690
+     "w": 1406,
+     "h": 1988
     }
    ]
   },
@@ -6698,6 +6777,13 @@
      "plan": false,
      "w": 706,
      "h": 430
+    },
+    {
+     "file": "photos/aichi-toyota-asahi-20/plan-p6.jpg",
+     "caption": "間取図（元資料 6ページ）",
+     "plan": true,
+     "w": 1406,
+     "h": 1988
     }
    ]
   },
@@ -6802,6 +6888,13 @@
      "plan": false,
      "w": 621,
      "h": 466
+    },
+    {
+     "file": "photos/aichi-toyota-asuke-99/plan-p3.jpg",
+     "caption": "間取図（元資料 3ページ）",
+     "plan": true,
+     "w": 1405,
+     "h": 1989
     }
    ]
   },
@@ -6866,27 +6959,6 @@
      "h": 441
     },
     {
-     "file": "photos/aichi-toyota-asuke-120/09.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 551
-    },
-    {
-     "file": "photos/aichi-toyota-asuke-120/10.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 553
-    },
-    {
-     "file": "photos/aichi-toyota-asuke-120/11.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 553
-    },
-    {
      "file": "photos/aichi-toyota-asuke-120/12.jpg",
      "caption": "",
      "plan": false,
@@ -6906,6 +6978,13 @@
      "plan": false,
      "w": 557,
      "h": 418
+    },
+    {
+     "file": "photos/aichi-toyota-asuke-120/plan-p3.jpg",
+     "caption": "間取図（元資料 3ページ）",
+     "plan": true,
+     "w": 1406,
+     "h": 1988
     }
    ]
   },
@@ -7010,6 +7089,13 @@
      "plan": false,
      "w": 476,
      "h": 475
+    },
+    {
+     "file": "photos/aichi-toyota-inabu-91/plan-p5.jpg",
+     "caption": "間取図（元資料 5ページ）",
+     "plan": true,
+     "w": 1405,
+     "h": 1989
     }
    ]
   },
@@ -7114,6 +7200,13 @@
      "plan": false,
      "w": 744,
      "h": 416
+    },
+    {
+     "file": "photos/aichi-toyota-inabu-73/plan-p4.jpg",
+     "caption": "間取図（元資料 4ページ）",
+     "plan": true,
+     "w": 1406,
+     "h": 1988
     }
    ]
   },
@@ -7218,6 +7311,13 @@
      "plan": false,
      "w": 418,
      "h": 315
+    },
+    {
+     "file": "photos/aichi-toyota-obara-90/plan-p6.jpg",
+     "caption": "間取図（元資料 6ページ）",
+     "plan": true,
+     "w": 1405,
+     "h": 1989
     }
    ]
   },
@@ -7322,6 +7422,13 @@
      "plan": false,
      "w": 633,
      "h": 475
+    },
+    {
+     "file": "photos/aichi-toyota-obara-72/plan-p6.jpg",
+     "caption": "間取図（元資料 6ページ）",
+     "plan": true,
+     "w": 1405,
+     "h": 1989
     }
    ]
   },
@@ -7426,6 +7533,13 @@
      "plan": false,
      "w": 624,
      "h": 463
+    },
+    {
+     "file": "photos/aichi-toyota-obara-74/plan-p4.jpg",
+     "caption": "間取図（元資料 4ページ）",
+     "plan": true,
+     "w": 1406,
+     "h": 1988
     }
    ]
   },
@@ -7433,13 +7547,6 @@
    "credit": "写真：豊田市 空き家情報バンクの物件資料",
    "credit_url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/007/obara-14-butsu.pdf",
    "images": [
-    {
-     "file": "photos/aichi-toyota-obara-14/02.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 726,
-     "h": 286
-    },
     {
      "file": "photos/aichi-toyota-obara-14/03.jpg",
      "caption": "",
@@ -7495,6 +7602,13 @@
      "plan": false,
      "w": 580,
      "h": 348
+    },
+    {
+     "file": "photos/aichi-toyota-obara-14/plan-p2.jpg",
+     "caption": "間取図（元資料 2ページ）",
+     "plan": true,
+     "w": 1406,
+     "h": 1988
     }
    ]
   },
@@ -7549,7 +7663,15 @@
   "aichi-toyota-shimoyama-50": {
    "credit": "写真：豊田市 空き家情報バンクの物件資料",
    "credit_url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/008/simoyama50gaihennkou.pdf",
-   "images": []
+   "images": [
+    {
+     "file": "photos/aichi-toyota-shimoyama-50/plan-p5.jpg",
+     "caption": "間取図（元資料 5ページ）",
+     "plan": true,
+     "w": 1406,
+     "h": 1988
+    }
+   ]
   },
   "aichi-toyota-sanage-12": {
    "credit": "写真：豊田市 空き家情報バンクの物件資料",
@@ -7652,6 +7774,13 @@
      "plan": false,
      "w": 659,
      "h": 494
+    },
+    {
+     "file": "photos/aichi-toyota-sanage-12/plan-p5.jpg",
+     "caption": "間取図（元資料 5ページ）",
+     "plan": true,
+     "w": 1406,
+     "h": 1988
     }
    ]
   },
@@ -7679,6 +7808,13 @@
      "plan": false,
      "w": 487,
      "h": 365
+    },
+    {
+     "file": "photos/aichi-toyota-matsudaira-21/plan-p4.jpg",
+     "caption": "間取図（元資料 4ページ）",
+     "plan": true,
+     "w": 1405,
+     "h": 1989
     }
    ]
   },
@@ -7686,27 +7822,6 @@
    "credit": "写真：豊田市 空き家情報バンクの物件資料",
    "credit_url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/012/hujioka5-syuuseigai.pdf",
    "images": [
-    {
-     "file": "photos/aichi-toyota-fujioka-5/01.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 368
-    },
-    {
-     "file": "photos/aichi-toyota-fujioka-5/02.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 368
-    },
-    {
-     "file": "photos/aichi-toyota-fujioka-5/03.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 368
-    },
     {
      "file": "photos/aichi-toyota-fujioka-5/04.jpg",
      "caption": "",
@@ -7783,6 +7898,13 @@
      "plan": false,
      "w": 802,
      "h": 602
+    },
+    {
+     "file": "photos/aichi-toyota-fujioka-5/plan-p2.jpg",
+     "caption": "間取図（元資料 2ページ）",
+     "plan": true,
+     "w": 1406,
+     "h": 1988
     }
    ]
   }
