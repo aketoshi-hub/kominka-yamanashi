@@ -21,7 +21,23 @@ def soup(url):
     return BeautifulSoup(b, "html.parser"), f
 
 
+REGIONS = ["hokkaido", "tohoku", "hokkaido_tohoku", "kanto", "shutoken", "koshinetsu", "hokuriku", "tokai", "kansai", "kinki", "chugoku", "shikoku", "kyushu", "kyushu_okinawa"]
+
+
+def find_path(pref):
+    slug = PREF[pref].split("/")[1]
+    for r in [PREF[pref].split("/")[0]] + REGIONS:
+        try:
+            get(BASE + f"{r}/{slug}/", 30)
+            return f"{r}/{slug}"
+        except Exception:
+            time.sleep(0.3)
+    return PREF[pref]
+
+
 def list_all(pref):
+    PREF[pref] = find_path(pref)
+    print(pref, "path", PREF[pref], flush=True)
     seen, rows, page = set(), [], 1
     while page < 120:
         u = BASE + PREF[pref] + (f"?page={page}" if page > 1 else "/")
