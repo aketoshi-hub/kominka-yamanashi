@@ -242,6 +242,7 @@ footer a{color:var(--ink2)}
 .lbx .hint{font-size:12px;opacity:.6;text-align:center;padding:0 0 14px}
 @media(hover:none){.lbx .nv{display:none}}
 .gal figure{margin:0}.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;border:1px solid var(--line);background:#fff}
+.gal figure.plan{grid-column:1/-1}.gal figure.plan img{aspect-ratio:auto;object-fit:contain;max-height:640px}
 .gal figcaption{font-size:12px;color:var(--ink2);margin-top:2px}
 .cover{position:relative;border-radius:18px;overflow:hidden;margin:18px 0 0;min-height:440px;display:flex;align-items:flex-end;background:#2a2621}
 .cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -324,7 +325,7 @@ def gallery(p, rel):
     d = photos_of(p)
     if not d or len(d["images"]) < 2:
         return ""
-    items = "".join(f'<figure><a class="lb" href="{rel}static/{im["file"]}" data-cap="{e(im.get("caption") or ("間取り図" if im.get("plan") else ""))}"><img src="{rel}static/{im["file"]}" alt="{e(im.get("caption") or "写真")}" loading="lazy"></a>{f"<figcaption>{e(im["caption"])}</figcaption>" if im.get("caption") else ("<figcaption>間取り図</figcaption>" if im.get("plan") else "")}</figure>' for im in sorted(d["images"], key=lambda im: bool(im.get("plan"))))
+    items = "".join(f'<figure{' class="plan"' if im.get("plan") else ''}><a class="lb" href="{rel}static/{im["file"]}" data-cap="{e(im.get("caption") or ("間取り図" if im.get("plan") else ""))}"><img src="{rel}static/{im["file"]}" alt="{e(im.get("caption") or "写真")}" loading="lazy"></a>{f"<figcaption>{e(im["caption"])}</figcaption>" if im.get("caption") else ("<figcaption>間取り図</figcaption>" if im.get("plan") else "")}</figure>' for im in sorted(d["images"], key=lambda im: bool(im.get("plan"))))
     return f'<h2>写真</h2><div class="gal">{items}</div>{credit_line(p, rel)}'
 
 
