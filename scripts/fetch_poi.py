@@ -14,7 +14,7 @@ OUT = ROOT / "data" / "osm_poi.json"
 UA = {"User-Agent": "kominkacho-site-builder/1.0"}
 EPS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter",
        "https://overpass.kumi.systems/api/interpreter", "https://maps.mail.ru/osm/tools/overpass/api/interpreter"]
-PREF_CODE = {"山梨県": "19", "長野県": "20", "京都府": "26", "東京都": "13", "静岡県": "22", "埼玉県": "11"}
+PREF_CODE = {"山梨県": "19", "長野県": "20", "京都府": "26", "東京都": "13", "静岡県": "22", "埼玉県": "11", "愛知県": "23", "神奈川県": "14"}
 
 
 def kind(t):

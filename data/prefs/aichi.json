@@ -1,0 +1,23 @@
+{
+ "pref": "愛知県",
+ "slug": "aichi",
+ "center": [35.15, 137.4],
+ "zoom": 10,
+ "lead": "トヨタの町の奥に、明治・大正の家が残る山村がある。足助の宿場町、旭・稲武・小原・下山の山里。100万円前後で買える家が多い県。",
+ "muni_intro": "いま古民家が出ている市町村だけを並べた。豊田市は山村地域の空き家を支所ごとに出していて、物件の見学は各支所が受け付けている。",
+ "extra_note": "愛知県の空き家バンクは市町村ごと。豊田市は<a href=\"https://www.city.toyota.aichi.jp/kurashi/sumai/teiju/ijyubank/index.html\" target=\"_blank\" rel=\"noopener\">山村地域移住情報バンク</a>で、旭・足助・稲武・小原・下山・藤岡・松平・石野の空き家をまとめて出している。奥三河の設楽町・東栄町・豊根村や新城市にもバンクがあり、順に足していく。",
+ "nobank": "{name}の空き家は、市町村の窓口にたずねてください。",
+ "nobank_url": "https://www.city.toyota.aichi.jp/kurashi/sumai/teiju/ijyubank/index.html",
+ "nobank_label": "豊田市 山村地域移住情報バンク",
+ "desc": "愛知県で買える・借りられる古民家。豊田市の山村地域移住情報バンク（足助・旭・稲武・小原・下山など）から、築年・傷み・道と水を改修目線で整理。",
+ "refs": [],
+ "regions": [
+  {"name": "西三河の山あい", "desc": "豊田市の旧足助町・旭町・稲武町・小原村・下山村・藤岡町と松平・石野", "munis": ["豊田市"]}
+ ],
+ "munis": {
+  "豊田市": {"slug": "toyota", "bank": "豊田市 空き家情報バンク（山村地域移住情報バンク）", "office": "各地区の支所 地域振興担当", "tel": "0565-62-0610", "url": "https://www.city.toyota.aichi.jp/kurashi/sumai/teiju/ijyubank/1028003/index.html", "note": "見学には利用者登録と、物件のある地区の支所との日程調整が必要。物件ページに支所の電話番号を載せている"}
+ },
+ "sources": {
+  "toyota": {"name": "豊田市 空き家情報バンク", "url": "https://www.city.toyota.aichi.jp/kurashi/sumai/teiju/ijyubank/1028003/index.html", "office": "豊田市の各支所 地域振興担当", "tel": "", "how": "物件のある地区の支所へ電話。利用者登録のあと、日程を合わせて見学。売買の多くは宅建協会の仲介", "checked": "2026-12-09"}
+ }
+}
