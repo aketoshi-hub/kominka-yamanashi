@@ -34,7 +34,37 @@ def aichi_links():
     return found
 
 
+ROUND3 = {
+ "kanagawa3": {
+  "秦野市": "https://www.tanzawalife.net/vacanthousedatabase.html",
+  "愛川町": "https://www.town.aikawa.kanagawa.jp/kurashi/juutaku/akiya/7008.html",
+  "相模原市": "https://www.city.sagamihara.kanagawa.jp/kurashi/1026489/sumai/1026511/1016822.html",
+  "箱根町": "https://www.hakonetown-akiyabank.com/house",
+  "小田原市": "https://ie-sagami.jp/search_odawara/",
+  "南足柄市": "https://ie-sagami.jp/search_minamiashigara/",
+  "真鶴町": "https://www.town.manazuru.kanagawa.jp/soshiki/toshikeikaku/toshikeikaku/2079.html",
+  "湯河原町": "https://ie-sagami.jp/search_yugawara/",
+  "里まっち": "https://satomatch.net/",
+ },
+ "aichi3": {
+  "新城市": "https://www.city.shinshiro.lg.jp/kurashi/jyutaku-tochi/index.html",
+  "豊根村": "https://www.vill.toyone.aichi.jp/news.html",
+  "豊田市": "https://www.city.toyota.aichi.jp/kurashi/sumai/akiya/index.html",
+  "おいでん": "https://www.oiden-sanson.jp/",
+ },
+}
+
+
 def main():
+    if "--r3" in sys.argv:
+        OUT.mkdir(parents=True, exist_ok=True)
+        for pref, d in ROUND3.items():
+            res = {}
+            for name, url in d.items():
+                res[name] = ss.crawl(name, url)
+                print(pref, name, len(res[name]))
+            (OUT / f"items_{pref}.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+        return
     OUT.mkdir(parents=True, exist_ok=True)
     try:
         al = aichi_links()
