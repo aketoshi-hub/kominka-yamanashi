@@ -1,3 +1,139 @@
 {
- "munis": []
+ "munis": [
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/01okayama.html",
+   "title": "岡山市｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/02kurashiki.html",
+   "title": "倉敷市｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/03tsuyama.html",
+   "title": "津山市｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/04tamano.html",
+   "title": "玉野市｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/05kasaoka.html",
+   "title": "笠岡市｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/06ibara.html",
+   "title": "井原市｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/07soja.html",
+   "title": "総社市｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/08takahashi.html",
+   "title": "高梁市｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/09niimi.html",
+   "title": "新見市｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/10bizen.html",
+   "title": "備前市｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/11setouchi.html",
+   "title": "瀬戸内市｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/12akaiwa.html",
+   "title": "赤磐市｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/13maniwa.html",
+   "title": "真庭市｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/14mimasaka.html",
+   "title": "美作市｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/15asakuchi.html",
+   "title": "浅口市｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/16wake.html",
+   "title": "和気町｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/17hayashima.html",
+   "title": "早島町｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/18satosho.html",
+   "title": "里庄町｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/19yakage.html",
+   "title": "矢掛町｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/20shinjo.html",
+   "title": "新庄村｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/21kagamino.html",
+   "title": "鏡野町｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/22shoo.html",
+   "title": "勝央町｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/23nagi.html",
+   "title": "奈義町｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/24nishiawakura.html",
+   "title": "西粟倉村｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/25kumenan.html",
+   "title": "久米南町｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/26misaki.html",
+   "title": "美咲町｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  },
+  {
+   "url": "https://www.okayama-iju.jp/info-municipality/27kibichuo.html",
+   "title": "吉備中央町｜市町村の情報｜岡山県移住ポータルサイト おかやま晴れの国ぐらし｜移住・定住支援（岡山県）",
+   "akiya": []
+  }
+ ]
 }
