@@ -119,6 +119,10 @@ def main():
             r["checks"] = check(p, t)
             g = GONE.search(unicodedata.normalize("NFKC", t))
             r["status"] = "ok" if all(v for v in r["checks"].values()) else "mismatch"
+            if r["status"] == "mismatch":
+                d = ROOT / "data" / "verify_src"
+                d.mkdir(exist_ok=True)
+                (d / f'{p["id"]}.txt').write_text(unicodedata.normalize("NFKC", t)[:20000], encoding="utf-8")
             if g:
                 r["gone_word"] = g.group(0)
                 i = g.start()
