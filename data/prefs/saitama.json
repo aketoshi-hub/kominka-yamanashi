@@ -1,0 +1,27 @@
+{
+ "pref": "埼玉県",
+ "slug": "saitama",
+ "center": [36.0, 139.15],
+ "zoom": 10,
+ "lead": "池袋から1時間半の奥武蔵と、養蚕で栄えた秩父の山里。杉皮葺きの百年の家や、蚕を飼った部屋の残る家が、100万円台から出ている県。",
+ "muni_intro": "いま古民家が出ている市町だけを並べた。数字は掲載中の古民家の件数。県内のほかの空き家は、県のページにある市町村の空き家バンク一覧から探せる。",
+ "extra_note": "埼玉県の空き家バンクは市町村ごと。秩父地域の1市4町は<a href=\"https://chichibuakiyabank.com/\" target=\"_blank\" rel=\"noopener\">ちちぶ空き家バンク</a>にまとめて載っている。県は<a href=\"https://www.pref.saitama.lg.jp/a1107/akiyabanku.html\" target=\"_blank\" rel=\"noopener\">空き家バンクのページ</a>で各市町村のバンクを案内している。",
+ "nobank": "{name}の空き家は、市町の窓口にたずねてください。",
+ "nobank_url": "https://www.pref.saitama.lg.jp/a1107/akiyabanku.html",
+ "nobank_label": "埼玉県 市町村の空き家バンク一覧",
+ "desc": "埼玉県で買える古民家を市町別に。飯能市の空き家バンクと、ちちぶ空き家バンク（小鹿野町・皆野町）から、築年・傷み・道と水を改修目線で整理。",
+ "refs": [],
+ "regions": [
+  {"name": "秩父", "desc": "秩父盆地とそのまわりの山里。小鹿野町・皆野町", "munis": ["小鹿野町", "皆野町"]},
+  {"name": "西部", "desc": "飯能市の奥、高麗川と入間川の上流（奥武蔵）", "munis": ["飯能市"]}
+ ],
+ "munis": {
+  "小鹿野町": {"slug": "ogano", "bank": "ちちぶ空き家バンク（小鹿野町）", "office": "ちちぶ空き家バンク事務局（秩父地域おもてなし観光公社）", "tel": "0494-25-0088", "url": "https://chichibuakiyabank.com/property", "url_label": "ちちぶ空き家バンクの物件一覧", "note": "物件の案内と契約は各物件の不動産会社。小鹿野町には空き家改修の補助（2分の1、上限60万円）がある"},
+  "皆野町": {"slug": "minano", "bank": "ちちぶ空き家バンク（皆野町）", "office": "ちちぶ空き家バンク事務局（秩父地域おもてなし観光公社）", "tel": "0494-25-0088", "url": "https://chichibuakiyabank.com/property", "url_label": "ちちぶ空き家バンクの物件一覧", "note": "物件の案内と契約は各物件の不動産会社"},
+  "飯能市": {"slug": "hanno", "bank": "飯能市空き家バンク", "office": "建設部 建築課", "tel": "042-986-5078", "url": "https://www.city.hanno.lg.jp/kurashi_seikatsukankyo/akiya_reform/akiyabank/3962.html"}
+ },
+ "sources": {
+  "chichibu": {"name": "ちちぶ空き家バンク", "url": "https://chichibuakiyabank.com/property", "office": "各物件の不動産会社（事務局 0494-25-0088）", "tel": "", "how": "サイトで利用者登録をしてから、物件ページのフォームで問い合わせ。電話での問い合わせを受けない業者が多い", "checked": "2026-12-09"},
+  "hanno": {"name": "飯能市 空き家バンク", "url": "https://www.city.hanno.lg.jp/kurashi_seikatsukankyo/akiya_reform/akiyabank/3962.html", "office": "飯能市 建築課", "tel": "042-986-5078", "how": "市の建築課へ電話。内覧には利用者登録が必要", "checked": "2026-12-09"}
+ }
+}
