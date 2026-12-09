@@ -34,7 +34,7 @@ def page(lang, path, title, body, desc, path_for, extra_head="", scripts=""):
 <title>{e(full)}</title><meta name="description" content="{e(desc)}"><meta name="robots" content="noindex,nofollow">
 {hreflang_tags(path_for)}{B.FONTS}<style>{B.CSS}{CSS2}</style>{extra_head}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="/{lang}/">{e(u["site"])}<small>{e(u["tagline"])}</small></a>{switcher(lang, path_for)}</div></header>
-<main class="wrap"><p class="sample">{e(u["sample"])}</p>{body}</main>
+<main class="wrap">{body}<p class="sample">{e(u["sample"])}</p></main>
 <footer><div class="wrap"><p>{e(u["not_official"])}</p><p>{e(u["footer"])}</p></div></footer>{scripts}</body></html>"""
     out = B.OUT / lang / path
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -115,7 +115,15 @@ def build_all():
         for p, t in items:
             prop_page(lang, p, t)
         pf = lambda k: "/" if k == "ja" else f"/{k}/"
-        body = f'''<section style="margin:26px 0 10px"><h1 style="font-size:32px;line-height:1.35">{e(u["hero_title"])}</h1><p style="max-width:720px">{e(u["hero_lead"])}</p></section>
+        sp = B.site_photos()
+        if sp:
+            im0 = sp["images"][0]
+            cover = f'''<section class="cover"><img src="/static/{im0["file"]}" alt="{e(u["cover_alt"])}"><div class="tx"><div class="nm">{e(u["site"])}</div><h1>{e(u["hero_title"])}</h1></div><div class="cr">{e(u["cover_note"])} <a href="{e(sp["credit_url"])}" target="_blank" rel="noopener">Nakamura Architects</a></div></section>'''
+            proc = "".join(f'<figure><img src="/static/photos/_site/process/{i:02d}.jpg" alt="{e(a)}" loading="lazy"><figcaption><b>{i}</b>{e(a)}<span>{e(b)}</span></figcaption></figure>' for i, (a, b) in enumerate(u["steps"], 1))
+            strip = f'''<h2>{e(u["case_title"])}</h2><p style="color:var(--ink2);margin-top:0">{e(u["case_lead"])}</p><div class="proc">{proc}</div><h3 style="margin:22px 0 0">{e(u["case_after"])}</h3><div class="strip">{"".join(f'<img src="/static/{im["file"]}" alt="" loading="lazy">' for im in sp["images"][1:5])}</div><p class="credit">{e(u["case_credit"])} (<a href="{e(sp["credit_url"])}" target="_blank" rel="noopener">{e(u["case_link"])}</a>)</p>'''
+        else:
+            cover, strip = f'<section class="hero"><h1>{e(u["hero_title"])}</h1></section>', ""
+        body = f'''{cover}<section style="margin:26px 0 10px"><p style="max-width:720px">{e(u["hero_lead"])}</p></section>{strip}
 <h2>{e(u["list_title"])}</h2><div class="grid">{"".join(card(lang, p, t) for p, t in items)}</div>'''
         page(lang, "index.html", u["site"], body, u["hero_lead"][:150], pf)
     return len(LANGS)
