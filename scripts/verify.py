@@ -1,0 +1,136 @@
+"""掲載内容の確認（Actions で実行）。物件ごとに元の掲載（ページかPDF）を読み直し、
+値段・延床・土地面積・築年・物件番号・所在地が元の文にあるかを照らす。成約・掲載終了の言葉や、ページが消えたかも見る。
+結果は data/verify.json。build.py は「消えた」「数字が合わない」物件を公開しない（data/verify_ok.json で人が確かめた項目は通す）。
+  python scripts/verify.py            全件
+  python scripts/verify.py ID ID ...  指定の物件だけ
+"""
+from __future__ import annotations
+import json, re, sys, time, unicodedata, urllib.error
+from datetime import datetime, timezone, timedelta
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from collect_kyoto import get  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+PROPS = ROOT / "data" / "properties.json"
+OUT = ROOT / "data" / "verify.json"
+JST = timezone(timedelta(hours=9))
+GONE = re.compile(r"成約済|成約しました|契約済|売約済|商談中|掲載(は)?終了|募集(は)?終了|この物件は(現在)?(公開|掲載)されていません|お探しのページ(は|が)見つかりません")
+
+
+def norm(t):
+    t = unicodedata.normalize("NFKC", t or "")
+    return re.sub(r"\s+", "", t).replace(",", "").replace("，", "")
+
+
+def source_text(p):
+    u = p.get("pdf") or p.get("url")
+    if not u:
+        return None, None, "元の掲載のアドレスがない"
+    try:
+        b, final, ct = get(u, 90)
+    except urllib.error.HTTPError as ex:
+        return u, None, f"HTTP {ex.code}"
+    except Exception as ex:
+        return u, None, str(ex)[:120]
+    if u.lower().endswith(".pdf") or "pdf" in (ct or ""):
+        import fitz
+        doc = fitz.open(stream=b, filetype="pdf")
+        return u, " ".join(pg.get_text("text") for pg in doc), None
+    from bs4 import BeautifulSoup
+    s = BeautifulSoup(b, "html.parser")
+    for t in s(["script", "style"]):
+        t.decompose()
+    return u, s.get_text(" ", strip=True), None
+
+
+def num_forms(x):
+    x = float(x)
+    out = {f"{x:g}", f"{x:.2f}", f"{x:.1f}"}
+    if x == int(x):
+        out.add(str(int(x)))
+    return out
+
+
+def era_forms(y):
+    out = {str(y)}
+    for name, short, start in (("明治", "M", 1868), ("大正", "T", 1912), ("昭和", "S", 1926)):
+        n = y - start + 1
+        if 1 <= n <= 64:
+            out |= {f"{name}{n}", f"{short}{n}"}
+            if n == 1:
+                out.add(f"{name}元")
+    return out
+
+
+def check(p, t):
+    nt = norm(t)
+    c = {}
+    if p.get("price"):
+        pr = int(p["price"]) if float(p["price"]) == int(p["price"]) else p["price"]
+        c["price"] = any(f in nt for f in (f"{pr}万", f"{int(float(pr) * 10000)}円", f"{int(float(pr) * 10000)}"))
+    else:
+        nums = re.findall(r"\d+(?:\.\d+)?", norm(p.get("price_text", "")).replace("千", "000"))
+        if "万" in p.get("price_text", "") and "月" in p.get("price_text", ""):
+            m = re.search(r"月(\d+)万(\d)千", norm(p["price_text"]))
+            yen = int(m.group(1)) * 10000 + int(m.group(2)) * 1000 if m else None
+            m2 = re.search(r"月(\d+(?:\.\d+)?)万円", norm(p["price_text"]))
+            yen = yen or (int(float(m2.group(1)) * 10000) if m2 else None)
+            if yen:
+                c["price"] = str(yen) in nt or f"{yen / 10000:g}万" in nt
+        elif re.search(r"月(\d+)円", norm(p.get("price_text", ""))):
+            c["price"] = re.search(r"月(\d+)円", norm(p["price_text"])).group(1) in nt
+    for k in ("floor_area", "land_area"):
+        if p.get(k):
+            c[k] = any(f in nt for f in num_forms(p[k]))
+    if p.get("year"):
+        c["year"] = any(f in nt for f in era_forms(p["year"]))
+    no = re.sub(r"^(物件番号|登録番号|物件登録番号|ページID)\s*", "", p.get("src_no", ""))
+    if no and not no.startswith("ページ"):
+        nn = norm(no)
+        digits = re.findall(r"\d+", nn)
+        c["src_no"] = nn in nt or (bool(digits) and all(d in nt for d in digits))
+    pl = norm(re.sub(r"（.*?）|\(.*?\)", "", p.get("place", "")).split(" ")[-1])
+    pl = re.sub(r"^(葵区|清水区)", "", pl)
+    if pl:
+        c["place"] = pl in nt or pl.replace("大字", "") in nt
+    return c
+
+
+def main():
+    props = json.loads(PROPS.read_text(encoding="utf-8"))
+    ids = set(sys.argv[1:])
+    old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
+    res = dict(old) if ids else {}
+    cache = {}
+    for p in props:
+        if ids and p["id"] not in ids:
+            continue
+        u = p.get("pdf") or p.get("url")
+        if u not in cache:
+            cache[u] = source_text(p)
+            time.sleep(0.8)
+        u, t, err = cache[u]
+        r = {"url": u, "checked": datetime.now(JST).strftime("%Y-%m-%d %H:%M")}
+        if err:
+            r["status"] = "gone" if re.match(r"HTTP (404|410)", err) else "error"
+            r["error"] = err
+        else:
+            r["checks"] = check(p, t)
+            g = GONE.search(unicodedata.normalize("NFKC", t))
+            r["status"] = "ok" if all(v for v in r["checks"].values()) else "mismatch"
+            if g:
+                r["gone_word"] = g.group(0)
+                i = g.start()
+                r["gone_ctx"] = unicodedata.normalize("NFKC", t)[max(0, i - 60): i + 40]
+        res[p["id"]] = r
+        print(p["id"], r["status"], {k: v for k, v in r.get("checks", {}).items() if not v}, r.get("gone_word", ""), r.get("error", ""))
+    OUT.write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    st = {}
+    for r in res.values():
+        st[r["status"]] = st.get(r["status"], 0) + 1
+    print("summary", st)
+
+
+if __name__ == "__main__":
+    main()
