@@ -149,6 +149,8 @@ def main():
                 r["gone_word"] = g.group(0)
                 i = g.start()
                 r["gone_ctx"] = unicodedata.normalize("NFKC", t)[max(0, i - 60): i + 40]
+                if r["status"] == "mismatch":
+                    r["status"] = "gone"
         res[p["id"]] = r
         print(p["id"], r["status"], {k: v for k, v in r.get("checks", {}).items() if not v}, r.get("gone_word", ""), r.get("error", ""))
     OUT.write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
