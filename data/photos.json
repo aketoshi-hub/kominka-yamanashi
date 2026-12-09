@@ -5357,6 +5357,108 @@
      "h": 387
     }
    ]
+  },
+  "tokyo-hinohara-32": {
+   "credit": "写真：檜原村 空家登録物件の資料",
+   "credit_url": "https://www.vill.hinohara.tokyo.jp/cmsfiles/contents/0000000/581/oozawa32-3.pdf",
+   "images": [
+    {
+     "file": "photos/tokyo-hinohara-32/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 450
+    },
+    {
+     "file": "photos/tokyo-hinohara-32/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 967
+    }
+   ]
+  },
+  "tokyo-hinohara-31": {
+   "credit": "写真：檜原村 空家登録物件の資料",
+   "credit_url": "https://www.vill.hinohara.tokyo.jp/cmsfiles/contents/0000000/581/shimomotogou31-2.pdf",
+   "images": [
+    {
+     "file": "photos/tokyo-hinohara-31/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 769,
+     "h": 432
+    },
+    {
+     "file": "photos/tokyo-hinohara-31/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 769,
+     "h": 432
+    },
+    {
+     "file": "photos/tokyo-hinohara-31/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 769,
+     "h": 432
+    },
+    {
+     "file": "photos/tokyo-hinohara-31/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1257
+    }
+   ]
+  },
+  "tokyo-hinohara-19": {
+   "credit": "写真：檜原村 空家登録物件の資料",
+   "credit_url": "https://www.vill.hinohara.tokyo.jp/cmsfiles/contents/0000000/581/mitsugou19.pdf",
+   "images": [
+    {
+     "file": "photos/tokyo-hinohara-19/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 779,
+     "h": 519
+    },
+    {
+     "file": "photos/tokyo-hinohara-19/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 527,
+     "h": 352
+    },
+    {
+     "file": "photos/tokyo-hinohara-19/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 771,
+     "h": 514
+    },
+    {
+     "file": "photos/tokyo-hinohara-19/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 766,
+     "h": 511
+    },
+    {
+     "file": "photos/tokyo-hinohara-19/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 918,
+     "h": 671
+    },
+    {
+     "file": "photos/tokyo-hinohara-19/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 836,
+     "h": 425
+    }
+   ]
   }
  }
 }
