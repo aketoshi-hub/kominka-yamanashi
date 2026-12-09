@@ -1,0 +1,14 @@
+[
+ {
+  "url": "https://www.pref.aichi.jp/soshiki/jutakukeikaku/akiya-support.html",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "url": "https://www.pref.aichi.jp/shinshiroshitara/okumikawa/index.html",
+  "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+ },
+ {
+  "url": "https://www.pref.aichi.jp/soshiki/shinshiroshitara/0000081017.html",
+  "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+ }
+]
