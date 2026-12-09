@@ -1,0 +1,35 @@
+{
+ "新城市": [
+  {
+   "list": "https://www.city.shinshiro.lg.jp/kurashi/jyutaku-tochi/index.html",
+   "text": "移住・定住 宅地分譲 市営住宅 耐震 空き家 市有地の売却・貸付"
+  },
+  {
+   "muni": "新城市",
+   "link": "市有地の売却・貸付",
+   "url": "https://www.city.shinshiro.lg.jp/kurashi/jyutaku-tochi/shiyuchi/index.html",
+   "title": "市有地の売却・貸付：新城市",
+   "text": "市有地（長篠字丸井）を売却します 市有地の貸付情報",
+   "imgs": [],
+   "pdfs": []
+  }
+ ],
+ "豊根村": [
+  {
+   "list": "https://www.vill.toyone.aichi.jp/news.html",
+   "text": "新着一覧 更新日：2024年04月01日 ページID： 463 新着情報 NEW! 現在、新着情報はございません。"
+  }
+ ],
+ "豊田市": [
+  {
+   "list": "https://www.city.toyota.aichi.jp/kurashi/sumai/akiya/index.html",
+   "error": "HTTP Error 404: Not Found"
+  }
+ ],
+ "おいでん": [
+  {
+   "list": "https://www.oiden-sanson.jp/",
+   "error": "<urlopen error [Errno -2] Name or service not known>"
+  }
+ ]
+}
