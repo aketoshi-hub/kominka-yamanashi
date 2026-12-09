@@ -16139,5 +16139,425 @@
     ]
    }
   ]
+ },
+ "hiroshima-takehara-219": {
+  "plans": [],
+  "cands": [],
+  "error": "unknown url type: 'null'"
+ },
+ "hiroshima-hatsukaichi-r4b-15": {
+  "plans": [],
+  "cands": [
+   {
+    "tmp": "/home/runner/work/kominka-yamanashi/kominka-yamanashi/data/raw/plans/review/hiroshima-hatsukaichi-r4b-15/pdf1-p1.jpg",
+    "page": 1,
+    "src": "pdf1",
+    "how": "pdf-page"
+   }
+  ],
+  "pdf": [
+   {
+    "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/pdfs/23b460b5-719d-47c6-8142-5f266ed10dc5",
+    "pages": 1,
+    "hit_pages": [],
+    "text_chars": [
+     0
+    ]
+   }
+  ]
+ },
+ "hiroshima-miyoshi-284": {
+  "plans": [],
+  "cands": [],
+  "error": "unknown url type: 'null'"
+ },
+ "hiroshima-kitahiroshima-398": {
+  "plans": [
+   {
+    "tmp": "/home/runner/work/kominka-yamanashi/kominka-yamanashi/data/raw/plans/review/hiroshima-kitahiroshima-398/pdf1-p1.jpg",
+    "page": 1,
+    "src": "pdf1",
+    "how": "pdf-text"
+   }
+  ],
+  "cands": [
+   {
+    "tmp": "/home/runner/work/kominka-yamanashi/kominka-yamanashi/data/raw/plans/review/hiroshima-kitahiroshima-398/pdf1-p2.jpg",
+    "page": 2,
+    "src": "pdf1",
+    "how": "pdf-page"
+   },
+   {
+    "tmp": "/home/runner/work/kominka-yamanashi/kominka-yamanashi/data/raw/plans/review/hiroshima-kitahiroshima-398/pdf1-p3.jpg",
+    "page": 3,
+    "src": "pdf1",
+    "how": "pdf-page"
+   }
+  ],
+  "pdf": [
+   {
+    "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/pdfs/cd7e70f8-9bcf-4177-9dcc-cba6a86aa2ae",
+    "pages": 3,
+    "hit_pages": [
+     1
+    ],
+    "text_chars": [
+     978,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ "hiroshima-akitakata-686": {
+  "plans": [],
+  "cands": [],
+  "error": "unknown url type: 'null'"
+ },
+ "hiroshima-miyoshi-286": {
+  "plans": [],
+  "cands": [],
+  "error": "unknown url type: 'null'"
+ },
+ "hiroshima-akitakata-666": {
+  "plans": [],
+  "cands": [],
+  "error": "unknown url type: 'null'"
+ },
+ "hiroshima-mihara-325": {
+  "plans": [],
+  "cands": [],
+  "error": "unknown url type: 'null'"
+ },
+ "hiroshima-kitahiroshima-369": {
+  "plans": [
+   {
+    "tmp": "/home/runner/work/kominka-yamanashi/kominka-yamanashi/data/raw/plans/review/hiroshima-kitahiroshima-369/pdf1-p1.jpg",
+    "page": 1,
+    "src": "pdf1",
+    "how": "pdf-text"
+   }
+  ],
+  "cands": [],
+  "pdf": [
+   {
+    "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/documents/db8d2c0b-7b3b-44ee-af33-a2bfa69ab7bd",
+    "pages": 1,
+    "hit_pages": [
+     1
+    ],
+    "text_chars": [
+     1039
+    ]
+   }
+  ]
+ },
+ "hiroshima-takehara-225": {
+  "plans": [],
+  "cands": [],
+  "error": "unknown url type: 'null'"
+ },
+ "hiroshima-miyoshi-233": {
+  "plans": [],
+  "cands": [],
+  "error": "unknown url type: 'null'"
+ },
+ "hiroshima-miyoshi-261": {
+  "plans": [],
+  "cands": [],
+  "error": "unknown url type: 'null'"
+ },
+ "hiroshima-kitahiroshima-568": {
+  "plans": [],
+  "cands": [],
+  "error": "unknown url type: 'null'"
+ },
+ "hiroshima-mihara-335": {
+  "plans": [],
+  "cands": [],
+  "error": "unknown url type: 'null'"
+ },
+ "hiroshima-higashihiroshima-b26-017": {
+  "plans": [],
+  "cands": [
+   {
+    "tmp": "/home/runner/work/kominka-yamanashi/kominka-yamanashi/data/raw/plans/review/hiroshima-higashihiroshima-b26-017/pdf1-p1.jpg",
+    "page": 1,
+    "src": "pdf1",
+    "how": "pdf-page"
+   }
+  ],
+  "pdf": [
+   {
+    "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/documents/788cfda6-3cb6-4639-805f-02bd6d9d13d2",
+    "pages": 1,
+    "hit_pages": [],
+    "text_chars": [
+     76
+    ]
+   }
+  ]
+ },
+ "hiroshima-mihara-315": {
+  "plans": [],
+  "cands": [],
+  "error": "unknown url type: 'null'"
+ },
+ "hiroshima-kitahiroshima-559": {
+  "plans": [],
+  "cands": [],
+  "error": "unknown url type: 'null'"
+ },
+ "hiroshima-kitahiroshima-541": {
+  "plans": [
+   {
+    "tmp": "/home/runner/work/kominka-yamanashi/kominka-yamanashi/data/raw/plans/review/hiroshima-kitahiroshima-541/pdf1-p1.jpg",
+    "page": 1,
+    "src": "pdf1",
+    "how": "pdf-text"
+   }
+  ],
+  "cands": [],
+  "pdf": [
+   {
+    "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/documents/fac0c3db-43f7-4193-b053-d5deafa62179",
+    "pages": 1,
+    "hit_pages": [
+     1
+    ],
+    "text_chars": [
+     1060
+    ]
+   }
+  ]
+ },
+ "hiroshima-kitahiroshima-558": {
+  "plans": [
+   {
+    "tmp": "/home/runner/work/kominka-yamanashi/kominka-yamanashi/data/raw/plans/review/hiroshima-kitahiroshima-558/pdf1-p1.jpg",
+    "page": 1,
+    "src": "pdf1",
+    "how": "pdf-text"
+   }
+  ],
+  "cands": [],
+  "pdf": [
+   {
+    "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/documents/4ccc11a2-3b17-4a31-911a-87b85187ae59",
+    "pages": 1,
+    "hit_pages": [
+     1
+    ],
+    "text_chars": [
+     1016
+    ]
+   }
+  ]
+ },
+ "hiroshima-miyoshi-168": {
+  "plans": [],
+  "cands": [],
+  "error": "unknown url type: 'null'"
+ },
+ "hiroshima-kitahiroshima-516": {
+  "plans": [],
+  "cands": [],
+  "error": "unknown url type: 'null'"
+ },
+ "hiroshima-miyoshi-276": {
+  "plans": [],
+  "cands": [],
+  "error": "unknown url type: 'null'"
+ },
+ "hiroshima-miyoshi-240": {
+  "plans": [],
+  "cands": [],
+  "error": "unknown url type: 'null'"
+ },
+ "hiroshima-miyoshi-190": {
+  "plans": [],
+  "cands": [],
+  "error": "unknown url type: 'null'"
+ },
+ "hiroshima-miyoshi-215": {
+  "plans": [],
+  "cands": [
+   {
+    "tmp": "/home/runner/work/kominka-yamanashi/kominka-yamanashi/data/raw/plans/review/hiroshima-miyoshi-215/pdf1-p1.jpg",
+    "page": 1,
+    "src": "pdf1",
+    "how": "pdf-page"
+   }
+  ],
+  "pdf": [
+   {
+    "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/pdfs/e361f0a4-2395-4dea-978f-43acde4813c5",
+    "pages": 1,
+    "hit_pages": [],
+    "text_chars": [
+     0
+    ]
+   }
+  ]
+ },
+ "hiroshima-sera-6-12": {
+  "plans": [],
+  "cands": [],
+  "error": "unknown url type: 'null'"
+ },
+ "hiroshima-kitahiroshima-527": {
+  "plans": [
+   {
+    "tmp": "/home/runner/work/kominka-yamanashi/kominka-yamanashi/data/raw/plans/review/hiroshima-kitahiroshima-527/pdf1-p1.jpg",
+    "page": 1,
+    "src": "pdf1",
+    "how": "pdf-text"
+   }
+  ],
+  "cands": [],
+  "pdf": [
+   {
+    "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/documents/2184bcbf-bc8d-4643-b64c-155c52e36e7f",
+    "pages": 1,
+    "hit_pages": [
+     1
+    ],
+    "text_chars": [
+     990
+    ]
+   }
+  ]
+ },
+ "hiroshima-kitahiroshima-496": {
+  "plans": [
+   {
+    "tmp": "/home/runner/work/kominka-yamanashi/kominka-yamanashi/data/raw/plans/review/hiroshima-kitahiroshima-496/pdf1-p1.jpg",
+    "page": 1,
+    "src": "pdf1",
+    "how": "pdf-text"
+   }
+  ],
+  "cands": [],
+  "pdf": [
+   {
+    "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/documents/d41fbf04-16fb-457f-bfd7-318502c1135b",
+    "pages": 1,
+    "hit_pages": [
+     1
+    ],
+    "text_chars": [
+     1027
+    ]
+   }
+  ]
+ },
+ "hiroshima-akitakata-116": {
+  "plans": [],
+  "cands": [
+   {
+    "tmp": "/home/runner/work/kominka-yamanashi/kominka-yamanashi/data/raw/plans/review/hiroshima-akitakata-116/pdf1-p1.jpg",
+    "page": 1,
+    "src": "pdf1",
+    "how": "pdf-page"
+   }
+  ],
+  "pdf": [
+   {
+    "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/pdfs/f27eefb2-e0c1-4187-88f7-308527866633",
+    "pages": 1,
+    "hit_pages": [],
+    "text_chars": [
+     0
+    ]
+   }
+  ]
+ },
+ "hiroshima-takehara-131": {
+  "plans": [],
+  "cands": [
+   {
+    "tmp": "/home/runner/work/kominka-yamanashi/kominka-yamanashi/data/raw/plans/review/hiroshima-takehara-131/img1.jpg",
+    "url": "https://minto-hiroshima.jp/cmn/img/section/case/title.png",
+    "alt": "空き家ポテンシャル",
+    "white": 0.45,
+    "how": "img-white"
+   }
+  ],
+  "html": {
+   "pdfs": [],
+   "imgs": [
+    [
+     "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/839bc7be-2e8e-46fe-8948-81ae54693c76",
+     ""
+    ],
+    [
+     "https://minto-hiroshima.jp/cmn/img/section/case/title.png",
+     "空き家ポテンシャル"
+    ],
+    [
+     "https://minto-hiroshima.jp/cmn/img/section/case/deco01_sp.png",
+     "この物件はこう活かせそう"
+    ],
+    [
+     "https://minto-hiroshima.jp/cmn/img/section/case/deco01.png",
+     "この物件はこう活かせそう"
+    ],
+    [
+     "https://minto-hiroshima.jp/cmn/img/icon/star_bk.jpg",
+     "お気に入りでソートする"
+    ],
+    [
+     "https://minto-hiroshima.jp/cmn/img/icon/map.png",
+     "地域でソートする"
+    ],
+    [
+     "https://minto-hiroshima.jp/cmn/img/global/goTop.png",
+     "TOPに戻る"
+    ]
+   ]
+  },
+  "pdf": []
+ },
+ "hiroshima-akiota-334": {
+  "plans": [],
+  "cands": [
+   {
+    "tmp": "/home/runner/work/kominka-yamanashi/kominka-yamanashi/data/raw/plans/review/hiroshima-akiota-334/pdf1-p1.jpg",
+    "page": 1,
+    "src": "pdf1",
+    "how": "pdf-page"
+   }
+  ],
+  "pdf": [
+   {
+    "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/pdfs/9f1af8cb-b0cf-4086-a2f6-8b52265c1768",
+    "pages": 1,
+    "hit_pages": [],
+    "text_chars": [
+     125
+    ]
+   }
+  ]
+ },
+ "hiroshima-takehara-169": {
+  "plans": [],
+  "cands": [
+   {
+    "tmp": "/home/runner/work/kominka-yamanashi/kominka-yamanashi/data/raw/plans/review/hiroshima-takehara-169/pdf1-p1.jpg",
+    "page": 1,
+    "src": "pdf1",
+    "how": "pdf-page"
+   }
+  ],
+  "pdf": [
+   {
+    "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/pdfs/77ebb3e8-b34d-4416-a403-2a0a650abfde",
+    "pages": 1,
+    "hit_pages": [],
+    "text_chars": [
+     0
+    ]
+   }
+  ]
  }
 }
