@@ -25,6 +25,9 @@ def year_of(s):
 
 def parse(body):
     b = re.sub(r"\s+", " ", body)
+    for l in LAB:  # 「構 造」「敷 地面積」のように字の間に空白がある書き方をそろえる
+        if len(l) > 1:
+            b = re.sub(r"(?<!\S)" + r" ?".join(map(re.escape, l)) + r"(?=\s)", l, b)
     i = max(b.find("akiya information bank"), b.find("登録番号"), 0)
     core = b[i:]
     j = core.find("マップ")
