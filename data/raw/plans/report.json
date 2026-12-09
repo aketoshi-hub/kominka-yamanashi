@@ -14494,7 +14494,50 @@
     "how": "pdf-text"
    }
   ],
-  "cands": [],
+  "cands": [
+   {
+    "tmp": "/home/runner/work/kominka-yamanashi/kominka-yamanashi/data/raw/plans/review/shizuoka-tamakawa31/pdf1-p2.jpg",
+    "page": 2,
+    "src": "pdf1",
+    "how": "pdf-page"
+   },
+   {
+    "tmp": "/home/runner/work/kominka-yamanashi/kominka-yamanashi/data/raw/plans/review/shizuoka-tamakawa31/pdf1-p3.jpg",
+    "page": 3,
+    "src": "pdf1",
+    "how": "pdf-page"
+   },
+   {
+    "tmp": "/home/runner/work/kominka-yamanashi/kominka-yamanashi/data/raw/plans/review/shizuoka-tamakawa31/pdf1-p4.jpg",
+    "page": 4,
+    "src": "pdf1",
+    "how": "pdf-page"
+   },
+   {
+    "tmp": "/home/runner/work/kominka-yamanashi/kominka-yamanashi/data/raw/plans/review/shizuoka-tamakawa31/pdf1-p5.jpg",
+    "page": 5,
+    "src": "pdf1",
+    "how": "pdf-page"
+   },
+   {
+    "tmp": "/home/runner/work/kominka-yamanashi/kominka-yamanashi/data/raw/plans/review/shizuoka-tamakawa31/pdf1-p6.jpg",
+    "page": 6,
+    "src": "pdf1",
+    "how": "pdf-page"
+   },
+   {
+    "tmp": "/home/runner/work/kominka-yamanashi/kominka-yamanashi/data/raw/plans/review/shizuoka-tamakawa31/pdf1-p7.jpg",
+    "page": 7,
+    "src": "pdf1",
+    "how": "pdf-page"
+   },
+   {
+    "tmp": "/home/runner/work/kominka-yamanashi/kominka-yamanashi/data/raw/plans/review/shizuoka-tamakawa31/pdf1-p8.jpg",
+    "page": 8,
+    "src": "pdf1",
+    "how": "pdf-page"
+   }
+  ],
   "pdf": [
    {
     "url": "https://www.city.shizuoka.lg.jp/documents/51152/tamakawa31_bukenjoho.pdf",
@@ -14974,22 +15017,514 @@
  "saitama-chichibu-25132": {
   "plans": [],
   "cands": [],
-  "error": "<urlopen error timed out>"
+  "html": {
+   "pdfs": [],
+   "imgs": [
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/10/IMG_2324.jpeg",
+     "表外観①"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/10/IMG_2327.jpeg",
+     "土間玄関"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/10/IMG_2329.jpeg",
+     "眺めが良い居間居間"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/10/IMG_2332.jpeg",
+     "昭和の襖の和室和室"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/10/IMG_2330.jpeg",
+     "多少の荷物あり和室"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/10/IMG_2334.jpeg",
+     "台所"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/10/IMG_2335.jpeg",
+     "階段付近"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/10/IMG_2337.jpeg",
+     "お蚕部屋"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/10/IMG_2325-1.jpeg",
+     "母屋となり離れ"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/10/IMG_2342.jpeg",
+     "残存物あり玄関"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/10/IMG_2343.jpeg",
+     "居間"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/10/IMG_2346.jpeg",
+     "子供ｽﾍﾟｰｽ２間続き"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/10/IMG_2347.jpeg",
+     "眺めの良いベランダ"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/10/IMG_2353.jpeg",
+     "外部別棟風呂"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/10/IMG_2352.jpeg",
+     "外部別棟トイレ"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/10/IMG_2359.jpeg",
+     "坂下車庫"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/icon/parking@2x.png",
+     "駐車場あり"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/icon/kitchen_garden@2x.png",
+     "家庭菜園できる"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/lifestyle/life_style_thumb_01@2x.jpg?ver=2",
+     "ゆったり週末暮らし"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/lifestyle/life_style_thumb_02@2x.jpg?ver=2",
+     "のびのび子育て"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/lifestyle/life_style_thumb_03@2x.jpg?ver=2",
+     "豊かな自然"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/lifestyle/life_style_thumb_04@2x.jpg?ver=2",
+     "広々庭付き・畑付き"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/lifestyle/life_style_thumb_05@2x.jpg?ver=2",
+     "生活に便利・街中ライフ"
+    ]
+   ]
+  },
+  "pdf": []
  },
  "saitama-chichibu-19669": {
   "plans": [],
   "cands": [],
-  "error": "<urlopen error timed out>"
+  "html": {
+   "pdfs": [],
+   "imgs": [
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/01/R8.2小鹿野移住支援金チラシ_1.jpg",
+     ""
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/01/R8.2小鹿野移住支援金チラシ_2.jpg",
+     ""
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/icon/parking@2x.png",
+     "駐車場あり"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/icon/hot_spring@2x.png",
+     "温泉近く"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/icon/kitchen_garden@2x.png",
+     "家庭菜園できる"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/icon/old_house@2x.png",
+     "古民家"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/lifestyle/life_style_thumb_01@2x.jpg?ver=2",
+     "ゆったり週末暮らし"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/lifestyle/life_style_thumb_02@2x.jpg?ver=2",
+     "のびのび子育て"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/lifestyle/life_style_thumb_03@2x.jpg?ver=2",
+     "豊かな自然"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/lifestyle/life_style_thumb_04@2x.jpg?ver=2",
+     "広々庭付き・畑付き"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/lifestyle/life_style_thumb_05@2x.jpg?ver=2",
+     "生活に便利・街中ライフ"
+    ]
+   ]
+  },
+  "pdf": []
  },
  "saitama-chichibu-21970": {
   "plans": [],
   "cands": [],
-  "error": "<urlopen error timed out>"
+  "html": {
+   "pdfs": [],
+   "imgs": [
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/01/IMG_6399.jpeg",
+     ""
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/01/IMG_6409.jpeg",
+     ""
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/01/IMG_6398.jpeg",
+     ""
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/01/IMG_6400.jpeg",
+     ""
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/01/IMG_6403.jpeg",
+     ""
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/01/IMG_6402.jpeg",
+     ""
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/01/IMG_6401.jpeg",
+     ""
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/01/IMG_6404.jpeg",
+     ""
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/01/IMG_6405.jpeg",
+     ""
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/01/IMG_6406.jpeg",
+     ""
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/01/IMG_6408.jpeg",
+     ""
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/icon/parking@2x.png",
+     "駐車場あり"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/icon/hot_spring@2x.png",
+     "温泉近く"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/icon/old_house@2x.png",
+     "古民家"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/lifestyle/life_style_thumb_01@2x.jpg?ver=2",
+     "ゆったり週末暮らし"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/lifestyle/life_style_thumb_02@2x.jpg?ver=2",
+     "のびのび子育て"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/lifestyle/life_style_thumb_03@2x.jpg?ver=2",
+     "豊かな自然"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/lifestyle/life_style_thumb_04@2x.jpg?ver=2",
+     "広々庭付き・畑付き"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/lifestyle/life_style_thumb_05@2x.jpg?ver=2",
+     "生活に便利・街中ライフ"
+    ]
+   ]
+  },
+  "pdf": []
  },
  "saitama-chichibu-23175": {
   "plans": [],
   "cands": [],
-  "error": "<urlopen error timed out>"
+  "html": {
+   "pdfs": [],
+   "imgs": [
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8237.jpg",
+     "外観"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/05/20260602_134904.jpg",
+     "外観"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8239.jpg",
+     "外観"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8255.jpg",
+     "建物外観"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8259.jpg",
+     "家庭菜園"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/05/20260602_134722.jpg",
+     "外観"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/05/20260602_134850.jpg",
+     "外観"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8240.jpg",
+     "建物外観"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/05/20260602_134655.jpg",
+     "建物外観"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8257.jpg",
+     "建物外観"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8256.jpg",
+     "建物外観"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8245.jpg",
+     "建物外観"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8242.jpg",
+     "建物外観"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8241.jpg",
+     "建物外観"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8246.jpg",
+     "玄関前"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8253.jpg",
+     "玄関前"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8251.jpg",
+     "建物外観"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8250.jpg",
+     "建物外観"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8252.jpg",
+     "ガレージ外観"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8247.jpg",
+     "物置"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8248.jpg",
+     "物置"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8243.jpg",
+     "物置"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/05/20260602_134757.jpg",
+     "外観"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8238.jpg",
+     "ガレージ外観"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8258.jpg",
+     "ガレージ外観と家庭菜園"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/05/20260602_134703.jpg",
+     "ガレージ外観"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/05/20260602_134645.jpg",
+     "ガレージ外観"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/05/20260602_134901.jpg",
+     "ガレージ外観"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/05/20260602_134806.jpg",
+     "家庭菜園"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8236.jpg",
+     "外観"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8235.jpg",
+     "外観"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8262.jpg",
+     "家庭菜園"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8244.jpg",
+     "家庭菜園"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8263.jpg",
+     "家庭菜園"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8261.jpg",
+     "家庭菜園"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8254.jpg",
+     "家庭菜園"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8249.jpg",
+     "物置と浦山"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8221.jpg",
+     "玄関内部"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8222.jpg",
+     "玄関内部"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8220.jpg",
+     "居間"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8219.jpg",
+     "居間"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8209.jpg",
+     "８畳和室"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8207.jpg",
+     "８畳和室"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8208.jpg",
+     "８畳和室"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8213.jpg",
+     "６畳洋室"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8205.jpg",
+     "納戸"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8210.jpg",
+     "納戸"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8212.jpg",
+     "納戸"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8211.jpg",
+     "納戸"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8204.jpg",
+     "手洗い"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8218.jpg",
+     "台所"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8217.jpg",
+     "台所"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8214.jpg",
+     "台所"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8215.jpg",
+     "浴室"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8216.jpg",
+     "洗面台"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/04/DSCN8203.jpg",
+     "トイレ"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/uploads/2026/05/20260602_134638.jpg",
+     "量水器ボックス"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/icon/parking@2x.png",
+     "駐車場あり"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/icon/net_optical@2x.png",
+     "ネット光回線"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/icon/kitchen_garden@2x.png",
+     "家庭菜園できる"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/lifestyle/life_style_thumb_01@2x.jpg?ver=2",
+     "ゆったり週末暮らし"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/lifestyle/life_style_thumb_02@2x.jpg?ver=2",
+     "のびのび子育て"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/lifestyle/life_style_thumb_03@2x.jpg?ver=2",
+     "豊かな自然"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/lifestyle/life_style_thumb_04@2x.jpg?ver=2",
+     "広々庭付き・畑付き"
+    ],
+    [
+     "https://chichibuakiyabank.com/wp-content/themes/chichibuakiya/img/lifestyle/life_style_thumb_05@2x.jpg?ver=2",
+     "生活に便利・街中ライフ"
+    ]
+   ]
+  },
+  "pdf": []
  },
  "aichi-toyota-asahi-123": {
   "plans": [
