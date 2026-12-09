@@ -55,7 +55,16 @@ ROUND3 = {
 }
 
 
+TB = "https://www.city.toyota.aichi.jp/sumaikankyo/sumaitochi/teiju/1073799/ijyubank/1028003/"
+ROUND4 = {"aichi4": {"旭": TB + "1028004.html", "足助": TB + "1028005.html", "稲武": TB + "1028006.html", "小原": TB + "1028007.html",
+                     "下山": TB + "1028008.html", "石野": TB + "1028009.html", "松平": TB + "1028010.html", "藤岡": TB + "1028012.html"}}
+
+
 def main():
+    if "--r4" in sys.argv:
+        ROUND3.clear()
+        ROUND3.update(ROUND4)
+        sys.argv.append("--r3")
     if "--r3" in sys.argv:
         OUT.mkdir(parents=True, exist_ok=True)
         for pref, d in ROUND3.items():
