@@ -7928,7 +7928,7 @@
     },
     {
      "file": "photos/hiroshima-takehara-219/03.jpg",
-     "caption": "",
+     "caption": "間取り図",
      "plan": true,
      "w": 1400,
      "h": 990
@@ -8120,6 +8120,13 @@
      "plan": false,
      "w": 1024,
      "h": 768
+    },
+    {
+     "file": "photos/hiroshima-hatsukaichi-r4b-15/plan-p1.jpg",
+     "caption": "間取り図（物件資料）",
+     "plan": true,
+     "w": 1800,
+     "h": 1391
     }
    ]
   },
@@ -8192,8 +8199,8 @@
     },
     {
      "file": "photos/hiroshima-miyoshi-284/10.jpg",
-     "caption": "",
-     "plan": false,
+     "caption": "間取り図",
+     "plan": true,
      "w": 982,
      "h": 546
     }
@@ -8268,8 +8275,8 @@
     },
     {
      "file": "photos/hiroshima-akitakata-686/10.jpg",
-     "caption": "",
-     "plan": false,
+     "caption": "間取り図",
+     "plan": true,
      "w": 1001,
      "h": 619
     }
@@ -8365,8 +8372,8 @@
     },
     {
      "file": "photos/hiroshima-miyoshi-286/13.jpg",
-     "caption": "",
-     "plan": false,
+     "caption": "間取り図",
+     "plan": true,
      "w": 1180,
      "h": 588
     }
@@ -8441,7 +8448,7 @@
     },
     {
      "file": "photos/hiroshima-akitakata-666/10.jpg",
-     "caption": "",
+     "caption": "間取り図",
      "plan": true,
      "w": 571,
      "h": 459
@@ -8461,7 +8468,7 @@
     },
     {
      "file": "photos/hiroshima-mihara-325/02.jpg",
-     "caption": "",
+     "caption": "間取り図",
      "plan": true,
      "w": 569,
      "h": 373
@@ -8695,6 +8702,13 @@
      "plan": false,
      "w": 400,
      "h": 300
+    },
+    {
+     "file": "photos/hiroshima-kitahiroshima-369/plan-p1.jpg",
+     "caption": "間取り図（物件資料）",
+     "plan": true,
+     "w": 846,
+     "h": 586
     }
    ]
   },
@@ -8702,6 +8716,13 @@
    "credit": "写真：ひろしま空き家バンク みんと。（広島県）の物件情報",
    "credit_url": "https://minto-hiroshima.jp/akiya/details/?id=cmvyo2y590f2avn90jjiaoo1w",
    "images": [
+    {
+     "file": "photos/hiroshima-takehara-225/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
     {
      "file": "photos/hiroshima-takehara-225/01.jpg",
      "caption": "",
@@ -8718,13 +8739,6 @@
     },
     {
      "file": "photos/hiroshima-takehara-225/03.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 1400,
-     "h": 1050
-    },
-    {
-     "file": "photos/hiroshima-takehara-225/04.jpg",
      "caption": "",
      "plan": false,
      "w": 1400,
@@ -8983,8 +8997,8 @@
     },
     {
      "file": "photos/hiroshima-miyoshi-233/14.jpg",
-     "caption": "",
-     "plan": false,
+     "caption": "間取り図",
+     "plan": true,
      "w": 763,
      "h": 440
     }
@@ -9101,7 +9115,7 @@
     },
     {
      "file": "photos/hiroshima-miyoshi-261/16.jpg",
-     "caption": "",
+     "caption": "間取り図",
      "plan": true,
      "w": 1045,
      "h": 766
@@ -9316,7 +9330,7 @@
     },
     {
      "file": "photos/hiroshima-mihara-335/02.jpg",
-     "caption": "",
+     "caption": "間取り図",
      "plan": true,
      "w": 569,
      "h": 256
@@ -9445,6 +9459,13 @@
      "plan": false,
      "w": 605,
      "h": 807
+    },
+    {
+     "file": "photos/hiroshima-higashihiroshima-b26-017/plan-p1.jpg",
+     "caption": "間取り図（物件資料）",
+     "plan": true,
+     "w": 1406,
+     "h": 1988
     }
    ]
   },
@@ -9468,7 +9489,7 @@
     },
     {
      "file": "photos/hiroshima-mihara-315/03.jpg",
-     "caption": "",
+     "caption": "間取り図",
      "plan": true,
      "w": 569,
      "h": 268
@@ -9799,6 +9820,13 @@
      "plan": false,
      "w": 400,
      "h": 300
+    },
+    {
+     "file": "photos/hiroshima-kitahiroshima-541/plan-p1.jpg",
+     "caption": "間取り図（物件資料）",
+     "plan": true,
+     "w": 846,
+     "h": 586
     }
    ]
   },
@@ -9945,6 +9973,13 @@
      "plan": false,
      "w": 400,
      "h": 300
+    },
+    {
+     "file": "photos/hiroshima-kitahiroshima-558/plan-p1.jpg",
+     "caption": "間取り図（物件資料）",
+     "plan": true,
+     "w": 846,
+     "h": 586
     }
    ]
   },
@@ -10052,7 +10087,7 @@
     },
     {
      "file": "photos/hiroshima-miyoshi-168/16.jpg",
-     "caption": "",
+     "caption": "間取り図",
      "plan": true,
      "w": 1400,
      "h": 990
@@ -10218,7 +10253,7 @@
     },
     {
      "file": "photos/hiroshima-miyoshi-276/11.jpg",
-     "caption": "",
+     "caption": "間取り図",
      "plan": true,
      "w": 1400,
      "h": 990
@@ -10267,7 +10302,7 @@
     },
     {
      "file": "photos/hiroshima-miyoshi-276/18.jpg",
-     "caption": "",
+     "caption": "間取り図",
      "plan": true,
      "w": 1400,
      "h": 989
@@ -10385,8 +10420,8 @@
     },
     {
      "file": "photos/hiroshima-miyoshi-240/16.jpg",
-     "caption": "",
-     "plan": false,
+     "caption": "間取り図",
+     "plan": true,
      "w": 1400,
      "h": 1042
     }
@@ -10475,7 +10510,7 @@
     },
     {
      "file": "photos/hiroshima-miyoshi-190/12.jpg",
-     "caption": "",
+     "caption": "間取り図",
      "plan": true,
      "w": 1087,
      "h": 815
@@ -10562,6 +10597,13 @@
      "plan": false,
      "w": 1400,
      "h": 1050
+    },
+    {
+     "file": "photos/hiroshima-miyoshi-215/plan-p1.jpg",
+     "caption": "間取り図（物件資料）",
+     "plan": true,
+     "w": 1800,
+     "h": 1273
     }
    ]
   },
@@ -10606,7 +10648,7 @@
     },
     {
      "file": "photos/hiroshima-sera-6-12/06.jpg",
-     "caption": "",
+     "caption": "間取り図",
      "plan": true,
      "w": 1400,
      "h": 842
@@ -10672,6 +10714,13 @@
      "plan": false,
      "w": 400,
      "h": 300
+    },
+    {
+     "file": "photos/hiroshima-kitahiroshima-527/plan-p1.jpg",
+     "caption": "間取り図（物件資料）",
+     "plan": true,
+     "w": 846,
+     "h": 586
     }
    ]
   },
@@ -10720,6 +10769,13 @@
      "plan": false,
      "w": 640,
      "h": 480
+    },
+    {
+     "file": "photos/hiroshima-kitahiroshima-496/plan-p1.jpg",
+     "caption": "間取り図（物件資料）",
+     "plan": true,
+     "w": 846,
+     "h": 586
     }
    ]
   },
@@ -10754,6 +10810,13 @@
      "plan": false,
      "w": 700,
      "h": 525
+    },
+    {
+     "file": "photos/hiroshima-akitakata-116/plan-p1.jpg",
+     "caption": "間取り図（物件資料）",
+     "plan": true,
+     "w": 1536,
+     "h": 930
     }
    ]
   },
@@ -10833,8 +10896,8 @@
     },
     {
      "file": "photos/hiroshima-takehara-131/11.jpg",
-     "caption": "",
-     "plan": false,
+     "caption": "間取り図",
+     "plan": true,
      "w": 521,
      "h": 501
     }
@@ -10920,6 +10983,13 @@
      "plan": false,
      "w": 1400,
      "h": 1049
+    },
+    {
+     "file": "photos/hiroshima-akiota-334/plan-p1.jpg",
+     "caption": "間取り図（物件資料）",
+     "plan": true,
+     "w": 1800,
+     "h": 1273
     }
    ]
   },
@@ -10989,6 +11059,13 @@
      "plan": false,
      "w": 1400,
      "h": 960
+    },
+    {
+     "file": "photos/hiroshima-takehara-169/plan-p1.jpg",
+     "caption": "間取り図（物件資料）",
+     "plan": true,
+     "w": 1800,
+     "h": 1273
     }
    ]
   }
