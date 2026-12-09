@@ -13021,6 +13021,1497 @@
      "h": 450
     }
    ]
+  },
+  "chiba-minamiboso-152": {
+   "credit": "写真：南房総市空き家バンクの物件情報",
+   "credit_url": "https://www.minamibosocity-iju.jp/vacant/4138/",
+   "images": [
+    {
+     "file": "photos/chiba-minamiboso-152/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/chiba-minamiboso-152/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/chiba-minamiboso-152/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/chiba-minamiboso-152/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/chiba-minamiboso-152/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/chiba-minamiboso-152/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/chiba-minamiboso-152/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/chiba-minamiboso-152/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/chiba-minamiboso-152/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/chiba-minamiboso-152/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/chiba-minamiboso-152/11.jpg",
+     "caption": "間取り図",
+     "plan": true,
+     "w": 736,
+     "h": 586
+    }
+   ]
+  },
+  "chiba-chonan-80": {
+   "credit": "写真：長南町空き家バンクの物件情報",
+   "credit_url": "https://www.town.chonan.chiba.jp/wp-content/uploads/2022/04/e0af721f5de3e16bee0db2086dc94627.pdf",
+   "images": [
+    {
+     "file": "photos/chiba-chonan-80/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 577,
+     "h": 433
+    },
+    {
+     "file": "photos/chiba-chonan-80/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 572,
+     "h": 429
+    },
+    {
+     "file": "photos/chiba-chonan-80/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 583,
+     "h": 437
+    },
+    {
+     "file": "photos/chiba-chonan-80/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 577,
+     "h": 433
+    },
+    {
+     "file": "photos/chiba-chonan-80/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 585,
+     "h": 439
+    },
+    {
+     "file": "photos/chiba-chonan-80/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 579,
+     "h": 434
+    },
+    {
+     "file": "photos/chiba-chonan-80/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 572,
+     "h": 429
+    },
+    {
+     "file": "photos/chiba-chonan-80/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 572,
+     "h": 429
+    },
+    {
+     "file": "photos/chiba-chonan-80/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 557,
+     "h": 418
+    },
+    {
+     "file": "photos/chiba-chonan-80/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 572,
+     "h": 429
+    },
+    {
+     "file": "photos/chiba-chonan-80/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 572,
+     "h": 429
+    },
+    {
+     "file": "photos/chiba-chonan-80/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 572,
+     "h": 429
+    },
+    {
+     "file": "photos/chiba-chonan-80/13.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 572,
+     "h": 429
+    },
+    {
+     "file": "photos/chiba-chonan-80/14.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 572,
+     "h": 429
+    },
+    {
+     "file": "photos/chiba-chonan-80/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1400,
+     "h": 991
+    }
+   ]
+  },
+  "chiba-chonan-82": {
+   "credit": "写真：長南町空き家バンクの物件情報",
+   "credit_url": "https://www.town.chonan.chiba.jp/wp-content/uploads/2026/05/39239bd1ab04d910fe34e2ddcdf2dfbe.pdf",
+   "images": [
+    {
+     "file": "photos/chiba-chonan-82/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 577,
+     "h": 433
+    },
+    {
+     "file": "photos/chiba-chonan-82/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 572,
+     "h": 429
+    },
+    {
+     "file": "photos/chiba-chonan-82/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 584,
+     "h": 438
+    },
+    {
+     "file": "photos/chiba-chonan-82/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 578,
+     "h": 433
+    },
+    {
+     "file": "photos/chiba-chonan-82/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 585,
+     "h": 439
+    },
+    {
+     "file": "photos/chiba-chonan-82/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 579,
+     "h": 434
+    },
+    {
+     "file": "photos/chiba-chonan-82/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 572,
+     "h": 429
+    },
+    {
+     "file": "photos/chiba-chonan-82/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 572,
+     "h": 429
+    },
+    {
+     "file": "photos/chiba-chonan-82/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 587,
+     "h": 440
+    },
+    {
+     "file": "photos/chiba-chonan-82/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 572,
+     "h": 429
+    },
+    {
+     "file": "photos/chiba-chonan-82/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 509,
+     "h": 382
+    },
+    {
+     "file": "photos/chiba-chonan-82/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 572,
+     "h": 429
+    },
+    {
+     "file": "photos/chiba-chonan-82/13.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 572,
+     "h": 429
+    },
+    {
+     "file": "photos/chiba-chonan-82/14.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 587,
+     "h": 440
+    },
+    {
+     "file": "photos/chiba-chonan-82/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1400,
+     "h": 991
+    },
+    {
+     "file": "photos/chiba-chonan-82/52.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1400,
+     "h": 991
+    }
+   ]
+  },
+  "okayama-kumenan-185": {
+   "credit": "写真：久米南町 移住ノススメの物件情報",
+   "credit_url": "https://www.town.kumenan.lg.jp/iju/property/185.html",
+   "images": [
+    {
+     "file": "photos/okayama-kumenan-185/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    }
+   ]
+  },
+  "okayama-kumenan-176": {
+   "credit": "写真：久米南町 移住ノススメの物件情報",
+   "credit_url": "https://www.town.kumenan.lg.jp/iju/property/176.html",
+   "images": [
+    {
+     "file": "photos/okayama-kumenan-176/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    }
+   ]
+  },
+  "okayama-kumenan-015": {
+   "credit": "写真：久米南町 移住ノススメの物件情報",
+   "credit_url": "https://www.town.kumenan.lg.jp/iju/property/015.html",
+   "images": [
+    {
+     "file": "photos/okayama-kumenan-015/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    }
+   ]
+  },
+  "okayama-kumenan-174": {
+   "credit": "写真：久米南町 移住ノススメの物件情報",
+   "credit_url": "https://www.town.kumenan.lg.jp/iju/property/174.html",
+   "images": [
+    {
+     "file": "photos/okayama-kumenan-174/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    }
+   ]
+  },
+  "okayama-kumenan-145": {
+   "credit": "写真：久米南町 移住ノススメの物件情報",
+   "credit_url": "https://www.town.kumenan.lg.jp/iju/property/145.html",
+   "images": [
+    {
+     "file": "photos/okayama-kumenan-145/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 933
+    }
+   ]
+  },
+  "okayama-kumenan-169": {
+   "credit": "写真：久米南町 移住ノススメの物件情報",
+   "credit_url": "https://www.town.kumenan.lg.jp/iju/property/169.html",
+   "images": [
+    {
+     "file": "photos/okayama-kumenan-169/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 870
+    }
+   ]
+  },
+  "okayama-kumenan-166": {
+   "credit": "写真：久米南町 移住ノススメの物件情報",
+   "credit_url": "https://www.town.kumenan.lg.jp/iju/property/166.html",
+   "images": [
+    {
+     "file": "photos/okayama-kumenan-166/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1210,
+     "h": 908
+    }
+   ]
+  },
+  "okayama-kumenan-162": {
+   "credit": "写真：久米南町 移住ノススメの物件情報",
+   "credit_url": "https://www.town.kumenan.lg.jp/iju/property/162.html",
+   "images": [
+    {
+     "file": "photos/okayama-kumenan-162/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    }
+   ]
+  },
+  "okayama-ibara-b0317": {
+   "credit": "写真：井原市 空き家・空き農地バンク（井原Life）の物件情報",
+   "credit_url": "https://ibaragurashi.jp/house-detail/akiya/eb34cd74ee04e0e9434d9044b09ef8d5454042a3.html",
+   "images": [
+    {
+     "file": "photos/okayama-ibara-b0317/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0317/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0317/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1867
+    },
+    {
+     "file": "photos/okayama-ibara-b0317/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1054
+    },
+    {
+     "file": "photos/okayama-ibara-b0317/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0317/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0317/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0317/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1867
+    },
+    {
+     "file": "photos/okayama-ibara-b0317/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1867
+    },
+    {
+     "file": "photos/okayama-ibara-b0317/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0317/11.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1400,
+     "h": 1459
+    }
+   ]
+  },
+  "okayama-ibara-b0226": {
+   "credit": "写真：井原市 空き家・空き農地バンク（井原Life）の物件情報",
+   "credit_url": "https://ibaragurashi.jp/house-detail/akiya/B0226.html",
+   "images": [
+    {
+     "file": "photos/okayama-ibara-b0226/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0226/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0226/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 914
+    },
+    {
+     "file": "photos/okayama-ibara-b0226/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0226/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0226/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0226/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1867
+    },
+    {
+     "file": "photos/okayama-ibara-b0226/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1867
+    },
+    {
+     "file": "photos/okayama-ibara-b0226/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0226/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0226/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0226/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0226/13.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1867
+    },
+    {
+     "file": "photos/okayama-ibara-b0226/14.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1867
+    },
+    {
+     "file": "photos/okayama-ibara-b0226/15.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0226/16.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1867
+    },
+    {
+     "file": "photos/okayama-ibara-b0226/17.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1400,
+     "h": 1877
+    }
+   ]
+  },
+  "okayama-ibara-b0190": {
+   "credit": "写真：井原市 空き家・空き農地バンク（井原Life）の物件情報",
+   "credit_url": "https://ibaragurashi.jp/house-detail/akiya/B0190.html",
+   "images": [
+    {
+     "file": "photos/okayama-ibara-b0190/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0190/02.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1073,
+     "h": 1877
+    },
+    {
+     "file": "photos/okayama-ibara-b0190/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0190/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0190/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0190/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0190/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0190/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0190/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0190/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0190/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0190/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0190/13.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0190/14.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0190/15.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0190/16.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    }
+   ]
+  },
+  "okayama-ibara-b0313": {
+   "credit": "写真：井原市 空き家・空き農地バンク（井原Life）の物件情報",
+   "credit_url": "https://ibaragurashi.jp/house-detail/akiya/8011e16133fb1046f34299257ecbb3e0d6a62c71.html",
+   "images": [
+    {
+     "file": "photos/okayama-ibara-b0313/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1490
+    },
+    {
+     "file": "photos/okayama-ibara-b0313/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0313/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0313/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0313/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0313/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1867
+    },
+    {
+     "file": "photos/okayama-ibara-b0313/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1867
+    },
+    {
+     "file": "photos/okayama-ibara-b0313/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1867
+    },
+    {
+     "file": "photos/okayama-ibara-b0313/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1867
+    },
+    {
+     "file": "photos/okayama-ibara-b0313/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0313/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 844
+    },
+    {
+     "file": "photos/okayama-ibara-b0313/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0313/13.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1400,
+     "h": 2050
+    }
+   ]
+  },
+  "okayama-ibara-b0312": {
+   "credit": "写真：井原市 空き家・空き農地バンク（井原Life）の物件情報",
+   "credit_url": "https://ibaragurashi.jp/house-detail/akiya/ada0141c19d93757c9d61753330d9406fcd8ea79.html",
+   "images": [
+    {
+     "file": "photos/okayama-ibara-b0312/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0312/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0312/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0312/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0312/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0312/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0312/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0312/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1867
+    },
+    {
+     "file": "photos/okayama-ibara-b0312/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0312/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0312/11.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1400,
+     "h": 1477
+    }
+   ]
+  },
+  "okayama-ibara-b0309": {
+   "credit": "写真：井原市 空き家・空き農地バンク（井原Life）の物件情報",
+   "credit_url": "https://ibaragurashi.jp/house-detail/akiya/4f8b68bdf8a890e615f2d5c4d17e92bddf7f546b.html",
+   "images": [
+    {
+     "file": "photos/okayama-ibara-b0309/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0309/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0309/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0309/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0309/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0309/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0309/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0309/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0309/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0309/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1867
+    },
+    {
+     "file": "photos/okayama-ibara-b0309/11.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1400,
+     "h": 985
+    }
+   ]
+  },
+  "okayama-ibara-b0186": {
+   "credit": "写真：井原市 空き家・空き農地バンク（井原Life）の物件情報",
+   "credit_url": "https://ibaragurashi.jp/house-detail/akiya/B0186.html",
+   "images": [
+    {
+     "file": "photos/okayama-ibara-b0186/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0186/02.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1400,
+     "h": 1427
+    },
+    {
+     "file": "photos/okayama-ibara-b0186/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0186/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0186/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0186/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0186/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0186/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0186/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0186/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0186/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0186/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0186/13.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0186/14.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0186/15.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0186/16.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0186/17.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0186/18.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    }
+   ]
+  },
+  "okayama-ibara-b0239": {
+   "credit": "写真：井原市 空き家・空き農地バンク（井原Life）の物件情報",
+   "credit_url": "https://ibaragurashi.jp/house-detail/akiya/B0239.html",
+   "images": [
+    {
+     "file": "photos/okayama-ibara-b0239/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0239/02.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1400,
+     "h": 815
+    },
+    {
+     "file": "photos/okayama-ibara-b0239/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0239/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0239/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0239/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0239/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0239/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0239/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0239/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0239/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0239/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0239/13.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0239/14.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0239/15.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0239/16.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    }
+   ]
+  },
+  "okayama-ibara-b0263": {
+   "credit": "写真：井原市 空き家・空き農地バンク（井原Life）の物件情報",
+   "credit_url": "https://ibaragurashi.jp/house-detail/akiya/B0263.html",
+   "images": [
+    {
+     "file": "photos/okayama-ibara-b0263/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/okayama-ibara-b0263/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1653
+    },
+    {
+     "file": "photos/okayama-ibara-b0263/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/okayama-ibara-b0263/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/okayama-ibara-b0263/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/okayama-ibara-b0263/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/okayama-ibara-b0263/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/okayama-ibara-b0263/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/okayama-ibara-b0263/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/okayama-ibara-b0263/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/okayama-ibara-b0263/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/okayama-ibara-b0263/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/okayama-ibara-b0263/13.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/okayama-ibara-b0263/14.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/okayama-ibara-b0263/15.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    }
+   ]
+  },
+  "okayama-ibara-b0259": {
+   "credit": "写真：井原市 空き家・空き農地バンク（井原Life）の物件情報",
+   "credit_url": "https://ibaragurashi.jp/house-detail/akiya/B0259.html",
+   "images": [
+    {
+     "file": "photos/okayama-ibara-b0259/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0259/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0259/03.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1400,
+     "h": 1637
+    },
+    {
+     "file": "photos/okayama-ibara-b0259/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0259/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0259/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0259/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0259/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0259/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0259/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0259/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0259/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0259/13.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0259/14.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0259/15.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0259/16.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/okayama-ibara-b0259/17.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    }
+   ]
   }
  }
 }
