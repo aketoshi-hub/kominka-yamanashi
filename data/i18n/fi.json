@@ -85,9 +85,32 @@
   "長野県": "Nagano",
   "豊田市": "Toyotan kaupunki",
   "南丹市": "Nantanin kaupunki",
-  "栄村": "Sakaen kylä"
+  "栄村": "Sakaen kylä",
+  "山梨県": "Yamanashi",
+  "北杜市": "Hokuto"
  },
  "props": {
+  "hokuto-sudama-anadaira": {
+   "place": "Anadaira, Sudama-cho",
+   "title": "200 vuotta vanha kylänvanhimman talo ja jättimäinen jalavapylväs",
+   "price": "Hinta kysyttävä omistajalta hakemuksen jälkeen",
+   "built": "Noin 1820–1830 (suullisen perimätiedon mukaan)",
+   "eye": "Pylväät ovat aivan omaa luokkaansa. Noin 50 cm paksua keyaki-keskipylvästä on nykyään lähes mahdoton saada. Toinen kerros oli aikanaan silkkitoukkien kasvatushuone, joten ullakko on korkea – avaa se palkkeihin asti, ja talo herää eloon. Laske budjetti niin, että keittiö, kylpyhuone ja WC rakennetaan kokonaan uusiksi.",
+   "features": [
+    "Kerrotaan olleen kylänvanhimman (varakkaan maanviljelijän) talo",
+    "Sisähuoneessa koristesyvennys, kirjoitusnurkkaus ja kilpikonnakuvioinen ylikaiverrus",
+    "Savilattialla on yhä vanhat keittotulisijat (kamado)",
+    "Rekisteröidyksi kulttuuriperinnöksi hakemista harkitaan (marraskuu 2025)"
+   ],
+   "setting_note": "Vuoristokylä Sudamassa",
+   "cond_note": "Vuotoja ei ole ilmoitettu. Ulkoseinien rappaus on paikoin irronnut, lattiat ovat epätasaisia ja pihamuuri on vaurioitunut. Tarkastaja arvioi talon hyvin hoidetuksi 200-vuotiaaksi taloksi.",
+   "utilities": "Sähkö liitetty. Vanha WC ei ole käytössä.",
+   "hazard": "Asiakirjassa ei selvästi kerrota maanvyöryvyöhykkeestä. Tarkista aina vaarakartta.",
+   "annex": "Lisäksi erillinen maa-alue",
+   "law": "Ei kaavoitusta (rajaamaton kaava-alue)",
+   "office": "Yamanashin prefektuurin vanhojen talojen pankki",
+   "access": ""
+  },
   "aichi-toyota-asuke-99": {
    "place": "Asuke, Asuken alue",
    "title": "1880-luvun kauppiastalo suojellussa vanhassa kaupungissa",

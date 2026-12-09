@@ -92,7 +92,7 @@ def prop_page(lang, p, t):
     tel = p.get("tel") or src["tel"]
     gmap = f"https://www.google.com/maps/search/?api=1&query={p['lat']},{p['lng']}"
     body = f'''<div class="crumb" style="margin-top:14px"><a href="/{lang}/">{e(u["nav_top"])}</a> › {e(name(L, p["pref"]))} › {e(name(L, p["muni"]))}</div>
-<section class="pg-hero"><div><div class="crumb">{e(name(L, p["pref"]))} · {e(name(L, p["muni"]))} · {e(t["place"])} · No. {e(re.sub(r"^(物件登録番号|物件番号|登録番号)\s*", "", p.get("src_no", "")))}</div>
+<section class="pg-hero"><div><div class="crumb">{e(name(L, p["pref"]))} · {e(name(L, p["muni"]))} · {e(t["place"])} · No. {e(re.sub(r"^(物件登録番号|物件番号|登録番号|No\.)\s*", "", p.get("src_no", "")))}</div>
 <h1 style="font-size:28px">{e(t["title"])}</h1><div class="chips"><span class="chip c" style="background:{cc}">{e(u["cond_" + str(p["cond"])])}</span><span class="chip">{e(u["set_" + p["setting"]])}</span></div></div>
 <div class="pic">{pic}</div></section>
 <div class="tiles">{"".join(tiles)}</div>{gal}

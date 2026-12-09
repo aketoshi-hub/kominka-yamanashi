@@ -85,9 +85,32 @@
   "長野県": "Nagano",
   "豊田市": "Toyota City",
   "南丹市": "Nantan City",
-  "栄村": "Sakae Village"
+  "栄村": "Sakae Village",
+  "山梨県": "Yamanashi",
+  "北杜市": "Hokuto"
  },
  "props": {
+  "hokuto-sudama-anadaira": {
+   "place": "Anadaira, Sudama-cho",
+   "title": "A 200-year-old village headman's house with a giant zelkova pillar",
+   "price": "Price on request (ask the owner after applying)",
+   "built": "Around 1820–1830 (by oral tradition)",
+   "eye": "The pillars are in another class. A central zelkova pillar about 50 cm square is almost impossible to find today. Because the second floor was once a silkworm-raising room, the roof space is tall — open it up to the beams and the house comes alive. Plan the budget assuming the kitchen, bath and toilet are all built new.",
+   "features": [
+    "Said to be the house of a village headman (wealthy farmer)",
+    "Inner reception room with alcove, writing bay and tortoise-shell transom carving",
+    "Old cooking stoves (kamado) remain on the earthen floor",
+    "Application for Registered Tangible Cultural Property under consideration (as of Nov 2025)"
+   ],
+   "setting_note": "A mountain hamlet in Sudama",
+   "cond_note": "No roof leaks reported. Some plaster peeling on outer walls, uneven floors and a damaged wall around the yard. The surveyor rated it well cared for for a 200-year-old house.",
+   "utilities": "Electricity connected. The old toilet is out of use.",
+   "hazard": "The document does not clearly state hazard-zone status. Always check the hazard map.",
+   "annex": "Additional land included",
+   "law": "No zoning designation (non-delineated city planning area)",
+   "office": "Yamanashi Prefecture vacant kominka bank",
+   "access": ""
+  },
   "aichi-toyota-asuke-99": {
    "place": "Asuke, Asuke district",
    "title": "1880s merchant house in a protected old town",
