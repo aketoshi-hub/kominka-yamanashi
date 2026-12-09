@@ -5459,6 +5459,390 @@
      "h": 425
     }
    ]
+  },
+  "shizuoka-ikawa10": {
+   "credit": "写真：静岡市 中山間地域空き家情報バンクの物件資料",
+   "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/ikawa10_buken.pdf",
+   "images": [
+    {
+     "file": "photos/shizuoka-ikawa10/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 648,
+     "h": 612
+    }
+   ]
+  },
+  "shizuoka-ikawa13": {
+   "credit": "写真：静岡市 中山間地域空き家情報バンクの物件資料",
+   "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/ikawa13_bukenjoho.pdf",
+   "images": [
+    {
+     "file": "photos/shizuoka-ikawa13/01.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 731,
+     "h": 449
+    }
+   ]
+  },
+  "shizuoka-tamakawa31": {
+   "credit": "写真：静岡市 中山間地域空き家情報バンクの物件資料",
+   "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/tamakawa31_bukenjoho.pdf",
+   "images": []
+  },
+  "shizuoka-okawa5": {
+   "credit": "写真：静岡市 中山間地域空き家情報バンクの物件資料",
+   "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/okawa5_bukkenjoho.pdf",
+   "images": [
+    {
+     "file": "photos/shizuoka-okawa5/01.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 731,
+     "h": 481
+    }
+   ]
+  },
+  "shizuoka-okawa7": {
+   "credit": "写真：静岡市 中山間地域空き家情報バンクの物件資料",
+   "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/86f46ac0f1c546510a0d5417850908c756e8b820.pdf",
+   "images": []
+  },
+  "shizuoka-okawa8": {
+   "credit": "写真：静岡市 中山間地域空き家情報バンクの物件資料",
+   "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/70ee706051bca40b59f768128bb0f157f9bb4142.pdf",
+   "images": [
+    {
+     "file": "photos/shizuoka-okawa8/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 497,
+     "h": 394
+    },
+    {
+     "file": "photos/shizuoka-okawa8/02.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 433,
+     "h": 310
+    }
+   ]
+  },
+  "shizuoka-okochi1": {
+   "credit": "写真：静岡市 中山間地域空き家情報バンクの物件資料",
+   "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/84db34a12c4ff0e1f68dfd391fc1620194cbead7.pdf",
+   "images": [
+    {
+     "file": "photos/shizuoka-okochi1/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 565,
+     "h": 450
+    },
+    {
+     "file": "photos/shizuoka-okochi1/02.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 504,
+     "h": 379
+    }
+   ]
+  },
+  "shizuoka-sonota33": {
+   "credit": "写真：静岡市 中山間地域空き家情報バンクの物件資料",
+   "credit_url": "https://www.city.shizuoka.lg.jp/documents/51152/sonota33_bukkenjoho.pdf",
+   "images": [
+    {
+     "file": "photos/shizuoka-sonota33/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 417,
+     "h": 473
+    }
+   ]
+  },
+  "shizuoka-mori-130": {
+   "credit": "写真：森町 空き家・空き地バンクの物件資料",
+   "credit_url": "https://www.town.morimachi.shizuoka.jp/material/files/group/10/130_tanoubukkennsyousai.pdf",
+   "images": [
+    {
+     "file": "photos/shizuoka-mori-130/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 861,
+     "h": 515
+    },
+    {
+     "file": "photos/shizuoka-mori-130/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 779,
+     "h": 511
+    },
+    {
+     "file": "photos/shizuoka-mori-130/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 756,
+     "h": 517
+    },
+    {
+     "file": "photos/shizuoka-mori-130/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 734,
+     "h": 549
+    },
+    {
+     "file": "photos/shizuoka-mori-130/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 736,
+     "h": 540
+    },
+    {
+     "file": "photos/shizuoka-mori-130/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 734,
+     "h": 540
+    },
+    {
+     "file": "photos/shizuoka-mori-130/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 734,
+     "h": 542
+    },
+    {
+     "file": "photos/shizuoka-mori-130/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 736,
+     "h": 540
+    },
+    {
+     "file": "photos/shizuoka-mori-130/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 736,
+     "h": 540
+    }
+   ]
+  },
+  "shizuoka-matsuzaki-160": {
+   "credit": "写真：松崎町 空き家情報バンク（西伊豆松崎町移住ポータルサイト）の物件ページ",
+   "credit_url": "https://izu-iju.jp/sell/3972/",
+   "images": [
+    {
+     "file": "photos/shizuoka-matsuzaki-160/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "file": "photos/shizuoka-matsuzaki-160/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "file": "photos/shizuoka-matsuzaki-160/03.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1024,
+     "h": 724
+    },
+    {
+     "file": "photos/shizuoka-matsuzaki-160/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "file": "photos/shizuoka-matsuzaki-160/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 768
+    }
+   ]
+  },
+  "shizuoka-matsuzaki-159": {
+   "credit": "写真：松崎町 空き家情報バンク（西伊豆松崎町移住ポータルサイト）の物件ページ",
+   "credit_url": "https://izu-iju.jp/sell/3961/",
+   "images": [
+    {
+     "file": "photos/shizuoka-matsuzaki-159/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "file": "photos/shizuoka-matsuzaki-159/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "file": "photos/shizuoka-matsuzaki-159/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "file": "photos/shizuoka-matsuzaki-159/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "file": "photos/shizuoka-matsuzaki-159/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "file": "photos/shizuoka-matsuzaki-159/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "file": "photos/shizuoka-matsuzaki-159/07.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1024,
+     "h": 724
+    },
+    {
+     "file": "photos/shizuoka-matsuzaki-159/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 768
+    }
+   ]
+  },
+  "shizuoka-matsuzaki-105": {
+   "credit": "写真：松崎町 空き家情報バンク（西伊豆松崎町移住ポータルサイト）の物件ページ",
+   "credit_url": "https://izu-iju.jp/sell/2707/",
+   "images": [
+    {
+     "file": "photos/shizuoka-matsuzaki-105/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/shizuoka-matsuzaki-105/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/shizuoka-matsuzaki-105/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 960,
+     "h": 720
+    },
+    {
+     "file": "photos/shizuoka-matsuzaki-105/04.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 744,
+     "h": 846
+    },
+    {
+     "file": "photos/shizuoka-matsuzaki-105/05.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 559,
+     "h": 630
+    }
+   ]
+  },
+  "shizuoka-matsuzaki-133": {
+   "credit": "写真：松崎町 空き家情報バンク（西伊豆松崎町移住ポータルサイト）の物件ページ",
+   "credit_url": "https://izu-iju.jp/sell/542/",
+   "images": [
+    {
+     "file": "photos/shizuoka-matsuzaki-133/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 720,
+     "h": 480
+    },
+    {
+     "file": "photos/shizuoka-matsuzaki-133/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 720,
+     "h": 480
+    },
+    {
+     "file": "photos/shizuoka-matsuzaki-133/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 720,
+     "h": 480
+    },
+    {
+     "file": "photos/shizuoka-matsuzaki-133/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 720,
+     "h": 480
+    },
+    {
+     "file": "photos/shizuoka-matsuzaki-133/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 720,
+     "h": 480
+    },
+    {
+     "file": "photos/shizuoka-matsuzaki-133/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 720,
+     "h": 480
+    },
+    {
+     "file": "photos/shizuoka-matsuzaki-133/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 720,
+     "h": 480
+    },
+    {
+     "file": "photos/shizuoka-matsuzaki-133/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 720,
+     "h": 480
+    },
+    {
+     "file": "photos/shizuoka-matsuzaki-133/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 720,
+     "h": 480
+    }
+   ]
   }
  }
 }
