@@ -2041,31 +2041,29 @@
  },
  "hokkaido-otofuke-3059": {
   "url": "https://www.hokkaido-akiya.com/detail?id=3059",
-  "checked": "2026-12-10 01:45",
+  "checked": "2026-12-10 02:00",
   "checks": {
    "price": true,
-   "floor_area": false,
-   "land_area": true,
-   "year": true,
-   "src_no": true,
-   "place": true
-  },
-  "status": "mismatch"
- },
- "okayama-takahashi-267": {
-  "url": "https://takahashi-akiyabank.com/bank/267/",
-  "checked": "2026-12-10 01:45",
-  "checks": {
-   "price": false,
    "floor_area": true,
    "land_area": true,
    "year": true,
    "src_no": true,
    "place": true
   },
-  "status": "gone",
-  "gone_word": "契約済",
-  "gone_ctx": ",000万円 1,000~2,000万円 2,000万円以上 物件番号 交渉状況 指定なし 受付中 契約交渉中 内覧中 契約済 受付停止中 物件の特徴 上水道完備 下水道完備 浄化槽 汲取り 都市計画"
+  "status": "ok"
+ },
+ "okayama-takahashi-267": {
+  "url": "https://takahashi-akiyabank.com/bank/267/",
+  "checked": "2026-12-10 02:00",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
  },
  "okayama-takahashi-733": {
   "url": "https://takahashi-akiyabank.com/bank/733/",
@@ -2386,26 +2384,26 @@
  },
  "nara-shimoichi-si72": {
   "url": "https://shimoichi-akiyabank.com/bank/si72/",
-  "checked": "2026-12-10 01:46",
+  "checked": "2026-12-10 02:00",
   "checks": {
-   "price": false,
+   "price": true,
    "floor_area": true,
    "land_area": true,
    "src_no": true,
    "place": true
   },
-  "status": "mismatch"
+  "status": "ok"
  },
  "nara-shimoichi-si57": {
   "url": "https://shimoichi-akiyabank.com/bank/si57/",
-  "checked": "2026-12-10 01:46",
+  "checked": "2026-12-10 02:00",
   "checks": {
-   "price": false,
+   "price": true,
    "year": true,
    "src_no": true,
    "place": true
   },
-  "status": "mismatch"
+  "status": "ok"
  },
  "nara-tenkawa-t35": {
   "url": "https://tenkawa-akiyabank.com/bank/t35/",
@@ -2636,14 +2634,14 @@
  },
  "okayama-ibara-b0239": {
   "url": "https://ibaragurashi.jp/house-detail/akiya/B0239.html",
-  "checked": "2026-12-10 01:47",
+  "checked": "2026-12-10 02:00",
   "checks": {
-   "price": false,
+   "price": true,
    "year": true,
    "src_no": true,
    "place": true
   },
-  "status": "mismatch"
+  "status": "ok"
  },
  "okayama-ibara-b0263": {
   "url": "https://ibaragurashi.jp/house-detail/akiya/B0263.html",
@@ -2669,15 +2667,14 @@
  },
  "osaka-yao-1-005": {
   "url": "https://www.city.yao.osaka.jp/_res/projects/default_project/_page_/001/023/130/1-005.pdf",
-  "checked": "2026-12-10 01:47",
+  "checked": "2026-12-10 02:00",
   "checks": {
    "price": true,
    "floor_area": true,
    "year": true,
-   "src_no": true,
-   "place": false
+   "src_no": true
   },
-  "status": "mismatch"
+  "status": "ok"
  },
  "chiba-kamogawa-32313": {
   "url": "https://www.city.kamogawa.lg.jp/site/iju/32313.html",
@@ -2718,26 +2715,26 @@
  },
  "chiba-chonan-80": {
   "url": "https://www.town.chonan.chiba.jp/wp-content/uploads/2022/04/e0af721f5de3e16bee0db2086dc94627.pdf",
-  "checked": "2026-12-10 01:47",
+  "checked": "2026-12-10 02:00",
   "checks": {
    "price": true,
    "floor_area": true,
    "land_area": true,
-   "src_no": false,
+   "src_no": true,
    "place": true
   },
-  "status": "mismatch"
+  "status": "ok"
  },
  "chiba-chonan-82": {
   "url": "https://www.town.chonan.chiba.jp/wp-content/uploads/2026/05/39239bd1ab04d910fe34e2ddcdf2dfbe.pdf",
-  "checked": "2026-12-10 01:47",
+  "checked": "2026-12-10 02:00",
   "checks": {
    "price": true,
    "floor_area": true,
    "land_area": true,
-   "src_no": false,
+   "src_no": true,
    "place": true
   },
-  "status": "mismatch"
+  "status": "ok"
  }
 }
