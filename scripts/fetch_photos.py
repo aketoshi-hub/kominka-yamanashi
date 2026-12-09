@@ -1,7 +1,7 @@
 """data/photo_sources.json の写真を取り込み、site/static/photos/ と data/photos.json を作る（GitHub Actions で実行）。
 北杜市は _thumb を外した原寸を先に試す。県の物件資料はPDFから画像を抜き出す。
 """
-import io, json, sys, time, urllib.request
+import io, json, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 from PIL import Image
 
@@ -11,6 +11,7 @@ UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit
 
 
 def get(url):
+    url = urllib.parse.quote(url, safe=":/?&=%#~+,;@!$'()*[]")  # 日本語のファイル名（南房総市など）
     req = urllib.request.Request(url, headers=UA)
     with urllib.request.urlopen(req, timeout=60) as r:
         return r.read()
@@ -81,6 +82,23 @@ def fetch_pdf(key, url, limit=14):
     return out
 
 
+def fetch_plan_pages(key, urls, start):
+    """間取り図だけのPDF（長南町の「物件間取り」など）を、ページごと画像にして間取り図として足す。"""
+    import fitz
+    out, n = [], start
+    for u in urls:
+        try:
+            doc = fitz.open(stream=get(u), filetype="pdf")
+            for page in list(doc)[:4]:
+                n += 1
+                size = save(page.get_pixmap(dpi=150).tobytes("png"), OUT / key / f"{n:02d}.jpg", small_ok=True)
+                if size:
+                    out.append({"file": f"photos/{key}/{n:02d}.jpg", "caption": "間取り図（元の掲載のPDF）", "plan": True, "w": size[0], "h": size[1]})
+        except Exception as ex:
+            print("skip plan pdf", key, u, ex, file=sys.stderr)
+    return out
+
+
 def main():
     src = json.load(open(ROOT / "data" / "photo_sources.json", encoding="utf-8"))
     res = {"site": {"credit": src["site"]["credit"], "credit_url": src["site"]["credit_url"], "images": fetch_list("_site", src["site"]["images"])}, "props": {}}
@@ -92,6 +110,8 @@ def main():
             continue
         try:
             imgs = fetch_pdf(key, s["pdf"]) if s.get("pdf") else fetch_list(key, s["images"])
+            if s.get("plan_pages"):
+                imgs += fetch_plan_pages(key, s["plan_pages"], 50)
         except Exception as ex:
             print("fail", key, ex, file=sys.stderr)
             imgs = []

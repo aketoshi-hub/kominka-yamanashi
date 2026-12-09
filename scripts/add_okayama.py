@@ -87,10 +87,11 @@ H = {
 def main():
     raw = {k: vb.load(k) for k in SRC}
     allp = json.loads(PROPS.read_text(encoding="utf-8"))
-    old = {p["id"]: p for p in allp if p.get("pref") == PREF}
-    props = [p for p in allp if p.get("pref") != PREF]
+    mine = lambda i: i.startswith(("okayama-takahashi-", "okayama-misaki-"))
+    old = {p["id"]: p for p in allp if mine(p["id"])}
+    props = [p for p in allp if not mine(p["id"])]
     phs = json.loads(PHS.read_text(encoding="utf-8"))
-    phs["props"] = {k: v for k, v in phs["props"].items() if not k.startswith("okayama-")}
+    phs["props"] = {k: v for k, v in phs["props"].items() if not mine(k)}
     n = 0
     for url, (st, stn, cond, condn, ease, easen, feats, eye) in H.items():
         key = "takahashi" if "takahashi" in url else "misaki"

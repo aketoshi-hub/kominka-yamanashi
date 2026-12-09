@@ -10,6 +10,12 @@ ROOT = Path(__file__).resolve().parent.parent
 PROPS = ROOT / "data" / "properties.json"
 PHS = ROOT / "data" / "photo_sources.json"
 C = "2026-12-10"
+U = "https://www.town.chonan.chiba.jp/wp-content/uploads/"
+# 長南町は物件ごとに「物件間取り」の別PDFがある（一覧表で詳細情報PDFの下にリンク）
+PLAN_PAGES = {
+    "chiba-chonan-80": [U + "2026/05/32a7072aa1c8c2a5091a6b7478302ffd.pdf"],
+    "chiba-chonan-82": [U + "2026/03/ca50d08413ef0ee619806303daf594af.pdf", U + "2026/03/5d9600d5d8b230a4ff6171c6f43600d5.pdf"],
+}
 B = dict(roof="", hazard="資料で確認", beams="", land_note="", law="", checked=C, access="")
 P = [
  dict(B, id="osaka-yao-1-005", pref="大阪府", muni="八尾市", place="市内", geo_q="大阪府八尾市", src="osaka_yao", src_no="空家等番号1-005",
@@ -97,6 +103,8 @@ def main():
         e = {"credit": f"写真：{src_name}の物件情報", "credit_url": p["url"], "geo_q": p["geo_q"]}
         if q.get("pdf"):
             e["pdf"] = p["url"]
+            if p["id"] in PLAN_PAGES:
+                e["plan_pages"] = PLAN_PAGES[p["id"]]
         else:
             e["images"] = images(p["id"])
         phs["props"][p["id"]] = e
