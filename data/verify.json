@@ -1,0 +1,1564 @@
+{
+ "hokuto-sudama-anadaira": {
+  "url": "https://www.pref.yamanashi.jp/documents/110897/no28.pdf",
+  "checked": "2026-12-09 18:03",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "year": false,
+   "src_no": true,
+   "place": true
+  },
+  "status": "mismatch"
+ },
+ "hokuto-hakushu-daigahara": {
+  "url": "https://www.pref.yamanashi.jp/documents/110897/1128documents8.pdf",
+  "checked": "2026-12-09 18:03",
+  "checks": {
+   "src_no": true,
+   "place": false
+  },
+  "status": "mismatch"
+ },
+ "yamanashi-makioka-murobushi": {
+  "url": "https://www.pref.yamanashi.jp/documents/110897/no11.pdf",
+  "checked": "2026-12-09 18:03",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "year": false,
+   "src_no": true,
+   "place": true
+  },
+  "status": "mismatch"
+ },
+ "yamanashi-higashi": {
+  "url": "https://www.pref.yamanashi.jp/documents/110897/no30.pdf",
+  "checked": "2026-12-09 18:03",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "minamialps-doudou": {
+  "url": "https://www.pref.yamanashi.jp/documents/110897/no13.pdf",
+  "checked": "2026-12-09 18:03",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "year": false,
+   "src_no": true,
+   "place": true
+  },
+  "status": "mismatch"
+ },
+ "tsuru-tokaichiba": {
+  "url": "https://www.pref.yamanashi.jp/documents/110897/documents110897no_19.pdf",
+  "checked": "2026-12-09 18:03",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "year": false,
+   "src_no": true,
+   "place": true
+  },
+  "status": "mismatch"
+ },
+ "minobu-kubo": {
+  "url": "https://www.pref.yamanashi.jp/documents/110897/no21.pdf",
+  "checked": "2026-12-09 18:03",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "year": false,
+   "src_no": true,
+   "place": true
+  },
+  "status": "mismatch"
+ },
+ "minobu-tokiwa": {
+  "url": "https://www.pref.yamanashi.jp/documents/110897/no29.pdf",
+  "checked": "2026-12-09 18:03",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "year": false,
+   "src_no": true,
+   "place": true
+  },
+  "status": "mismatch"
+ },
+ "kai-ryuji": {
+  "url": "https://www.pref.yamanashi.jp/documents/110897/no23-1.pdf",
+  "checked": "2026-12-09 18:03",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "otsuki-nakahatsukari": {
+  "url": "https://www.pref.yamanashi.jp/documents/110897/no32.pdf",
+  "checked": "2026-12-09 18:03",
+  "checks": {
+   "floor_area": true,
+   "year": false,
+   "src_no": true,
+   "place": true
+  },
+  "status": "mismatch"
+ },
+ "nirasaki-kamiyama-takeda": {
+  "url": "https://www.pref.yamanashi.jp/documents/110897/no33.pdf",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hokuto-sudama-omamyuda": {
+  "url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/34782.html",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hokuto-nagasaka-tsukagawa": {
+  "url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/32074.html",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": false,
+   "src_no": true,
+   "place": false
+  },
+  "status": "mismatch"
+ },
+ "hokuto-sudama-higashimuki": {
+  "url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/30409.html",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": false
+  },
+  "status": "mismatch"
+ },
+ "hokuto-akeno-kamite": {
+  "url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/28020.html",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": false
+  },
+  "status": "mismatch"
+ },
+ "hokuto-sudama-hishi": {
+  "url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/33280.html",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": false
+  },
+  "status": "mismatch"
+ },
+ "hokuto-mukawa-mibuki": {
+  "url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/33442.html",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": false
+  },
+  "status": "mismatch"
+ },
+ "minobu-seto": {
+  "url": "https://www.town.minobu.lg.jp/akiya/ijyu/10838.html",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": false,
+   "src_no": true,
+   "place": true
+  },
+  "status": "mismatch"
+ },
+ "nagano-419677": {
+  "url": "https://rakuen-akiya.jp/bukken/419677/",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-434505": {
+  "url": "https://rakuen-akiya.jp/bukken/434505/",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-428258": {
+  "url": "https://rakuen-akiya.jp/bukken/428258/",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-418012": {
+  "url": "https://rakuen-akiya.jp/bukken/418012/",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-459119": {
+  "url": "https://rakuen-akiya.jp/bukken/459119/",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-459852": {
+  "url": "https://rakuen-akiya.jp/bukken/459852/",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-459513": {
+  "url": "https://rakuen-akiya.jp/bukken/459513/",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-441806": {
+  "url": "https://rakuen-akiya.jp/bukken/441806/",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-421648": {
+  "url": "https://rakuen-akiya.jp/bukken/421648/",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-437604": {
+  "url": "https://rakuen-akiya.jp/bukken/437604/",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-454772": {
+  "url": "https://rakuen-akiya.jp/bukken/454772/",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-448825": {
+  "url": "https://rakuen-akiya.jp/bukken/448825/",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-435118": {
+  "url": "https://rakuen-akiya.jp/bukken/435118/",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-439442": {
+  "url": "https://rakuen-akiya.jp/bukken/439442/",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-457215": {
+  "url": "https://rakuen-akiya.jp/bukken/457215/",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-452597": {
+  "url": "https://rakuen-akiya.jp/bukken/452597/",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-416466": {
+  "url": "https://rakuen-akiya.jp/bukken/416466/",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-454002": {
+  "url": "https://rakuen-akiya.jp/bukken/454002/",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-431312": {
+  "url": "https://rakuen-akiya.jp/bukken/431312/",
+  "checked": "2026-12-09 18:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-420389": {
+  "url": "https://rakuen-akiya.jp/bukken/420389/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-435486": {
+  "url": "https://rakuen-akiya.jp/bukken/435486/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-455361": {
+  "url": "https://rakuen-akiya.jp/bukken/455361/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": false,
+   "floor_area": false,
+   "land_area": false,
+   "year": false,
+   "src_no": false,
+   "place": false
+  },
+  "status": "mismatch"
+ },
+ "nagano-450771": {
+  "url": "https://rakuen-akiya.jp/bukken/450771/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-432631": {
+  "url": "https://rakuen-akiya.jp/bukken/432631/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-454643": {
+  "url": "https://rakuen-akiya.jp/bukken/454643/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-456778": {
+  "url": "https://rakuen-akiya.jp/bukken/456778/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-441825": {
+  "url": "https://rakuen-akiya.jp/bukken/441825/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-431937": {
+  "url": "https://rakuen-akiya.jp/bukken/431937/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-458076": {
+  "url": "https://rakuen-akiya.jp/bukken/458076/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-384706": {
+  "url": "https://rakuen-akiya.jp/bukken/384706/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-399005": {
+  "url": "https://rakuen-akiya.jp/bukken/399005/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-459705": {
+  "url": "https://rakuen-akiya.jp/bukken/459705/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-418106": {
+  "url": "https://rakuen-akiya.jp/bukken/418106/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagano-460431": {
+  "url": "https://rakuen-akiya.jp/bukken/460431/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ca0470": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_37740-2-2/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ca0659": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_45521-5/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ca0159": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/ca0159-2/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ca0653": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_49708-2-2/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ca0654": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_41811-2/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ca0552": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_44710-2/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ca0521": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_45521-2/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ca0513": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_49715-2/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ca0665": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_41353-3-3-3/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ca0574": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/ca0320-2-2-2-2/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ca0566": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/ca0271-2-2/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ba0839": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/t-654/",
+  "checked": "2026-12-09 18:05",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ba0834": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/t-589/",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ba0810": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/tk-113/",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ba0814": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/t-620/",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ba0791": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/t-628/",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ba0778": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/t-602/",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ba0794": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/t-623/",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ba0797": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/t-629/",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ba0747": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/t-595/",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ba0611": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_45334/",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ca0635": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_56902/",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ca0629": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_56707/",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ca0587": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_54637/",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ca0624": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_56583/",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-aa0497": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_58463/",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-aa0495": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_58330/",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-aa0471": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_57057-2/",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-aa0465": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/56871/",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-aa0526": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_59354/",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-aa0458": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_56640/",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-aa0405": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_46880-2-2-2-2-2-2-2-5-8-2-11/",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ca0590": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/42414-2-2/",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ba0562": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_44044/",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kyoto-ba0621": {
+  "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_44485-2-2-2-2-2/",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "tokyo-hinohara-32": {
+  "url": "https://www.vill.hinohara.tokyo.jp/cmsfiles/contents/0000000/581/oozawa32-3.pdf",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "tokyo-hinohara-31": {
+  "url": "https://www.vill.hinohara.tokyo.jp/cmsfiles/contents/0000000/581/shimomotogou31-2.pdf",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "tokyo-hinohara-19": {
+  "url": "https://www.vill.hinohara.tokyo.jp/cmsfiles/contents/0000000/581/mitsugou19.pdf",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shizuoka-ikawa10": {
+  "url": "https://www.city.shizuoka.lg.jp/documents/51152/ikawa10_buken.pdf",
+  "checked": "2026-12-09 18:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shizuoka-ikawa13": {
+  "url": "https://www.city.shizuoka.lg.jp/documents/51152/ikawa13_bukenjoho.pdf",
+  "checked": "2026-12-09 18:07",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shizuoka-tamakawa31": {
+  "url": "https://www.city.shizuoka.lg.jp/documents/51152/tamakawa31_bukenjoho.pdf",
+  "checked": "2026-12-09 18:07",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shizuoka-okawa5": {
+  "url": "https://www.city.shizuoka.lg.jp/documents/51152/okawa5_bukkenjoho.pdf",
+  "checked": "2026-12-09 18:07",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shizuoka-okawa7": {
+  "url": "https://www.city.shizuoka.lg.jp/documents/51152/86f46ac0f1c546510a0d5417850908c756e8b820.pdf",
+  "checked": "2026-12-09 18:07",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shizuoka-okawa8": {
+  "url": "https://www.city.shizuoka.lg.jp/documents/51152/70ee706051bca40b59f768128bb0f157f9bb4142.pdf",
+  "checked": "2026-12-09 18:07",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shizuoka-okochi1": {
+  "url": "https://www.city.shizuoka.lg.jp/documents/51152/84db34a12c4ff0e1f68dfd391fc1620194cbead7.pdf",
+  "checked": "2026-12-09 18:07",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shizuoka-sonota33": {
+  "url": "https://www.city.shizuoka.lg.jp/documents/51152/sonota33_bukkenjoho.pdf",
+  "checked": "2026-12-09 18:07",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shizuoka-mori-130": {
+  "url": "https://www.town.morimachi.shizuoka.jp/material/files/group/10/130_tanoubukkennsyousai.pdf",
+  "checked": "2026-12-09 18:07",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shizuoka-matsuzaki-160": {
+  "url": "https://izu-iju.jp/sell/3972/",
+  "checked": "2026-12-09 18:07",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shizuoka-matsuzaki-159": {
+  "url": "https://izu-iju.jp/sell/3961/",
+  "checked": "2026-12-09 18:07",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": false
+  },
+  "status": "mismatch"
+ },
+ "shizuoka-matsuzaki-105": {
+  "url": "https://izu-iju.jp/sell/2707/",
+  "checked": "2026-12-09 18:07",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shizuoka-matsuzaki-133": {
+  "url": "https://izu-iju.jp/sell/542/",
+  "checked": "2026-12-09 18:07",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "saitama-hanno-s6-13": {
+  "url": "https://www.city.hanno.lg.jp/material/files/group/36/S6-13.pdf",
+  "checked": "2026-12-09 18:07",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "saitama-hanno-s5-19": {
+  "url": "https://www.city.hanno.lg.jp/material/files/group/36/S5-19_.pdf",
+  "checked": "2026-12-09 18:07",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "saitama-chichibu-25132": {
+  "url": "https://chichibuakiyabank.com/property/25132",
+  "checked": "2026-12-09 18:07",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "saitama-chichibu-19669": {
+  "url": "https://chichibuakiyabank.com/property/19669",
+  "checked": "2026-12-09 18:07",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "saitama-chichibu-21970": {
+  "url": "https://chichibuakiyabank.com/property/21970",
+  "checked": "2026-12-09 18:07",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "saitama-chichibu-23175": {
+  "url": "https://chichibuakiyabank.com/property/23175",
+  "checked": "2026-12-09 18:07",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "aichi-toyota-asahi-123": {
+  "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/004/asahi123-gai.pdf",
+  "checked": "2026-12-09 18:07",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "aichi-toyota-asahi-126": {
+  "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/004/asahi126-gai.pdf",
+  "checked": "2026-12-09 18:07",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "aichi-toyota-asahi-122": {
+  "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/004/asahi122-gai.pdf",
+  "checked": "2026-12-09 18:07",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "aichi-toyota-asahi-125": {
+  "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/004/asahi125-gai.pdf",
+  "checked": "2026-12-09 18:07",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "aichi-toyota-asahi-20": {
+  "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/004/asahi20sai-gai.pdf",
+  "checked": "2026-12-09 18:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "aichi-toyota-asuke-99": {
+  "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/005/asuke-99gai.pdf",
+  "checked": "2026-12-09 18:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "aichi-toyota-asuke-120": {
+  "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/005/asuke120-gai.pdf",
+  "checked": "2026-12-09 18:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "aichi-toyota-inabu-91": {
+  "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/006/inabu91-gai.pdf",
+  "checked": "2026-12-09 18:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "aichi-toyota-inabu-73": {
+  "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/006/inabu-72gai1224.pdf",
+  "checked": "2026-12-09 18:08",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "aichi-toyota-obara-90": {
+  "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/007/obara90-gai.pdf",
+  "checked": "2026-12-09 18:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "aichi-toyota-obara-72": {
+  "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/007/obara72-gaiyou2.pdf",
+  "checked": "2026-12-09 18:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "aichi-toyota-obara-74": {
+  "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/007/obara74-gaicolor.pdf",
+  "checked": "2026-12-09 18:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "aichi-toyota-obara-14": {
+  "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/007/obara-14-butsu.pdf",
+  "checked": "2026-12-09 18:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "aichi-toyota-shimoyama-65": {
+  "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/008/simoyama65-gai.pdf",
+  "checked": "2026-12-09 18:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "aichi-toyota-shimoyama-50": {
+  "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/008/simoyama50gaihennkou.pdf",
+  "checked": "2026-12-09 18:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "aichi-toyota-sanage-12": {
+  "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/009/sanage12-gai.pdf",
+  "checked": "2026-12-09 18:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "aichi-toyota-matsudaira-21": {
+  "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/010/matsu-21gai2.pdf",
+  "checked": "2026-12-09 18:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "aichi-toyota-fujioka-5": {
+  "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/012/hujioka5-syuuseigai.pdf",
+  "checked": "2026-12-09 18:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ }
+}
