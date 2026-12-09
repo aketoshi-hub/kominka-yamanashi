@@ -241,7 +241,8 @@ def stage5():
     q = '[out:json][timeout:60];area["name"="檜原村"]->.a;(node["highway"="bus_stop"](area.a);node["public_transport"="platform"](area.a););out;'
     import urllib.request as ur
     body = urllib.parse.urlencode({"data": q}).encode()
-    for ep in ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]:
+    for ep in ["https://overpass-api.de/api/interpreter", "https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass.private.coffee/api/interpreter"] * 4:
+        time.sleep(20)
         try:
             req = ur.Request(ep, data=body, headers={"User-Agent": "kominkacho-site-builder/1.0"})
             j = json.loads(ur.urlopen(req, timeout=120).read())
