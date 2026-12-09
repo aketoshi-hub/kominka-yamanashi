@@ -2026,5 +2026,718 @@
   "status": "ok",
   "gone_word": "成約済",
   "gone_ctx": "済。 進入路が無いため、歩行者・自転車以外の通行不可 注意書き 随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ご希望の物件が有った場合等は、「"
+ },
+ "hokkaido-mashike-110": {
+  "url": "https://www.hokkaido-akiya.com/detail?id=110",
+  "checked": "2026-12-10 01:45",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hokkaido-otofuke-3059": {
+  "url": "https://www.hokkaido-akiya.com/detail?id=3059",
+  "checked": "2026-12-10 01:45",
+  "checks": {
+   "price": true,
+   "floor_area": false,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "mismatch"
+ },
+ "okayama-takahashi-267": {
+  "url": "https://takahashi-akiyabank.com/bank/267/",
+  "checked": "2026-12-10 01:45",
+  "checks": {
+   "price": false,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "gone",
+  "gone_word": "契約済",
+  "gone_ctx": ",000万円 1,000~2,000万円 2,000万円以上 物件番号 交渉状況 指定なし 受付中 契約交渉中 内覧中 契約済 受付停止中 物件の特徴 上水道完備 下水道完備 浄化槽 汲取り 都市計画"
+ },
+ "okayama-takahashi-733": {
+  "url": "https://takahashi-akiyabank.com/bank/733/",
+  "checked": "2026-12-10 01:45",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "契約済",
+  "gone_ctx": ",000万円 1,000~2,000万円 2,000万円以上 物件番号 交渉状況 指定なし 受付中 契約交渉中 内覧中 契約済 受付停止中 物件の特徴 上水道完備 下水道完備 浄化槽 汲取り 都市計画"
+ },
+ "okayama-takahashi-739": {
+  "url": "https://takahashi-akiyabank.com/bank/739/",
+  "checked": "2026-12-10 01:45",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "契約済",
+  "gone_ctx": ",000万円 1,000~2,000万円 2,000万円以上 物件番号 交渉状況 指定なし 受付中 契約交渉中 内覧中 契約済 受付停止中 物件の特徴 上水道完備 下水道完備 浄化槽 汲取り 都市計画"
+ },
+ "okayama-takahashi-488": {
+  "url": "https://takahashi-akiyabank.com/bank/488-2/",
+  "checked": "2026-12-10 01:45",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "契約済",
+  "gone_ctx": ",000万円 1,000~2,000万円 2,000万円以上 物件番号 交渉状況 指定なし 受付中 契約交渉中 内覧中 契約済 受付停止中 物件の特徴 上水道完備 下水道完備 浄化槽 汲取り 都市計画"
+ },
+ "okayama-takahashi-720": {
+  "url": "https://takahashi-akiyabank.com/bank/720/",
+  "checked": "2026-12-10 01:45",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "契約済",
+  "gone_ctx": ",000万円 1,000~2,000万円 2,000万円以上 物件番号 交渉状況 指定なし 受付中 契約交渉中 内覧中 契約済 受付停止中 物件の特徴 上水道完備 下水道完備 浄化槽 汲取り 都市計画"
+ },
+ "okayama-takahashi-736": {
+  "url": "https://takahashi-akiyabank.com/bank/736/",
+  "checked": "2026-12-10 01:45",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "契約済",
+  "gone_ctx": ",000万円 1,000~2,000万円 2,000万円以上 物件番号 交渉状況 指定なし 受付中 契約交渉中 内覧中 契約済 受付停止中 物件の特徴 上水道完備 下水道完備 浄化槽 汲取り 都市計画"
+ },
+ "okayama-takahashi-687": {
+  "url": "https://takahashi-akiyabank.com/bank/687/",
+  "checked": "2026-12-10 01:45",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "契約済",
+  "gone_ctx": ",000万円 1,000~2,000万円 2,000万円以上 物件番号 交渉状況 指定なし 受付中 契約交渉中 内覧中 契約済 受付停止中 物件の特徴 上水道完備 下水道完備 浄化槽 汲取り 都市計画"
+ },
+ "okayama-takahashi-510": {
+  "url": "https://takahashi-akiyabank.com/bank/510/",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "契約済",
+  "gone_ctx": ",000万円 1,000~2,000万円 2,000万円以上 物件番号 交渉状況 指定なし 受付中 契約交渉中 内覧中 契約済 受付停止中 物件の特徴 上水道完備 下水道完備 浄化槽 汲取り 都市計画"
+ },
+ "okayama-takahashi-484": {
+  "url": "https://takahashi-akiyabank.com/bank/484/",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "契約済",
+  "gone_ctx": ",000万円 1,000~2,000万円 2,000万円以上 物件番号 交渉状況 指定なし 受付中 契約交渉中 内覧中 契約済 受付停止中 物件の特徴 上水道完備 下水道完備 浄化槽 汲取り 都市計画"
+ },
+ "okayama-takahashi-678": {
+  "url": "https://takahashi-akiyabank.com/bank/678/",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "契約済",
+  "gone_ctx": ",000万円 1,000~2,000万円 2,000万円以上 物件番号 交渉状況 指定なし 受付中 契約交渉中 内覧中 契約済 受付停止中 物件の特徴 上水道完備 下水道完備 浄化槽 汲取り 都市計画"
+ },
+ "okayama-takahashi-662": {
+  "url": "https://takahashi-akiyabank.com/bank/662/",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "契約済",
+  "gone_ctx": ",000万円 1,000~2,000万円 2,000万円以上 物件番号 交渉状況 指定なし 受付中 契約交渉中 内覧中 契約済 受付停止中 物件の特徴 上水道完備 下水道完備 浄化槽 汲取り 都市計画"
+ },
+ "okayama-takahashi-594": {
+  "url": "https://takahashi-akiyabank.com/bank/594/",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "契約済",
+  "gone_ctx": ",000万円 1,000~2,000万円 2,000万円以上 物件番号 交渉状況 指定なし 受付中 契約交渉中 内覧中 契約済 受付停止中 物件の特徴 上水道完備 下水道完備 浄化槽 汲取り 都市計画"
+ },
+ "okayama-takahashi-565": {
+  "url": "https://takahashi-akiyabank.com/bank/565/",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "契約済",
+  "gone_ctx": ",000万円 1,000~2,000万円 2,000万円以上 物件番号 交渉状況 指定なし 受付中 契約交渉中 内覧中 契約済 受付停止中 物件の特徴 上水道完備 下水道完備 浄化槽 汲取り 都市計画"
+ },
+ "okayama-takahashi-627": {
+  "url": "https://takahashi-akiyabank.com/bank/627/",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "契約済",
+  "gone_ctx": ",000万円 1,000~2,000万円 2,000万円以上 物件番号 交渉状況 指定なし 受付中 契約交渉中 内覧中 契約済 受付停止中 物件の特徴 上水道完備 下水道完備 浄化槽 汲取り 都市計画"
+ },
+ "okayama-misaki-my049": {
+  "url": "https://misaki-akiyabank.com/bank/my049/",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "okayama-misaki-my042": {
+  "url": "https://misaki-akiyabank.com/bank/my042/",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "okayama-misaki-ma013": {
+  "url": "https://misaki-akiyabank.com/bank/ma013/",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "okayama-misaki-my041": {
+  "url": "https://misaki-akiyabank.com/bank/my041/",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "okayama-misaki-mc043": {
+  "url": "https://misaki-akiyabank.com/bank/mc043/",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "okayama-misaki-mc041": {
+  "url": "https://misaki-akiyabank.com/bank/mc041/",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nara-uda-ud88": {
+  "url": "https://udacity-akiyabank.com/bank/88/",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nara-uda-ud82": {
+  "url": "https://udacity-akiyabank.com/bank/ud%e2%97%8b%e2%97%8b/",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nara-uda-ud50": {
+  "url": "https://udacity-akiyabank.com/bank/ud50/",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nara-shimoichi-si60": {
+  "url": "https://shimoichi-akiyabank.com/bank/si60/",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nara-shimoichi-si72": {
+  "url": "https://shimoichi-akiyabank.com/bank/si72/",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": false,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "mismatch"
+ },
+ "nara-shimoichi-si57": {
+  "url": "https://shimoichi-akiyabank.com/bank/si57/",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": false,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "mismatch"
+ },
+ "nara-tenkawa-t35": {
+  "url": "https://tenkawa-akiyabank.com/bank/t35/",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nara-yamazoe-ya59": {
+  "url": "https://yamazoe-akiyabank.com/bank/ya59/",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nara-gojo-gj51": {
+  "url": "https://gojocity-akiyabank.com/bank/gj51/",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nara-yamatokoriyama-yk21": {
+  "url": "https://yamatokoriyama-akiyabank.com/bank/yk21/",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "okayama-kumenan-185": {
+  "url": "https://www.town.kumenan.lg.jp/iju/property/185.html",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "okayama-kumenan-176": {
+  "url": "https://www.town.kumenan.lg.jp/iju/property/176.html",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "okayama-kumenan-015": {
+  "url": "https://www.town.kumenan.lg.jp/iju/property/015.html",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "okayama-kumenan-174": {
+  "url": "https://www.town.kumenan.lg.jp/iju/property/174.html",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "okayama-kumenan-145": {
+  "url": "https://www.town.kumenan.lg.jp/iju/property/145.html",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "okayama-kumenan-169": {
+  "url": "https://www.town.kumenan.lg.jp/iju/property/169.html",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "okayama-kumenan-166": {
+  "url": "https://www.town.kumenan.lg.jp/iju/property/166.html",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "okayama-kumenan-162": {
+  "url": "https://www.town.kumenan.lg.jp/iju/property/162.html",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "okayama-ibara-b0317": {
+  "url": "https://ibaragurashi.jp/house-detail/akiya/eb34cd74ee04e0e9434d9044b09ef8d5454042a3.html",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "okayama-ibara-b0226": {
+  "url": "https://ibaragurashi.jp/house-detail/akiya/B0226.html",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "okayama-ibara-b0190": {
+  "url": "https://ibaragurashi.jp/house-detail/akiya/B0190.html",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "okayama-ibara-b0313": {
+  "url": "https://ibaragurashi.jp/house-detail/akiya/8011e16133fb1046f34299257ecbb3e0d6a62c71.html",
+  "checked": "2026-12-10 01:46",
+  "checks": {
+   "price": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "okayama-ibara-b0312": {
+  "url": "https://ibaragurashi.jp/house-detail/akiya/ada0141c19d93757c9d61753330d9406fcd8ea79.html",
+  "checked": "2026-12-10 01:47",
+  "checks": {
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "okayama-ibara-b0309": {
+  "url": "https://ibaragurashi.jp/house-detail/akiya/4f8b68bdf8a890e615f2d5c4d17e92bddf7f546b.html",
+  "checked": "2026-12-10 01:47",
+  "checks": {
+   "price": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "okayama-ibara-b0186": {
+  "url": "https://ibaragurashi.jp/house-detail/akiya/B0186.html",
+  "checked": "2026-12-10 01:47",
+  "checks": {
+   "price": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "okayama-ibara-b0239": {
+  "url": "https://ibaragurashi.jp/house-detail/akiya/B0239.html",
+  "checked": "2026-12-10 01:47",
+  "checks": {
+   "price": false,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "mismatch"
+ },
+ "okayama-ibara-b0263": {
+  "url": "https://ibaragurashi.jp/house-detail/akiya/B0263.html",
+  "checked": "2026-12-10 01:47",
+  "checks": {
+   "price": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "okayama-ibara-b0259": {
+  "url": "https://ibaragurashi.jp/house-detail/akiya/B0259.html",
+  "checked": "2026-12-10 01:47",
+  "checks": {
+   "price": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "osaka-yao-1-005": {
+  "url": "https://www.city.yao.osaka.jp/_res/projects/default_project/_page_/001/023/130/1-005.pdf",
+  "checked": "2026-12-10 01:47",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "year": true,
+   "src_no": true,
+   "place": false
+  },
+  "status": "mismatch"
+ },
+ "chiba-kamogawa-32313": {
+  "url": "https://www.city.kamogawa.lg.jp/site/iju/32313.html",
+  "checked": "2026-12-10 01:47",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "chiba-kamogawa-29283": {
+  "url": "https://www.city.kamogawa.lg.jp/site/iju/29283.html",
+  "checked": "2026-12-10 01:47",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "chiba-minamiboso-152": {
+  "url": "https://www.minamibosocity-iju.jp/vacant/4138/",
+  "checked": "2026-12-10 01:47",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "chiba-chonan-80": {
+  "url": "https://www.town.chonan.chiba.jp/wp-content/uploads/2022/04/e0af721f5de3e16bee0db2086dc94627.pdf",
+  "checked": "2026-12-10 01:47",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": false,
+   "place": true
+  },
+  "status": "mismatch"
+ },
+ "chiba-chonan-82": {
+  "url": "https://www.town.chonan.chiba.jp/wp-content/uploads/2026/05/39239bd1ab04d910fe34e2ddcdf2dfbe.pdf",
+  "checked": "2026-12-10 01:47",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": false,
+   "place": true
+  },
+  "status": "mismatch"
  }
 }
