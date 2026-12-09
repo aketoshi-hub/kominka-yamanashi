@@ -86,7 +86,7 @@ def prop_page(lang, p, t):
     d = B.photos_of(p)
     gal = ""
     if d and len(d["images"]) > 1:
-        gal = '<div class="gal">' + "".join(f'<figure><img src="/static/{im["file"]}" alt="" loading="lazy"></figure>' for im in sorted(d["images"], key=lambda im: bool(im.get("plan")))[:8]) + "</div>"
+        gal = '<div class="gal">' + "".join((f'<figure class="plan"><a class="lb" href="/static/{im["file"]}"><img src="/static/{im["file"]}" alt="{e(u["plan_cap"])}" loading="lazy"></a><figcaption>{e(u["plan_cap"])}</figcaption></figure>' if im.get("plan") else f'<figure><a class="lb" href="/static/{im["file"]}"><img src="/static/{im["file"]}" alt="" loading="lazy"></a></figure>') for im in sorted(d["images"], key=lambda im: bool(im.get("plan")))) + "</div>"
         gal += f'<p class="credit">{e(u["photo_credit"])} (<a href="{e(d["credit_url"])}" target="_blank" rel="noopener">{e(u["view_source"])}</a>)</p>'
     link = p.get("pdf") or p.get("url")
     tel = p.get("tel") or src["tel"]
