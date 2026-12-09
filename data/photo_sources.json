@@ -5109,6 +5109,730 @@
    "credit": "写真：北海道空き家情報バンク（北海道）の物件情報",
    "credit_url": "https://www.hokkaido-akiya.com/detail?id=3059",
    "geo_q": "北海道河東郡音更町木野西通9丁目"
+  },
+  "okayama-takahashi-267": {
+   "images": [
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/07/267-01.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/07/267-02.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/07/267-032.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/07/267-04.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/07/267-05.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/07/267-06.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/07/267-07.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/07/267-08.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/07/267-09.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：高梁市の空き家バンクの物件情報",
+   "credit_url": "https://takahashi-akiyabank.com/bank/267/",
+   "geo_q": "岡山県高梁市石火矢町"
+  },
+  "okayama-takahashi-733": {
+   "images": [
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/07/01-5.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/07/02-4.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/07/03-4.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/07/04-4.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/07/05-4.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/07/06-4.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：高梁市の空き家バンクの物件情報",
+   "credit_url": "https://takahashi-akiyabank.com/bank/733/",
+   "geo_q": "岡山県高梁市川上町高山"
+  },
+  "okayama-takahashi-739": {
+   "images": [
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/01-1.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/02-1.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/03-1.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/04-1.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/05-1.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/06-1.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：高梁市の空き家バンクの物件情報",
+   "credit_url": "https://takahashi-akiyabank.com/bank/739/",
+   "geo_q": "岡山県高梁市成羽町下原"
+  },
+  "okayama-takahashi-488": {
+   "images": [
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/01-2.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/02-2.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/03-2.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/04-2.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/05-2.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/06-2.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/07-1.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/08-1.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：高梁市の空き家バンクの物件情報",
+   "credit_url": "https://takahashi-akiyabank.com/bank/488-2/",
+   "geo_q": "岡山県高梁市奥万田町"
+  },
+  "okayama-takahashi-720": {
+   "images": [
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/02/720-01.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/02/720-02.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/02/720-03.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/02/720-04.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/02/720-05.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/02/720-06.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/02/720-07.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/02/720-08.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/02/720-09.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/02/720-10.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：高梁市の空き家バンクの物件情報",
+   "credit_url": "https://takahashi-akiyabank.com/bank/720/",
+   "geo_q": "岡山県高梁市成羽町下原"
+  },
+  "okayama-takahashi-736": {
+   "images": [
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/01-3.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/02-3.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/03-3.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/04-3.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/05-3.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/06-3.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/07-2.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/08-2.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/09.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2026/05/10.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：高梁市の空き家バンクの物件情報",
+   "credit_url": "https://takahashi-akiyabank.com/bank/736/",
+   "geo_q": "岡山県高梁市浜町"
+  },
+  "okayama-takahashi-687": {
+   "images": [
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/687-001.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/687-002.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/687-003.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/687-004.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/687-005.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/687-006.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/687-007.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：高梁市の空き家バンクの物件情報",
+   "credit_url": "https://takahashi-akiyabank.com/bank/687/",
+   "geo_q": "岡山県高梁市宇治町本郷"
+  },
+  "okayama-takahashi-510": {
+   "images": [
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/510-001.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/510-002.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/510-003.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/510-004.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/510-005.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/510-006.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/510-007.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：高梁市の空き家バンクの物件情報",
+   "credit_url": "https://takahashi-akiyabank.com/bank/510/",
+   "geo_q": "岡山県高梁市津川町今津"
+  },
+  "okayama-takahashi-484": {
+   "images": [
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/11/20251105_083316.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/484-002.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/484-003.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/484-004.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/484-005.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/484-006.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/484-007.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/484-008.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：高梁市の空き家バンクの物件情報",
+   "credit_url": "https://takahashi-akiyabank.com/bank/484/",
+   "geo_q": "岡山県高梁市備中町長屋"
+  },
+  "okayama-takahashi-678": {
+   "images": [
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/678-001.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/678-002.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/678-003.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/678-004.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/678-005.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/678-006.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/678-007.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/678-008.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：高梁市の空き家バンクの物件情報",
+   "credit_url": "https://takahashi-akiyabank.com/bank/678/",
+   "geo_q": "岡山県高梁市川上町領家"
+  },
+  "okayama-takahashi-662": {
+   "images": [
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/662-001.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/662-002.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/662-003.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/662-004.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/662-005.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/662-006.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/662-007.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：高梁市の空き家バンクの物件情報",
+   "credit_url": "https://takahashi-akiyabank.com/bank/662/",
+   "geo_q": "岡山県高梁市成羽町下日名"
+  },
+  "okayama-takahashi-594": {
+   "images": [
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/594-001.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/594-002.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/594-003.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/594-004.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/594-005.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/594-006.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/594-007.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/594-008.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：高梁市の空き家バンクの物件情報",
+   "credit_url": "https://takahashi-akiyabank.com/bank/594/",
+   "geo_q": "岡山県高梁市南町"
+  },
+  "okayama-takahashi-565": {
+   "images": [
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/565-001.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/565-002.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/565-003.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/565-004.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/565-005.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/565-006.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/565-007.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/565-008.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：高梁市の空き家バンクの物件情報",
+   "credit_url": "https://takahashi-akiyabank.com/bank/565/",
+   "geo_q": "岡山県高梁市川上町下大竹"
+  },
+  "okayama-takahashi-627": {
+   "images": [
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/627-001.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/627-002.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/627-003.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/627-004.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/627-005.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/627-006.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/627-007.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://takahashi-akiyabank.com/wp-content/uploads/2025/10/627-008.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：高梁市の空き家バンクの物件情報",
+   "credit_url": "https://takahashi-akiyabank.com/bank/627/",
+   "geo_q": "岡山県高梁市成羽町成羽"
+  },
+  "okayama-misaki-my049": {
+   "images": [
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/11/IMG_4768.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/11/IMG_4797.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/11/IMG_4775.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/11/IMG_4781.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/11/IMG_4784.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/11/MY049.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：美咲町の空き家バンクの物件情報",
+   "credit_url": "https://misaki-akiyabank.com/bank/my049/",
+   "geo_q": "岡山県美咲町飯岡"
+  },
+  "okayama-misaki-my042": {
+   "images": [
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/07/cd50031ed72f8ede634ad76e44965b71-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/07/4fd4656575b071db605cd6aa434c2772-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/07/68f8697c8c949b11fe950d5d55347409.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/07/e12c23aa0265f7333e828104bca6e638-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/07/2673d8a616ad21efe22234bccd0d26ce-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/07/e1888d2501af211f5543a23716a99d15.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：美咲町の空き家バンクの物件情報",
+   "credit_url": "https://misaki-akiyabank.com/bank/my042/",
+   "geo_q": "岡山県美咲町飯岡"
+  },
+  "okayama-misaki-ma013": {
+   "images": [
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2024/07/78f3944243afbd17dd7dbab51141b7346df2879e-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2024/07/201637031d156602a5c537009774c7c818141951.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2024/07/80c51c9c8dbd05741ea75cb822542108da9737ea.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2024/07/90319e1b60363b1909f282c280df2056dcb4a035.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2024/07/e35daeb7bb053498b75cde19b602c3292f264699.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2024/07/5621deba8a18b839c7a4321764bb05e8-1.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：美咲町の空き家バンクの物件情報",
+   "credit_url": "https://misaki-akiyabank.com/bank/ma013/",
+   "geo_q": "岡山県美咲町江与味"
+  },
+  "okayama-misaki-my041": {
+   "images": [
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/07/P6091034-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/07/P6091045-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/07/P6091051-1-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/07/P6091048-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/07/P6091066-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/07/866f0eb1f7185012b64874ea2d272a42.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：美咲町の空き家バンクの物件情報",
+   "credit_url": "https://misaki-akiyabank.com/bank/my041/",
+   "geo_q": "岡山県美咲町塚角"
+  },
+  "okayama-misaki-mc043": {
+   "images": [
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/06/f19f3a0fbdbe4f3567f9d178c64620ebbfd74a79.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/06/e3dc87078cba16413ab4b0366d663540d56a1661.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/06/06f8c6101f889837acc47926ca1d33f5da4df253.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/06/e0f4ef5fa89fbc1a2af38685108d5701d1e219f9.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/06/f29b76499476c95bef1255b58cca96075cd8ab13.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/06/570387dbf7f403de486ddd5da8c5fed5-1.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：美咲町の空き家バンクの物件情報",
+   "credit_url": "https://misaki-akiyabank.com/bank/mc043/",
+   "geo_q": "岡山県美咲町西幸"
+  },
+  "okayama-misaki-mc041": {
+   "images": [
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/06/P5211176-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/06/P5211131-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/06/P5211147-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/06/P5211167-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/06/P5211161-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://misaki-akiyabank.com/wp-content/uploads/2026/06/1e092969c2e1f0a364ba583bac4e14a6.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：美咲町の空き家バンクの物件情報",
+   "credit_url": "https://misaki-akiyabank.com/bank/mc041/",
+   "geo_q": "岡山県美咲町打穴里"
   }
  }
 }
