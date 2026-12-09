@@ -88,7 +88,22 @@
   "南丹市": "Nantan City",
   "栄村": "Sakae Village",
   "山梨県": "Yamanashi",
-  "北杜市": "Hokuto"
+  "北杜市": "Hokuto",
+  "都留市": "Tsuru City",
+  "大月市": "Otsuki City",
+  "岡山県": "Okayama",
+  "井原市": "Ibara City",
+  "高梁市": "Takahashi City",
+  "美咲町": "Misaki Town",
+  "奈良県": "Nara",
+  "宇陀市": "Uda City",
+  "千葉県": "Chiba",
+  "鴨川市": "Kamogawa City",
+  "大阪府": "Osaka",
+  "八尾市": "Yao City",
+  "広島県": "Hiroshima",
+  "竹原市": "Takehara City",
+  "廿日市市": "Hatsukaichi City"
  },
  "props": {
   "hokuto-sudama-anadaira": {
@@ -217,6 +232,209 @@
    "utilities": "Pit-type toilet",
    "hazard": "Not stated; check the hazard map",
    "office": "Sakae Village, Agriculture & Construction Division"
+  },
+  "tsuru-tokaichiba": {
+   "place": "Tokaichiba",
+   "title": "A merchant's house in an old weaving town, with a Western-style upper floor",
+   "price": "Price on request (ask the owner after applying)",
+   "built": "Late Edo to early Meiji (surveyor's estimate)",
+   "eye": "A big house with the face of a merchant's shop. The nine-foot-wide alcove and the pseudo-Western upstairs room are the places guests will want to photograph if this becomes an inn or café. The road on the east side is narrow, so check how construction vehicles would get in when you visit.",
+   "features": [
+    "Feels like a merchant house or inn from the town's textile boom",
+    "Nine-foot-wide alcove (tokonoma) in the inner room",
+    "Pseudo-Western room upstairs",
+    "Original wooden doors and screens throughout",
+    "Some blue lime plaster"
+   ],
+   "setting_note": "Old streets of the Gunnai weaving district",
+   "cond_note": "No roof leaks found. The frame is slightly warped and some sliding doors stick. Water heater, bath heating and one toilet do not work. Earthquake resistance needs to be assessed.",
+   "utilities": "Electricity connected. Water heater out of use.",
+   "hazard": "Check the hazard map yourself; the listing does not say.",
+   "annex": "Covered parking for one car, gate",
+   "law": "The zoning shown in the documents is inconsistent; confirm with the office.",
+   "office": "Yamanashi Prefecture vacant kominka bank",
+   "access": "Narrow road on the east side of the building"
+  },
+  "otsuki-nakahatsukari": {
+   "place": "Nakahatsukari, Hatsukari-machi",
+   "title": "A former post-station inn for feudal lords on the old Koshu Road",
+   "price": "Price on request (ask the owner after applying)",
+   "built": "Late Edo period (estimated from construction methods)",
+   "eye": "660 m² of floor space, laid out as a honjin, the inn where lords stayed. It is far bigger than a private home needs. Think inn, school or company retreat. Its value depends on how you use the three-level silkworm loft. Being in good condition is a big relief at this scale.",
+   "features": [
+    "Keeps the form of a honjin on the Koshu Road",
+    "Stone marker for the Emperor's rest stop in 1880",
+    "Three-level loft used for silkworms until 1977",
+    "Assessed as worth preserving as cultural heritage"
+   ],
+   "setting_note": "Hatsukari post town on the old Koshu Road",
+   "cond_note": "No leak stains, no wall cracks, no settling or tilt. Roof, outer walls and interior rated good. Appliances have not been used for years; their condition is unknown.",
+   "utilities": "Electricity connected, septic tank",
+   "hazard": "Check the hazard map yourself; the listing does not say.",
+   "annex": "Storehouse (about 45 m²), shed, gate, covered parking",
+   "law": "Non-delineated city planning area",
+   "office": "Yamanashi Prefecture vacant kominka bank",
+   "access": ""
+  },
+  "okayama-ibara-b0190": {
+   "place": "Shimoshigi, Yoshii-cho",
+   "title": "A 1915 farmhouse with a storehouse and rice fields",
+   "price": "1.98 million yen",
+   "built": "1915",
+   "eye": "A two-storey house from 1915 with a detached annex, a storehouse and a farm-tool shed. The listing says no repairs are needed, and rice fields and a vegetable plot come with it. The whole homestead is intact, so think about what the storehouse could become.",
+   "features": [
+    "Two-storey timber house, 1915",
+    "Annex, storehouse, tool shed; 1,900 m² rice field and 200 m² plot",
+    "1.98 million yen"
+   ],
+   "setting_note": "A farming hamlet in the hills of Yoshii",
+   "cond_note": "No repairs needed (per the listing)",
+   "utilities": "Water, electricity, gas. Pit toilet, boiler bath.",
+   "hazard": "Check the hazard map yourself; the listing does not say.",
+   "annex": "Parking, annex, storehouse, tool shed, rice field (~1,900 m²), plot (~200 m²)",
+   "law": "",
+   "office": "Ibara City, Planning and Promotion Division",
+   "access": ""
+  },
+  "okayama-takahashi-739": {
+   "place": "Shimohara, Nariwa-cho",
+   "title": "A 1902 house with a storehouse, close to shops and a clinic",
+   "price": "2 million yen",
+   "built": "1902",
+   "eye": "A two-storey house from 1902 with an annex, a shed and a storehouse. The supermarket is 250 m away and the hospital 150 m, which is rare for an old farmhouse. Fields, rice paddies and forest come with it, and the owner will clear out the belongings.",
+   "features": [
+    "Two-storey house from 1902 with annex, shed and storehouse",
+    "Supermarket 250 m, hospital 150 m",
+    "2 million yen"
+   ],
+   "setting_note": "Along the national road in Nariwa, shops and hospital within walking distance",
+   "cond_note": "Repairs needed (per the listing)",
+   "utilities": "Public water. Western-style toilet, pit type with simple flush.",
+   "hazard": "Check the hazard map yourself; the listing does not say.",
+   "annex": "Annex, shed, storehouse; field ~780 m², paddy ~500 m², forest ~4,700 m²",
+   "law": "",
+   "office": "Takahashi City vacant house bank (Akiya and Relocation Desk)",
+   "access": "About 13 minutes by car from JR Bitchu-Takahashi Station"
+  },
+  "nara-uda-ud88": {
+   "place": "Kamikasama, Muro",
+   "title": "A 1948 farmhouse with a four-room annex near Muro-ji temple",
+   "price": "3 million yen",
+   "built": "1948",
+   "eye": "A 1948 main house with a four-room annex, a storehouse, a shed and a garage. The bath runs on firewood and kerosene. The owner wants to sell it together with the field. In the hills near Muro-ji temple, the annex could become guest rooms or a workshop, separate from the main house.",
+   "features": [
+    "Two-storey house, 1948",
+    "Four-room annex, storehouse, shed, garage",
+    "Field included, 3 million yen"
+   ],
+   "setting_note": "The mountains of Muro, Uda City",
+   "cond_note": "Repairs needed. Water heater and other equipment need checking (per the listing).",
+   "utilities": "Electricity, propane gas, public water. Firewood/kerosene bath. Western toilet with septic tank.",
+   "hazard": "Check the hazard map yourself; the listing does not say.",
+   "annex": "Storehouse, annex, garage, field",
+   "law": "",
+   "office": "Akiya Concierge Sakurai (desk for the Uda City vacant house bank)",
+   "access": "12 min by car from Kintetsu Murouguchi-Ono Station; 13 min from Hari IC"
+  },
+  "chiba-kamogawa-29283": {
+   "place": "Amatsu",
+   "title": "Rent a thatched-roof farmhouse you are allowed to fix yourself",
+   "price": "For rent (ask the agent for the rent)",
+   "built": "Unknown (listed as about 150 years old)",
+   "eye": "A single-storey thatched house, described as 150 years old, that you can rent. Repairs and DIY are the tenant's job, which means you are free to fix it with your own hands. Water comes from a mountain spring. A rare chance to try living under thatch before buying one.",
+   "features": [
+    "Single-storey thatched (kaya-buki) house",
+    "Rental where DIY is allowed",
+    "Furniture and two air conditioners included"
+   ],
+   "setting_note": "Deep in the hills about 2 km from Awa-Amatsu Station",
+   "cond_note": "Repairs and DIY at the tenant's cost. Furnished (per the listing).",
+   "utilities": "Spring water, pit toilet",
+   "hazard": "Check the hazard map yourself; the listing does not say.",
+   "annex": "Shed",
+   "law": "",
+   "office": "Yoshidaya Service Co. (partner agent of the Kamogawa City vacant house bank)",
+   "access": ""
+  },
+  "okayama-misaki-mc043": {
+   "place": "Saiko",
+   "title": "A 1933 house with the old kitchen stoves still on the earthen floor",
+   "price": "1.47 million yen",
+   "built": "1933",
+   "eye": "A two-storey house from 1933 with the kamado cooking stoves still standing on the earthen floor. An annex joins the main house, and rice and vegetable fields come with it. The primary school is 1.4 km away and the station five minutes by car, close to town for a hill house. Keep the stove floor as it is when you renovate.",
+   "features": [
+    "Two-storey, 1933, 256 m² of floor space",
+    "Kamado stoves on the earthen floor, annex",
+    "1.47 million yen"
+   ],
+   "setting_note": "1.4 km to the primary school",
+   "cond_note": "Some repairs needed (per the listing)",
+   "utilities": "Town water, sewer available, firewood bath, propane gas",
+   "hazard": "Check the hazard map yourself; the listing does not say.",
+   "annex": "Annex, rice field, vegetable field (115 m²)",
+   "law": "",
+   "office": "Misaki Town Office, Community Future Division",
+   "access": "JR Tsuyama Line Kame Station, 3.2 km (5 min by car)"
+  },
+  "osaka-yao-1-005": {
+   "place": "within the city",
+   "title": "A rare 1932 house with an inner garden in the Osaka suburbs",
+   "price": "About 5 million yen (negotiable)",
+   "built": "1932 (partly extended)",
+   "eye": "Of the 28 municipalities in Osaka's vacant house bank, this was the only prewar house. A two-storey home from 1932, its floor plan shows an inner courtyard, an alcove and a tatami room with a sunken kotatsu. It is listed as ready to live in, with city gas and sewer. For anyone who wants a prewar house in urban Osaka, this rarely comes up.",
+   "features": [
+    "Two-storey, 1932, inner courtyard and sunken-kotatsu room",
+    "City gas, water and sewer",
+    "About 5 million yen"
+   ],
+   "setting_note": "Yao, a residential city on the east side of Osaka",
+   "cond_note": "Ready to live in (per the register)",
+   "utilities": "Electricity, city gas, water and sewer; flush Western toilet",
+   "hazard": "Check the hazard map yourself; the listing does not say.",
+   "annex": "",
+   "law": "",
+   "office": "Yao City, Housing Policy Division",
+   "access": ""
+  },
+  "hiroshima-takehara-219": {
+   "place": "Higashino-cho",
+   "title": "A 1932 house with two barns and over 1,000 m² of farmland",
+   "price": "3 million yen",
+   "built": "1932",
+   "eye": "A house from 1932 with two barns and more than 1,000 m² of farmland, plus a well on the property. The listing says the contents are handed over as they are, so price in the cost of clearing it out from the start. Part of the land is in a debris-flow warning zone; check the stream behind it on site.",
+   "features": [
+    "Two barns and 1,094 m² of farmland",
+    "Well on the property",
+    "1932, 178 m² of floor space"
+   ],
+   "setting_note": "Surrounded by rice fields and hills in Higashino, Takehara",
+   "cond_note": "No repairs mentioned. Contents handed over as they are.",
+   "utilities": "See the documents",
+   "hazard": "Landslide warning zone (per the listing)",
+   "annex": "Farmland 1,094 m², two barns",
+   "law": "",
+   "office": "Takehara City, Urban Development Division",
+   "access": ""
+  },
+  "hiroshima-hatsukaichi-r4b-15": {
+   "place": "Hara",
+   "title": "A late-Meiji farmhouse in the hills for 1.5 million yen",
+   "price": "1.5 million yen",
+   "built": "1909",
+   "eye": "A Meiji-era single-storey house for 1.5 million yen. There is no public water or sewer; water comes from the ground. Making it livable means building the kitchen, bath and toilet from scratch. It sits in the hills 16 minutes from Miyajima IC, and if the fields and the hill behind come too, it is a fine place to build a small base with your own hands.",
+   "features": [
+    "Single-storey house from the late Meiji era",
+    "Neighbouring paddy, field and hillside negotiable",
+    "1.5 million yen"
+   ],
+   "setting_note": "Hills of Hara, 16 minutes by car from Miyajima IC",
+   "cond_note": "Major renovation needed. No water or sewer facilities (per the listing).",
+   "utilities": "See the documents",
+   "hazard": "Outside landslide warning zones (per the listing)",
+   "annex": "",
+   "law": "",
+   "office": "Hatsukaichi City, Housing Policy Division",
+   "access": "16 min by car from Miyajima IC (8.4 km)"
   }
  }
 }

@@ -88,7 +88,22 @@
   "南丹市": "Nantanin kaupunki",
   "栄村": "Sakaen kylä",
   "山梨県": "Yamanashi",
-  "北杜市": "Hokuto"
+  "北杜市": "Hokuto",
+  "都留市": "Tsuru",
+  "大月市": "Otsuki",
+  "岡山県": "Okayaman prefektuuri",
+  "井原市": "Ibara",
+  "高梁市": "Takahashi",
+  "美咲町": "Misaki",
+  "奈良県": "Naran prefektuuri",
+  "宇陀市": "Uda",
+  "千葉県": "Chiban prefektuuri",
+  "鴨川市": "Kamogawa",
+  "大阪府": "Osakan prefektuuri",
+  "八尾市": "Yao",
+  "広島県": "Hiroshiman prefektuuri",
+  "竹原市": "Takehara",
+  "廿日市市": "Hatsukaichi"
  },
  "props": {
   "hokuto-sudama-anadaira": {
@@ -217,6 +232,209 @@
    "utilities": "Kuivakäymälä",
    "hazard": "Ei mainittu; tarkista riskikartta",
    "office": "Sakaen kylä, maatalous ja rakentaminen"
+  },
+  "tsuru-tokaichiba": {
+   "place": "Tokaichiba",
+   "title": "Kauppiastalo vanhassa kutomokaupungissa, yläkerrassa länsimainen huone",
+   "price": "Hinta kysytään omistajalta hakemuksen jälkeen",
+   "built": "Edo-kauden lopulta Meiji-kauden alkuun (tarkastajan arvio)",
+   "eye": "Iso talo, jolla on kauppiastalon julkisivu. Yhdeksän jalan levyinen tokonoma-syvennys ja länsimaistyylinen yläkerta ovat paikkoja, joita vieraat haluavat kuvata, jos talosta tulee majatalo tai kahvila. Itäpuolen tie on kapea, joten katso näytössä, miten rakennusajoneuvot pääsevät perille.",
+   "features": [
+    "Tunnelma kuin tekstiilikaupungin kukoistuksen ajan kauppiastalossa tai majatalossa",
+    "Sisähuoneessa yhdeksän jalan tokonoma",
+    "Yläkerrassa länsimaistyylinen huone",
+    "Alkuperäisiä puisia liukuovia",
+    "Osittain sinistä kalkkirappausta"
+   ],
+   "setting_note": "Gunnain kutomoalueen vanhat kadut",
+   "cond_note": "Vuotoja ei löytynyt. Runko on hieman vääntynyt ja osa liukuovista on jäykkiä. Vedenlämmitin, kylpyhuoneen lämmitys ja yksi WC eivät toimi. Maanjäristyskestävyys on arvioitava.",
+   "utilities": "Sähkö liitetty. Vedenlämmitin ei toimi.",
+   "hazard": "Ilmoitus ei kerro tätä. Tarkista vaaravyöhykekartta itse.",
+   "annex": "Katettu autopaikka, portti",
+   "law": "Asiakirjojen kaavamerkinnät ovat ristiriitaisia; tarkista toimistosta.",
+   "office": "Yamanashin prefektuurin tyhjien kominka-talojen pankki",
+   "access": "Rakennuksen itäpuolella kapea tie"
+  },
+  "otsuki-nakahatsukari": {
+   "place": "Nakahatsukari, Hatsukari-machi",
+   "title": "Feodaaliherrojen entinen majatalo vanhan Koshu-tien varrella",
+   "price": "Hinta kysytään omistajalta hakemuksen jälkeen",
+   "built": "Edo-kauden loppu (arvioitu rakennustavasta)",
+   "eye": "660 m² lattiapinta-alaa honjin-majatalon pohjaratkaisulla. Talo on aivan liian suuri pelkäksi kodiksi. Ajattele majataloa, koulua tai yrityksen kurssikeskusta. Arvo ratkeaa sillä, miten kolmikerroksinen silkkiäistoukkaullakko käytetään. Hyvä kunto on tässä koossa suuri helpotus.",
+   "features": [
+    "Säilyttää Koshu-tien honjinin muodon",
+    "Kivimuistomerkki keisarin levähdyksestä 1880",
+    "Silkkiäistoukkien kasvatus kolmessa kerroksessa vuoteen 1977",
+    "Arvioitu suojelemisen arvoiseksi"
+   ],
+   "setting_note": "Hatsukarin postikylä vanhan Koshu-tien varrella",
+   "cond_note": "Ei vuotojälkiä, ei seinähalkeamia, ei painumista. Katto, ulkoseinät ja sisätilat arvioitu hyviksi. Laitteita ei ole käytetty vuosiin; niiden kunto on tuntematon.",
+   "utilities": "Sähkö liitetty, saostussäiliö",
+   "hazard": "Ilmoitus ei kerro tätä. Tarkista vaaravyöhykekartta itse.",
+   "annex": "Varastorakennus (noin 45 m²), vaja, portti, katettu autopaikka",
+   "law": "Kaavoittamaton kaupunkisuunnittelualue",
+   "office": "Yamanashin prefektuurin tyhjien kominka-talojen pankki",
+   "access": ""
+  },
+  "okayama-ibara-b0190": {
+   "place": "Shimoshigi, Yoshii-cho",
+   "title": "Vuoden 1915 maalaistalo varastorakennuksineen ja riisipeltoineen",
+   "price": "1,98 miljoonaa jeniä",
+   "built": "1915",
+   "eye": "Kaksikerroksinen talo vuodelta 1915, mukana sivurakennus, kura-varasto ja työkaluvaja. Ilmoituksen mukaan korjauksia ei tarvita, ja kaupan päälle tulevat riisipelto ja kasvimaa. Koko pihapiiri on säilynyt, joten mieti myös, mitä varastorakennuksesta voisi tulla.",
+   "features": [
+    "Kaksikerroksinen puutalo, 1915",
+    "Sivurakennus, kura, työkaluvaja; riisipeltoa 1 900 m² ja kasvimaata 200 m²",
+    "1,98 miljoonaa jeniä"
+   ],
+   "setting_note": "Maatalouskylä Yoshiin kukkuloilla",
+   "cond_note": "Ei korjaustarvetta (ilmoituksen mukaan)",
+   "utilities": "Vesi, sähkö, kaasu. Kuivakäymälä, kattilalla lämpiävä kylpy.",
+   "hazard": "Ilmoitus ei kerro tätä. Tarkista vaaravyöhykekartta itse.",
+   "annex": "Pysäköinti, sivurakennus, kura, työkaluvaja, riisipelto (~1 900 m²), kasvimaa (~200 m²)",
+   "law": "",
+   "office": "Ibaran kaupunki, suunnittelu- ja kehitysosasto",
+   "access": ""
+  },
+  "okayama-takahashi-739": {
+   "place": "Shimohara, Nariwa-cho",
+   "title": "Vuoden 1902 talo varastorakennuksineen, kaupat ja sairaala lähellä",
+   "price": "2 miljoonaa jeniä",
+   "built": "1902",
+   "eye": "Kaksikerroksinen talo vuodelta 1902, mukana sivurakennus, vaja ja kura-varasto. Supermarket on 250 metrin ja sairaala 150 metrin päässä, mikä on vanhalle maalaistalolle harvinaista. Pellot, riisipelto ja metsä kuuluvat kauppaan, ja omistaja tyhjentää irtaimiston.",
+   "features": [
+    "Kaksikerroksinen talo vuodelta 1902, sivurakennus, vaja ja kura",
+    "Supermarket 250 m, sairaala 150 m",
+    "2 miljoonaa jeniä"
+   ],
+   "setting_note": "Valtatien varrella Nariwassa, kaupat ja sairaala kävelymatkan päässä",
+   "cond_note": "Korjauksia tarvitaan (ilmoituksen mukaan)",
+   "utilities": "Kunnallinen vesi. Länsimainen WC, kuivakäymälä yksinkertaisella huuhtelulla.",
+   "hazard": "Ilmoitus ei kerro tätä. Tarkista vaaravyöhykekartta itse.",
+   "annex": "Sivurakennus, vaja, kura; peltoa ~780 m², riisipeltoa ~500 m², metsää ~4 700 m²",
+   "law": "",
+   "office": "Takahashin kaupungin tyhjien talojen ja muuton neuvonta",
+   "access": "Noin 13 minuuttia autolla JR Bitchu-Takahashin asemalta"
+  },
+  "nara-uda-ud88": {
+   "place": "Kamikasama, Muro",
+   "title": "Vuoden 1948 maalaistalo ja neljän huoneen sivurakennus Muro-ji-temppelin lähellä",
+   "price": "3 miljoonaa jeniä",
+   "built": "1948",
+   "eye": "Päärakennus vuodelta 1948, neljän huoneen sivurakennus, kura-varasto, vaja ja autotalli. Kylpy lämpiää puulla ja kerosiinilla. Omistaja haluaa myydä talon yhdessä pellon kanssa. Muro-ji-temppelin lähellä vuorilla sivurakennuksesta voi tehdä vierashuoneita tai työpajan päärakennuksesta erillään.",
+   "features": [
+    "Kaksikerroksinen talo, 1948",
+    "Neljän huoneen sivurakennus, kura, vaja, autotalli",
+    "Pelto mukana, 3 miljoonaa jeniä"
+   ],
+   "setting_note": "Muron vuoret, Uda",
+   "cond_note": "Korjauksia tarvitaan. Vedenlämmittimen ym. toiminta on tarkistettava (ilmoituksen mukaan).",
+   "utilities": "Sähkö, nestekaasu, kunnallinen vesi. Puu- ja kerosiinikylpy. Länsimainen WC ja saostussäiliö.",
+   "hazard": "Ilmoitus ei kerro tätä. Tarkista vaaravyöhykekartta itse.",
+   "annex": "Kura, sivurakennus, autotalli, pelto",
+   "law": "",
+   "office": "Akiya Concierge Sakurai (Udan kaupungin tyhjien talojen pankin toimisto)",
+   "access": "12 min autolla Kintetsu Murouguchi-Onon asemalta; 13 min Harin liittymästä"
+  },
+  "chiba-kamogawa-29283": {
+   "place": "Amatsu",
+   "title": "Vuokraa olkikattoinen maalaistalo, jota saat korjata itse",
+   "price": "Vuokrattavana (kysy vuokra välittäjältä)",
+   "built": "Tuntematon (ilmoituksessa noin 150 vuotta)",
+   "eye": "Yksikerroksinen olkikattoinen talo, jonka kerrotaan olevan 150 vuotta vanha, on vuokrattavana. Korjaukset ja tee-se-itse-työt ovat vuokralaisen vastuulla, eli taloa saa kunnostaa omin käsin. Vesi tulee vuorilähteestä. Harvinainen tilaisuus kokeilla olkikaton alla asumista ennen ostamista.",
+   "features": [
+    "Yksikerroksinen olkikattoinen talo",
+    "Vuokrakohde, jossa saa tehdä itse",
+    "Kalusteet ja kaksi ilmalämpöpumppua"
+   ],
+   "setting_note": "Syvällä kukkuloilla noin 2 km Awa-Amatsun asemalta",
+   "cond_note": "Korjaukset ja omatoimiset työt vuokralaisen kustannuksella. Kalustettu (ilmoituksen mukaan).",
+   "utilities": "Lähdevesi, kuivakäymälä",
+   "hazard": "Ilmoitus ei kerro tätä. Tarkista vaaravyöhykekartta itse.",
+   "annex": "Vaja",
+   "law": "",
+   "office": "Yoshidaya Service Co. (Kamogawan tyhjien talojen pankin yhteistyövälittäjä)",
+   "access": ""
+  },
+  "okayama-misaki-mc043": {
+   "place": "Saiko",
+   "title": "Vuoden 1933 talo, jonka savilattialla on yhä vanhat keittoliedet",
+   "price": "1,47 miljoonaa jeniä",
+   "built": "1933",
+   "eye": "Kaksikerroksinen talo vuodelta 1933, jonka savilattialla seisovat yhä kamado-liedet. Sivurakennus liittyy päärakennukseen, ja kauppaan kuuluvat riisi- ja kasvimaat. Alakouluun on 1,4 km ja asemalle viisi minuuttia autolla, mikä on vuoristotalolle lähellä keskustaa. Säilytä liesilattia, kun remontoit.",
+   "features": [
+    "Kaksikerroksinen, 1933, 256 m²",
+    "Kamado-liedet savilattialla, sivurakennus",
+    "1,47 miljoonaa jeniä"
+   ],
+   "setting_note": "1,4 km alakouluun",
+   "cond_note": "Jonkin verran korjattavaa (ilmoituksen mukaan)",
+   "utilities": "Kunnan vesi, viemäri saatavilla, puukylpy, nestekaasu",
+   "hazard": "Ilmoitus ei kerro tätä. Tarkista vaaravyöhykekartta itse.",
+   "annex": "Sivurakennus, riisipelto, kasvimaa (115 m²)",
+   "law": "",
+   "office": "Misakin kunnantalo, yhteisön tulevaisuuden osasto",
+   "access": "JR Tsuyama-linjan Kamen asema, 3,2 km (5 min autolla)"
+  },
+  "osaka-yao-1-005": {
+   "place": "kaupungin alueella",
+   "title": "Harvinainen vuoden 1932 sisäpihatalo Osakan esikaupungissa",
+   "price": "Noin 5 miljoonaa jeniä (neuvoteltavissa)",
+   "built": "1932 (osittain laajennettu)",
+   "eye": "Osakan tyhjien talojen pankin 28 kunnasta tämä oli ainoa sotaa edeltävä talo. Kaksikerroksinen koti vuodelta 1932; pohjapiirroksessa on sisäpiha, tokonoma ja tatamihuone upotetulla kotatsulla. Ilmoituksen mukaan talo on heti asuttavissa, ja kaupunkikaasu ja viemäri on liitetty. Sotaa edeltävää taloa Osakan kaupunkialueelta haluavalle tällainen tulee vastaan harvoin.",
+   "features": [
+    "Kaksikerroksinen, 1932, sisäpiha ja kotatsuhuone",
+    "Kaupunkikaasu, vesi ja viemäri",
+    "Noin 5 miljoonaa jeniä"
+   ],
+   "setting_note": "Yao, asuinkaupunki Osakan itäpuolella",
+   "cond_note": "Heti asuttavissa (rekisterin mukaan)",
+   "utilities": "Sähkö, kaupunkikaasu, vesi ja viemäri; vesi-WC",
+   "hazard": "Ilmoitus ei kerro tätä. Tarkista vaaravyöhykekartta itse.",
+   "annex": "",
+   "law": "",
+   "office": "Yaon kaupunki, asuntopolitiikan osasto",
+   "access": ""
+  },
+  "hiroshima-takehara-219": {
+   "place": "Higashino-cho",
+   "title": "Vuoden 1932 talo, kaksi latoa ja yli 1 000 m² viljelymaata",
+   "price": "3 miljoonaa jeniä",
+   "built": "1932",
+   "eye": "Talo vuodelta 1932, kaksi latoa ja yli 1 000 m² viljelymaata, pihalla kaivo. Ilmoituksen mukaan irtaimisto luovutetaan sellaisenaan, joten laske tyhjennyksen vaiva ja kustannus mukaan alusta asti. Osa tontista on mutavyöryjen varoitusvyöhykkeellä; tarkista talon takana oleva puro paikan päällä.",
+   "features": [
+    "Kaksi latoa ja 1 094 m² viljelymaata",
+    "Kaivo tontilla",
+    "1932, 178 m²"
+   ],
+   "setting_note": "Riisipeltojen ja kukkuloiden ympäröimä Higashino, Takehara",
+   "cond_note": "Korjauksia ei mainita. Irtaimisto luovutetaan sellaisenaan.",
+   "utilities": "Katso asiakirjat",
+   "hazard": "Maanvyöryjen varoitusvyöhyke (ilmoituksen mukaan)",
+   "annex": "Viljelymaata 1 094 m², kaksi latoa",
+   "law": "",
+   "office": "Takeharan kaupunki, kaupunkikehitysosasto",
+   "access": ""
+  },
+  "hiroshima-hatsukaichi-r4b-15": {
+   "place": "Hara",
+   "title": "Meiji-kauden maalaistalo kukkuloilla 1,5 miljoonalla jenillä",
+   "price": "1,5 miljoonaa jeniä",
+   "built": "1909",
+   "eye": "Meiji-kauden yksikerroksinen talo 1,5 miljoonalla jenillä. Kunnallista vettä tai viemäriä ei ole; vesi tulee maasta. Asuttavaksi saaminen tarkoittaa keittiön, kylpyhuoneen ja WC:n rakentamista alusta. Talo on kukkuloilla 16 minuutin päässä Miyajiman liittymästä, ja jos pellot ja takana oleva rinne tulevat mukaan, siitä saa rakentaa omin käsin pienen tukikohdan.",
+   "features": [
+    "Yksikerroksinen talo myöhäiseltä Meiji-kaudelta",
+    "Viereinen riisipelto, pelto ja rinne neuvoteltavissa",
+    "1,5 miljoonaa jeniä"
+   ],
+   "setting_note": "Haran kukkulat, 16 min autolla Miyajiman liittymästä",
+   "cond_note": "Laaja remontti tarpeen. Ei vesi- eikä viemärilaitteita (ilmoituksen mukaan).",
+   "utilities": "Katso asiakirjat",
+   "hazard": "Maanvyöryjen varoitusvyöhykkeiden ulkopuolella (ilmoituksen mukaan)",
+   "annex": "",
+   "law": "",
+   "office": "Hatsukaichin kaupunki, asuntopolitiikan osasto",
+   "access": "16 min autolla Miyajiman liittymästä (8,4 km)"
   }
  }
 }
