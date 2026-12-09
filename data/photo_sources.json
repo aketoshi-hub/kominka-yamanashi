@@ -5077,6 +5077,52 @@
    "credit_url": "https://minto-hiroshima.jp/akiya/details/?id=cm8sbagbr01c43dukdzetvcwp",
    "geo_q": "広島県竹原市忠海東町",
    "plan_pdf": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/pdfs/77ebb3e8-b34d-4416-a403-2a0a650abfde"
+  },
+  "hokkaido-mashike-110": {
+   "images": [
+    {
+     "url": "https://www.hokkaido-akiya.com/data/photos/193762018056e7accbd1839.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.hokkaido-akiya.com/data/photos/139706096456e7accbd1924.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.hokkaido-akiya.com/data/photos/188631541256e7accbd19e2.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.hokkaido-akiya.com/data/photos/88355260756e7accbd1ab4.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.hokkaido-akiya.com/data/photos/200562775256e7accbd1b77.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.hokkaido-akiya.com/data/photos/35503368156e7accbd1c2d.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.hokkaido-akiya.com/data/photos/74615730456e7accbd1cda.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：北海道空き家情報バンク（北海道）の物件情報",
+   "credit_url": "https://www.hokkaido-akiya.com/detail?id=110",
+   "geo_q": "北海道増毛郡増毛町稲葉町2丁目"
+  },
+  "hokkaido-otofuke-3059": {
+   "images": [
+    {
+     "url": "https://www.hokkaido-akiya.com/data/photos/14000271576a8519bbaa6ad.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：北海道空き家情報バンク（北海道）の物件情報",
+   "credit_url": "https://www.hokkaido-akiya.com/detail?id=3059",
+   "geo_q": "北海道河東郡音更町木野西通9丁目"
   }
  }
 }
