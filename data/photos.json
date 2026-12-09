@@ -6381,6 +6381,27 @@
    "credit_url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/004/asahi126-gai.pdf",
    "images": [
     {
+     "file": "photos/aichi-toyota-asahi-126/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/aichi-toyota-asahi-126/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/aichi-toyota-asahi-126/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
      "file": "photos/aichi-toyota-asahi-126/01.jpg",
      "caption": "",
      "plan": false,
@@ -6409,28 +6430,7 @@
      "h": 480
     },
     {
-     "file": "photos/aichi-toyota-asahi-126/05.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 640,
-     "h": 480
-    },
-    {
-     "file": "photos/aichi-toyota-asahi-126/06.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 640,
-     "h": 480
-    },
-    {
      "file": "photos/aichi-toyota-asahi-126/07.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 640,
-     "h": 480
-    },
-    {
-     "file": "photos/aichi-toyota-asahi-126/08.jpg",
      "caption": "",
      "plan": false,
      "w": 640,
@@ -6474,7 +6474,7 @@
     {
      "file": "photos/aichi-toyota-asahi-126/14.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 1400,
      "h": 541
     }
@@ -6605,14 +6605,14 @@
     {
      "file": "photos/aichi-toyota-asahi-125/05.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 1400,
      "h": 690
     },
     {
      "file": "photos/aichi-toyota-asahi-125/06.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 1400,
      "h": 690
     }
@@ -7434,13 +7434,6 @@
    "credit_url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/007/obara-14-butsu.pdf",
    "images": [
     {
-     "file": "photos/aichi-toyota-obara-14/01.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1198,
-     "h": 626
-    },
-    {
      "file": "photos/aichi-toyota-obara-14/02.jpg",
      "caption": "",
      "plan": true,
@@ -7556,106 +7549,7 @@
   "aichi-toyota-shimoyama-50": {
    "credit": "写真：豊田市 空き家情報バンクの物件資料",
    "credit_url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/008/simoyama50gaihennkou.pdf",
-   "images": [
-    {
-     "file": "photos/aichi-toyota-shimoyama-50/01.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 1400,
-     "h": 408
-    },
-    {
-     "file": "photos/aichi-toyota-shimoyama-50/02.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 1400,
-     "h": 817
-    },
-    {
-     "file": "photos/aichi-toyota-shimoyama-50/03.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 1400,
-     "h": 817
-    },
-    {
-     "file": "photos/aichi-toyota-shimoyama-50/04.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 1400,
-     "h": 408
-    },
-    {
-     "file": "photos/aichi-toyota-shimoyama-50/05.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 1400,
-     "h": 817
-    },
-    {
-     "file": "photos/aichi-toyota-shimoyama-50/06.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 1400,
-     "h": 817
-    },
-    {
-     "file": "photos/aichi-toyota-shimoyama-50/07.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 362
-    },
-    {
-     "file": "photos/aichi-toyota-shimoyama-50/08.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 364
-    },
-    {
-     "file": "photos/aichi-toyota-shimoyama-50/09.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 1400,
-     "h": 728
-    },
-    {
-     "file": "photos/aichi-toyota-shimoyama-50/10.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 1400,
-     "h": 728
-    },
-    {
-     "file": "photos/aichi-toyota-shimoyama-50/11.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 379
-    },
-    {
-     "file": "photos/aichi-toyota-shimoyama-50/12.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 381
-    },
-    {
-     "file": "photos/aichi-toyota-shimoyama-50/13.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 381
-    },
-    {
-     "file": "photos/aichi-toyota-shimoyama-50/14.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 381
-    }
-   ]
+   "images": []
   },
   "aichi-toyota-sanage-12": {
    "credit": "写真：豊田市 空き家情報バンクの物件資料",
