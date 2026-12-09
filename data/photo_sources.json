@@ -6143,6 +6143,230 @@
    "credit": "写真：大和郡山市空き家バンクの物件情報",
    "credit_url": "https://yamatokoriyama-akiyabank.com/bank/yk21/",
    "geo_q": "奈良県大和郡山市長安寺町"
+  },
+  "osaka-yao-1-005": {
+   "credit": "写真：八尾市空き家バンクの物件情報",
+   "credit_url": "https://www.city.yao.osaka.jp/_res/projects/default_project/_page_/001/023/130/1-005.pdf",
+   "geo_q": "大阪府八尾市",
+   "pdf": "https://www.city.yao.osaka.jp/_res/projects/default_project/_page_/001/023/130/1-005.pdf"
+  },
+  "chiba-kamogawa-32313": {
+   "credit": "写真：鴨川市空き家バンクの物件情報",
+   "credit_url": "https://www.city.kamogawa.lg.jp/site/iju/32313.html",
+   "geo_q": "千葉県鴨川市大幡",
+   "images": [
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/17679.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/17680.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/17681.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/17682.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/17683.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/17684.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/17685.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/17686.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/17687.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/17688.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/17689.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/17691.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/17692.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/17693.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/17694.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/17695.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/17696.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/17698.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/17699.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/17700.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/17701.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/17702.jpg",
+     "caption": ""
+    }
+   ]
+  },
+  "chiba-kamogawa-29283": {
+   "credit": "写真：鴨川市空き家バンクの物件情報",
+   "credit_url": "https://www.city.kamogawa.lg.jp/site/iju/29283.html",
+   "geo_q": "千葉県鴨川市天津",
+   "images": [
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/18385.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/15116.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/15117.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/15118.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/15119.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/15123.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/15127.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/15124.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/15120.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/15121.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/15122.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/15125.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kamogawa.lg.jp/uploaded/image/15126.jpg",
+     "caption": ""
+    }
+   ]
+  },
+  "chiba-minamiboso-152": {
+   "credit": "写真：南房総市空き家バンクの物件情報",
+   "credit_url": "https://www.minamibosocity-iju.jp/vacant/4138/",
+   "geo_q": "千葉県南房総市白浜町滝口",
+   "images": [
+    {
+     "url": "https://www.minamibosocity-iju.jp/wp-content/uploads/2025/07/外観-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.minamibosocity-iju.jp/wp-content/uploads/2025/07/玄関-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.minamibosocity-iju.jp/wp-content/uploads/2025/07/和室２-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.minamibosocity-iju.jp/wp-content/uploads/2025/07/和室１-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.minamibosocity-iju.jp/wp-content/uploads/2025/07/洋室１-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.minamibosocity-iju.jp/wp-content/uploads/2025/07/台所-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.minamibosocity-iju.jp/wp-content/uploads/2025/07/浴室-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.minamibosocity-iju.jp/wp-content/uploads/2025/07/トイレ-1-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.minamibosocity-iju.jp/wp-content/uploads/2025/07/洗面所-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.minamibosocity-iju.jp/wp-content/uploads/2025/07/倉庫-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.minamibosocity-iju.jp/wp-content/uploads/2025/07/平面図-1.png",
+     "caption": "間取り図",
+     "plan": true
+    }
+   ]
+  },
+  "chiba-chonan-80": {
+   "credit": "写真：長南町空き家バンクの物件情報",
+   "credit_url": "https://www.town.chonan.chiba.jp/wp-content/uploads/2022/04/e0af721f5de3e16bee0db2086dc94627.pdf",
+   "geo_q": "千葉県長生郡長南町水沼",
+   "pdf": "https://www.town.chonan.chiba.jp/wp-content/uploads/2022/04/e0af721f5de3e16bee0db2086dc94627.pdf"
+  },
+  "chiba-chonan-82": {
+   "credit": "写真：長南町空き家バンクの物件情報",
+   "credit_url": "https://www.town.chonan.chiba.jp/wp-content/uploads/2026/05/39239bd1ab04d910fe34e2ddcdf2dfbe.pdf",
+   "geo_q": "千葉県長生郡長南町岩川",
+   "pdf": "https://www.town.chonan.chiba.jp/wp-content/uploads/2026/05/39239bd1ab04d910fe34e2ddcdf2dfbe.pdf"
   }
  }
 }

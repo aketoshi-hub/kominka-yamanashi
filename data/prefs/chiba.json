@@ -1,0 +1,89 @@
+{
+ "pref": "千葉県",
+ "slug": "chiba",
+ "center": [
+  35.2,
+  140.15
+ ],
+ "zoom": 9,
+ "lead": "房総の山と海に、茅葺きの平屋や昔ながらの大百姓家が残る。鴨川は大山千枚田のそば、南房総は半島の南端の白浜、長南町は圏央道で東京へ出やすい。",
+ "muni_intro": "いま古民家が出ている市町だけを並べた。物件は市町の空き家バンクに載っているもので、問い合わせは物件ごとの窓口（市町か協力不動産会社）へ。",
+ "extra_note": "千葉県の空き家バンクは市町村ごとに分かれている。県の<a href=\"https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html\" target=\"_blank\" rel=\"noopener\">空き家対策のページ</a>に各市町村のバンクへのリンクがある。",
+ "nobank": "{name}の空き家は、市町村の空き家バンクか窓口で探してください。",
+ "nobank_url": "https://www.pref.chiba.lg.jp/juutaku/seisaku/akiya/akiyataisaku.html",
+ "nobank_label": "千葉県 空き家対策",
+ "desc": "千葉県で買える・借りられる古民家を市町別に。鴨川市・南房総市・長南町の空き家バンクから、茅葺きの平屋や大百姓家を改修目線で整理。",
+ "refs": [],
+ "regions": [
+  {
+   "name": "安房",
+   "desc": "房総半島の南。鴨川市・南房総市",
+   "munis": [
+    "鴨川市",
+    "南房総市"
+   ]
+  },
+  {
+   "name": "長生",
+   "desc": "外房の内陸、茂原の南。長南町",
+   "munis": [
+    "長南町"
+   ]
+  }
+ ],
+ "munis": {
+  "鴨川市": {
+   "slug": "kamogawa",
+   "bank": "鴨川市空き家バンク",
+   "office": "企画政策課（鴨川市ふるさと回帰支援センター）",
+   "tel": "04-7094-4600",
+   "url": "https://www.city.kamogawa.lg.jp/site/iju/list34.html",
+   "url_label": "鴨川市 物件一覧",
+   "note": "物件の詳細と内覧は、物件ごとの協力会員不動産会社へ"
+  },
+  "南房総市": {
+   "slug": "minamiboso",
+   "bank": "南房総市空き家バンク",
+   "office": "建設環境部建設課",
+   "tel": "0470-33-1101",
+   "url": "https://www.minamibosocity-iju.jp/guide/house/vacant/",
+   "url_label": "南房総市空き家バンク",
+   "note": "見学には空き家バンクの利用者登録が必要"
+  },
+  "長南町": {
+   "slug": "chonan",
+   "bank": "長南町空き家バンク",
+   "office": "企画財政課",
+   "tel": "0475-46-2113",
+   "url": "https://www.town.chonan.chiba.jp/kurashi/jutaku/akiya/",
+   "url_label": "長南町 空き家バンク",
+   "note": "農地を含む取引は町農業委員会（0475-46-3397）へも相談"
+  }
+ },
+ "sources": {
+  "chiba_kamogawa": {
+   "name": "鴨川市空き家バンク",
+   "url": "https://www.city.kamogawa.lg.jp/site/iju/list34.html",
+   "office": "物件ごとの協力会員不動産会社",
+   "tel": "",
+   "how": "物件ページの担当不動産会社へ。移住の相談は鴨川市ふるさと回帰支援センター（04-7094-4600）",
+   "checked": "2026-12-10"
+  },
+  "chiba_minamiboso": {
+   "name": "南房総市空き家バンク",
+   "url": "https://www.minamibosocity-iju.jp/guide/house/vacant/",
+   "office": "南房総市 建設環境部建設課",
+   "tel": "0470-33-1101",
+   "how": "空き家バンクの利用者登録をしてから建設課へ",
+   "checked": "2026-12-10"
+  },
+  "chiba_chonan": {
+   "name": "長南町空き家バンク",
+   "url": "https://www.town.chonan.chiba.jp/kurashi/jutaku/akiya/",
+   "office": "長南町 企画財政課",
+   "tel": "0475-46-2113",
+   "how": "企画財政課へ電話で",
+   "checked": "2026-12-10"
+  }
+ }
+}
