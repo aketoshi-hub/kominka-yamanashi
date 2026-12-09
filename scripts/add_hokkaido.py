@@ -22,7 +22,8 @@ P = [
   "utilities": "トイレは汲み取り（洋式）。ほかは資料で確認", "setting": "town", "setting_note": "ニシン漁で栄えた港町、増毛の町なか",
   "features": ["昭和9年の木造2階建て", "延床95.85㎡", "借りて住める（月58,000円）"],
   "eye": "昭和9年の木造2階建て。北海道の空き家バンク594件のうち、戦前に建った家はこれを含めて2件しかない。増毛はニシン漁で栄えた港町で、明治や大正の商家が今も町に残る。賃貸なので、手を入れるなら範囲と費用の分担を持ち主と先に決めること。トイレは汲み取り。",
-  "ease": 2, "ease_note": "賃貸。改修は持ち主との相談次第"},
+  "ease": 2, "ease_note": "賃貸。改修は持ち主との相談次第",
+  "plans": ["https://www.hokkaido-akiya.com/data/documents/161009603756e7accbd1da3.jpg", "https://www.hokkaido-akiya.com/data/documents/6992879756e7accbd1e30.jpg"]},
  {"id": "hokkaido-otofuke-3059", "rid": "3059", "muni": "音更町", "place": "木野西通", "geo_q": "北海道河東郡音更町木野西通9丁目",
   "src_no": "登録番号03059", "office": "株式会社土屋ホーム不動産（北海道空き家情報バンクの問合せ窓口）", "tel": "0155-36-3323", "deal": "売買",
   "price": 60, "price_text": "60万円", "built": "1945年", "year": 1945, "structure": "木造", "floors": "2階建て",
@@ -45,13 +46,13 @@ def main():
         r = rec[B + q["rid"]]
         body = r["body"]
         assert q["built"][:4] in body and str(q["src_no"][-5:]) in body, q["id"]
-        p = {k: v for k, v in q.items() if k != "rid"}
+        p = {k: v for k, v in q.items() if k not in ("rid", "plans")}
         p.update({"pref": PREF, "src": "hokkaido", "url": B + q["rid"], "roof": "", "hazard": "資料で確認", "access": "",
                   "beams": "", "land_note": "", "law": "", "checked": C})
         p["lat"], p["lng"] = old.get(p["id"], {}).get("lat"), old.get(p["id"], {}).get("lng")
         props.append(p)
-        ims = [u for u in r["imgs"] if "/data/photos/" in u]
-        phs["props"][p["id"]] = {"images": [{"url": u, "caption": ""} for u in ims],
+        ims = [u for u in r["imgs"] if "/data/photos/" in u][:1]  # 2枚目以降は元の掲載でも153×102の小さな画像
+        phs["props"][p["id"]] = {"images": [{"url": u, "caption": ""} for u in ims] + [{"url": u, "caption": f"間取り図{i}", "plan": True} for i, u in enumerate(q.get("plans", []), 1)],
                                  "credit": "写真：北海道空き家情報バンク（北海道）の物件情報", "credit_url": p["url"], "geo_q": p["geo_q"]}
     PROPS.write_text(json.dumps(props, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     PHS.write_text(json.dumps(phs, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
