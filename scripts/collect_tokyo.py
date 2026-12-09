@@ -176,3 +176,61 @@ def stage3():
 
 if __name__ == "__main__" and "--stage3" in sys.argv:
     stage3()
+
+
+def save_pdf_imgs(u, d):
+    import fitz
+    b, doc, txt = pdf_text(u)
+    stem = Path(urllib.parse.urlparse(u).path).stem
+    (d / f"{stem}.pdf").write_bytes(b)
+    imgs = []
+    for i, pg in enumerate(doc):
+        for j, info in enumerate(pg.get_image_info(xrefs=True)):
+            try:
+                pix = fitz.Pixmap(doc, info["xref"])
+                if pix.n - pix.alpha >= 4:
+                    pix = fitz.Pixmap(fitz.csRGB, pix)
+                if pix.width < 200:
+                    continue
+                fn = f"{stem}_{i}_{j}.jpg"
+                pix.save(str(d / fn), jpg_quality=82)
+                imgs.append(fn)
+            except Exception as ex:
+                print("img", ex)
+    return {"url": u, "text": txt, "imgs": imgs}
+
+
+def stage4():
+    """奥多摩町の空家バンク登録物件（一覧→各物件ページ・PDF）"""
+    d = OUT / "okutama"
+    d.mkdir(parents=True, exist_ok=True)
+    top = page_rec("https://www.town.okutama.tokyo.jp/kosodate/ijuteijujoho/3/3804.html")
+    items = []
+    host = "www.town.okutama.tokyo.jp"
+    for t, h in top.get("links", []):
+        if urllib.parse.urlparse(h).netloc != host:
+            continue
+        try:
+            if h.lower().endswith(".pdf"):
+                items.append({"text": t, **save_pdf_imgs(h, d)})
+            elif re.search(r"物件|No|番号|売|貸|空家", t) and "/ijuteijujoho/3/" in h and h != top["url"]:
+                r = page_rec(h, t)
+                sub = []
+                for t2, h2 in r.get("links", []):
+                    if h2.lower().endswith(".pdf"):
+                        try:
+                            sub.append({"text": t2, **save_pdf_imgs(h2, d)})
+                        except Exception as ex:
+                            sub.append({"url": h2, "error": str(ex)})
+                r["pdfs"] = sub
+                r["imgs"] = [h2 for t2, h2 in r.get("links", []) if re.search(r"\.(jpe?g|png)$", h2, re.I)]
+                items.append(r)
+        except Exception as ex:
+            items.append({"text": t, "url": h, "error": str(ex)})
+        time.sleep(0.7)
+    (OUT / "okutama.json").write_text(json.dumps({"top": top, "items": items}, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("okutama", len(items))
+
+
+if __name__ == "__main__" and "--stage4" in sys.argv:
+    stage4()
