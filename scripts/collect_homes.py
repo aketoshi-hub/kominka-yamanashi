@@ -18,7 +18,7 @@ FIELDS = ["所在地", "価格", "賃料", "建物構造", "築年月(築年数)
 
 def soup(url):
     b, f, _ = get(url, 60)
-    return BeautifulSoup(b, "html.parser"), f
+    return BeautifulSoup(b, "lxml"), f
 
 
 REGIONS = ["hokkaido", "tohoku", "hokkaido_tohoku", "kanto", "shutoken", "koshinetsu", "hokuriku", "tokai", "kansai", "kinki", "chugoku", "shikoku", "kyushu", "kyushu_okinawa"]
