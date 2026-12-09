@@ -16,10 +16,10 @@ def get(url):
         return r.read()
 
 
-def save(data, path, maxw=1400):
+def save(data, path, maxw=1400, small_ok=False):
     im = Image.open(io.BytesIO(data))
     im = im.convert("RGB")
-    if im.width < 240 or im.height < 160:
+    if (im.width < 240 or im.height < 160) and not (small_ok and min(im.size) >= 150):
         return None
     if im.width > maxw:
         im = im.resize((maxw, round(im.height * maxw / im.width)), Image.LANCZOS)
@@ -44,7 +44,7 @@ def fetch_list(key, images):
             urls.insert(0, img["url"].replace("_thumb.", "."))
         for u in urls:
             try:
-                size = save(get(u), OUT / key / f"{i:02d}.jpg")
+                size = save(get(u), OUT / key / f"{i:02d}.jpg", small_ok=bool(img.get("plan")))  # 間取り図は元が小さくても載せる
                 if size:
                     out.append({"file": f"photos/{key}/{i:02d}.jpg", "caption": img.get("caption", ""), "plan": bool(img.get("plan")) or is_plan(OUT / key / f"{i:02d}.jpg"), "w": size[0], "h": size[1]})
                     break
