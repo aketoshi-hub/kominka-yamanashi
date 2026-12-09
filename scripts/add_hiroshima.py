@@ -27,9 +27,7 @@ H = {
  2: ("village", "三次市吉舎町敷地、町の中心から離れた集落", 0, "登録に傷みの記載なし", 3, "附属屋が多い",
      ["蔵・納屋・倉庫と田畑・山林つき", "敷地1,100㎡", "登録上の築年は1869年"],
      "登録の築年は1869年。三次市の登録には古い家がこの年でそろえて書かれているので、明治の初めかそれより前と読むのが自然だ。母屋のほかに蔵、納屋、倉庫、田畑、山林までそろう。屋敷まるごと引き継いで、農のある暮らしを始めたい人向き。"),
- 3: ("village", "北広島町大塚、冬は雪の多い地域", 3, "大規模修繕が必要（登録の記載）", 1, "大規模修繕。進入路に難あり",
-     ["明治・大正の母屋と納屋", "蔵と畑つき", "100万円"],
-     "母屋と納屋は明治・大正の建築で、100年を超えている。延床259㎡が100万円。登録ははっきり大規模修繕が要ると書き、進入路にも難があるという。雪の多い土地なので、屋根と雪の落ちる先を見てから考えること。"),
+    # 398（北広島町大塚）は物件資料PDFと登録で価格・築年が食い違うので載せない
  4: ("village", "安芸高田市吉田町上入江、毛利氏ゆかりの吉田の郊外", 2, "修理必要（買主負担、登録の記載）", 2, "修理は買主負担。土地が広大",
      ["土蔵造りを含む延床433㎡", "田・畑・山林・保安林まで一括", "駐車5台"],
      "昭和14年、延床433㎡の大きな家に、田や山林、保安林まで合わせて10万㎡近い土地がついて400万円。土地をすべて引き受けるのが条件で、山の管理まで含めて暮らしを組み立てる覚悟が要る。家の修理は買う側の負担。"),
@@ -177,9 +175,9 @@ def main():
             p["law"] = "市街化調整区域。建て替えや用途の変更に制限がある"
         p["lat"], p["lng"] = old.get(pid, {}).get("lat"), old.get(pid, {}).get("lng")
         props.append(p)
-        phs["props"][pid] = {"images": [{"url": im["url"], "caption": ""} for im in sorted(a["images"], key=lambda x: x["order"])][:20],
+        phs["props"][pid] = {"images": [{"url": im["url"], "caption": ""} for im in sorted(a["images"], key=lambda x: x["order"])][:40],
                              "credit": "写真：ひろしま空き家バンク みんと。（広島県）の物件情報", "credit_url": p["url"],
-                             "geo_q": p["geo_q"], **({"plan_pdf": a["pdfUrl"]} if a.get("pdfUrl") else {})}
+                             "geo_q": p["geo_q"], **({"plan_pdf": a["pdfUrl"]} if a.get("pdfUrl") and a["pdfUrl"] != "null" else {})}
         n += 1
     PROPS.write_text(json.dumps(props, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     PHS.write_text(json.dumps(phs, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

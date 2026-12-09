@@ -3271,12 +3271,27 @@
     {
      "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/0eb0a0aa-27c9-4382-8fdb-dd6a5efb3ada",
      "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/314a48b9-8543-4ba5-a705-0348b5ea308b",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/060534bd-42e1-45ba-8a14-709270841acc",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/76f9f953-d5ad-444c-bc12-56352eccda75",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/74c03d17-67b5-4a28-a13c-e6340292a1b6",
+     "caption": ""
     }
    ],
    "credit": "写真：ひろしま空き家バンク みんと。（広島県）の物件情報",
    "credit_url": "https://minto-hiroshima.jp/akiya/details/?id=cmx43n6w40w30cvt1ikm7q77l",
-   "geo_q": "広島県竹原市東野町",
-   "plan_pdf": "null"
+   "geo_q": "広島県竹原市東野町"
   },
   "hiroshima-hatsukaichi-r4b-15": {
    "images": [
@@ -3351,24 +3366,7 @@
    ],
    "credit": "写真：ひろしま空き家バンク みんと。（広島県）の物件情報",
    "credit_url": "https://minto-hiroshima.jp/akiya/details/?id=cmweoexu004sycvt1fm15wwsi",
-   "geo_q": "広島県三次市吉舎町敷地",
-   "plan_pdf": "null"
-  },
-  "hiroshima-kitahiroshima-398": {
-   "images": [
-    {
-     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/0d1e9c69-36d9-4c1f-a784-152c5009842a",
-     "caption": ""
-    },
-    {
-     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/157b97f6-fa63-4a20-9efd-a73d0b3d839f",
-     "caption": ""
-    }
-   ],
-   "credit": "写真：ひろしま空き家バンク みんと。（広島県）の物件情報",
-   "credit_url": "https://minto-hiroshima.jp/akiya/details/?id=cm8sbff9601v13dukpfhccs1e",
-   "geo_q": "広島県北広島町大塚",
-   "plan_pdf": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/pdfs/cd7e70f8-9bcf-4177-9dcc-cba6a86aa2ae"
+   "geo_q": "広島県三次市吉舎町敷地"
   },
   "hiroshima-akitakata-686": {
    "images": [
@@ -3415,8 +3413,7 @@
    ],
    "credit": "写真：ひろしま空き家バンク みんと。（広島県）の物件情報",
    "credit_url": "https://minto-hiroshima.jp/akiya/details/?id=cmx5itgvt0xpdcvt1chzs7u9y",
-   "geo_q": "広島県安芸高田市吉田町上入江",
-   "plan_pdf": "null"
+   "geo_q": "広島県安芸高田市吉田町上入江"
   },
   "hiroshima-miyoshi-286": {
    "images": [
@@ -3475,8 +3472,7 @@
    ],
    "credit": "写真：ひろしま空き家バンク みんと。（広島県）の物件情報",
    "credit_url": "https://minto-hiroshima.jp/akiya/details/?id=cmwletsn10ayxcvt12thre1m8",
-   "geo_q": "広島県三次市粟屋町",
-   "plan_pdf": "null"
+   "geo_q": "広島県三次市粟屋町"
   },
   "hiroshima-akitakata-666": {
    "images": [
@@ -3523,8 +3519,7 @@
    ],
    "credit": "写真：ひろしま空き家バンク みんと。（広島県）の物件情報",
    "credit_url": "https://minto-hiroshima.jp/akiya/details/?id=cmsy6o0at0ma7hdtu3fll4gxn",
-   "geo_q": "広島県安芸高田市吉田町中馬",
-   "plan_pdf": "null"
+   "geo_q": "広島県安芸高田市吉田町中馬"
   },
   "hiroshima-mihara-325": {
    "images": [
@@ -3563,8 +3558,7 @@
    ],
    "credit": "写真：ひろしま空き家バンク みんと。（広島県）の物件情報",
    "credit_url": "https://minto-hiroshima.jp/akiya/details/?id=cmgsyk0a0069i1oqbikg5ud2l",
-   "geo_q": "広島県三原市大和町萩原",
-   "plan_pdf": "null"
+   "geo_q": "広島県三原市大和町萩原"
   },
   "hiroshima-kitahiroshima-369": {
    "images": [
@@ -3646,6 +3640,30 @@
     },
     {
      "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/24ac906f-c1fe-4c43-824f-50fe9d687f88",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/7469b7d8-8ba7-4948-9d3a-a8b2225d6932",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/614ccf94-e4b7-4234-bcb3-4c8d26a743ca",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/34b6693f-dfa0-4fb8-9585-5ae7ca43ca84",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/9402c529-3c7c-4e9f-8217-a01ed4ac2d63",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/e3724ae7-8bbe-4122-92eb-25054d2a015c",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/3fb25539-a90d-4f07-a560-cf3f885ccc81",
      "caption": ""
     }
    ],
@@ -3735,12 +3753,35 @@
     {
      "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/56f0cea2-da0a-426d-a682-9af189c2c1d0",
      "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/c72a886f-2287-416c-85e3-bc4ab6857c19",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/d30f75dc-40ea-4d58-859e-ee72ca243ab7",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/3b2f631c-f430-46d2-b90e-dedbb2d26dc2",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/6c47edc8-7366-41b7-acef-ac31e2a0488b",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/65468128-f73a-4dd1-a52e-1303a42ce769",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/65c09318-6ac9-4447-82e9-13d2a52ed7a6",
+     "caption": ""
     }
    ],
    "credit": "写真：ひろしま空き家バンク みんと。（広島県）の物件情報",
    "credit_url": "https://minto-hiroshima.jp/akiya/details/?id=cmvyo2y590f2avn90jjiaoo1w",
-   "geo_q": "広島県竹原市吉名町",
-   "plan_pdf": "null"
+   "geo_q": "広島県竹原市吉名町"
   },
   "hiroshima-miyoshi-233": {
    "images": [
@@ -3803,8 +3844,7 @@
    ],
    "credit": "写真：ひろしま空き家バンク みんと。（広島県）の物件情報",
    "credit_url": "https://minto-hiroshima.jp/akiya/details/?id=cme0xedtn00p2r1y2y3d07lz5",
-   "geo_q": "広島県三次市吉舎町檜",
-   "plan_pdf": "null"
+   "geo_q": "広島県三次市吉舎町檜"
   },
   "hiroshima-miyoshi-261": {
    "images": [
@@ -3875,8 +3915,7 @@
    ],
    "credit": "写真：ひろしま空き家バンク みんと。（広島県）の物件情報",
    "credit_url": "https://minto-hiroshima.jp/akiya/details/?id=cmla4p43u0ffzdccrjeyubak5",
-   "geo_q": "広島県三次市三和町上壱",
-   "plan_pdf": "null"
+   "geo_q": "広島県三次市三和町上壱"
   },
   "hiroshima-kitahiroshima-568": {
    "images": [
@@ -3959,12 +3998,39 @@
     {
      "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/abf1d36d-a1e6-4a73-8529-cd136f66c508",
      "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/599df57d-2654-4a76-8ded-bca175bf73a5",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/0249fdff-d94c-49fe-b3f5-ce11cfd6803a",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/b215595b-4fb0-4d1c-b945-04804f3cfc4f",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/a3cdbf75-fd75-4667-b3d7-1fbd94862efe",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/5c57e053-14b3-4cf2-9503-1ffcd12cf8c0",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/eaa59ca5-e63c-4c7e-a47b-bb95eb3ea6b6",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/d1b4c873-8395-4cdf-b0e5-bce34a6792ed",
+     "caption": ""
     }
    ],
    "credit": "写真：ひろしま空き家バンク みんと。（広島県）の物件情報",
    "credit_url": "https://minto-hiroshima.jp/akiya/details/?id=cmu27o76s0oe8451s42689iju",
-   "geo_q": "広島県北広島町後有田",
-   "plan_pdf": "null"
+   "geo_q": "広島県北広島町後有田"
   },
   "hiroshima-mihara-335": {
    "images": [
@@ -4007,8 +4073,7 @@
    ],
    "credit": "写真：ひろしま空き家バンク みんと。（広島県）の物件情報",
    "credit_url": "https://minto-hiroshima.jp/akiya/details/?id=cmgt0hgdq06du1oqb6s7yzgn3",
-   "geo_q": "広島県三原市須波",
-   "plan_pdf": "null"
+   "geo_q": "広島県三原市須波"
   },
   "hiroshima-higashihiroshima-b26-017": {
    "images": [
@@ -4087,8 +4152,7 @@
    ],
    "credit": "写真：ひろしま空き家バンク みんと。（広島県）の物件情報",
    "credit_url": "https://minto-hiroshima.jp/akiya/details/?id=cmgsx3ltw067h1oqbwi8aafxl",
-   "geo_q": "広島県三原市久井町和草",
-   "plan_pdf": "null"
+   "geo_q": "広島県三原市久井町和草"
   },
   "hiroshima-kitahiroshima-559": {
    "images": [
@@ -4171,12 +4235,59 @@
     {
      "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/d4b42292-668a-4e08-92e9-fff748bf3183",
      "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/3548a0ee-4dd4-41bb-86f5-782e70291798",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/cb731337-dfcd-4377-8e3d-a426b47ae6e9",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/5dd41bd8-0b12-4cfb-b86c-b8d2909bb59e",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/10d7a75f-e434-4904-a268-64a965ec9c9c",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/6f5eeb2e-19b6-48e0-9a2b-a8e30b21139f",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/0b1f3101-60aa-400a-ac71-9a9295657ec2",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/717cf67e-02d1-48b3-84e5-8dbdc09f2af2",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/a13940f6-69e6-49bd-9fed-29975fcc2930",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/7e5021f9-b864-4b66-991a-fc1099483b8b",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/315e93bc-26a7-48cf-8307-10677d0ab4e1",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/efd05b4e-8ba9-40f7-89db-77930073039d",
+     "caption": ""
+    },
+    {
+     "url": "https://minto-system-prod-asset.s3.ap-northeast-1.amazonaws.com/images/12d5c7fd-851d-408d-bba1-087040bb7eb0",
+     "caption": ""
     }
    ],
    "credit": "写真：ひろしま空き家バンク みんと。（広島県）の物件情報",
    "credit_url": "https://minto-hiroshima.jp/akiya/details/?id=cmritknrg0eak12b80kb9e8ch",
-   "geo_q": "広島県北広島町志路原",
-   "plan_pdf": "null"
+   "geo_q": "広島県北広島町志路原"
   },
   "hiroshima-kitahiroshima-541": {
    "images": [
@@ -4383,8 +4494,7 @@
    ],
    "credit": "写真：ひろしま空き家バンク みんと。（広島県）の物件情報",
    "credit_url": "https://minto-hiroshima.jp/akiya/details/?id=cmqeqj6h90hl542ymexxyu78u",
-   "geo_q": "広島県三次市上田町",
-   "plan_pdf": "null"
+   "geo_q": "広島県三次市上田町"
   },
   "hiroshima-kitahiroshima-516": {
    "images": [
@@ -4435,8 +4545,7 @@
    ],
    "credit": "写真：ひろしま空き家バンク みんと。（広島県）の物件情報",
    "credit_url": "https://minto-hiroshima.jp/akiya/details/?id=cmo29k66k0jj3x3cjy9kpyzn7",
-   "geo_q": "広島県北広島町今吉田",
-   "plan_pdf": "null"
+   "geo_q": "広島県北広島町今吉田"
   },
   "hiroshima-miyoshi-276": {
    "images": [
@@ -4515,8 +4624,7 @@
    ],
    "credit": "写真：ひろしま空き家バンク みんと。（広島県）の物件情報",
    "credit_url": "https://minto-hiroshima.jp/akiya/details/?id=cmow8v3ji1ilzx3cjtxm98eu2",
-   "geo_q": "広島県三次市君田町東入君",
-   "plan_pdf": "null"
+   "geo_q": "広島県三次市君田町東入君"
   },
   "hiroshima-miyoshi-240": {
    "images": [
@@ -4587,8 +4695,7 @@
    ],
    "credit": "写真：ひろしま空き家バンク みんと。（広島県）の物件情報",
    "credit_url": "https://minto-hiroshima.jp/akiya/details/?id=cme0xppgp00rbr1y2ofyf9o5q",
-   "geo_q": "広島県三次市西河内町",
-   "plan_pdf": "null"
+   "geo_q": "広島県三次市西河内町"
   },
   "hiroshima-miyoshi-190": {
    "images": [
@@ -4643,8 +4750,7 @@
    ],
    "credit": "写真：ひろしま空き家バンク みんと。（広島県）の物件情報",
    "credit_url": "https://minto-hiroshima.jp/akiya/details/?id=cm8sb51um00lb3duk94d5b4ax",
-   "geo_q": "広島県三次市吉舎町上安田",
-   "plan_pdf": "null"
+   "geo_q": "広島県三次市吉舎町上安田"
   },
   "hiroshima-miyoshi-215": {
    "images": [
@@ -4727,8 +4833,7 @@
    ],
    "credit": "写真：ひろしま空き家バンク みんと。（広島県）の物件情報",
    "credit_url": "https://minto-hiroshima.jp/akiya/details/?id=cmmub3imj0nbms5w8j4bu56mg",
-   "geo_q": "広島県世羅町大字戸張",
-   "plan_pdf": "null"
+   "geo_q": "広島県世羅町大字戸張"
   },
   "hiroshima-kitahiroshima-527": {
    "images": [
