@@ -171,6 +171,7 @@ nav.g a{color:var(--ink);text-decoration:none;font-size:14px;margin-left:14px}
 .hero p{max-width:640px;color:var(--ink2);margin:0}
 .stats{display:flex;gap:28px;margin:26px 0 0;flex-wrap:wrap}.stats b{font-family:"Shippori Mincho",serif;font-size:30px;display:block;line-height:1.1}.stats span{font-size:12px;color:var(--ink2)}
 .notice{background:var(--bg2);border-radius:10px;padding:10px 14px;font-size:13px;color:var(--ink2);margin:18px 0}
+.qbox{margin:26px 0 0}.qbox input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}.qbox p{font-size:13px;color:var(--ink2);margin:8px 0 0}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 8px}
 .filters select{font:inherit;font-size:14px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin:14px 0 40px}
@@ -295,7 +296,7 @@ def card(p, rel):
     fa = f'延床{p["floor_area"]:.0f}㎡' if p.get("floor_area") else ""
     la = f'敷地{p["land_area"]:.0f}㎡' if p.get("land_area") else ""
     meta = " ・ ".join(x for x in [fa, la] if x)
-    return f'''<a class="card" href="{rel}p/{p["id"]}/" data-region="{e(REGION_OF[(p["pref"], p["muni"])])}" data-pref="{e(p["pref"])}" data-cond="{p["cond"]}" data-setting="{p["setting"]}" data-price="{p.get("price") or ""}" data-year="{p.get("year") or ""}">
+    return f'''<a class="card" href="{rel}p/{p["id"]}/" data-region="{e(REGION_OF[(p["pref"], p["muni"])])}" data-pref="{e(p["pref"])}" data-cond="{p["cond"]}" data-setting="{p["setting"]}" data-price="{p.get("price") or ""}" data-year="{p.get("year") or ""}" data-q="{e(" ".join([p["pref"], REGION_OF[(p["pref"], p["muni"])], p["muni"], p["place"], p.get("setting_note", ""), p.get("roof", ""), " ".join(p.get("features", []))]))}">
 <div class="pic">{(f'<img src="{rel}static/{mp["file"]}" alt="{e(p["muni"]+p["place"])}の家" loading="lazy">' if (mp := main_photo(p)) else house_svg(p))}</div><div class="bd"><div class="loc">{e(p["muni"])} {e(p["place"])}</div>
 <h3>{e(era(p.get("year")))}{"" if not p.get("year") else "の家"} <small style="font-size:13px;font-weight:400">{e(age(p.get("year")))}</small></h3>
 <div class="meta">{price}　{e(meta)}</div>
@@ -457,7 +458,7 @@ def build_muni(pref, name):
 
 
 def filters_html(region_opts):
-    return f'''<div class="filters"><select id="f-region"><option value="">{region_opts[0]}</option>{region_opts[1]}</select>
+    return f'''<div class="qbox"><input id="f-q" type="search" placeholder="地名で探す（例：松本、美山、檜原）" aria-label="地名で探す"><p id="f-none" hidden>その言葉に合う古民家は、いま掲載がありません。市町村名や地区名、「茅葺」などでも探せます。</p></div><div class="filters"><select id="f-region"><option value="">{region_opts[0]}</option>{region_opts[1]}</select>
 <select id="f-cond"><option value="">建物の状態</option><option value="1">手直しで住める</option><option value="2">部分的な修繕</option><option value="3">大がかりな再生</option></select>
 <select id="f-set"><option value="">まわりの環境</option>{"".join(f'<option value="{k}">{v}</option>' for k, v in SETTING.items())}</select>
 <select id="f-age"><option value="">建てられた時期</option><option value="1868">江戸</option><option value="1926">大正まで</option><option value="1945">戦前まで</option></select>
@@ -471,12 +472,13 @@ var P={pts};var m=L.map('map',{{scrollWheelZoom:false}}).setView([{center[0]},{c
 L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{{z}}/{{x}}/{{y}}.png',{{maxZoom:18,attribution:'<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank">国土地理院</a>'}}).addTo(m);
 P.forEach(function(p){{L.circleMarker([p[0],p[1]],{{radius:8,color:'#2a2621',weight:1.5,fillColor:p[4],fillOpacity:.9}}).bindPopup('<a href="{rel}p/'+p[2]+'/">'+p[3]+'</a>').addTo(m)}});
 var sel=['f-region','f-cond','f-set','f-age','f-price'].map(function(i){{return document.getElementById(i)}});
-function f(){{var r=sel[0].value,c=sel[1].value,s=sel[2].value,a=sel[3].value,pr=sel[4].value;
+var qi=document.getElementById('f-q'),none=document.getElementById('f-none');
+function f(){{var q=(qi.value||'').trim().split(/[\\s　]+/).filter(Boolean),n=0;var r=sel[0].value,c=sel[1].value,s=sel[2].value,a=sel[3].value,pr=sel[4].value;
 document.querySelectorAll('#grid .card').forEach(function(el){{var d=el.dataset,ok=true;
 if(r&&d.{key}!==r)ok=false;if(c&&d.cond!==c)ok=false;if(s&&d.setting!==s)ok=false;
-if(a&&!(d.year&&+d.year<+a))ok=false;if(pr==='ask'&&d.price)ok=false;if(pr&&pr!=='ask'&&!(d.price&&+d.price<=+pr))ok=false;
-el.style.display=ok?'':'none'}})}}
-sel.forEach(function(s){{s.addEventListener('change',f)}});
+if(a&&!(d.year&&+d.year<+a))ok=false;q.forEach(function(w){{if((d.q||'').indexOf(w)<0)ok=false}});if(ok)n++;if(pr==='ask'&&d.price)ok=false;if(pr&&pr!=='ask'&&!(d.price&&+d.price<=+pr))ok=false;
+el.style.display=ok?'':'none'}});none.hidden=!(q.length&&!n)}}
+sel.forEach(function(s){{s.addEventListener('change',f)}});qi.addEventListener('input',f);
 </script>'''
 
 
