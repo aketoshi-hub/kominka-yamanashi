@@ -121,7 +121,7 @@ def check(p, t):
 
 def main():
     props = json.loads(PROPS.read_text(encoding="utf-8"))
-    ids = set(sys.argv[1:])
+    ids = {x for a in sys.argv[1:] for x in a.split(",") if x}
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
     res = dict(old) if ids else {}
     cache = {}
