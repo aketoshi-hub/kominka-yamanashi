@@ -43,9 +43,10 @@ export async function onRequestPost({ request, env }) {
     body: JSON.stringify({
       to: env.CONTACT_TO, from: env.EMAIL_FROM || "support@kominkacho.com",
       subject: `[Kominkacho] ${TYPES[type]}${prop ? " / " + prop : ""} — ${name} (${country || "?"})`,
-      text, headers: { "Reply-To": email },
+      text, reply_to: email,
     }),
-  }).catch(() => null);
+  }).catch(e => { console.log("email send error", String(e)); return null; });
+  if (r && !r.ok) console.log("email send failed", r.status, await r.text().catch(() => ""));
   return back(origin, lang, !!(r && r.ok), "send");
 }
 
