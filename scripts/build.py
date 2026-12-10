@@ -75,6 +75,14 @@ REGION_OF = {(pf, m): r["name"] for pf, c in PREFS.items() for r in c["regions"]
 # 位置がまだ付いていない物件（取り込み直後）は出さない
 VERIFY = json.load(open(DATA / "verify.json", encoding="utf-8")) if (DATA / "verify.json").exists() else {}
 # 元の掲載で成約・掲載終了・ページなしと確かめた物件は出さない
+PINNED = json.load(open(DATA / "pinned.json", encoding="utf-8"))["ids"] if (DATA / "pinned.json").exists() else []
+
+
+def top_key(pid, year):
+    """トップの並び：固定の物件（data/pinned.json の順）→ 古い順"""
+    return (PINNED.index(pid) if pid in PINNED else len(PINNED), year or 1990)
+
+
 RENO = json.load(open(DATA / "renovation.json", encoding="utf-8")) if (DATA / "renovation.json").exists() else {}
 MON = json.load(open(DATA / "monetize.json", encoding="utf-8")) if (DATA / "monetize.json").exists() else {}
 HOLD = json.load(open(DATA / "hold.json", encoding="utf-8")) if (DATA / "hold.json").exists() else {}
@@ -570,7 +578,10 @@ def build_index():
     rel = ""
     n_old = sum(1 for p in props if p.get("year") and p["year"] < 1930)
     prefs_with = sorted({p["pref"] for p in props})
-    props_sorted = sorted(props, key=lambda p: (p.get("year") or 1990))
+    props_sorted = sorted(props, key=lambda p: top_key(p["id"], p.get("year")))
+    for pid in PINNED:
+        if pid not in {p["id"] for p in props}:
+            print("注意：トップ固定の物件が掲載から外れている（元の掲載の終了など）。外すかあけさんに聞く:", pid)
     cards = "".join(card(p, rel) for p in props_sorted)
     pref_blocks = ""
     for area, ps in JP:

@@ -145,8 +145,8 @@ def build_all():
     for lang, L in LANGS.items():
         u = L["ui"]
         items = [(props[i], t) for i, t in L["props"].items() if i in props]
-        # 日本語版と同じく、施工後イメージのある物件をトップの先頭に（古い順）
-        items.sort(key=lambda it: (not (it[0]["id"] in B.RENO and it[1].get("reno")), it[0].get("year") or 1990))
+        # 日本語版と同じ：固定の物件（data/pinned.json）を先頭に、あとは古い順
+        items.sort(key=lambda it: B.top_key(it[0]["id"], it[0].get("year")))
         for p, t in items:
             prop_page(lang, p, t)
         pf = lambda k: "/" if k == "ja" else f"/{k}/"
