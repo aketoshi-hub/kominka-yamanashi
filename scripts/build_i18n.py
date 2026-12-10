@@ -57,7 +57,7 @@ def card(lang, p, t):
     mp = B.main_photo(p)
     pic = f'<img src="/static/{mp["file"]}" alt="" loading="lazy">' if mp else B.house_svg(p)
     meta = " · ".join(x for x in [f'{u["floor"]} {m2(L, p["floor_area"])}' if p.get("floor_area") else "", f'{u["land"]} {m2(L, p["land_area"])}' if p.get("land_area") else ""] if x)
-    return f'''<a class="card" href="/{lang}/p/{p["id"]}/"><div class="pic">{pic}</div><div class="bd"><div class="loc">{e(name(L, p["pref"]))} · {e(name(L, p["muni"]))} · {e(t["place"])}</div>
+    return f'''<a class="card" href="/{lang}/p/{p["id"]}/"><div class="pic">{pic}</div><div class="bd"><div class="loc"><span>{e(name(L, p["muni"]))} · {e(t["place"])}</span>{B.pref_pill(p["pref"], name(L, p["pref"]))}</div>
 <h3>{e(t["title"])}</h3><div class="meta"><span class="price">{e(t["price"])}</span></div><div class="meta">{e(meta)}</div>
 <div class="chips"><span class="chip c" style="background:{cc}">{e(u["cond_" + str(p["cond"])])}</span><span class="chip">{e(u["set_" + p["setting"]])}</span>{f'<span class="chip rc">{e(u["reno_chip"])}</span>' if p["id"] in B.RENO and t.get("reno") else ""}</div></div></a>'''
 

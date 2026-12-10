@@ -194,7 +194,7 @@ nav.g a{color:var(--ink);text-decoration:none;font-size:14px;margin-left:14px}
 .card:hover{transform:translateY(-2px)}
 .card .pic{aspect-ratio:16/9;overflow:hidden}.card .pic svg{width:100%;height:100%}
 .card .bd{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
-.card .loc{font-size:12px;color:var(--ink2)}.card h3{margin:0;font-size:18px;line-height:1.4}
+.card .loc{font-size:12px;color:var(--ink2);display:flex;justify-content:space-between;align-items:center;gap:8px}.card .loc .pp{flex:none;color:#fff;border-radius:99px;padding:1px 10px;font-size:12px;line-height:1.6;font-weight:700;letter-spacing:.02em}.card h3{margin:0;font-size:18px;line-height:1.4}
 .card .meta{font-size:13px;color:var(--ink2)}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
 .chip{font-size:11px;border-radius:99px;padding:1px 9px;background:var(--bg2);color:var(--ink)}
@@ -347,6 +347,15 @@ def refer_box(p, rel):
     return f'<section class="refer"><h2>この家を検討するときに<span class="pr">PR</span></h2><ul>{items}</ul><p>外部サービスへの紹介リンクです。申し込みがあると{SITE_NAME}に紹介料が入ることがあります。物件そのものの問い合わせは上の窓口へ。<a href="{rel}policy/">広告と紹介リンクについて</a></p></section>'
 
 
+# 一覧カードの都道府県バッジの色（県ごと）
+PREF_COLOR = {"山梨県": "#7b4fa0", "長野県": "#2f7d4f", "京都府": "#a33b3b", "東京都": "#3b5ba3", "静岡県": "#c8701e", "埼玉県": "#c4567a",
+              "愛知県": "#23807f", "広島県": "#b5462b", "岡山県": "#a07a12", "北海道": "#2f86bd", "大阪府": "#7a5a3a", "奈良県": "#5a7a2a", "千葉県": "#4a4a8c"}
+
+
+def pref_pill(pref, label=None):
+    return f'<span class="pp" style="background:{PREF_COLOR.get(pref, "#666")}">{e(label or pref)}</span>'
+
+
 def card(p, rel):
     cl, cc = COND[p["cond"]]
     price = f'<span class="price">{e(p["price_text"])}</span>' if p.get("price") else '<span>価格は窓口で確認</span>'
@@ -354,7 +363,7 @@ def card(p, rel):
     la = f'敷地{p["land_area"]:.0f}㎡' if p.get("land_area") else ""
     meta = " ・ ".join(x for x in [fa, la] if x)
     return f'''<a class="card" href="{rel}p/{p["id"]}/" data-region="{e(REGION_OF[(p["pref"], p["muni"])])}" data-pref="{e(p["pref"])}" data-cond="{p["cond"]}" data-setting="{p["setting"]}" data-price="{p.get("price") or ""}" data-year="{p.get("year") or ""}" data-q="{e(" ".join([p["pref"], REGION_OF[(p["pref"], p["muni"])], p["muni"], p["place"], p.get("setting_note", ""), p.get("roof", ""), " ".join(p.get("features", []))]))}">
-<div class="pic">{(f'<img src="{rel}static/{mp["file"]}" alt="{e(p["muni"]+p["place"])}の家" loading="lazy">' if (mp := main_photo(p)) else house_svg(p))}</div><div class="bd"><div class="loc">{e(p["muni"])} {e(p["place"])}</div>
+<div class="pic">{(f'<img src="{rel}static/{mp["file"]}" alt="{e(p["muni"]+p["place"])}の家" loading="lazy">' if (mp := main_photo(p)) else house_svg(p))}</div><div class="bd"><div class="loc"><span>{e(p["muni"])} {e(p["place"])}</span>{pref_pill(p["pref"])}</div>
 <h3>{e(era(p.get("year")))}{"" if not p.get("year") else "の家"} <small style="font-size:13px;font-weight:400">{e(age(p.get("year")))}</small></h3>
 <div class="meta">{price}　{e(meta)}</div>
 <div class="chips"><span class="chip c" style="background:{cc}">{cl}</span><span class="chip">{SETTING[p["setting"]]}</span>{'<span class="chip">蔵あり</span>' if "蔵" in p.get("annex","") or "倉" in p.get("annex","") else ""}{'<span class="chip">茅葺き</span>' if "茅" in p.get("roof","") else ""}{'<span class="chip">平屋</span>' if "平屋" in p.get("floors","") else ""}{'<span class="chip rc">施工後イメージあり</span>' if p["id"] in RENO else ""}</div></div></a>'''
