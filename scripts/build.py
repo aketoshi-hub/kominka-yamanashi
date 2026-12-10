@@ -18,7 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "public"
 DATA = ROOT / "data"
-SITE_URL = "https://kominkacho.pages.dev"
+SITE_URL = "https://kominkacho.com"
 SITE_NAME = "古民家帖"
 TAGLINE = "梁と柱で選ぶ、全国の古民家"
 PUBLIC = "--private" not in sys.argv
