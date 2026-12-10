@@ -59,7 +59,39 @@ def card(lang, p, t):
     meta = " · ".join(x for x in [f'{u["floor"]} {m2(L, p["floor_area"])}' if p.get("floor_area") else "", f'{u["land"]} {m2(L, p["land_area"])}' if p.get("land_area") else ""] if x)
     return f'''<a class="card" href="/{lang}/p/{p["id"]}/"><div class="pic">{pic}</div><div class="bd"><div class="loc">{e(name(L, p["pref"]))} · {e(name(L, p["muni"]))} · {e(t["place"])}</div>
 <h3>{e(t["title"])}</h3><div class="meta"><span class="price">{e(t["price"])}</span></div><div class="meta">{e(meta)}</div>
-<div class="chips"><span class="chip c" style="background:{cc}">{e(u["cond_" + str(p["cond"])])}</span><span class="chip">{e(u["set_" + p["setting"]])}</span></div></div></a>'''
+<div class="chips"><span class="chip c" style="background:{cc}">{e(u["cond_" + str(p["cond"])])}</span><span class="chip">{e(u["set_" + p["setting"]])}</span>{f'<span class="chip rc">{e(u["reno_chip"])}</span>' if p["id"] in B.RENO and t.get("reno") else ""}</div></div></a>'''
+
+
+def reno_section(lang, p, t):
+    """施工後イメージ（改修案）。案A・B…の表示と、別案のイメージで正式な設計案ではない旨の赤枠を各言語で入れる。"""
+    rs = B.RENO.get(p["id"])
+    tr = t.get("reno")
+    if not rs or not tr:
+        return ""
+    u = LANGS[lang]["ui"]
+    rs = rs if isinstance(rs, list) else [rs]
+    trs = tr if isinstance(tr, list) else [tr]
+    out = ""
+    for i, (r, x) in enumerate(zip(rs, trs)):
+        L = "ABCDEFGH"[i]
+
+        def cap(im):
+            c = x["caps"].get(im["file"].rsplit("/", 1)[1], "")
+            if im.get("plan"):
+                return u["reno_plan"].format(L=L) + " " + c
+            if im["caption"].startswith("改修の流れ"):
+                return u["reno_process"].format(L=L) + " " + c
+            return u["reno_cap"].format(L=L) + " " + c
+
+        fig = lambda im, cls="wide": f'<figure class="{cls}{" plan" if im.get("plan") else ""}"><a class="lb" href="/static/{im["file"]}"><img src="/static/{im["file"]}" alt="{e(cap(im))}" loading="lazy"></a><figcaption>{e(cap(im))}</figcaption></figure>'
+        pts = "".join(f'<div class="rp"><b>{e(a["no"])}</b><h3>{e(b["title"])}</h3><p>{e(b["text"])}</p></div>' for a, b in zip(r["points"], x["points"]))
+        more = r["more"] + ([r["process"]] if r.get("process") else [])
+        out += f'''<section class="reno"><div class="rl">{e(u["reno_label"].format(L=L))}</div>
+<p class="rwarn">{e(u["reno_warn"])}</p><h2>{e(x["title"])}</h2><p class="sub">{e(x["sub"])}</p>
+<div class="gal rg">{"".join(fig(im) for im in r["main"])}</div><p>{e(x["intro"])}</p><p class="use">{e(x["use"])}</p>
+<div class="rps">{pts}</div><div class="gal rg">{"".join(fig(im) for im in more)}</div>
+{f'<p class="rwarn">{e(u["reno_note"])}</p>' if i == len(rs) - 1 else ""}<p class="rnote">{e(u["reno_credit"])}</p></section>'''
+    return out
 
 
 def prop_page(lang, p, t):
@@ -96,7 +128,7 @@ def prop_page(lang, p, t):
 <section class="pg-hero"><div><div class="crumb">{e(name(L, p["pref"]))} · {e(name(L, p["muni"]))} · {e(t["place"])} · No. {e(re.sub(r"^(物件登録番号|物件番号|登録番号|No\.)\s*", "", p.get("src_no", "")))}</div>
 <h1 style="font-size:28px">{e(t["title"])}</h1><div class="chips"><span class="chip c" style="background:{cc}">{e(u["cond_" + str(p["cond"])])}</span><span class="chip">{e(u["set_" + p["setting"]])}</span></div></div>
 <div class="pic">{pic}</div></section>
-<div class="tiles">{"".join(tiles)}</div>{gal}
+<div class="tiles">{"".join(tiles)}</div>{gal}{reno_section(lang, p, t)}
 <div class="eye"><div class="t">{e(u["eye"])}</div><p>{e(t["eye"])}</p></div>
 {f'<h2>{e(u["features"])}</h2><ul class="feat">{feats}</ul>' if feats else ""}
 <h2>{e(u["details"])}</h2><dl class="spec">{rows}</dl>
@@ -113,6 +145,8 @@ def build_all():
     for lang, L in LANGS.items():
         u = L["ui"]
         items = [(props[i], t) for i, t in L["props"].items() if i in props]
+        # 日本語版と同じく、施工後イメージのある物件をトップの先頭に（古い順）
+        items.sort(key=lambda it: (not (it[0]["id"] in B.RENO and it[1].get("reno")), it[0].get("year") or 1990))
         for p, t in items:
             prop_page(lang, p, t)
         pf = lambda k: "/" if k == "ja" else f"/{k}/"

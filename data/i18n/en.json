@@ -78,7 +78,15 @@
   "case_after": "And this is what it became",
   "case_credit": "Photos: Nakamura Architects, Yatsugatake — restoration of the Takane house (used with permission)",
   "case_link": "project page",
-  "plan_cap": "Floor plan (from the original document)"
+  "plan_cap": "Floor plan (from the original document)",
+  "reno_label": "After-renovation image {L} (renovation proposal)",
+  "reno_warn": "The floor plans (renovation plans) and finished images shown here are all alternative concept images. They are not an official design.",
+  "reno_note": "The floor plans (renovation plans) and finished images are all alternative concept images, not an official design, and not photos of the actual house. Check the house's condition and costs with the original listing and the municipal office.",
+  "reno_cap": "After-renovation image {L}:",
+  "reno_plan": "Renovation plan, proposal {L}:",
+  "reno_process": "Renovation process image (proposal {L}):",
+  "reno_credit": "Renovation proposal and images: Mirai Agency / ATA Kikaku",
+  "reno_chip": "Renovation image"
  },
  "names": {
   "愛知県": "Aichi",
@@ -125,7 +133,35 @@
    "annex": "Additional land included",
    "law": "No zoning designation (non-delineated city planning area)",
    "office": "Yamanashi Prefecture vacant kominka bank",
-   "access": ""
+   "access": "",
+   "reno": {
+    "title": "Gravel floors, rammed earth and adze-cut beams: an Edo-period house opened with earthy materials",
+    "sub": "A restoration proposal built on contrasting materials, without leaning too far into Japanese style",
+    "intro": "The heavy timber frame and deep eaves from the late Edo period (around 1820–1830 by oral tradition) are kept, and the Japanese ornament is pared back. A washed-gravel earthen floor, rammed earth, adze-cut old timber and wide oak boards: materials whose difference you can feel with your hand, placing the weight of history and present-day comfort in the same room.",
+    "use": "Intended uses: whole-house holiday rental, second home, small retreat",
+    "points": [
+     {
+      "title": "A washed-gravel earthen-floor lounge",
+      "text": "The east earthen floor is finished in washed river gravel with stepping stones. The kamado stoves stay and a wood stove is added. Shoes stay on, and the floor links the kitchen-dining room with the tatami rooms."
+     },
+     {
+      "title": "Warm-grey oak and old pine beams",
+      "text": "The raised living room has wide warm-grey oak boards. The thick pine beams and pillars stay exposed; walls are lime plaster and rough earth. No lanterns or Japanese ornaments; lighting and furniture are kept simple."
+     },
+     {
+      "title": "Zoning that follows the current layout",
+      "text": "On the ground floor, the south side keeps the run of tatami rooms with a wide veranda deck, and the east side has the earthen-floor kitchen and dining. Upstairs, a void above the earthen floor, a loft and bedrooms or guest rooms. Openings and sight lines follow the bones of the original plan."
+     }
+    ],
+    "caps": {
+     "reno-1-exterior.jpg": "Garden side. The tiled roof and deep eaves stay, with black-framed glass doors and a veranda deck",
+     "reno-2-interior.jpg": "From the tatami room to the earthen-floor lounge and the void, with kamado and wood stove",
+     "reno-3-living.jpg": "From the living room to the earthen floor and kitchen-dining; the stairs lead to the loft",
+     "reno-4-doma.jpg": "Stepping-stone earthen floor and the raised living room, with tatami room and kitchen beyond",
+     "reno-5-kamado.jpg": "Earthen floor with kamado and wood stove, open above to the roof trusses",
+     "reno-6-plan.jpg": "Ground and first floor. A proposal based on the current layout and photos"
+    }
+   }
   },
   "aichi-toyota-asuke-99": {
    "place": "Asuke, Asuke district",
@@ -253,7 +289,34 @@
    "annex": "Covered parking for one car, gate",
    "law": "The zoning shown in the documents is inconsistent; confirm with the office.",
    "office": "Yamanashi Prefecture vacant kominka bank",
-   "access": "Narrow road on the east side of the building"
+   "access": "Narrow road on the east side of the building",
+   "reno": {
+    "title": "Nordic light and open space inside the frame of a 166-year-old merchant house",
+    "sub": "A contemporary restoration plan that keeps the traditional timber frame",
+    "intro": "A merchant house of about 166 years on the old road of Tokaichiba, Tsuru, a town that grew rich on Gunnai textiles. This is not a nostalgic reconstruction. The giant pine beams, the central pillar and the box staircase built by Edo-period carpenters are brought forward like sculpture in a modern interior.",
+    "use": "Intended uses: whole-house holiday rental, gallery or salon, auberge with a café",
+    "points": [
+     {
+      "title": "A double-height space, freed of partitions",
+      "text": "The small tatami rooms and the ceiling are opened up so the eye travels from the ground floor to the roof trusses. The south balcony railing upstairs, the curved-gable entrance and the box staircase stay as they are."
+     },
+     {
+      "title": "300 mm matte tiles, warm-grey oak and 166-year-old timber",
+      "text": "The through-passage earthen floor, once used by carts and people, becomes a lounge of 300 mm grey tiles. The raised floor is wide warm-grey solid oak to sit with the deep brown of the old timber. Walls in real lime plaster, with Nelson bubble lamps and Louis Poulsen pendants."
+     },
+     {
+      "title": "Around the fire, open to the garden",
+      "text": "The south wall of the ground floor becomes full-height glass doors with slim black frames, leading from the earthen floor to a wooden deck and a sunken fire pit. The stone lantern is removed and the garden is reset with natural stone, gravel and grasses."
+     }
+    ],
+    "caps": {
+     "reno-1-interior.jpg": "Double-height living room and the through-passage lounge",
+     "reno-2-exterior.jpg": "Garden side to the south. The upstairs railing stays; the ground floor opens with glass doors and a deck",
+     "reno-3-interior2.jpg": "From the dining side toward the passage, the living room and the box staircase",
+     "reno-5-plan.jpg": "Ground and first floor. A proposal based on the current layout",
+     "reno-4-process.jpg": "Before → demolition and frame reinforcement → floors, tiles and plaster → finished"
+    }
+   }
   },
   "otsuki-nakahatsukari": {
    "place": "Nakahatsukari, Hatsukari-machi",
@@ -274,7 +337,33 @@
    "annex": "Storehouse (about 45 m²), shed, gate, covered parking",
    "law": "Non-delineated city planning area",
    "office": "Yamanashi Prefecture vacant kominka bank",
-   "access": ""
+   "access": "",
+   "reno": {
+    "title": "A roadside timber frame with a three-level void up to the roof space",
+    "sub": "A renovation proposal that turns the traditional frame into a place to live and stay today",
+    "intro": "A large old house facing the road with a gabled roof and deep eaves. The timber frame and white walls are kept, while the small rooms inside are opened up. The ground floor and the roof space become one continuous volume that shows the thick beams and pillars head-on.",
+    "use": "Intended uses: whole-house holiday rental, salon or gallery, private retreat",
+    "points": [
+     {
+      "title": "Vertical scale from a three-level void",
+      "text": "The ground floor, the first floor and the roof-space frame (a third level) are joined into one. The stacked beams and pillars stay exposed, and light and air reach the top. Only a house this large can open up like this."
+     },
+     {
+      "title": "300 mm matte tiles and warm-grey oak",
+      "text": "The earthen floor, the approach and the hearth around the wood stove are finished in rough 300 mm matte tiles. The raised living room and gallery use warm-grey flooring that suits the deep colour of the old timber. Lime-plaster walls and designer lighting bring the old frame and modern life together."
+     },
+     {
+      "title": "A three-dimensional plan linking road, garden and interior",
+      "text": "The approach from the road and the stone wall keep their character. Inside, the ground floor has a passage lounge, a kitchen-dining room and a tatami guest room. The first floor has a gallery library lounge and bedrooms, and the roof space becomes a salon. It works both for staying and for gathering."
+     }
+    ],
+    "caps": {
+     "reno-1-exterior.jpg": "Street side. The gable end is shown, the ground floor opens onto a deck, and the stone wall stays",
+     "reno-2-interior.jpg": "A three-level void from the ground floor to the roof space",
+     "reno-3-plan.jpg": "Ground floor, first floor and roof space. A proposal based on the current layout and photos",
+     "reno-4-process.jpg": "Before → demolition and frame reinforcement → floors, tiles and plaster → finished"
+    }
+   }
   },
   "okayama-ibara-b0190": {
    "place": "Shimoshigi, Yoshii-cho",

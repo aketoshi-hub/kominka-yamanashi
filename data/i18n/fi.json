@@ -78,7 +78,15 @@
   "case_after": "Ja tältä se näyttää nyt",
   "case_credit": "Kuvat: Nakamura Architects, Yatsugatake – Takanen talon kunnostus (luvalla)",
   "case_link": "projektisivu",
-  "plan_cap": "Pohjapiirros (alkuperäisestä asiakirjasta)"
+  "plan_cap": "Pohjapiirros (alkuperäisestä asiakirjasta)",
+  "reno_label": "Kuva remontin jälkeen {L} (remonttiehdotus)",
+  "reno_warn": "Tässä näytetyt pohjapiirrokset (remonttisuunnitelmat) ja valmiin talon kuvat ovat kaikki vaihtoehtoisia havainnekuvia. Ne eivät ole virallinen suunnitelma.",
+  "reno_note": "Pohjapiirrokset (remonttisuunnitelmat) ja valmiin talon kuvat ovat kaikki vaihtoehtoisia havainnekuvia, eivät virallinen suunnitelma eivätkä valokuvia todellisesta talosta. Tarkista talon kunto ja kustannukset alkuperäisestä ilmoituksesta ja kunnan toimistosta.",
+  "reno_cap": "Kuva remontin jälkeen {L}:",
+  "reno_plan": "Remonttisuunnitelma, ehdotus {L}:",
+  "reno_process": "Remontin vaiheet, havainnekuva (ehdotus {L}):",
+  "reno_credit": "Remonttiehdotus ja kuvat: Mirai Agency / ATA Kikaku",
+  "reno_chip": "Remonttikuva"
  },
  "names": {
   "愛知県": "Aichi",
@@ -125,7 +133,35 @@
    "annex": "Lisäksi erillinen maa-alue",
    "law": "Ei kaavoitusta (rajaamaton kaava-alue)",
    "office": "Yamanashin prefektuurin vanhojen talojen pankki",
-   "access": ""
+   "access": "",
+   "reno": {
+    "title": "Soralattia, tampattu savi ja kirveellä veistetyt palkit: Edo-kauden talo avattuna maan materiaaleilla",
+    "sub": "Kunnostusehdotus, joka rakentuu materiaalien kontrastille liikaa japanilaistyyliin nojaamatta",
+    "intro": "Myöhäisen Edo-kauden (suullisen perimätiedon mukaan noin 1820–1830) raskas puurunko ja syvät räystäät säilytetään, japanilaista koristelua karsitaan. Pesty sorasavilattia, tampattu savi, kirveellä veistetty vanha puu ja leveät tammilaudat: materiaaleja, joiden eron tuntee kädellä. Historian paino ja nykyajan mukavuus samassa huoneessa.",
+    "use": "Käyttöideat: koko talon lomavuokraus, kakkoskoti, pieni retriitti",
+    "points": [
+     {
+      "title": "Pestyn soran savilattiaoleskelutila",
+      "text": "Itäinen savilattia viimeistellään pestyllä jokisoralla ja astinkivillä. Kamado-liedet säilyvät ja puuliesi lisätään. Kengät saa pitää jalassa, ja lattia yhdistää keittiö-ruokailutilan tatamihuoneisiin."
+     },
+     {
+      "title": "Lämpimänharmaa tammi ja vanhat mäntypalkit",
+      "text": "Korotetussa olohuoneessa on leveät lämpimänharmaat tammilaudat. Paksut mäntypalkit ja pilarit jäävät näkyviin; seinät ovat kalkkirappausta ja karkeaa savea. Ei lyhtyjä tai japanilaisia koristeita; valaistus ja kalusteet pidetään yksinkertaisina."
+     },
+     {
+      "title": "Nykyistä pohjaa seuraava vyöhykejako",
+      "text": "Pohjakerroksen eteläpuolella säilyy tatamihuoneiden sarja leveine kuistiterasseineen, itäpuolella savilattiakeittiö ja ruokailu. Yläkerrassa savilattian yläpuolinen avoin tila, parvi sekä makuu- ja vierashuoneet. Aukot ja näkymät seuraavat alkuperäisen pohjan runkoa."
+     }
+    ],
+    "caps": {
+     "reno-1-exterior.jpg": "Puutarhapuoli. Tiilikatto ja syvät räystäät säilyvät, mustakehyksiset lasiovet ja kuistiterassi",
+     "reno-2-interior.jpg": "Tatamihuoneesta savilattiaoleskeluun ja avoimeen tilaan, kamado ja puuliesi",
+     "reno-3-living.jpg": "Olohuoneesta savilattialle ja keittiö-ruokailuun; portaat johtavat parvelle",
+     "reno-4-doma.jpg": "Astinkivinen savilattia ja korotettu olohuone, taustalla tatamihuone ja keittiö",
+     "reno-5-kamado.jpg": "Savilattia, kamado ja puuliesi, yläpuolella avoin tila kattoristikoihin",
+     "reno-6-plan.jpg": "Pohja- ja yläkerros. Ehdotus nykyisen pohjan ja valokuvien pohjalta"
+    }
+   }
   },
   "aichi-toyota-asuke-99": {
    "place": "Asuke, Asuken alue",
@@ -253,7 +289,34 @@
    "annex": "Katettu autopaikka, portti",
    "law": "Asiakirjojen kaavamerkinnät ovat ristiriitaisia; tarkista toimistosta.",
    "office": "Yamanashin prefektuurin tyhjien kominka-talojen pankki",
-   "access": "Rakennuksen itäpuolella kapea tie"
+   "access": "Rakennuksen itäpuolella kapea tie",
+   "reno": {
+    "title": "Pohjoismaista valoa ja tilaa 166 vuotta vanhan kauppiastalon runkoon",
+    "sub": "Nykyaikainen kunnostussuunnitelma, joka säilyttää perinteisen puurungon",
+    "intro": "Noin 166 vuotta vanha kauppiastalo Tsurun Tokaichiban vanhan tien varrella, kaupungissa, joka vaurastui Gunnain tekstiileistä. Tämä ei ole nostalginen rekonstruktio. Edo-kauden kirvesmiesten valtavat mäntypalkit, keskipilari ja laatikkoportaat nostetaan esiin kuin veistokset modernissa sisätilassa.",
+    "use": "Käyttöideat: koko talon lomavuokraus, galleria tai salonki, kahvilallinen majatalo",
+    "points": [
+     {
+      "title": "Väliseinätön kaksikerroksinen korkea tila",
+      "text": "Pienet tatamihuoneet ja katto avataan, jolloin katse kulkee pohjakerroksesta kattoristikoihin asti. Yläkerran eteläinen kaide, kaareva sisäänkäyntipääty ja laatikkoportaat säilyvät ennallaan."
+     },
+     {
+      "title": "300 mm mattalaatat, lämpimänharmaa tammi ja 166-vuotias puu",
+      "text": "Kärryjen ja ihmisten kulkema läpikulkusavilattia muuttuu 300 mm harmaiden laattojen oleskelutilaksi. Korotettu lattia on leveää lämpimänharmaata massiivitammea, joka sopii vanhan puun syvään ruskeaan. Seinät aitoa kalkkirappausta, valaisimina Nelsonin kuplavalaisimet ja Louis Poulsenin riippuvalaisimet."
+     },
+     {
+      "title": "Tulen ääressä, yhteydessä puutarhaan",
+      "text": "Pohjakerroksen eteläseinä vaihdetaan kapeakehyksisiin lattiasta kattoon ulottuviin lasioviin, jotka johtavat savilattialta puuterassille ja upotetulle tulisijalle. Kivilyhty poistetaan ja puutarha muotoillaan uudelleen luonnonkivellä, soralla ja heinillä."
+     }
+    ],
+    "caps": {
+     "reno-1-interior.jpg": "Kaksikerroksinen olohuone ja läpikulkusavilattian oleskelutila",
+     "reno-2-exterior.jpg": "Etelän puutarhapuoli. Yläkerran kaide säilyy, pohjakerros avautuu lasiovin ja terassein",
+     "reno-3-interior2.jpg": "Ruokailutilasta kohti käytävää, olohuonetta ja laatikkoportaita",
+     "reno-5-plan.jpg": "Pohja- ja yläkerros. Ehdotus nykyisen pohjan pohjalta",
+     "reno-4-process.jpg": "Ennen → purku ja rungon vahvistus → lattiat, laatat ja rappaus → valmis"
+    }
+   }
   },
   "otsuki-nakahatsukari": {
    "place": "Nakahatsukari, Hatsukari-machi",
@@ -274,7 +337,33 @@
    "annex": "Varastorakennus (noin 45 m²), vaja, portti, katettu autopaikka",
    "law": "Kaavoittamaton kaupunkisuunnittelualue",
    "office": "Yamanashin prefektuurin tyhjien kominka-talojen pankki",
-   "access": ""
+   "access": "",
+   "reno": {
+    "title": "Tienvarren puurunko ja kolmen kerroksen korkea tila ullakolle asti",
+    "sub": "Remonttiehdotus, joka muuttaa perinteisen rungon nykyajan asumisen ja oleskelun paikaksi",
+    "intro": "Suuri vanha talo tien varrella harjakattoineen ja syvine räystäineen. Puurunko ja valkoiset seinät säilytetään, mutta sisätilojen pienet huoneet avataan. Pohjakerros ja ullakko yhdistyvät yhdeksi tilaksi, jossa paksut palkit ja pilarit näkyvät suoraan.",
+    "use": "Käyttöideat: koko talon lomavuokraus, salonki tai galleria, yksityinen retriitti",
+    "points": [
+     {
+      "title": "Kolmen kerroksen korkeuden mittakaava",
+      "text": "Pohjakerros, yläkerros ja ullakon runko (kolmas taso) yhdistetään. Päällekkäiset palkit ja pilarit jäävät näkyviin, ja valo ja ilma kulkevat ylös asti. Vain näin suuri talo voi avautua tällä tavalla."
+     },
+     {
+      "title": "300 mm mattalaatat ja lämpimänharmaa tammi",
+      "text": "Savilattia, sisääntulo ja puulieden tulisija viimeistellään karkeilla 300 mm mattalaatoilla. Korotettu olohuone ja parvikäytävä saavat lämpimänharmaan lattian, joka sopii vanhan puun syvään sävyyn. Kalkkirapatut seinät ja designvalaisimet sovittavat vanhan rungon ja nykyelämän yhteen."
+     },
+     {
+      "title": "Tien, puutarhan ja sisätilan yhdistävä kolmiulotteinen pohja",
+      "text": "Tieltä tuleva sisääntulo ja kivimuuri säilyttävät luonteensa. Pohjakerroksessa on läpikulkuoleskelutila, keittiö-ruokailutila ja tatamivierashuone. Yläkerrassa parvikirjasto ja makuuhuoneet, ullakolla salonki. Talo toimii sekä majoitukseen että kokoontumiseen."
+     }
+    ],
+    "caps": {
+     "reno-1-exterior.jpg": "Katupuoli. Päätykolmio näkyy, pohjakerros avautuu terassille ja kivimuuri säilyy",
+     "reno-2-interior.jpg": "Kolmen kerroksen korkea tila pohjakerroksesta ullakolle",
+     "reno-3-plan.jpg": "Pohjakerros, yläkerros ja ullakko. Ehdotus nykyisen pohjan ja valokuvien pohjalta",
+     "reno-4-process.jpg": "Ennen → purku ja rungon vahvistus → lattiat, laatat ja rappaus → valmis"
+    }
+   }
   },
   "okayama-ibara-b0190": {
    "place": "Shimoshigi, Yoshii-cho",
