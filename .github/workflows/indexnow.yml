@@ -1,0 +1,22 @@
+name: indexnow
+# 公開後、Bing・Yandex・Naver などに全ページ（日本語と各言語）の更新を知らせる。Google は Search Console のサイトマップで拾う
+on:
+  push:
+    branches: [main]
+    paths: ["data/**", "scripts/build*.py", "site/**"]
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: wait for Cloudflare Pages deploy
+        run: sleep 300
+      - name: submit sitemap urls
+        run: |
+          KEY=3220cc7c341b4e9ca97f9842bc86c0a3
+          curl -fsS https://kominkacho.com/$KEY.txt | grep -q "$KEY"
+          curl -fsS https://kominkacho.com/sitemap.xml | grep -o '<loc>[^<]*' | sed 's/<loc>//' > urls.txt
+          wc -l urls.txt
+          python3 -c "import json;u=open('urls.txt').read().split();print(json.dumps({'host':'kominkacho.com','key':'$KEY','keyLocation':'https://kominkacho.com/$KEY.txt','urlList':u[:10000]}))" > body.json
+          curl -sS -o out.txt -w '%{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' -X POST https://api.indexnow.org/indexnow --data @body.json | tee code.txt
+          cat out.txt; grep -qE '^(200|202)$' code.txt

@@ -302,7 +302,7 @@ if (ROOT / "data" / "i18n").exists():
     LANG_NAV = '<div class="lang" style="display:flex;gap:6px;flex-wrap:wrap;font-size:13px;margin:6px 0 0"><span style="border:1px solid var(--ink);background:var(--ink);color:#fff;border-radius:99px;padding:3px 10px">日本語</span>' + "".join(f'<a href="/{k}/" hreflang="{k}" style="border:1px solid var(--line);border-radius:99px;padding:3px 10px;text-decoration:none;color:var(--ink);background:#fff">{lab}</a>' for k, lab in _ls) + "</div>"
 
 
-def page(path, title, body, desc, depth, extra_head="", scripts=""):
+def page(path, title, body, desc, depth, extra_head="", scripts="", image=None):
     rel = "../" * depth
     full_title = f"{title}｜{SITE_NAME}" if title != SITE_NAME else f"{SITE_NAME}｜{TAGLINE}"
     robots = "" if PUBLIC else '<meta name="robots" content="noindex,nofollow">'
@@ -311,10 +311,10 @@ def page(path, title, body, desc, depth, extra_head="", scripts=""):
     m = re.match(r"p/([^/]+)/$", sub)
     alts = [(hl, f"{SITE_URL}/{k}/" + (f"p/{m.group(1)}/" if m else "")) for k, (hl, ids) in I18N_IDS.items() if sub == "" or (m and m.group(1) in ids)]
     if alts:
-        extra_head = f'<link rel="alternate" hreflang="ja" href="{canon}">' + "".join(f'<link rel="alternate" hreflang="{hl}" href="{u}">' for hl, u in alts) + extra_head
+        extra_head = f'<link rel="alternate" hreflang="ja" href="{canon}">' + "".join(f'<link rel="alternate" hreflang="{hl}" href="{u}">' for hl, u in alts) + f'<link rel="alternate" hreflang="x-default" href="{alts[0][1] if alts[0][0] == "en" else dict(alts).get("en", canon)}">' + extra_head
     doc = f"""<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(full_title)}</title><meta name="description" content="{e(desc)}">{robots}
-<link rel="canonical" href="{canon}"><meta property="og:title" content="{e(full_title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{canon}"><meta property="og:site_name" content="{SITE_NAME}">
+<link rel="canonical" href="{canon}"><meta property="og:title" content="{e(full_title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{canon}"><meta property="og:site_name" content="{SITE_NAME}"><meta property="og:locale" content="ja_JP">{f'<meta property="og:image" content="{SITE_URL}/static/{image}"><meta name="twitter:card" content="summary_large_image">' if image else ""}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232a2621'/%3E%3Cpath d='M4 16L16 6l12 10' stroke='%23fbf9f4' stroke-width='3' fill='none'/%3E%3Cpath d='M9 15v11M16 15v11M23 15v11' stroke='%23fbf9f4' stroke-width='2.5'/%3E%3C/svg%3E">
 {FONTS}<style>{CSS}</style>{extra_head}{(f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={e(MON["adsense_client"])}" crossorigin="anonymous"></script>' if MON.get("adsense_client") else "")}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="{rel or './'}">{SITE_NAME}<small>{TAGLINE}</small></a>
@@ -533,7 +533,8 @@ window.addEventListener('resize',function(){{if(bx.classList.contains('on'))tr.s
 }})();
 </script>'''
     desc = f'{p["muni"]}{p["place"]}、{p["built"]}の古民家。{p["price_text"]}。{p["eye"][:60]}…'
-    page(f'p/{p["id"]}/index.html', f'{p["muni"]}{p["place"]}の{title_of(p)}', body, desc, 2, head, scripts)
+    _mp = main_photo(p)
+    page(f'p/{p["id"]}/index.html', f'{p["muni"]}{p["place"]}の{title_of(p)}', body, desc, 2, head, scripts, image=_mp["file"] if _mp else None)
 
 
 def build_muni(pref, name):
@@ -741,7 +742,7 @@ def build_redirect_only():
     OUT.mkdir()
     (OUT / "_redirects").write_text(f"/* {SITE_URL}/:splat 301\n", encoding="utf-8")
     (OUT / "index.html").write_text(f'<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url={SITE_URL}/"><link rel="canonical" href="{SITE_URL}/"><a href="{SITE_URL}/">古民家帖は新しいアドレスに移りました</a>', encoding="utf-8")
-    for f in (ROOT / "site").glob("google*.html"):
+    for f in [*(ROOT / "site").glob("google*.html"), *(ROOT / "site").glob("[0-9a-f]"*32 + ".txt")]:
         shutil.copy(f, OUT / f.name)
     print("redirect-only build ->", SITE_URL)
 
@@ -769,7 +770,7 @@ def main():
     urls += [u for k, (_, ids) in I18N_IDS.items() for u in [f"{k}/", f"{k}/services/", f"{k}/contact/"] + [f"{k}/p/{i}/" for i in sorted(ids) if i in pids]]
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{SITE_URL}/{u}</loc><lastmod>{TODAY}</lastmod></url>" for u in urls) + "</urlset>\n", encoding="utf-8")
     (OUT / "robots.txt").write_text(("User-agent: *\nAllow: /\n" if PUBLIC else "User-agent: *\nDisallow: /\n") + f"Sitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
-    for f in (ROOT / "site").glob("google*.html"):
+    for f in [*(ROOT / "site").glob("google*.html"), *(ROOT / "site").glob("[0-9a-f]"*32 + ".txt")]:
         shutil.copy(f, OUT / f.name)
     import build_i18n
     nl = build_i18n.build_all()

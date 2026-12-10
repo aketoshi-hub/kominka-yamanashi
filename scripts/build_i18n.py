@@ -30,15 +30,30 @@ def switcher(cur, path_for):
 
 
 def hreflang_tags(path_for):
-    return "".join(f'<link rel="alternate" hreflang="{"ja" if k == "ja" else LANGS[k]["html_lang"]}" href="{B.SITE_URL}{path_for(k)}">' for k in ["ja", *LANGS])
+    # 海外から来た人で言語が合わないときは英語版へ（x-default）
+    return "".join(f'<link rel="alternate" hreflang="{"ja" if k == "ja" else LANGS[k]["html_lang"]}" href="{B.SITE_URL}{path_for(k)}">' for k in ["ja", *LANGS]) + (f'<link rel="alternate" hreflang="x-default" href="{B.SITE_URL}{path_for("en")}">' if "en" in LANGS else "")
 
 
-def page(lang, path, title, body, desc, path_for, extra_head="", scripts=""):
+OG_LOCALE = {"en": "en_US", "zh-hant": "zh_TW", "fi": "fi_FI"}
+
+
+def ld_tag(obj):
+    return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+
+
+def page(lang, path, title, body, desc, path_for, extra_head="", scripts="", image=None, ld=None, og_type="website"):
     L = LANGS[lang]
     u = L["ui"]
     full = f'{title} | {u["site"]}' if title != u["site"] else f'{u["site"]} | {u["tagline"]}'
+    url = f'{B.SITE_URL}/{lang}/{path.replace("index.html", "")}'
+    if len(desc) > 155:
+        desc = (desc[:155] if lang == "zh-hant" else desc[:155].rsplit(" ", 1)[0]) + "…"
+    og = (f'<meta property="og:title" content="{e(full)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="{og_type}"><meta property="og:url" content="{url}"><meta property="og:site_name" content="{e(u["site"])}"><meta property="og:locale" content="{OG_LOCALE.get(lang, "en_US")}">'
+          + "".join(f'<meta property="og:locale:alternate" content="{v}">' for k, v in [("ja", "ja_JP"), *OG_LOCALE.items()] if k != lang)
+          + (f'<meta property="og:image" content="{B.SITE_URL}/static/{image}"><meta name="twitter:card" content="summary_large_image">' if image else '<meta name="twitter:card" content="summary">')
+          + (ld_tag(ld) if ld else ""))
     doc = f"""<!doctype html><html lang="{L["html_lang"]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(full)}</title><meta name="description" content="{e(desc)}">{"" if B.PUBLIC else '<meta name="robots" content="noindex,nofollow">'}<link rel="canonical" href="{B.SITE_URL}/{lang}/{path.replace("index.html", "")}">
+<title>{e(full)}</title><meta name="description" content="{e(desc)}">{"" if B.PUBLIC else '<meta name="robots" content="noindex,nofollow">'}<link rel="canonical" href="{url}">{og}
 {hreflang_tags(path_for)}{B.FONTS}<style>{B.CSS}{CSS2}</style>{extra_head}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="/{lang}/">{e(u["site"])}<small>{e(u["tagline"])}</small></a><nav class="g"><a href="/{lang}/">{e(u["nav_houses"])}</a><a href="/{lang}/services/">{e(u["nav_services"])}</a><a href="/{lang}/contact/">{e(u["nav_contact"])}</a></nav>{switcher(lang, path_for)}</div></header>
 <main class="wrap">{body}<p class="sample">{e(u["sample"].format(n=len([i for i in L["props"] if i in B.ids]), total=len(B.props)))}</p></main>
@@ -146,7 +161,17 @@ def prop_page(lang, p, t):
 <p style="font-size:12px;margin:8px 0 0;opacity:.9">{e(u["contact_note"])} {e(u["checked"])}: {e(p.get("checked") or src["checked"])}</p></section>'''
     body += f'''<section class="help"><h2>{e(u["help_title"])}</h2><p>{e(u["help_lead"])}</p>
 <div class="btns"><a class="btn pri" href="/{lang}/contact/?property={p["id"]}&type=general">{e(u["btn_ask"])}</a><a class="btn pri" href="/{lang}/contact/?property={p["id"]}&type=visit">{e(u["btn_visit"])}</a><a class="btn" href="/{lang}/services/">{e(u["btn_services"])}</a></div></section>'''
-    page(lang, f'p/{p["id"]}/index.html', t["title"], body, t["eye"][:120], pf)
+    mp0 = B.main_photo(p)
+    purl = f'{B.SITE_URL}/{lang}/p/{p["id"]}/'
+    ld = {"@context": "https://schema.org", "@type": "RealEstateListing", "name": t["title"], "description": t["eye"], "url": purl, "inLanguage": L["html_lang"],
+          "contentLocation": {"@type": "Place", "name": t.get("place", ""), "address": {"@type": "PostalAddress", "addressRegion": LANGS[lang]["names"].get(p.get("pref", ""), p.get("pref", "")), "addressCountry": "JP"},
+                              **({"geo": {"@type": "GeoCoordinates", "latitude": p["lat"], "longitude": p["lng"]}} if p.get("lat") else {})},
+          "isPartOf": {"@type": "WebSite", "name": u["site"], "url": f"{B.SITE_URL}/{lang}/"}}
+    if mp0:
+        ld["image"] = f'{B.SITE_URL}/static/{mp0["file"]}'
+    if p.get("price"):
+        ld["offers"] = {"@type": "Offer", "price": p["price"], "priceCurrency": "JPY"}
+    page(lang, f'p/{p["id"]}/index.html', t["title"], body, t["eye"], pf, image=mp0["file"] if mp0 else None, ld=ld, og_type="article")
 
 
 def build_all():
@@ -169,7 +194,9 @@ def build_all():
             cover, strip = f'<section class="hero"><h1>{e(u["hero_title"])}</h1></section>', ""
         body = f'''{cover}<section style="margin:26px 0 10px"><p style="max-width:720px">{e(u["hero_lead"])}</p></section>{strip}
 <h2>{e(u["list_title"])}</h2><div class="grid">{"".join(card(lang, p, t) for p, t in items)}</div>'''
-        page(lang, "index.html", u["site"], body, u["hero_lead"][:150], pf)
+        ld = {"@context": "https://schema.org", "@type": "WebSite", "name": u["site"], "url": f"{B.SITE_URL}/{lang}/", "inLanguage": L["html_lang"], "description": u["hero_lead"][:300],
+              "publisher": {"@type": "Organization", "name": "MIRAI AGENCY INC.", "url": "https://www.mirai-agency.com/"}}
+        page(lang, "index.html", u["site"], body, u["hero_lead"], pf, image=(sp["images"][0]["file"] if sp else None), ld=ld)
         support_pages(lang)
     return len(LANGS)
 
