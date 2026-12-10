@@ -30,7 +30,7 @@
   "law": "Rules to know",
   "open_pdf": "Open the official listing (PDF)",
   "open_page": "Open the official listing",
-  "contact_note": "Kominkacho is not a real estate agent and does not take inquiries. All viewings, prices and contracts go through the municipal office above. Contact is usually in Japanese only.",
+  "contact_note": "Viewings, prices and contracts are handled by the municipal office above, usually in Japanese only. If you need help in English, our support desk can contact the office for you.",
   "checked": "Information checked on",
   "map": "Open in Google Maps (approximate area)",
   "map_note": "The pin shows the center of the district, not the exact house.",
@@ -86,7 +86,61 @@
   "reno_plan": "Renovation plan, proposal {L}:",
   "reno_process": "Renovation process image (proposal {L}):",
   "reno_credit": "Renovation proposal and images: Mirai Agency / ATA Kikaku",
-  "reno_chip": "Renovation image"
+  "reno_chip": "Renovation image",
+  "nav_houses": "Houses",
+  "nav_services": "Help & services",
+  "nav_contact": "Contact",
+  "jp_only": "The office above speaks Japanese only.",
+  "jp_only_link": "For help in English, ask our support desk.",
+  "help_title": "Interested in this house?",
+  "help_lead": "Municipal offices in rural Japan rarely answer in English. Our support desk (Mirai Agency, Japan) can ask questions for you, or visit the house and show it to you online.",
+  "btn_ask": "Ask about this house",
+  "btn_visit": "Request an on-site inspection",
+  "btn_services": "See our services",
+  "contact_title": "Contact our support desk",
+  "contact_lead": "Ask in English, Chinese or Finnish. We read every message, check the official listing and contact the Japanese office for you where needed. We usually reply within two business days (Japan time).",
+  "contact_mail": "You can also write to",
+  "f_name": "Your name",
+  "f_email": "Email",
+  "f_country": "Country you live in",
+  "f_type": "What do you need?",
+  "types": {
+   "general": "A general question",
+   "visit": "On-site inspection on your behalf",
+   "online": "Online consultation"
+  },
+  "f_property": "Property number (if any)",
+  "f_property_ph": "e.g. tsuru-tokaichiba",
+  "f_message": "Your message",
+  "f_consent": "I agree that Mirai Agency uses my details to answer this inquiry, and that general questions are free while inspections and consultations are paid services quoted in advance.",
+  "f_send": "Send",
+  "contact_privacy": "Your details are used only to answer you and are not shared with third parties, except the municipal office when you ask us to contact it. Operated by Mirai Agency Inc. and ATA Kikaku (first-class architects' office), Japan.",
+  "form_err": {
+   "fields": "Please fill in your name, a valid email, your message, and tick the consent box.",
+   "captcha": "The spam check failed. Please try again.",
+   "setup": "The form is not available right now. Please email us directly at the address above.",
+   "send": "Your message could not be sent. Please try again or email us directly.",
+   "form": "Something went wrong. Please try again."
+  },
+  "thanks_title": "Thank you, we received your message",
+  "thanks_body": "We will reply to the email address you gave, usually within two business days (Japan time). If you don't hear from us, please check your spam folder.",
+  "svc_title": "Help & services for buyers abroad",
+  "svc_lead": "Buying a vacant house in rural Japan from overseas is hard: the offices answer in Japanese, viewings are in person, and documents are full of local terms. We are an architecture and design firm in Japan, and we can be your eyes and voice on the ground.",
+  "svc_items": [
+   [
+    "General questions (free)",
+    "Questions about a listing, how vacant house banks work, or what to ask the office. We answer by email."
+   ],
+   [
+    "On-site inspection on your behalf",
+    "We contact the municipal office, visit the house, and record it with a 360-degree camera so you can walk through it online. You get photos, the recording, and an architect's notes on condition."
+   ],
+   [
+    "Online consultation",
+    "A video call with our architect to go through a house, renovation ideas, rough costs and the buying process."
+   ]
+  ],
+  "svc_price_note": "Prices for paid services are being finalized. Send us a request and we will quote before any work starts. No payment is taken without your agreement."
  },
  "names": {
   "愛知県": "Aichi",

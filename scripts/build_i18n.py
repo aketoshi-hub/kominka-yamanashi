@@ -15,6 +15,12 @@ LANGS = {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in sorted(I18N.
 CSS2 = """.lang{display:flex;gap:6px;flex-wrap:wrap;font-size:13px;margin:8px 0 0}
 .lang a{border:1px solid var(--line);border-radius:99px;padding:3px 10px;text-decoration:none;color:var(--ink);background:#fff}
 .lang a.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.help{border:2px solid var(--ink);border-radius:14px;padding:16px 18px;margin:26px 0;background:#fff}.help h2{margin:0 0 6px;font-size:20px}
+.btn.pri{background:var(--ink);color:#fff;border-color:var(--ink)}
+.cf label{display:block;font-size:14px;font-weight:700;margin:14px 0 4px}.cf input[type=text],.cf input[type=email],.cf select,.cf textarea{width:100%;box-sizing:border-box;font:inherit;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.cf textarea{min-height:160px}.cf .ck{display:flex;gap:8px;align-items:flex-start;font-weight:400}.cf .ck input{margin-top:5px}.cf .hp{position:absolute;left:-9999px}
+.cf button{margin-top:16px;font:inherit;font-weight:700;background:var(--ink);color:#fff;border:0;border-radius:99px;padding:10px 22px}.err{background:#fde8e1;border:1px solid #e0a08a;border-radius:10px;padding:10px 12px}
+.svc{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.svc div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}.svc h3{margin:0 0 6px}
 .sample{background:#fff7e0;border:1px solid #e8d49a;border-radius:10px;padding:8px 12px;font-size:13px;margin:14px 0 0}"""
 
 
@@ -34,7 +40,7 @@ def page(lang, path, title, body, desc, path_for, extra_head="", scripts=""):
     doc = f"""<!doctype html><html lang="{L["html_lang"]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(full)}</title><meta name="description" content="{e(desc)}">{"" if B.PUBLIC else '<meta name="robots" content="noindex,nofollow">'}<link rel="canonical" href="{B.SITE_URL}/{lang}/{path.replace("index.html", "")}">
 {hreflang_tags(path_for)}{B.FONTS}<style>{B.CSS}{CSS2}</style>{extra_head}</head><body>
-<header class="top"><div class="wrap"><a class="logo" href="/{lang}/">{e(u["site"])}<small>{e(u["tagline"])}</small></a>{switcher(lang, path_for)}</div></header>
+<header class="top"><div class="wrap"><a class="logo" href="/{lang}/">{e(u["site"])}<small>{e(u["tagline"])}</small></a><nav class="g"><a href="/{lang}/">{e(u["nav_houses"])}</a><a href="/{lang}/services/">{e(u["nav_services"])}</a><a href="/{lang}/contact/">{e(u["nav_contact"])}</a></nav>{switcher(lang, path_for)}</div></header>
 <main class="wrap">{body}<p class="sample">{e(u["sample"].format(n=len([i for i in L["props"] if i in B.ids]), total=len(B.props)))}</p></main>
 <footer><div class="wrap"><p>{e(u["not_official"])}</p><p>{e(u["footer"])}</p></div></footer>{scripts}</body></html>"""
     out = B.OUT / lang / path
@@ -136,7 +142,10 @@ def prop_page(lang, p, t):
 <section class="contact"><h2>{e(u["contact"])}</h2><p style="margin:0 0 6px">{e(t.get("office", ""))}<br><span style="font-size:13px;opacity:.85">{e(p.get("office") or src["office"])}</span></p>
 {f'<div class="tel"><a href="tel:+81{tel.split("（")[0].replace("-", "")[1:]}">+81 {e(tel[1:])}</a></div>' if tel else ""}
 <div class="btns"><a class="btn" href="{e(link)}" target="_blank" rel="noopener">{e(u["open_pdf"] if p.get("pdf") else u["open_page"])}</a></div>
+<p style="font-size:13px;margin:6px 0 0">{e(u["jp_only"])} <a href="/{lang}/contact/?property={p["id"]}" style="color:#fff">{e(u["jp_only_link"])}</a></p>
 <p style="font-size:12px;margin:8px 0 0;opacity:.9">{e(u["contact_note"])} {e(u["checked"])}: {e(p.get("checked") or src["checked"])}</p></section>'''
+    body += f'''<section class="help"><h2>{e(u["help_title"])}</h2><p>{e(u["help_lead"])}</p>
+<div class="btns"><a class="btn pri" href="/{lang}/contact/?property={p["id"]}&type=general">{e(u["btn_ask"])}</a><a class="btn pri" href="/{lang}/contact/?property={p["id"]}&type=visit">{e(u["btn_visit"])}</a><a class="btn" href="/{lang}/services/">{e(u["btn_services"])}</a></div></section>'''
     page(lang, f'p/{p["id"]}/index.html', t["title"], body, t["eye"][:120], pf)
 
 
@@ -161,4 +170,40 @@ def build_all():
         body = f'''{cover}<section style="margin:26px 0 10px"><p style="max-width:720px">{e(u["hero_lead"])}</p></section>{strip}
 <h2>{e(u["list_title"])}</h2><div class="grid">{"".join(card(lang, p, t) for p, t in items)}</div>'''
         page(lang, "index.html", u["site"], body, u["hero_lead"][:150], pf)
+        support_pages(lang)
     return len(LANGS)
+
+
+CONTACT = json.loads((B.ROOT / "data" / "contact.json").read_text(encoding="utf-8")) if (B.ROOT / "data" / "contact.json").exists() else {"email": "support@kominkacho.com", "turnstile_sitekey": ""}
+
+
+def support_pages(lang):
+    """相談窓口（未来エージェンシー）：contact / thanks / services。日本語版はない。"""
+    u = LANGS[lang]["ui"]
+    pf = lambda sub: (lambda k: "/" if k == "ja" else f"/{k}/{sub}")
+    mail = CONTACT["email"]
+    key = CONTACT.get("turnstile_sitekey") or ""
+    errs = "".join(f'<p class="err" data-e="{k}" hidden>{e(v)}</p>' for k, v in u["form_err"].items())
+    opts = "".join(f'<option value="{k}">{e(v)}</option>' for k, v in u["types"].items())
+    ts = f'<div class="cf-turnstile" data-sitekey="{e(key)}" style="margin-top:14px"></div>' if key else ""
+    body = f'''<div class="prose"><h1 style="margin-top:28px">{e(u["contact_title"])}</h1><p>{e(u["contact_lead"])}</p>
+<p style="font-size:14px;color:var(--ink2)">{e(u["contact_mail"])} <a href="mailto:{mail}">{mail}</a></p>{errs}
+<form class="cf" method="post" action="/api/contact"><input type="hidden" name="lang" value="{lang}"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label for="f-name">{e(u["f_name"])}</label><input id="f-name" type="text" name="name" required maxlength="200" autocomplete="name">
+<label for="f-email">{e(u["f_email"])}</label><input id="f-email" type="email" name="email" required maxlength="200" autocomplete="email">
+<label for="f-country">{e(u["f_country"])}</label><input id="f-country" type="text" name="country" maxlength="100" autocomplete="country-name">
+<label for="f-type">{e(u["f_type"])}</label><select id="f-type" name="type">{opts}</select>
+<label for="f-prop">{e(u["f_property"])}</label><input id="f-prop" type="text" name="property" maxlength="120" placeholder="{e(u["f_property_ph"])}">
+<label for="f-msg">{e(u["f_message"])}</label><textarea id="f-msg" name="message" required maxlength="8000"></textarea>
+<label class="ck"><input type="checkbox" name="consent" value="yes" required> <span>{e(u["f_consent"])}</span></label>{ts}
+<button type="submit">{e(u["f_send"])}</button></form>
+<p style="font-size:13px;color:var(--ink2);margin-top:18px">{e(u["contact_privacy"])}</p></div>'''
+    js = """<script>(function(){var q=new URLSearchParams(location.search);var p=q.get('property');if(p)document.getElementById('f-prop').value=p;var t=q.get('type');if(t){var s=document.getElementById('f-type');for(var i=0;i<s.options.length;i++)if(s.options[i].value===t)s.value=t;}var er=q.get('error');if(er){var el=document.querySelector('.err[data-e="'+er+'"]')||document.querySelector('.err[data-e="send"]');if(el)el.hidden=false;}})();</script>"""
+    if key:
+        js += '<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>'
+    page(lang, "contact/index.html", u["contact_title"], body, u["contact_lead"][:150], pf("contact/"), scripts=js)
+    page(lang, "contact/thanks/index.html", u["thanks_title"], f'<div class="prose"><h1 style="margin-top:28px">{e(u["thanks_title"])}</h1><p>{e(u["thanks_body"])}</p><p><a href="/{lang}/">{e(u["nav_houses"])}</a></p></div>', u["thanks_title"], pf("contact/thanks/"), extra_head='<meta name="robots" content="noindex">')
+    svc = "".join(f'<div><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in u["svc_items"])
+    body = f'''<div class="prose"><h1 style="margin-top:28px">{e(u["svc_title"])}</h1><p>{e(u["svc_lead"])}</p></div><div class="svc">{svc}</div>
+<div class="prose"><p class="err" style="background:#fff7e0;border-color:#e8d49a">{e(u["svc_price_note"])}</p><div class="btns"><a class="btn pri" href="/{lang}/contact/?type=visit">{e(u["btn_visit"])}</a><a class="btn" href="/{lang}/contact/?type=online">{e(u["types"]["online"])}</a></div></div>'''
+    page(lang, "services/index.html", u["svc_title"], body, u["svc_lead"][:150], pf("services/"))

@@ -30,7 +30,7 @@
   "law": "Huomioitavat säännöt",
   "open_pdf": "Avaa virallinen ilmoitus (PDF)",
   "open_page": "Avaa virallinen ilmoitus",
-  "contact_note": "Kominkacho ei ole kiinteistönvälittäjä eikä ota vastaan kyselyjä. Näytöt, hinnat ja sopimukset hoidetaan yllä mainitun kunnan toimiston kautta. Asiointi on yleensä vain japaniksi.",
+  "contact_note": "Näytöt, hinnat ja sopimukset hoitaa yllä mainittu kunnan toimisto, yleensä vain japaniksi. Jos tarvitset apua suomeksi tai englanniksi, asiakaspalvelumme voi ottaa yhteyttä toimistoon puolestasi.",
   "checked": "Tiedot tarkistettu",
   "map": "Avaa Google Mapsissa (likimääräinen alue)",
   "map_note": "Merkki näyttää alueen keskipisteen, ei talon tarkkaa sijaintia.",
@@ -86,7 +86,61 @@
   "reno_plan": "Remonttisuunnitelma, ehdotus {L}:",
   "reno_process": "Remontin vaiheet, havainnekuva (ehdotus {L}):",
   "reno_credit": "Remonttiehdotus ja kuvat: Mirai Agency / ATA Kikaku",
-  "reno_chip": "Remonttikuva"
+  "reno_chip": "Remonttikuva",
+  "nav_houses": "Talot",
+  "nav_services": "Apu ja palvelut",
+  "nav_contact": "Yhteystiedot",
+  "jp_only": "Yllä mainittu toimisto palvelee vain japaniksi.",
+  "jp_only_link": "Kysy apua asiakaspalvelustamme.",
+  "help_title": "Kiinnostaako tämä talo?",
+  "help_lead": "Japanin maaseudun kuntien toimistot vastaavat harvoin muilla kielillä. Asiakaspalvelumme (Mirai Agency, Japani) voi kysyä puolestasi tai käydä talossa ja näyttää sen sinulle verkossa.",
+  "btn_ask": "Kysy tästä talosta",
+  "btn_visit": "Tilaa paikan päällä tehtävä tarkastus",
+  "btn_services": "Katso palvelumme",
+  "contact_title": "Ota yhteyttä asiakaspalveluumme",
+  "contact_lead": "Voit kirjoittaa suomeksi, englanniksi tai kiinaksi. Luemme jokaisen viestin, tarkistamme alkuperäisen ilmoituksen ja otamme tarvittaessa yhteyttä japanilaiseen toimistoon puolestasi. Vastaamme yleensä kahden arkipäivän kuluessa (Japanin aikaa).",
+  "contact_mail": "Voit myös kirjoittaa osoitteeseen",
+  "f_name": "Nimi",
+  "f_email": "Sähköposti",
+  "f_country": "Asuinmaa",
+  "f_type": "Mitä tarvitset?",
+  "types": {
+   "general": "Yleinen kysymys",
+   "visit": "Tarkastus paikan päällä puolestasi",
+   "online": "Verkkokonsultaatio"
+  },
+  "f_property": "Kohteen tunnus (jos on)",
+  "f_property_ph": "esim. tsuru-tokaichiba",
+  "f_message": "Viesti",
+  "f_consent": "Hyväksyn, että Mirai Agency käyttää tietojani tähän kyselyyn vastaamiseen, ja ymmärrän, että yleiset kysymykset ovat maksuttomia, kun taas tarkastukset ja konsultaatiot ovat etukäteen hinnoiteltuja maksullisia palveluja.",
+  "f_send": "Lähetä",
+  "contact_privacy": "Tietojasi käytetään vain sinulle vastaamiseen, eikä niitä luovuteta kolmansille osapuolille, paitsi kunnan toimistolle, jos pyydät meitä ottamaan siihen yhteyttä. Ylläpitäjät: Mirai Agency Inc. ja ATA Kikaku (arkkitehtitoimisto), Japani.",
+  "form_err": {
+   "fields": "Täytä nimi, toimiva sähköpostiosoite ja viesti, ja rastita hyväksyntäruutu.",
+   "captcha": "Roskapostitarkistus epäonnistui. Yritä uudelleen.",
+   "setup": "Lomake ei ole juuri nyt käytettävissä. Kirjoita meille suoraan yllä olevaan osoitteeseen.",
+   "send": "Viestiä ei voitu lähettää. Yritä uudelleen tai kirjoita meille suoraan.",
+   "form": "Jokin meni vikaan. Yritä uudelleen."
+  },
+  "thanks_title": "Kiitos, saimme viestisi",
+  "thanks_body": "Vastaamme antamaasi sähköpostiosoitteeseen, yleensä kahden arkipäivän kuluessa (Japanin aikaa). Jos et saa vastausta, tarkista roskapostikansio.",
+  "svc_title": "Apua ja palveluja ulkomailla asuville ostajille",
+  "svc_lead": "Tyhjän talon ostaminen Japanin maaseudulta ulkomailta käsin on vaikeaa: toimistot vastaavat japaniksi, näytöt ovat paikan päällä ja asiakirjat ovat täynnä paikallisia termejä. Olemme japanilainen arkkitehti- ja suunnittelutoimisto, ja voimme olla silmäsi ja äänesi paikan päällä.",
+  "svc_items": [
+   [
+    "Yleiset kysymykset (maksuton)",
+    "Kysymykset ilmoituksesta, tyhjien talojen pankkien toiminnasta tai siitä, mitä toimistolta kannattaa kysyä. Vastaamme sähköpostilla."
+   ],
+   [
+    "Tarkastus paikan päällä puolestasi",
+    "Otamme yhteyttä kunnan toimistoon, käymme talossa ja kuvaamme sen 360 asteen kameralla, jotta voit kulkea sen läpi verkossa. Saat valokuvat, tallenteen ja arkkitehdin huomiot kunnosta."
+   ],
+   [
+    "Verkkokonsultaatio",
+    "Videopuhelu arkkitehtimme kanssa: talo, remonttiideat, suuntaa-antavat kustannukset ja ostoprosessi."
+   ]
+  ],
+  "svc_price_note": "Maksullisten palvelujen hinnat ovat vielä viimeistelyssä. Lähetä pyyntö, niin annamme tarjouksen ennen kuin mitään työtä aloitetaan. Maksua ei peritä ilman suostumustasi."
  },
  "names": {
   "愛知県": "Aichi",

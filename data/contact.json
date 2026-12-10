@@ -1,0 +1,5 @@
+{
+ "_note": "海外版の相談窓口（未来エージェンシー）。turnstile_sitekey は公開キー（空ならウィジェットを出さない）。送信は functions/api/contact.js、秘密情報は Pages の環境変数（CF_ACCOUNT_ID, EMAIL_API_TOKEN, CONTACT_TO, TURNSTILE_SECRET）。",
+ "email": "support@kominkacho.com",
+ "turnstile_sitekey": ""
+}

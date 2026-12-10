@@ -766,7 +766,7 @@ def main():
     build_static_pages()
     urls = [""] + ["guide/", "about/", "partners/", "policy/"] + [c["slug"] + "/" for c in PREFS.values()] + [muni_path(pf, n) for pf, c in PREFS.items() for n in c["munis"]] + [f"p/{p['id']}/" for p in props]
     pids = {p["id"] for p in props}
-    urls += [u for k, (_, ids) in I18N_IDS.items() for u in [f"{k}/"] + [f"{k}/p/{i}/" for i in sorted(ids) if i in pids]]
+    urls += [u for k, (_, ids) in I18N_IDS.items() for u in [f"{k}/", f"{k}/services/", f"{k}/contact/"] + [f"{k}/p/{i}/" for i in sorted(ids) if i in pids]]
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{SITE_URL}/{u}</loc><lastmod>{TODAY}</lastmod></url>" for u in urls) + "</urlset>\n", encoding="utf-8")
     (OUT / "robots.txt").write_text(("User-agent: *\nAllow: /\n" if PUBLIC else "User-agent: *\nDisallow: /\n") + f"Sitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
     for f in (ROOT / "site").glob("google*.html"):
