@@ -14854,25 +14854,11 @@
    "credit_url": "https://www.city.midori.gunma.jp/kankyo/1001623/1001722/1005000/1005962.html",
    "images": [
     {
-     "file": "photos/gunma-midori-8-7/01.jpg",
+     "file": "photos/gunma-midori-8-7/07.jpg",
      "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 245
-    },
-    {
-     "file": "photos/gunma-midori-8-7/02.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 245
-    },
-    {
-     "file": "photos/gunma-midori-8-7/03.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 244
+     "plan": false,
+     "w": 823,
+     "h": 617
     },
     {
      "file": "photos/gunma-midori-8-7/04.jpg",
@@ -14896,18 +14882,11 @@
      "h": 455
     },
     {
-     "file": "photos/gunma-midori-8-7/07.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 823,
-     "h": 617
-    },
-    {
-     "file": "photos/gunma-midori-8-7/51.jpg",
-     "caption": "間取り図（元の掲載のPDF）",
+     "file": "photos/gunma-midori-8-7/08.jpg",
+     "caption": "間取り図（元の物件明細書から）",
      "plan": true,
-     "w": 1241,
-     "h": 1754
+     "w": 1110,
+     "h": 606
     }
    ]
   },
