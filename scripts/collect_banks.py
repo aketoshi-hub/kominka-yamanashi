@@ -30,6 +30,18 @@ SITES = {
     "mutsuzawa": (["https://www.town.mutsuzawa.chiba.jp/akiya"], r"/akiya/?(page/\d+/?)?$", r"/akiya/no-[^/]+/?$"),
     "minamiboso": (["https://www.minamibosocity-iju.jp/guide/house/vacant/"], r"/vacant/(page/\d+/)?(\?.*)?$", r"/vacant/[^/]+/?$|/house/[^/]+/\d+"),
     "isumi": (["https://uji-isumi.com/project"], r"/project(/page/\d+)?/?$|project-cat/(?!contracted)", r"/project/[^/]+/?$"),
+    # 群馬（県の空き家関連情報ページ https://www.pref.gunma.jp/page/5689.html から）
+    "nanmoku": (["https://nanmoku.org/blog/category/house-bank/release/"], r"/house-bank/release/page/\d+/?$", r"/blog/\d{4}/\d\d/\d\d/housebank[^/]*/?$"),
+    "katashina": (["https://katashina-iju.jp/akiya-bank/"], r"/akiya-bank/(page/\d+/)?$", r"katashina-iju\.jp/akiya/[^/]+/?$"),
+    "g_takayama": (["https://www.vill.takayama.gunma.jp/02chiiki/iju-teiju/akiya-bank/bukken.html"], r"/akiya-bank/bukken[^/]*\.html$", r"\.pdf$|/akiya-bank/bukken/.+\.html$"),
+    "kanna": (["https://www.town.kanna.gunma.jp/soshiki/somuka_gikaijimukyoku/4/49.html"], r"^$", r"/somuka_gikaijimukyoku/4/\d+\.html$"),
+    "kanra": (["https://www.town.kanra.lg.jp/kikaku/chousei/akiya/20200331163723.html"], r"^$", r"\.pdf$|/chousei/akiya/\d+\.html$"),
+    "g_midori": (["https://www.city.midori.gunma.jp/kankyo/1001623/1001722/1005000/index.html"], r"/1005000/index\.html$", r"/1005000/\d+\.html$|\.pdf$"),
+    "maebashi": (["https://www.city.maebashi.gunma.jp/soshiki/toshikeikakubu/kenchikujutaku/gyomu/2/1/31159.html"], r"^$", r"/material/files/group/63/R\d.*\.pdf$"),
+    "shibukawa": (["https://www.city.shibukawa.lg.jp/kurashi/000048/000052/p005590.html"], r"^$", r"/manage/contents/upload/.*\.pdf$"),
+    "g_ota": (["https://www.city.ota.gunma.jp/page/1150.html"], r"^$", r"/uploaded/attachment/\d+\.pdf$"),
+    "nakanojo": (["https://www.town.nakanojo.gunma.jp/site/ijyu/1382.html"], r"^$", r"/uploaded/attachment/\d+\.pdf$"),
+    "tatebayashi": (["https://www.city.tatebayashi.gunma.jp/sp008/060/050/20201120175324.html"], r"^$", r"\.pdf$"),
 }
 
 
