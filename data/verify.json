@@ -2870,5 +2870,287 @@
    "place": true
   },
   "status": "ok"
+ },
+ "gifu-hida-413": {
+  "url": "https://www.city.hida.gifu.jp/site/sumutokonet/84037.html",
+  "checked": "2026-12-11 11:14",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gifu-hida-414": {
+  "url": "https://www.city.hida.gifu.jp/site/sumutokonet/84177.html",
+  "checked": "2026-12-11 11:14",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gifu-hida-411": {
+  "url": "https://www.city.hida.gifu.jp/site/sumutokonet/82858.html",
+  "checked": "2026-12-11 11:14",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gifu-hida-340": {
+  "url": "https://www.city.hida.gifu.jp/site/sumutokonet/81757.html",
+  "checked": "2026-12-11 11:14",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gifu-hida-334": {
+  "url": "https://www.city.hida.gifu.jp/site/sumutokonet/81742.html",
+  "checked": "2026-12-11 11:14",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gifu-hida-394": {
+  "url": "https://www.city.hida.gifu.jp/site/sumutokonet/81362.html",
+  "checked": "2026-12-11 11:14",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gifu-hida-429": {
+  "url": "https://www.city.hida.gifu.jp/site/sumutokonet/87835.html",
+  "checked": "2026-12-11 11:14",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gifu-hida-426": {
+  "url": "https://www.city.hida.gifu.jp/site/sumutokonet/86910.html",
+  "checked": "2026-12-11 11:14",
+  "checks": {
+   "floor_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gifu-hida-281": {
+  "url": "https://www.city.hida.gifu.jp/site/sumutokonet/79671.html",
+  "checked": "2026-12-11 11:14",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gifu-hida-385": {
+  "url": "https://www.city.hida.gifu.jp/site/sumutokonet/81288.html",
+  "checked": "2026-12-11 11:14",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gifu-hida-369": {
+  "url": "https://www.city.hida.gifu.jp/site/sumutokonet/81279.html",
+  "checked": "2026-12-11 11:14",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gifu-yaotsu-283": {
+  "url": "https://akiya-yaotsu.jp/akiyabank/no-283-%e6%8c%91%e6%88%a6%e8%80%85%e6%b1%82%e3%82%80%ef%bc%81%e4%b8%80%e9%83%a8%e5%b1%8b%e6%a0%b9%e3%81%ab%e7%a9%b4%e3%81%8c%e9%96%8b%e3%81%84%e3%81%9f%e5%ae%b6%e3%80%82/",
+  "checked": "2026-12-11 11:14",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gifu-yaotsu-274": {
+  "url": "https://akiya-yaotsu.jp/akiyabank/274%e3%80%80%e7%b8%81%e5%81%b4%e3%81%a7%e6%97%a5%e5%90%91%e3%81%bc%e3%81%a3%e3%81%93%e3%81%8c%e3%81%a7%e3%81%8d%e3%82%8b%e5%8f%a4%e6%b0%91%e5%ae%b6/",
+  "checked": "2026-12-11 11:15",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gifu-yaotsu-265": {
+  "url": "https://akiya-yaotsu.jp/akiyabank/265%e3%80%80%e5%9d%82%e3%82%92%e4%b8%8b%e3%81%a3%e3%81%9f%e5%85%88%e3%81%ab%e3%81%82%e3%82%8b%e5%ae%b6/",
+  "checked": "2026-12-11 11:15",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gifu-yaotsu-266": {
+  "url": "https://akiya-yaotsu.jp/akiyabank/265%e3%80%80%e5%9d%82%e3%82%92%e4%b8%8b%e3%81%a3%e3%81%9f%e5%85%88%e3%81%ab%e3%81%82%e3%82%8b%e5%ae%b6-3/",
+  "checked": "2026-12-11 11:15",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gifu-yaotsu-243": {
+  "url": "https://akiya-yaotsu.jp/akiyabank/%e3%81%94%e3%81%b5%e3%81%8f%e3%82%84/",
+  "checked": "2026-12-11 11:15",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gifu-yaotsu-55": {
+  "url": "https://akiya-yaotsu.jp/akiyabank/55%e3%80%80%e6%97%a7%e5%95%86%e5%ba%97%e8%a1%97%e3%81%ab%e3%81%82%e3%82%8b%e5%ba%97%e8%88%97%e5%85%bc%e4%bd%8f%e5%b1%85/",
+  "checked": "2026-12-11 11:15",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gifu-yaotsu-272": {
+  "url": "https://akiya-yaotsu.jp/akiyabank/272%e3%80%80%e7%94%b0%e8%88%8e%e6%9a%ae%e3%82%89%e3%81%97%e5%8f%a4%e6%b0%91%e5%ae%b6%e3%82%92%e5%ae%9f%e6%84%9f%e3%81%a7%e3%81%8d%e3%82%8b%e5%ae%b6/",
+  "checked": "2026-12-11 11:15",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gifu-yaotsu-62": {
+  "url": "https://akiya-yaotsu.jp/akiyabank/%ef%bc%96%ef%bc%92/",
+  "checked": "2026-12-11 11:15",
+  "checks": {
+   "price": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gifu-nakatsugawa-r8-33": {
+  "url": "https://www.nakatugawa.com/akiya/sellhouse/25980.html",
+  "checked": "2026-12-11 11:15",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gifu-nakatsugawa-r8-31": {
+  "url": "https://www.nakatugawa.com/akiya/sellhouse/25931.html",
+  "checked": "2026-12-11 11:15",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gifu-nakatsugawa-r3-28": {
+  "url": "https://www.nakatugawa.com/akiya/sellhouse/12985.html",
+  "checked": "2026-12-11 11:15",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
  }
 }
