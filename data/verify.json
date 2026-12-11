@@ -3154,43 +3154,43 @@
   "status": "ok"
  },
  "gifu-ena-904": {
-  "url": "https://kurashi.enalifebizsupport.jp/akiyabank/24223/",
-  "checked": "2026-12-11 11:47",
+  "url": "https://kurashi.enalifebizsupport.jp/wp-content/uploads/2025/10/85dd60a0424826b952a15d34eac18744.pdf",
+  "checked": "2026-12-11 11:49",
   "checks": {
    "price": true,
-   "floor_area": false,
-   "land_area": false,
+   "floor_area": true,
+   "land_area": true,
    "year": true,
    "src_no": true,
    "place": true
   },
-  "status": "mismatch"
+  "status": "ok"
  },
  "gifu-ena-882": {
-  "url": "https://kurashi.enalifebizsupport.jp/akiyabank/882/",
-  "checked": "2026-12-11 11:47",
+  "url": "https://kurashi.enalifebizsupport.jp/wp-content/uploads/2024/11/6dc8e65073eadc8c5440f0e5cd9dd875-1.pdf",
+  "checked": "2026-12-11 11:49",
   "checks": {
    "price": true,
-   "floor_area": false,
-   "land_area": false,
+   "floor_area": true,
+   "land_area": true,
    "year": true,
    "src_no": true,
    "place": true
   },
-  "status": "mismatch"
+  "status": "ok"
  },
  "gifu-ena-859": {
-  "url": "https://kurashi.enalifebizsupport.jp/akiyabank/859/",
-  "checked": "2026-12-11 11:47",
+  "url": "https://kurashi.enalifebizsupport.jp/wp-content/uploads/2024/09/4583de822efbd4e1aeec59c23ccabc4e.pdf",
+  "checked": "2026-12-11 11:49",
   "checks": {
    "price": true,
-   "floor_area": false,
-   "land_area": false,
+   "floor_area": true,
+   "land_area": true,
    "year": true,
    "src_no": true,
    "place": true
   },
-  "status": "mismatch"
+  "status": "ok"
  },
  "gifu-ibigawa-114": {
   "url": "https://www.town.ibigawa.lg.jp/uploaded/attachment/7496.pdf",
