@@ -3667,5 +3667,106 @@
    "place": true
   },
   "status": "ok"
+ },
+ "tottori-kurayoshi-309": {
+  "url": "https://www.city.kurayoshi.lg.jp/9252.htm",
+  "checked": "2026-12-11 13:15",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "tottori-kurayoshi-358": {
+  "url": "https://www.city.kurayoshi.lg.jp/13130.htm",
+  "checked": "2026-12-11 13:15",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "tottori-kurayoshi-330": {
+  "url": "https://www.city.kurayoshi.lg.jp/12000.htm",
+  "checked": "2026-12-11 13:16",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "tottori-kurayoshi-340": {
+  "url": "https://www.city.kurayoshi.lg.jp/11963.htm",
+  "checked": "2026-12-11 13:16",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "tottori-kurayoshi-3": {
+  "url": "https://www.city.kurayoshi.lg.jp/6510.htm",
+  "checked": "2026-12-11 13:16",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "tottori-yazu-202": {
+  "url": "https://www.yyp.or.jp/bukken202/",
+  "checked": "2026-12-11 13:16",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "tottori-yazu-177": {
+  "url": "https://www.yyp.or.jp/bukken177/",
+  "checked": "2026-12-11 13:16",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "tottori-hokuei-63": {
+  "url": "https://www.e-hokuei.net/soshiki/9/1786.html",
+  "checked": "2026-12-11 13:16",
+  "checks": {
+   "price": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
  }
 }
