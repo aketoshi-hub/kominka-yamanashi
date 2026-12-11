@@ -42,6 +42,23 @@ SITES = {
     "g_ota": (["https://www.city.ota.gunma.jp/page/1150.html"], r"^$", r"/uploaded/attachment/\d+\.pdf$"),
     "nakanojo": (["https://www.town.nakanojo.gunma.jp/site/ijyu/1382.html"], r"^$", r"/uploaded/attachment/\d+\.pdf$"),
     "tatebayashi": (["https://www.city.tatebayashi.gunma.jp/sp008/060/050/20201120175324.html"], r"^$", r"\.pdf$"),
+    # 岐阜（県住宅課 https://www.pref.gifu.lg.jp/page/3584.html の市町村リンクから）
+    "gf_nakatsugawa": (["https://www.nakatugawa.com/akiyanews"], r"akiyanews(/page/\d+)?/?$|akiyanews/?\?.*page", r"/akiya/(sellhouse|leasehouse)/\d+\.html$"),
+    "gf_ena": (["https://kurashi.enalifebizsupport.jp/akiyabank/"], r"/akiyabank/(page/\d+/)?$", r"/akiyabank/\d+/?$"),
+    "gf_hida": (["https://www.city.hida.gifu.jp/site/sumutokonet/list288.html", "https://www.city.hida.gifu.jp/site/sumutokonet/list289.html", "https://www.city.hida.gifu.jp/site/sumutokonet/list290.html"], r"/sumutokonet/list\d+(-\d+)?\.html$", r"/sumutokonet/\d+\.html$"),
+    "gf_takayama": (["https://www.city.takayama.lg.jp/shisei/1015214/1015625/1018203/1018223/index.html"], r"/1018223/index(_\d+)?\.html$", r"/1018223/\d+\.html$|\.pdf$"),
+    "gf_gero": (["https://www.city.gero.lg.jp/akiya/"], r"/akiya/(\?.*|index.*|list.*|page.*)$", r"/akiya/(detail|show|view|\d+)"),
+    "gf_ibigawa": (["https://www.town.ibigawa.lg.jp/page/1667.html"], r"^$", r"/uploaded/attachment/\d+\.pdf$"),
+    "gf_sekigahara": (["https://www.town.sekigahara.gifu.jp/4566.htm"], r"^$", r"/secure/5855/h\d+\.pdf$"),
+    "gf_kawabe": (["https://www.kawabe-gifu.jp/?page_id=16351"], r"^$", r"\?akiya="),
+    "gf_minokamo": (["http://minokamojikan.jp/live/", "https://minokamojikan.jp/live/"], r"/live/(page/\d+/)?$", r"/akiya_info/"),
+    "gf_mino": (["https://npomino.jp/property"], r"/property(/page/\d+)?/?$", r"/property/\d+/?$"),
+    "gf_shirakawa": (["https://shirakawa-ijuu.com/akiya-bank"], r"/akiya-bank(/page/\d+)?/?$", r"/akiya-bank/[^/?#]+/?$|/akiya/[^/?#]+/?$"),
+    "gf_yaotsu": (["https://akiya-yaotsu.jp/akiyabank"], r"/akiyabank(/page/\d+)?/?$|/akiyabank\?", r"/akiyabank/[^/?#]+/?$"),
+    "gf_hichiso": (["https://www.hichiso.jp/top/kanko/settled/akiya2/"], r"/akiya2/(page/\d+/)?$", r"/akiya2/[^/]+/?$|/akiya/.+\.pdf$"),
+    "gf_kani": (["https://www.city.kani.lg.jp/24347.htm"], r"^$", r"/item/\d+\.htm"),
+    "gf_motosu": (["https://www.city.motosu.lg.jp/iju/0000000178.html"], r"^$", r"\.pdf$|/iju/\d{10}\.html$"),
+    "gf_yamagata": (["https://www.city.yamagata.gifu.jp/site/yamanavi/4855.html"], r"^$", r"\.pdf$|/yamanavi/\d+\.html$"),
 }
 
 
