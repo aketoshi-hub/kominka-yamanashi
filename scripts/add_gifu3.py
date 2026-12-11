@@ -81,6 +81,8 @@ def main():
              "beams": "", "land_note": it["land_note"], "law": "", "checked": C}
         if it["src"] == "gf_ibigawa":
             p["list_url"] = it["page"]
+        else:
+            p["pdf"] = it["pdf"]  # 数字は登録カードPDFにある（照合はPDFで）
         p["lat"], p["lng"] = old.get(p["id"], {}).get("lat"), old.get(p["id"], {}).get("lng")
         props.append(p)
         if it["src"] == "gf_ena":
