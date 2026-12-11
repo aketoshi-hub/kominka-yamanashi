@@ -10752,6 +10752,680 @@
    "plan_pages": [
     "https://classo.jp/wp-content/uploads/2026/10/㈪.pdf"
    ]
+  },
+  "tottori-kurayoshi-309": {
+   "images": [
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/9792/top142_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/9792/top142.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/9792/1madori140_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/9792/1madori140.jpg"
+     ],
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/9792/2_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/9792/2.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/9792/3_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/9792/3.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/9792/4_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/9792/4.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/9792/5_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/9792/5.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/9792/6_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/9792/6.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/9792/7_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/9792/7.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/9792/8_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/9792/8.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/9792/9_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/9792/9.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/9792/10_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/9792/10.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/9792/11_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/9792/11.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/9792/12_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/9792/12.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/9792/13_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/9792/13.JPG"
+     ],
+     "caption": ""
+    }
+   ],
+   "credit": "写真：くらよし空き家バンク（倉吉市）の物件ページ",
+   "credit_url": "https://www.city.kurayoshi.lg.jp/9252.htm",
+   "geo_q": "鳥取県倉吉市関金町関金宿"
+  },
+  "tottori-kurayoshi-358": {
+   "images": [
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/14560/top358_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/14560/top358.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/14560/madori358_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/14560/madori358.jpg"
+     ],
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/14560/1_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/14560/1.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/14560/2_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/14560/2.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/14560/3_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/14560/3.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/14560/4_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/14560/4.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/14560/5_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/14560/5.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/14560/6_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/14560/6.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/14560/7_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/14560/7.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/14560/8_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/14560/8.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/14560/9_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/14560/9.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/14560/10_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/14560/10.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/14560/11_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/14560/11.JPG"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/14560/12_s.JPG",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/14560/12.JPG"
+     ],
+     "caption": ""
+    }
+   ],
+   "credit": "写真：くらよし空き家バンク（倉吉市）の物件ページ",
+   "credit_url": "https://www.city.kurayoshi.lg.jp/13130.htm",
+   "geo_q": "鳥取県倉吉市関金町堀"
+  },
+  "tottori-kurayoshi-330": {
+   "images": [
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13104/TOP_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13104/TOP.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13104/間取り図_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13104/間取り図.jpg"
+     ],
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13104/1_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13104/1.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13104/2_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13104/2.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13104/3_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13104/3.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13104/4_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13104/4.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13104/5_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13104/5.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13104/6_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13104/6.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13104/7_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13104/7.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13104/8_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13104/8.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13104/9_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13104/9.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13104/10_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13104/10.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13104/11_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13104/11.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13104/12_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13104/12.jpg"
+     ],
+     "caption": ""
+    }
+   ],
+   "credit": "写真：くらよし空き家バンク（倉吉市）の物件ページ",
+   "credit_url": "https://www.city.kurayoshi.lg.jp/12000.htm",
+   "geo_q": "鳥取県倉吉市山根"
+  },
+  "tottori-kurayoshi-340": {
+   "images": [
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13061/top_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13061/top.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13061/福山_s_t.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13061/福山.jpg"
+     ],
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13061/1_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13061/1.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13061/2_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13061/2.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13061/3_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13061/3.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13061/4_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13061/4.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13061/5_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13061/5.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13061/6_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13061/6.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13061/7_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13061/7.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13061/8_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13061/8.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13061/9_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13061/9.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13061/10_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13061/10.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13061/11_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13061/11.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/13061/12_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/13061/12.jpg"
+     ],
+     "caption": ""
+    }
+   ],
+   "credit": "写真：くらよし空き家バンク（倉吉市）の物件ページ",
+   "credit_url": "https://www.city.kurayoshi.lg.jp/11963.htm",
+   "geo_q": "鳥取県倉吉市福山"
+  },
+  "tottori-kurayoshi-3": {
+   "images": [
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/6458/top_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/6458/top.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/6458/2madori_s_t.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/6458/2madori.jpg"
+     ],
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/6458/1_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/6458/1.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/6458/3_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/6458/3.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/6458/4_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/6458/4.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/6458/5_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/6458/5.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/6458/6_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/6458/6.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/6458/7_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/6458/7.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/6458/8_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/6458/8.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/6458/9_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/6458/9.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/6458/10_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/6458/10.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/6458/11_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/6458/11.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/6458/12_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/6458/12.jpg"
+     ],
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.kurayoshi.lg.jp/secure/6458/13_s.jpg",
+     "try": [
+      "https://www.city.kurayoshi.lg.jp/secure/6458/13.jpg"
+     ],
+     "caption": ""
+    }
+   ],
+   "credit": "写真：くらよし空き家バンク（倉吉市）の物件ページ",
+   "credit_url": "https://www.city.kurayoshi.lg.jp/6510.htm",
+   "geo_q": "鳥取県倉吉市下余戸"
+  },
+  "tottori-yazu-202": {
+   "images": [
+    {
+     "url": "https://www.yyp.or.jp/wp-content/uploads/2026/06/5d033224739e902c9fc5d0e75ccbd083.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.yyp.or.jp/wp-content/uploads/2026/06/b5b2b7988ee9b4716a350a06aa09c2a0.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.yyp.or.jp/wp-content/uploads/2026/06/92702192a564015695a3fc287fa8f1e8.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.yyp.or.jp/wp-content/uploads/2026/06/DK1.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.yyp.or.jp/wp-content/uploads/2026/06/2feb52f18e3b5f73b9033e4ca0569cc9.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.yyp.or.jp/wp-content/uploads/2026/06/aa8aeb949c16bc37463cf82b4c0c51b1.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.yyp.or.jp/wp-content/uploads/2026/06/a8f966dc491fb3ab147e95ea61f15127.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.yyp.or.jp/wp-content/uploads/2026/06/8d8d5a0a3933c6dbf8a0a1a5e7c508f0.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.yyp.or.jp/wp-content/uploads/2026/06/5b0d162990eb29b1bae234b41704f64c.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.yyp.or.jp/wp-content/uploads/2026/06/5e24008e00fe51bd1db327c9b83c8c9f.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：八頭町空き家バンク（一般社団法人YYP）の物件ページ",
+   "credit_url": "https://www.yyp.or.jp/bukken202/",
+   "geo_q": "鳥取県八頭町皆原"
+  },
+  "tottori-yazu-177": {
+   "images": [
+    {
+     "url": "https://www.yyp.or.jp/wp-content/uploads/2025/11/7a70c46bac5e25ad566d41aeb0cf3ed4.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.yyp.or.jp/wp-content/uploads/2025/11/7710288b88304b33a7d5e0f10c135fbc.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.yyp.or.jp/wp-content/uploads/2025/11/367eacec7f75b89bfa998edd0c4c2a20.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.yyp.or.jp/wp-content/uploads/2025/11/b5b2b7988ee9b4716a350a06aa09c2a0.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.yyp.or.jp/wp-content/uploads/2025/11/987de1327d3ff0a7cb86f372111ade1b.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.yyp.or.jp/wp-content/uploads/2025/11/92702192a564015695a3fc287fa8f1e8.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.yyp.or.jp/wp-content/uploads/2025/11/DK1.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.yyp.or.jp/wp-content/uploads/2025/11/8fb820d75200d276851f973d4289aa7e.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.yyp.or.jp/wp-content/uploads/2025/11/290b7b9d29e999ef61d8c1abe583dae8.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.yyp.or.jp/wp-content/uploads/2025/11/9a486262c17bf2ea35fc643f6d219c00.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.yyp.or.jp/wp-content/uploads/2025/11/cd1be11988e2f40debcfaa6a2e36a8bd.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.yyp.or.jp/wp-content/uploads/2025/11/0fb378c0cb427428eb5e2fdbac33e25f.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.yyp.or.jp/wp-content/uploads/2025/11/f8c5159a220a874fca1c0ad0de87df1f.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：八頭町空き家バンク（一般社団法人YYP）の物件ページ",
+   "credit_url": "https://www.yyp.or.jp/bukken177/",
+   "geo_q": "鳥取県八頭町中"
+  },
+  "tottori-hokuei-63": {
+   "images": [
+    {
+     "url": "https://www.e-hokuei.net/uploaded/image/2832.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.e-hokuei.net/uploaded/image/2833.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.e-hokuei.net/uploaded/image/2834.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.e-hokuei.net/uploaded/image/2835.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.e-hokuei.net/uploaded/image/2836.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.e-hokuei.net/uploaded/image/2837.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.e-hokuei.net/uploaded/image/2831.png",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：北栄町 空き家情報バンクの物件ページ",
+   "credit_url": "https://www.e-hokuei.net/soshiki/9/1786.html",
+   "geo_q": "鳥取県北栄町大谷"
   }
  }
 }

@@ -40,7 +40,7 @@ def is_plan(path):
 def fetch_list(key, images):
     out = []
     for i, img in enumerate(images, 1):
-        urls = [img["url"]]
+        urls = list(img.get("try", [])) + [img["url"]]  # try: 先に試す大きい画像の候補
         if "_thumb." in img["url"]:
             urls.insert(0, img["url"].replace("_thumb.", "."))
         for u in urls:
