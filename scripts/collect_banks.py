@@ -58,7 +58,7 @@ SITES = {
     # 鳥取（県の定住機構ページ furusato.tori-info.co.jp/iju/estate/akiyabank/ の市町バンク一覧から）
     "tt_yazu": (["https://www.yyp.or.jp/iju/bukkenjohou/"], r"/bukkenjohou/(page/\d+/)?$", r"yyp\.or\.jp/bukken\d+/?$"),
     "tt_yonago": (["https://www.city.yonago.lg.jp/25530.htm"], r"^$", r"city\.yonago\.lg\.jp/\d+\.htm$|\.pdf$"),
-    "tt_kurayoshi": (["https://www.city.kurayoshi.lg.jp/4975.htm"], r"^$", r"kurayoshi\.lg\.jp/\d+\.htm$|\.pdf$"),
+    "tt_kurayoshi": (["https://www.city.kurayoshi.lg.jp/4975.htm", "https://www.city.kurayoshi.lg.jp/4977.htm"], r"^$", r"kurayoshi\.lg\.jp/item/\d+\.htm$"),
     "tt_hokuei": (["https://www.e-hokuei.net/soshiki/9/1749.html"], r"^$", r"/soshiki/9/\d+\.html$|\.pdf$"),
     "tt_chizu": (["https://www1.town.chizu.tottori.jp/chizu/town/emigration/live/1/m140/"], r"^$", r"\.pdf$"),
     "tt_tottori": (["https://www.city.tottori.lg.jp/page/5828.html"], r"^$", r"\.pdf$|/page/\d+\.html$"),
