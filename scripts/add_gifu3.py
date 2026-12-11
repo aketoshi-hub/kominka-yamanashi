@@ -87,7 +87,7 @@ def main():
             d = json.loads((RAW / "gf_ena.json").read_text(encoding="utf-8"))
             rec = next(x for x in d["details"] if x["url"] == it["page"])
             ims = [u for u in dict.fromkeys(rec["imgs"]) if "/wp-content/uploads/20" in u][:12]
-            phs["props"][p["id"]] = {"images": [{"url": u, "caption": ""} for u in ims], "plan_pages": [it["pdf"]], "credit": CREDIT[it["src"]], "credit_url": p["url"], "geo_q": p["geo_q"]}
+            phs["props"][p["id"]] = {"images": [{"url": u, "caption": ""} for u in ims], "credit": CREDIT[it["src"]], "credit_url": p["url"], "geo_q": p["geo_q"]}
         else:
             phs["props"][p["id"]] = {"pdf": it["pdf"], "plan_pages": [it["pdf"]], "credit": CREDIT[it["src"]], "credit_url": it["pdf"], "geo_q": p["geo_q"]}
     PROPS.write_text(json.dumps(props, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
