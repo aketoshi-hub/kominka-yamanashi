@@ -19697,6 +19697,684 @@
      "h": 582
     }
    ]
+  },
+  "hyogo-kami-r8-o-5": {
+   "credit": "写真：香美町移住定住ガイド（香美町）の物件ページ",
+   "credit_url": "https://kamicho-ijyu.com/house/%e8%a8%ba%e7%99%82%e6%89%80%e8%bf%91%e3%81%8f%e3%81%a7%e5%ae%89%e5%bf%83%e3%81%ae%e7%94%b0%e8%88%8e%e6%9a%ae%e3%82%89%e3%81%97%e3%80%82%e7%af%89128%e5%b9%b4%e3%81%ae%e8%94%b5%e4%bb%98%e3%81%8d/",
+   "images": [
+    {
+     "file": "photos/hyogo-kami-r8-o-5/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/hyogo-kami-r8-o-5/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/hyogo-kami-r8-o-5/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/hyogo-kami-r8-o-5/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/hyogo-kami-r8-o-5/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/hyogo-kami-r8-o-5/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/hyogo-kami-r8-o-5/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/hyogo-kami-r8-o-5/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/hyogo-kami-r8-o-5/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/hyogo-kami-r8-o-5/10.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 540,
+     "h": 707
+    },
+    {
+     "file": "photos/hyogo-kami-r8-o-5/11.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 381,
+     "h": 640
+    }
+   ]
+  },
+  "hyogo-kami-r7-m-2": {
+   "credit": "写真：香美町移住定住ガイド（香美町）の物件ページ",
+   "credit_url": "https://kamicho-ijyu.com/house/%e5%b1%b1%e3%80%85%e3%81%ab%e5%9b%b2%e3%81%be%e3%82%8c%e3%81%9f%e3%81%ae%e3%81%a9%e3%81%8b%e3%81%aa%e5%8f%a4%e6%b0%91%e5%ae%b6%e7%94%b0%e8%88%8e%e6%9a%ae%e3%82%89%e3%81%97r7-m-2/",
+   "images": [
+    {
+     "file": "photos/hyogo-kami-r7-m-2/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 933
+    },
+    {
+     "file": "photos/hyogo-kami-r7-m-2/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 933
+    },
+    {
+     "file": "photos/hyogo-kami-r7-m-2/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 769
+    },
+    {
+     "file": "photos/hyogo-kami-r7-m-2/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 933
+    },
+    {
+     "file": "photos/hyogo-kami-r7-m-2/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 769
+    },
+    {
+     "file": "photos/hyogo-kami-r7-m-2/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 933
+    },
+    {
+     "file": "photos/hyogo-kami-r7-m-2/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 933
+    },
+    {
+     "file": "photos/hyogo-kami-r7-m-2/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 769
+    },
+    {
+     "file": "photos/hyogo-kami-r7-m-2/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 769
+    },
+    {
+     "file": "photos/hyogo-kami-r7-m-2/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 769
+    },
+    {
+     "file": "photos/hyogo-kami-r7-m-2/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 933
+    },
+    {
+     "file": "photos/hyogo-kami-r7-m-2/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 933
+    },
+    {
+     "file": "photos/hyogo-kami-r7-m-2/13.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/hyogo-kami-r7-m-2/14.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 1024,
+     "h": 698
+    }
+   ]
+  },
+  "hyogo-kami-r6-m-6": {
+   "credit": "写真：香美町移住定住ガイド（香美町）の物件ページ",
+   "credit_url": "https://kamicho-ijyu.com/house/%e3%82%b3%e3%83%b3%e3%83%93%e3%83%8b%e3%81%8c%e8%bf%91%e3%81%8f%e3%81%a6%e4%be%bf%e5%88%a9%e3%81%aa%e7%af%89%ef%bc%91%ef%bc%90%ef%bc%90%e5%b9%b4%e3%81%ae%e5%8f%a4%e6%b0%91%e5%ae%b6%ef%bc%88r6-m-6/",
+   "images": [
+    {
+     "file": "photos/hyogo-kami-r6-m-6/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 798,
+     "h": 598
+    },
+    {
+     "file": "photos/hyogo-kami-r6-m-6/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 769
+    },
+    {
+     "file": "photos/hyogo-kami-r6-m-6/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 769
+    },
+    {
+     "file": "photos/hyogo-kami-r6-m-6/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 769
+    },
+    {
+     "file": "photos/hyogo-kami-r6-m-6/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 769
+    },
+    {
+     "file": "photos/hyogo-kami-r6-m-6/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 769
+    },
+    {
+     "file": "photos/hyogo-kami-r6-m-6/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 769
+    },
+    {
+     "file": "photos/hyogo-kami-r6-m-6/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 769
+    },
+    {
+     "file": "photos/hyogo-kami-r6-m-6/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 769
+    },
+    {
+     "file": "photos/hyogo-kami-r6-m-6/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 769
+    },
+    {
+     "file": "photos/hyogo-kami-r6-m-6/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 769
+    },
+    {
+     "file": "photos/hyogo-kami-r6-m-6/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 769
+    },
+    {
+     "file": "photos/hyogo-kami-r6-m-6/13.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 1024,
+     "h": 819
+    },
+    {
+     "file": "photos/hyogo-kami-r6-m-6/14.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 1024,
+     "h": 819
+    }
+   ]
+  },
+  "hyogo-shinonsen-a-88": {
+   "credit": "写真：新温泉町 移住定住ナビ（新温泉町）の物件ページ",
+   "credit_url": "https://ijyu.shinonsen.com/akiya/a-88-%e5%8f%a4%e6%b0%91%e5%ae%b6%e9%a2%a8%e3%81%ae%e5%ba%83%e3%80%85%e3%81%a8%e3%81%97%e3%81%9f%e7%89%a9%e4%bb%b6/",
+   "images": [
+    {
+     "file": "photos/hyogo-shinonsen-a-88/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-88/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-88/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-88/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-88/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-88/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-88/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-88/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-88/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-88/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-88/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-88/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-88/13.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 1200,
+     "h": 900
+    }
+   ]
+  },
+  "hyogo-shinonsen-a-3": {
+   "credit": "写真：新温泉町 移住定住ナビ（新温泉町）の物件ページ",
+   "credit_url": "https://ijyu.shinonsen.com/akiya/a-3-%e5%80%89%e5%ba%ab2%e6%a3%9f%e3%80%81%e8%94%b53%e6%a3%9f%e3%80%81%e8%be%b2%e5%9c%b0%e3%83%bb%e5%ba%ad%e4%bb%98%e3%81%8d%e3%81%ae%e3%81%8a%e5%b1%8b%e6%95%b7/",
+   "images": [
+    {
+     "file": "photos/hyogo-shinonsen-a-3/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-3/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-3/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-3/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-3/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-3/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-3/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-3/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-3/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-3/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-3/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-3/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/hyogo-shinonsen-a-3/13.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 1200,
+     "h": 649
+    }
+   ]
+  },
+  "hyogo-shiso-c-67": {
+   "credit": "写真：宍粟市の空き家情報（宍粟市）の物件ページ",
+   "credit_url": "https://www.city.shiso.lg.jp/cgi-bin/recruit.php/2/detail/795?ck=1",
+   "images": [
+    {
+     "file": "photos/hyogo-shiso-c-67/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 338
+    },
+    {
+     "file": "photos/hyogo-shiso-c-67/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 338
+    },
+    {
+     "file": "photos/hyogo-shiso-c-67/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 338
+    },
+    {
+     "file": "photos/hyogo-shiso-c-67/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 338
+    },
+    {
+     "file": "photos/hyogo-shiso-c-67/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 338
+    },
+    {
+     "file": "photos/hyogo-shiso-c-67/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 338
+    },
+    {
+     "file": "photos/hyogo-shiso-c-67/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 338
+    },
+    {
+     "file": "photos/hyogo-shiso-c-67/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 338
+    },
+    {
+     "file": "photos/hyogo-shiso-c-67/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 338
+    },
+    {
+     "file": "photos/hyogo-shiso-c-67/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 338
+    },
+    {
+     "file": "photos/hyogo-shiso-c-67/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 338
+    },
+    {
+     "file": "photos/hyogo-shiso-c-67/12.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 530,
+     "h": 297
+    }
+   ]
+  },
+  "hyogo-shiso-c-66": {
+   "credit": "写真：宍粟市の空き家情報（宍粟市）の物件ページ",
+   "credit_url": "https://www.city.shiso.lg.jp/cgi-bin/recruit.php/2/detail/791?ck=1",
+   "images": [
+    {
+     "file": "photos/hyogo-shiso-c-66/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 338
+    },
+    {
+     "file": "photos/hyogo-shiso-c-66/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 338
+    },
+    {
+     "file": "photos/hyogo-shiso-c-66/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 338
+    },
+    {
+     "file": "photos/hyogo-shiso-c-66/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 338
+    },
+    {
+     "file": "photos/hyogo-shiso-c-66/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 338
+    },
+    {
+     "file": "photos/hyogo-shiso-c-66/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 338
+    },
+    {
+     "file": "photos/hyogo-shiso-c-66/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 338
+    },
+    {
+     "file": "photos/hyogo-shiso-c-66/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 338
+    },
+    {
+     "file": "photos/hyogo-shiso-c-66/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 338
+    },
+    {
+     "file": "photos/hyogo-shiso-c-66/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 338
+    },
+    {
+     "file": "photos/hyogo-shiso-c-66/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 338
+    },
+    {
+     "file": "photos/hyogo-shiso-c-66/12.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 422,
+     "h": 196
+    }
+   ]
+  },
+  "hyogo-sasayama-g1359u": {
+   "credit": "写真：丹波篠山市の住まい情報 classo（丹波篠山市）の物件ページ",
+   "credit_url": "https://classo.jp/house/g1359u/",
+   "images": [
+    {
+     "file": "photos/hyogo-sasayama-g1359u/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1400,
+     "h": 988
+    }
+   ]
   }
  }
 }
