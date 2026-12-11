@@ -137,6 +137,8 @@ def images(q, r):
     elif rule == "last":
         plan = ims[-1:]
     photos = [u for u in ims if u not in plan][:12]
+    # 丹波篠山の classo は画像配信（exactdn）から取れないので、元のサイトの同じ画像を使う
+    photos = [u.replace("https://e5i5cnt35ze.exactdn.com/", "https://classo.jp/") for u in photos]
     out = [{"url": u, "caption": ""} for u in photos] + [{"url": u, "caption": "間取り図（元の掲載）", "plan": True} for u in plan]
     pages = [h for _, h in r.get("links", []) if h.endswith(".pdf")] if rule == "sasayama" else None
     return out, pages
