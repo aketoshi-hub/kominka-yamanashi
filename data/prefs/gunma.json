@@ -1,0 +1,33 @@
+{
+ "pref": "群馬県",
+ "slug": "gunma",
+ "center": [36.45, 138.95],
+ "zoom": 9,
+ "lead": "養蚕で栄えた群馬には、2階や3階を蚕室にした大きな農家が山あいに残る。石垣の集落が続く南牧村は、村に不動産屋がなく、協議会が「古民家バンク」を回している。平地の前橋・太田・みどり、温泉町の中之条にも戦前の家が出ている。",
+ "muni_intro": "いま古民家・戦前の家が出ている市町村だけを並べた。物件は市町村の空き家バンク（南牧村は村の委託を受けた協議会の古民家バンク）に載っているもので、見学や交渉は物件ごとの窓口へ。",
+ "extra_note": "群馬県は県の<a href=\"https://www.pref.gunma.jp/page/5689.html\" target=\"_blank\" rel=\"noopener\">空き家関連情報</a>に、県内30市町村の空き家バンクへのリンクをまとめている。南牧村の古民家バンクは築年を載せていない。築年が「不明」の家は、元の掲載で古民家として紹介されているもの。",
+ "nobank": "{name}の空き家は、市町村の空き家バンクか窓口で探してください。",
+ "nobank_url": "https://www.pref.gunma.jp/page/5689.html",
+ "nobank_label": "群馬県 空き家関連情報（市町村バンク一覧）",
+ "desc": "群馬県で買える・借りられる古民家を市町村別に。南牧村の古民家バンク、前橋市・太田市・みどり市・中之条町の空き家バンクから、改修目線で整理。",
+ "refs": [],
+ "regions": [
+  {"name": "西毛の山あい", "desc": "南牧村。石垣と養蚕農家の集落", "munis": ["南牧村"]},
+  {"name": "吾妻", "desc": "中之条町。四万温泉の入口の町", "munis": ["中之条町"]},
+  {"name": "中毛・東毛の平地", "desc": "前橋市・みどり市・太田市", "munis": ["前橋市", "みどり市", "太田市"]}
+ ],
+ "munis": {
+  "南牧村": {"slug": "nanmoku", "bank": "南牧村 古民家バンク（南牧山村ぐらし支援協議会）", "office": "南牧村役場 移住・定住課", "tel": "0274-87-2011", "url": "https://nanmoku.org/new_housebank/", "url_label": "南牧村 古民家バンク", "note": "村に不動産業者がなく、村の委託で協議会が掲載。契約は所有者と直接、仲介手数料はかからない"},
+  "中之条町": {"slug": "nakanojo", "bank": "中之条町 空家バンク", "office": "物件ごとの問合せ先（協力事業者）", "tel": "", "url": "https://www.town.nakanojo.gunma.jp/site/ijyu/1382.html", "url_label": "中之条町 空家バンク"},
+  "前橋市": {"slug": "maebashi", "bank": "前橋市空き家バンク", "office": "物件ごとの協力事業者", "tel": "", "url": "https://www.city.maebashi.gunma.jp/soshiki/toshikeikakubu/kenchikujutaku/gyomu/2/1/31159.html", "url_label": "前橋市空き家バンク"},
+  "みどり市": {"slug": "midori", "bank": "みどり市空き家バンク", "office": "都市建設部 建築住宅課", "tel": "0277-76-2189", "url": "https://www.city.midori.gunma.jp/kankyo/1001623/1001722/1005000/index.html", "url_label": "みどり市 空き家物件情報"},
+  "太田市": {"slug": "ota", "bank": "太田市空き家バンク", "office": "物件ごとの担当業者", "tel": "", "url": "https://www.city.ota.gunma.jp/page/1150.html", "url_label": "太田市空き家バンク"}
+ },
+ "sources": {
+  "nanmoku": {"name": "南牧村 古民家バンク（南牧山村ぐらし支援協議会、南牧村の委託）", "url": "https://nanmoku.org/new_housebank/", "office": "南牧村役場 移住・定住課", "tel": "0274-87-2011", "how": "物件ページの問合せフォームか、村役場の代表電話に「空家利用について」と伝える（平日8:30〜17:15）", "checked": "2026-12-11"},
+  "nakanojo": {"name": "中之条町 空家バンク", "url": "https://www.town.nakanojo.gunma.jp/site/ijyu/1382.html", "office": "物件の問合せ先（協力事業者）", "tel": "", "how": "物件PDFに書かれた問合せ先へ電話", "checked": "2026-12-11"},
+  "maebashi": {"name": "前橋市空き家バンク", "url": "https://www.city.maebashi.gunma.jp/soshiki/toshikeikakubu/kenchikujutaku/gyomu/2/1/31159.html", "office": "物件の協力事業者", "tel": "", "how": "物件の登録カードに書かれた協力事業者へ電話", "checked": "2026-12-11"},
+  "g_midori": {"name": "みどり市空き家バンク", "url": "https://www.city.midori.gunma.jp/kankyo/1001623/1001722/1005000/index.html", "office": "物件の問合せ先", "tel": "", "how": "物件ページの問合せ先へ電話。制度のことは市の建築住宅課（0277-76-2189）", "checked": "2026-12-11"},
+  "g_ota": {"name": "太田市空き家バンク", "url": "https://www.city.ota.gunma.jp/page/1150.html", "office": "物件の担当業者", "tel": "", "how": "物件PDFに書かれた担当業者へ電話", "checked": "2026-12-11"}
+ }
+}
