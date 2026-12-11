@@ -14849,6 +14849,68 @@
     }
    ]
   },
+  "gunma-midori-8-7": {
+   "credit": "写真：みどり市空き家バンクの物件資料",
+   "credit_url": "https://www.city.midori.gunma.jp/kankyo/1001623/1001722/1005000/1005962.html",
+   "images": [
+    {
+     "file": "photos/gunma-midori-8-7/01.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1400,
+     "h": 245
+    },
+    {
+     "file": "photos/gunma-midori-8-7/02.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1400,
+     "h": 245
+    },
+    {
+     "file": "photos/gunma-midori-8-7/03.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1400,
+     "h": 244
+    },
+    {
+     "file": "photos/gunma-midori-8-7/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 606,
+     "h": 455
+    },
+    {
+     "file": "photos/gunma-midori-8-7/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 606,
+     "h": 455
+    },
+    {
+     "file": "photos/gunma-midori-8-7/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 606,
+     "h": 455
+    },
+    {
+     "file": "photos/gunma-midori-8-7/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 823,
+     "h": 617
+    },
+    {
+     "file": "photos/gunma-midori-8-7/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1241,
+     "h": 1754
+    }
+   ]
+  },
   "gunma-maebashi-r8-4": {
    "credit": "写真：前橋市空き家バンクの登録カード",
    "credit_url": "https://www.city.maebashi.gunma.jp/material/files/group/63/R8-4_2.pdf",
