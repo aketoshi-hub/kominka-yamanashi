@@ -3568,5 +3568,104 @@
    "place": true
   },
   "status": "ok"
+ },
+ "hyogo-kami-r8-o-5": {
+  "url": "https://kamicho-ijyu.com/house/%e8%a8%ba%e7%99%82%e6%89%80%e8%bf%91%e3%81%8f%e3%81%a7%e5%ae%89%e5%bf%83%e3%81%ae%e7%94%b0%e8%88%8e%e6%9a%ae%e3%82%89%e3%81%97%e3%80%82%e7%af%89128%e5%b9%b4%e3%81%ae%e8%94%b5%e4%bb%98%e3%81%8d/",
+  "checked": "2026-12-11 12:37",
+  "checks": {
+   "price": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-kami-r7-m-2": {
+  "url": "https://kamicho-ijyu.com/house/%e5%b1%b1%e3%80%85%e3%81%ab%e5%9b%b2%e3%81%be%e3%82%8c%e3%81%9f%e3%81%ae%e3%81%a9%e3%81%8b%e3%81%aa%e5%8f%a4%e6%b0%91%e5%ae%b6%e7%94%b0%e8%88%8e%e6%9a%ae%e3%82%89%e3%81%97r7-m-2/",
+  "checked": "2026-12-11 12:37",
+  "checks": {
+   "price": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-kami-r6-m-6": {
+  "url": "https://kamicho-ijyu.com/house/%e3%82%b3%e3%83%b3%e3%83%93%e3%83%8b%e3%81%8c%e8%bf%91%e3%81%8f%e3%81%a6%e4%be%bf%e5%88%a9%e3%81%aa%e7%af%89%ef%bc%91%ef%bc%90%ef%bc%90%e5%b9%b4%e3%81%ae%e5%8f%a4%e6%b0%91%e5%ae%b6%ef%bc%88r6-m-6/",
+  "checked": "2026-12-11 12:37",
+  "checks": {
+   "price": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-shinonsen-a-88": {
+  "url": "https://ijyu.shinonsen.com/akiya/a-88-%e5%8f%a4%e6%b0%91%e5%ae%b6%e9%a2%a8%e3%81%ae%e5%ba%83%e3%80%85%e3%81%a8%e3%81%97%e3%81%9f%e7%89%a9%e4%bb%b6/",
+  "checked": "2026-12-11 12:37",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-shinonsen-a-3": {
+  "url": "https://ijyu.shinonsen.com/akiya/a-3-%e5%80%89%e5%ba%ab2%e6%a3%9f%e3%80%81%e8%94%b53%e6%a3%9f%e3%80%81%e8%be%b2%e5%9c%b0%e3%83%bb%e5%ba%ad%e4%bb%98%e3%81%8d%e3%81%ae%e3%81%8a%e5%b1%8b%e6%95%b7/",
+  "checked": "2026-12-11 12:37",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-shiso-c-67": {
+  "url": "https://www.city.shiso.lg.jp/cgi-bin/recruit.php/2/detail/795?ck=1",
+  "checked": "2026-12-11 12:37",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-shiso-c-66": {
+  "url": "https://www.city.shiso.lg.jp/cgi-bin/recruit.php/2/detail/791?ck=1",
+  "checked": "2026-12-11 12:37",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-sasayama-g1359u": {
+  "url": "https://classo.jp/house/g1359u/",
+  "checked": "2026-12-11 12:37",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
  }
 }
