@@ -150,7 +150,9 @@ def nakatsu():
             p["land_note"] += "。別に畑284㎡と田1,122㎡を同時売却（価格に含む）"
         check(p, r["body"])
         ims = [re.sub(r"-\d+x\d+(\.\w+)$", r"\1", u) for u in dict.fromkeys(r["imgs"]) if re.search(r"/uploads/[0-9a-f]{32}-\d+(-\d+)?-(298x\d+|\d+x298)\.|/uploads/[0-9a-f]{32}-(298x\d+|\d+x298)\.|/uploads/LDK", u)]
-        out.append((p, {"images": [{"url": u, "caption": ""} for u in ims[:14]], "credit": "写真：中津川市空き家バンク（中津川に住もう！）の物件ページ", "credit_url": p["url"], "geo_q": p["geo_q"]}))
+        # サイズの付かない大きな画像が1枚ある（物件の図面）。間取りとして最後に置く
+        big = [u for u in r["imgs"] if re.search(r"/uploads/[0-9a-f]{32}(-\d+)?\.jpg$", u)]
+        out.append((p, {"images": [{"url": u, "caption": ""} for u in ims[:14]] + [{"url": u, "caption": "間取り図（元の掲載）", "plan": True} for u in big[:1]], "credit": "写真：中津川市空き家バンク（中津川に住もう！）の物件ページ", "credit_url": p["url"], "geo_q": p["geo_q"]}))
     return out
 
 
