@@ -14519,6 +14519,583 @@
      "h": 1050
     }
    ]
+  },
+  "gunma-nanmoku-096": {
+   "credit": "写真：南牧村 古民家バンク（南牧山村ぐらし支援協議会）の物件ページ",
+   "credit_url": "https://nanmoku.org/blog/2026/10/23/%e3%80%90no-096%e3%80%91%e3%81%93%e3%82%8c%e3%81%9e%e9%a4%8a%e8%9a%95%e8%be%b2%e5%ae%b6%e3%80%82%e7%9f%b3%e5%9e%a3%e3%81%ae%e9%9b%86%e8%90%bd%e3%81%ab%e5%bb%ba%e3%81%a4%e5%a4%a7%e3%81%8d%e3%81%aa/",
+   "images": [
+    {
+     "file": "photos/gunma-nanmoku-096/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 796
+    },
+    {
+     "file": "photos/gunma-nanmoku-096/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1000,
+     "h": 663
+    },
+    {
+     "file": "photos/gunma-nanmoku-096/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1000,
+     "h": 663
+    },
+    {
+     "file": "photos/gunma-nanmoku-096/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1000,
+     "h": 663
+    },
+    {
+     "file": "photos/gunma-nanmoku-096/05.jpg",
+     "caption": "間取り図1",
+     "plan": true,
+     "w": 1000,
+     "h": 480
+    },
+    {
+     "file": "photos/gunma-nanmoku-096/06.jpg",
+     "caption": "間取り図2",
+     "plan": true,
+     "w": 1000,
+     "h": 478
+    },
+    {
+     "file": "photos/gunma-nanmoku-096/07.jpg",
+     "caption": "間取り図3",
+     "plan": true,
+     "w": 1000,
+     "h": 489
+    }
+   ]
+  },
+  "gunma-nanmoku-089": {
+   "credit": "写真：南牧村 古民家バンク（南牧山村ぐらし支援協議会）の物件ページ",
+   "credit_url": "https://nanmoku.org/blog/2026/06/23/%e3%80%90no-089%e3%80%91%e3%81%8a%e9%a2%a8%e5%91%82%e3%81%af%e7%9f%b3%e6%b2%b9%e3%81%a7%e6%b2%b8%e3%81%8b%e3%81%99%e5%9b%b2%e7%82%89%e8%a3%8f%e3%82%82%e4%ba%8c%e9%9a%8e%e3%82%82%e3%81%82%e3%82%8b/",
+   "images": [
+    {
+     "file": "photos/gunma-nanmoku-089/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 796
+    },
+    {
+     "file": "photos/gunma-nanmoku-089/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1000,
+     "h": 663
+    },
+    {
+     "file": "photos/gunma-nanmoku-089/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1000,
+     "h": 663
+    },
+    {
+     "file": "photos/gunma-nanmoku-089/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1000,
+     "h": 663
+    },
+    {
+     "file": "photos/gunma-nanmoku-089/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1000,
+     "h": 663
+    },
+    {
+     "file": "photos/gunma-nanmoku-089/06.jpg",
+     "caption": "間取り図1",
+     "plan": true,
+     "w": 1000,
+     "h": 648
+    },
+    {
+     "file": "photos/gunma-nanmoku-089/07.jpg",
+     "caption": "間取り図2",
+     "plan": true,
+     "w": 1000,
+     "h": 644
+    },
+    {
+     "file": "photos/gunma-nanmoku-089/08.jpg",
+     "caption": "間取り図3",
+     "plan": true,
+     "w": 989,
+     "h": 550
+    }
+   ]
+  },
+  "gunma-nanmoku-087": {
+   "credit": "写真：南牧村 古民家バンク（南牧山村ぐらし支援協議会）の物件ページ",
+   "credit_url": "https://nanmoku.org/blog/2026/06/09/%e3%80%90no-087%e3%80%91%e3%81%8a%e9%a2%a8%e5%91%82%e3%81%af%e3%83%af%e3%82%a4%e3%83%ab%e3%83%89%e3%80%82%e9%a2%a8%e9%80%9a%e3%81%97%e3%81%ae%e8%89%af%e3%81%84%e3%81%93%e3%81%98%e3%82%93%e3%81%be/",
+   "images": [
+    {
+     "file": "photos/gunma-nanmoku-087/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 796
+    },
+    {
+     "file": "photos/gunma-nanmoku-087/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1000,
+     "h": 663
+    },
+    {
+     "file": "photos/gunma-nanmoku-087/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1000,
+     "h": 663
+    },
+    {
+     "file": "photos/gunma-nanmoku-087/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1000,
+     "h": 663
+    },
+    {
+     "file": "photos/gunma-nanmoku-087/05.jpg",
+     "caption": "間取り図1",
+     "plan": true,
+     "w": 1000,
+     "h": 633
+    },
+    {
+     "file": "photos/gunma-nanmoku-087/06.jpg",
+     "caption": "間取り図2",
+     "plan": true,
+     "w": 1000,
+     "h": 633
+    }
+   ]
+  },
+  "gunma-nanmoku-084": {
+   "credit": "写真：南牧村 古民家バンク（南牧山村ぐらし支援協議会）の物件ページ",
+   "credit_url": "https://nanmoku.org/blog/2026/04/01/%e3%80%90no-084%e3%80%91%e9%95%b7%e9%87%8e%e7%9c%8c%e3%81%a8%e3%81%ae%e7%9c%8c%e5%a2%83%e3%81%ab%e3%81%82%e3%82%8b%e7%ab%8b%e6%b4%be%e3%81%aa%e5%ba%ad%e4%bb%98%e3%81%8d%e5%8f%a4%e6%b0%91%e5%ae%b6/",
+   "images": [
+    {
+     "file": "photos/gunma-nanmoku-084/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 796
+    },
+    {
+     "file": "photos/gunma-nanmoku-084/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 450,
+     "h": 299
+    },
+    {
+     "file": "photos/gunma-nanmoku-084/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 450,
+     "h": 299
+    },
+    {
+     "file": "photos/gunma-nanmoku-084/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 450,
+     "h": 299
+    },
+    {
+     "file": "photos/gunma-nanmoku-084/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 450,
+     "h": 299
+    },
+    {
+     "file": "photos/gunma-nanmoku-084/06.jpg",
+     "caption": "間取り図1",
+     "plan": true,
+     "w": 1000,
+     "h": 602
+    },
+    {
+     "file": "photos/gunma-nanmoku-084/07.jpg",
+     "caption": "間取り図2",
+     "plan": true,
+     "w": 1000,
+     "h": 603
+    },
+    {
+     "file": "photos/gunma-nanmoku-084/08.jpg",
+     "caption": "間取り図3",
+     "plan": true,
+     "w": 1000,
+     "h": 603
+    }
+   ]
+  },
+  "gunma-nanmoku-081": {
+   "credit": "写真：南牧村 古民家バンク（南牧山村ぐらし支援協議会）の物件ページ",
+   "credit_url": "https://nanmoku.org/blog/2025/07/23/81/",
+   "images": [
+    {
+     "file": "photos/gunma-nanmoku-081/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 796
+    },
+    {
+     "file": "photos/gunma-nanmoku-081/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 450,
+     "h": 299
+    },
+    {
+     "file": "photos/gunma-nanmoku-081/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 450,
+     "h": 299
+    },
+    {
+     "file": "photos/gunma-nanmoku-081/04.jpg",
+     "caption": "間取り図1",
+     "plan": true,
+     "w": 450,
+     "h": 299
+    },
+    {
+     "file": "photos/gunma-nanmoku-081/05.jpg",
+     "caption": "間取り図2",
+     "plan": true,
+     "w": 450,
+     "h": 297
+    }
+   ]
+  },
+  "gunma-nanmoku-026": {
+   "credit": "写真：南牧村 古民家バンク（南牧山村ぐらし支援協議会）の物件ページ",
+   "credit_url": "https://nanmoku.org/blog/2018/08/31/housebank026/",
+   "images": [
+    {
+     "file": "photos/gunma-nanmoku-026/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 400,
+     "h": 300
+    },
+    {
+     "file": "photos/gunma-nanmoku-026/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 519
+    },
+    {
+     "file": "photos/gunma-nanmoku-026/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 853,
+     "h": 640
+    }
+   ]
+  },
+  "gunma-nanmoku-041": {
+   "credit": "写真：南牧村 古民家バンク（南牧山村ぐらし支援協議会）の物件ページ",
+   "credit_url": "https://nanmoku.org/blog/2016/07/19/housebank041/",
+   "images": [
+    {
+     "file": "photos/gunma-nanmoku-041/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 295,
+     "h": 339
+    },
+    {
+     "file": "photos/gunma-nanmoku-041/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1000,
+     "h": 750
+    },
+    {
+     "file": "photos/gunma-nanmoku-041/03.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1000,
+     "h": 963
+    },
+    {
+     "file": "photos/gunma-nanmoku-041/04.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1000,
+     "h": 963
+    }
+   ]
+  },
+  "gunma-midori-8-7": {
+   "credit": "写真：みどり市空き家バンクの物件資料",
+   "credit_url": "https://www.city.midori.gunma.jp/kankyo/1001623/1001722/1005000/1005962.html",
+   "images": [
+    {
+     "file": "photos/gunma-midori-8-7/01.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1400,
+     "h": 245
+    },
+    {
+     "file": "photos/gunma-midori-8-7/02.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1400,
+     "h": 245
+    },
+    {
+     "file": "photos/gunma-midori-8-7/03.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1400,
+     "h": 244
+    },
+    {
+     "file": "photos/gunma-midori-8-7/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 606,
+     "h": 455
+    },
+    {
+     "file": "photos/gunma-midori-8-7/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 606,
+     "h": 455
+    },
+    {
+     "file": "photos/gunma-midori-8-7/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 606,
+     "h": 455
+    },
+    {
+     "file": "photos/gunma-midori-8-7/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 823,
+     "h": 617
+    }
+   ]
+  },
+  "gunma-maebashi-r8-4": {
+   "credit": "写真：前橋市空き家バンクの登録カード",
+   "credit_url": "https://www.city.maebashi.gunma.jp/material/files/group/63/R8-4_2.pdf",
+   "images": [
+    {
+     "file": "photos/gunma-maebashi-r8-4/01.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 945,
+     "h": 813
+    },
+    {
+     "file": "photos/gunma-maebashi-r8-4/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 900,
+     "h": 555
+    },
+    {
+     "file": "photos/gunma-maebashi-r8-4/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 490,
+     "h": 368
+    },
+    {
+     "file": "photos/gunma-maebashi-r8-4/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 484,
+     "h": 363
+    },
+    {
+     "file": "photos/gunma-maebashi-r8-4/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 486,
+     "h": 364
+    },
+    {
+     "file": "photos/gunma-maebashi-r8-4/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 454,
+     "h": 341
+    },
+    {
+     "file": "photos/gunma-maebashi-r8-4/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 439,
+     "h": 330
+    },
+    {
+     "file": "photos/gunma-maebashi-r8-4/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 440,
+     "h": 330
+    },
+    {
+     "file": "photos/gunma-maebashi-r8-4/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 492,
+     "h": 369
+    },
+    {
+     "file": "photos/gunma-maebashi-r8-4/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 471,
+     "h": 353
+    },
+    {
+     "file": "photos/gunma-maebashi-r8-4/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 481,
+     "h": 360
+    },
+    {
+     "file": "photos/gunma-maebashi-r8-4/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 478,
+     "h": 359
+    },
+    {
+     "file": "photos/gunma-maebashi-r8-4/13.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 501,
+     "h": 376
+    },
+    {
+     "file": "photos/gunma-maebashi-r8-4/14.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 506,
+     "h": 380
+    }
+   ]
+  },
+  "gunma-nakanojo-563": {
+   "credit": "写真：中之条町 空家バンクの物件資料",
+   "credit_url": "https://www.town.nakanojo.gunma.jp/uploaded/attachment/5902.pdf",
+   "images": [
+    {
+     "file": "photos/gunma-nakanojo-563/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1100,
+     "h": 570
+    },
+    {
+     "file": "photos/gunma-nakanojo-563/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 687,
+     "h": 519
+    },
+    {
+     "file": "photos/gunma-nakanojo-563/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 680,
+     "h": 514
+    },
+    {
+     "file": "photos/gunma-nakanojo-563/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 682,
+     "h": 515
+    },
+    {
+     "file": "photos/gunma-nakanojo-563/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 681,
+     "h": 548
+    },
+    {
+     "file": "photos/gunma-nakanojo-563/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1400,
+     "h": 990
+    }
+   ]
+  },
+  "gunma-ota-r7-35": {
+   "credit": "写真：太田市空き家バンクの物件資料",
+   "credit_url": "https://www.city.ota.gunma.jp/uploaded/attachment/37408.pdf",
+   "images": [
+    {
+     "file": "photos/gunma-ota-r7-35/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 505
+    },
+    {
+     "file": "photos/gunma-ota-r7-35/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 504
+    },
+    {
+     "file": "photos/gunma-ota-r7-35/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 525
+    },
+    {
+     "file": "photos/gunma-ota-r7-35/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 525
+    },
+    {
+     "file": "photos/gunma-ota-r7-35/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 770,
+     "h": 591
+    }
+   ]
   }
  }
 }
