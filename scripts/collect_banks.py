@@ -31,7 +31,7 @@ SITES = {
     "minamiboso": (["https://www.minamibosocity-iju.jp/guide/house/vacant/"], r"/vacant/(page/\d+/)?(\?.*)?$", r"/vacant/[^/]+/?$|/house/[^/]+/\d+"),
     "isumi": (["https://uji-isumi.com/project"], r"/project(/page/\d+)?/?$|project-cat/(?!contracted)", r"/project/[^/]+/?$"),
     # 群馬（県の空き家関連情報ページ https://www.pref.gunma.jp/page/5689.html から）
-    "nanmoku": (["https://nanmoku.org/blog/category/house-bank/release/"], r"/house-bank/release/page/\d+/?$", r"/blog/\d{4}/\d\d/\d\d/housebank[^/]*/?$"),
+    "nanmoku": (["https://nanmoku.org/blog/category/house-bank/release/"], r"/house-bank/release/page/\d+/?$", r"/blog/\d{4}/\d\d/\d\d/(housebank[^/]*|%e3%80%90no-\d+[^/]*|\d+)/?$"),
     "katashina": (["https://katashina-iju.jp/akiya-bank/"], r"/akiya-bank/(page/\d+/)?$", r"katashina-iju\.jp/akiya/[^/]+/?$"),
     "g_takayama": (["https://www.vill.takayama.gunma.jp/02chiiki/iju-teiju/akiya-bank/bukken.html"], r"/akiya-bank/bukken[^/]*\.html$", r"\.pdf$|/akiya-bank/bukken/.+\.html$"),
     "kanna": (["https://www.town.kanna.gunma.jp/soshiki/somuka_gikaijimukyoku/4/49.html"], r"^$", r"/somuka_gikaijimukyoku/4/\d+\.html$"),
