@@ -45,6 +45,8 @@ SITES = {
     # 岐阜（県住宅課 https://www.pref.gifu.lg.jp/page/3584.html の市町村リンクから）
     "gf_nakatsugawa": (["https://www.nakatugawa.com/akiyanews"], r"akiyanews(/page/\d+)?/?$|akiyanews/?\?.*page", r"/akiya/(sellhouse|leasehouse)/\d+\.html$"),
     "gf_ena": (["https://kurashi.enalifebizsupport.jp/akiyabank/"], r"/akiyabank/(page/\d+/)?$", r"/akiyabank/\d+/?$"),
+    # 兵庫（県のページの資料PDFから市町村の窓口・空き家バンクを拾う）
+    "hyogo_docs": (["https://web.pref.hyogo.lg.jp/ks26/machi-saisei/seido-ichiran.html", "https://web.pref.hyogo.lg.jp/ks26/machi-saisei/sato-akiya/sato-akiya.html"], r"^$", r"(ijuukigyounoshiori_r8|r8shityoutanntoumadoguti)\.pdf$"),
     "gf_ena_pdf": (["https://kurashi.enalifebizsupport.jp/akiyabank/24223/", "https://kurashi.enalifebizsupport.jp/akiyabank/882/", "https://kurashi.enalifebizsupport.jp/akiyabank/878/", "https://kurashi.enalifebizsupport.jp/akiyabank/859/"], r"^$", r"/wp-content/uploads/20\d\d/\d\d/[0-9a-f]{32}(-1)?\.pdf$"),
     "gf_hida": (["https://www.city.hida.gifu.jp/site/sumutokonet/list288.html", "https://www.city.hida.gifu.jp/site/sumutokonet/list289.html", "https://www.city.hida.gifu.jp/site/sumutokonet/list290.html"], r"/sumutokonet/list\d+(-\d+)?\.html$", r"/sumutokonet/\d+\.html$"),
     "gf_takayama": (["https://www.city.takayama.lg.jp/shisei/1015214/1015625/1018203/1018223/index.html"], r"/1018223/index(_\d+)?\.html$", r"/1018223/\d+\.html$|\.pdf$"),
