@@ -10128,8 +10128,8 @@
   "land_note": "山林8筆（約28,500坪）つき",
   "law": "",
   "checked": "2026-12-11",
-  "lat": null,
-  "lng": null
+  "lat": 36.275581,
+  "lng": 137.04274
  },
  {
   "id": "gifu-hida-414",
@@ -10173,8 +10173,8 @@
   "land_note": "山林8筆・原野1筆つき",
   "law": "",
   "checked": "2026-12-11",
-  "lat": null,
-  "lng": null
+  "lat": 36.205078,
+  "lng": 137.132141
  },
  {
   "id": "gifu-hida-411",
@@ -10218,8 +10218,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-11",
-  "lat": null,
-  "lng": null
+  "lat": 36.297501,
+  "lng": 137.085342
  },
  {
   "id": "gifu-hida-340",
@@ -10263,8 +10263,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-11",
-  "lat": null,
-  "lng": null
+  "lat": 36.418274,
+  "lng": 137.186401
  },
  {
   "id": "gifu-hida-334",
@@ -10308,8 +10308,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-11",
-  "lat": null,
-  "lng": null
+  "lat": 36.373131,
+  "lng": 137.155533
  },
  {
   "id": "gifu-hida-394",
@@ -10353,8 +10353,8 @@
   "land_note": "山林・原野・農地あり（詳細は問い合わせ）",
   "law": "",
   "checked": "2026-12-11",
-  "lat": null,
-  "lng": null
+  "lat": 36.337543,
+  "lng": 137.289764
  },
  {
   "id": "gifu-hida-429",
@@ -10398,8 +10398,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-11",
-  "lat": null,
-  "lng": null
+  "lat": 36.337543,
+  "lng": 137.289764
  },
  {
   "id": "gifu-hida-426",
@@ -10443,8 +10443,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-11",
-  "lat": null,
-  "lng": null
+  "lat": 36.337543,
+  "lng": 137.289764
  },
  {
   "id": "gifu-hida-281",
@@ -10488,8 +10488,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-11",
-  "lat": null,
-  "lng": null
+  "lat": 36.337543,
+  "lng": 137.289764
  },
  {
   "id": "gifu-hida-385",
@@ -10533,8 +10533,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-11",
-  "lat": null,
-  "lng": null
+  "lat": 36.337601,
+  "lng": 137.30452
  },
  {
   "id": "gifu-hida-369",
@@ -10578,7 +10578,7 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-11",
-  "lat": null,
-  "lng": null
+  "lat": 36.337543,
+  "lng": 137.289764
  }
 ]
