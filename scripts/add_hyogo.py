@@ -88,6 +88,9 @@ ASAGO = {
 }
 
 
+YPLAN = {"a819": 2, "a818": 3, "a815": 3, "a814": 2, "a709": 2, "a615": 3, "a614": 3, "a533": 2, "a520": 2, "a514": 2}
+
+
 def fields(b, labels, start):
     b = re.sub(r"\s+", " ", b)
     b = b[b.find(start):]
@@ -163,7 +166,10 @@ def yabu():
         check(p, r["body"])
         ims = [h for _, h in r.get("links", []) if "/wp-content/uploads/" in h and re.search(r"\.(jpe?g|png)$", h, re.I)]
         ims = list(dict.fromkeys(ims))[:14]
-        out.append((p, {"images": [{"url": u, "caption": ""} for u in ims], "credit": "写真：やぶ市空き家バンク（養父市）の物件ページ", "credit_url": p["url"], "geo_q": p["geo_q"]}))
+        # 先頭の白い図が間取り図（物件ごとに2〜3枚、写真の一覧で確かめた）
+        n = YPLAN.get(no.lower(), 0)
+        imgs = [{"url": u, "caption": "間取り図（元の掲載）", "plan": True} for u in ims[:n]] + [{"url": u, "caption": ""} for u in ims[n:]]
+        out.append((p, {"images": imgs, "credit": "写真：やぶ市空き家バンク（養父市）の物件ページ", "credit_url": p["url"], "geo_q": p["geo_q"]}))
     return out
 
 
@@ -192,7 +198,9 @@ def asago():
         check(p, r["body"])
         # サムネイル名から大きさの指定を外すと元の画像。32桁の名前の画像は間取り図
         full = list(dict.fromkeys(re.sub(r"-\d+x\d+(\.\w+)$", r"\1", u) for u in r["imgs"] if "/wp-content/uploads/" in u))
-        plan = [u for u in full if re.search(r"/[0-9a-f]{32}(-scaled)?\.\w+$", u) or u.endswith("madori.png")]
+        plan = [u for u in full if re.search(r"/[0-9a-f]{32}(-\d+)?(-scaled)?\.\w+$|madori[-\w]*\.\w+$|_page-\d+\.jpg$", u)]
+        # 名前で見分けられないときは、ページの「間取り図」欄に置かれた最後の画像が間取り図
+        plan = plan or full[-1:]
         photos = [u for u in full if u not in plan][:11]
         imgs = [{"url": u, "caption": ""} for u in photos] + [{"url": u, "caption": "間取り図（元の掲載）", "plan": True} for u in plan[:2]]
         out.append((p, {"images": imgs, "credit": "写真：朝来市空き家バンクの物件ページ", "credit_url": p["url"], "geo_q": p["geo_q"]}))
