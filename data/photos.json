@@ -20303,6 +20303,68 @@
      "h": 196
     }
    ]
+  },
+  "hyogo-sasayama-g1359u": {
+   "credit": "写真：丹波篠山市の住まい情報 classo（丹波篠山市）の物件ページ",
+   "credit_url": "https://classo.jp/house/g1359u/",
+   "images": [
+    {
+     "file": "photos/hyogo-sasayama-g1359u/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/hyogo-sasayama-g1359u/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1029
+    },
+    {
+     "file": "photos/hyogo-sasayama-g1359u/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/hyogo-sasayama-g1359u/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/hyogo-sasayama-g1359u/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/hyogo-sasayama-g1359u/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/hyogo-sasayama-g1359u/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/hyogo-sasayama-g1359u/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1400,
+     "h": 988
+    }
+   ]
   }
  }
 }
