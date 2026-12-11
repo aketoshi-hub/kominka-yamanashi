@@ -11118,8 +11118,8 @@
   "land_note": "車庫の宅地1筆76.05㎡、畑2筆457㎡、原野1筆20㎡が付属",
   "law": "",
   "checked": "2026-12-11",
-  "lat": null,
-  "lng": null
+  "lat": 35.36018,
+  "lng": 137.439255
  },
  {
   "id": "gifu-ena-882",
@@ -11163,8 +11163,8 @@
   "land_note": "畑1筆122㎡",
   "law": "",
   "checked": "2026-12-11",
-  "lat": null,
-  "lng": null
+  "lat": 35.338909,
+  "lng": 137.534012
  },
  {
   "id": "gifu-ena-859",
@@ -11208,8 +11208,8 @@
   "land_note": "田234㎡、畑11㎡",
   "law": "",
   "checked": "2026-12-11",
-  "lat": null,
-  "lng": null
+  "lat": 35.338909,
+  "lng": 137.534012
  },
  {
   "id": "gifu-ibigawa-114",
@@ -11254,7 +11254,7 @@
   "law": "",
   "checked": "2026-12-11",
   "list_url": "https://www.town.ibigawa.lg.jp/page/1667.html",
-  "lat": null,
-  "lng": null
+  "lat": 35.549522,
+  "lng": 136.492157
  }
 ]
