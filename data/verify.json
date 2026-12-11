@@ -3204,5 +3204,369 @@
    "place": true
   },
   "status": "ok"
+ },
+ "hyogo-yabu-a819": {
+  "url": "https://www.yabuakiyabank.jp/12048/",
+  "checked": "2026-12-11 12:29",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-yabu-a818": {
+  "url": "https://www.yabuakiyabank.jp/12018/",
+  "checked": "2026-12-11 12:29",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-yabu-a815": {
+  "url": "https://www.yabuakiyabank.jp/11914/",
+  "checked": "2026-12-11 12:29",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-yabu-a814": {
+  "url": "https://www.yabuakiyabank.jp/11872/",
+  "checked": "2026-12-11 12:29",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-yabu-a709": {
+  "url": "https://www.yabuakiyabank.jp/10889/",
+  "checked": "2026-12-11 12:29",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-yabu-a615": {
+  "url": "https://www.yabuakiyabank.jp/10071/",
+  "checked": "2026-12-11 12:29",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-yabu-a614": {
+  "url": "https://www.yabuakiyabank.jp/10021/",
+  "checked": "2026-12-11 12:29",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-yabu-a533": {
+  "url": "https://www.yabuakiyabank.jp/8931/",
+  "checked": "2026-12-11 12:29",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-yabu-a520": {
+  "url": "https://www.yabuakiyabank.jp/8409/",
+  "checked": "2026-12-11 12:29",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-yabu-a514": {
+  "url": "https://www.yabuakiyabank.jp/8216/",
+  "checked": "2026-12-11 12:29",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-asago-s3808-417": {
+  "url": "https://www.asago-akiyabank.jp/house/20260821093722/",
+  "checked": "2026-12-11 12:29",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-asago-w3806-404": {
+  "url": "https://www.asago-akiyabank.jp/house/20260908151858/",
+  "checked": "2026-12-11 12:29",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-asago-s3311-234": {
+  "url": "https://www.asago-akiyabank.jp/house/20211206100056/",
+  "checked": "2026-12-11 12:29",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-asago-w3806-408": {
+  "url": "https://www.asago-akiyabank.jp/house/20260717114426/",
+  "checked": "2026-12-11 12:29",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-asago-w3607-348": {
+  "url": "https://www.asago-akiyabank.jp/house/20240801100615/",
+  "checked": "2026-12-11 12:30",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-asago-s3605-333": {
+  "url": "https://www.asago-akiyabank.jp/house/20240603115108/",
+  "checked": "2026-12-11 12:30",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-asago-a3607-341": {
+  "url": "https://www.asago-akiyabank.jp/house/20250115100111/",
+  "checked": "2026-12-11 12:30",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-asago-a3706-375": {
+  "url": "https://www.asago-akiyabank.jp/house/20250814085549/",
+  "checked": "2026-12-11 12:30",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-asago-s3607-344": {
+  "url": "https://www.asago-akiyabank.jp/house/20240724092343/",
+  "checked": "2026-12-11 12:30",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-asago-w3703-364": {
+  "url": "https://www.asago-akiyabank.jp/house/20251121094421/",
+  "checked": "2026-12-11 12:30",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-asago-a3709-388": {
+  "url": "https://www.asago-akiyabank.jp/house/20250930094258/",
+  "checked": "2026-12-11 12:30",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-asago-w3707-378": {
+  "url": "https://www.asago-akiyabank.jp/house/20250725133624/",
+  "checked": "2026-12-11 12:30",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-asago-w3509-306": {
+  "url": "https://www.asago-akiyabank.jp/house/20231006171435/",
+  "checked": "2026-12-11 12:30",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-asago-i3411-267": {
+  "url": "https://www.asago-akiyabank.jp/house/20221116104831/",
+  "checked": "2026-12-11 12:30",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-asago-i3103-149": {
+  "url": "https://www.asago-akiyabank.jp/house/20190327134533/",
+  "checked": "2026-12-11 12:30",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-asago-i2810-064": {
+  "url": "https://www.asago-akiyabank.jp/house/20161011151026/",
+  "checked": "2026-12-11 12:30",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-asago-w3403-239": {
+  "url": "https://www.asago-akiyabank.jp/house/20210121153049/",
+  "checked": "2026-12-11 12:30",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "hyogo-asago-w2909-097": {
+  "url": "https://www.asago-akiyabank.jp/house/20170920155426/",
+  "checked": "2026-12-11 12:30",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
  }
 }
