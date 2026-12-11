@@ -2736,5 +2736,139 @@
    "place": true
   },
   "status": "ok"
+ },
+ "gunma-nanmoku-096": {
+  "url": "https://nanmoku.org/blog/2026/10/23/%e3%80%90no-096%e3%80%91%e3%81%93%e3%82%8c%e3%81%9e%e9%a4%8a%e8%9a%95%e8%be%b2%e5%ae%b6%e3%80%82%e7%9f%b3%e5%9e%a3%e3%81%ae%e9%9b%86%e8%90%bd%e3%81%ab%e5%bb%ba%e3%81%a4%e5%a4%a7%e3%81%8d%e3%81%aa/",
+  "checked": "2026-12-11 10:29",
+  "checks": {
+   "floor_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gunma-nanmoku-089": {
+  "url": "https://nanmoku.org/blog/2026/06/23/%e3%80%90no-089%e3%80%91%e3%81%8a%e9%a2%a8%e5%91%82%e3%81%af%e7%9f%b3%e6%b2%b9%e3%81%a7%e6%b2%b8%e3%81%8b%e3%81%99%e5%9b%b2%e7%82%89%e8%a3%8f%e3%82%82%e4%ba%8c%e9%9a%8e%e3%82%82%e3%81%82%e3%82%8b/",
+  "checked": "2026-12-11 10:29",
+  "checks": {
+   "floor_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gunma-nanmoku-087": {
+  "url": "https://nanmoku.org/blog/2026/06/09/%e3%80%90no-087%e3%80%91%e3%81%8a%e9%a2%a8%e5%91%82%e3%81%af%e3%83%af%e3%82%a4%e3%83%ab%e3%83%89%e3%80%82%e9%a2%a8%e9%80%9a%e3%81%97%e3%81%ae%e8%89%af%e3%81%84%e3%81%93%e3%81%98%e3%82%93%e3%81%be/",
+  "checked": "2026-12-11 10:29",
+  "checks": {
+   "floor_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "o.086】ゼロから古民家を楽しみたい方向け!大黒柱が立派な家(勧能地区) ※2026年10月15日現在、こちらの物件は成約済みとなります空家について役場へ問い合わせる 公開中 【No.090】なんも"
+ },
+ "gunma-nanmoku-084": {
+  "url": "https://nanmoku.org/blog/2026/04/01/%e3%80%90no-084%e3%80%91%e9%95%b7%e9%87%8e%e7%9c%8c%e3%81%a8%e3%81%ae%e7%9c%8c%e5%a2%83%e3%81%ab%e3%81%82%e3%82%8b%e7%ab%8b%e6%b4%be%e3%81%aa%e5%ba%ad%e4%bb%98%e3%81%8d%e5%8f%a4%e6%b0%91%e5%ae%b6/",
+  "checked": "2026-12-11 10:29",
+  "checks": {
+   "floor_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "o.086】ゼロから古民家を楽しみたい方向け!大黒柱が立派な家(勧能地区) ※2026年10月15日現在、こちらの物件は成約済みとなります空家について役場へ問い合わせる 古民家バンク 【No.002】"
+ },
+ "gunma-nanmoku-081": {
+  "url": "https://nanmoku.org/blog/2025/07/23/81/",
+  "checked": "2026-12-11 10:29",
+  "checks": {
+   "floor_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "80】囲炉裏付き・畑付き・駐車場つき!憧れの自給自足を叶える古民家(桧沢地区) ※2026年2月2日現在、こちらの物件は成約済みとなります。空家について役場へ問い合わせる 公開中 【No.060】静か"
+ },
+ "gunma-nanmoku-026": {
+  "url": "https://nanmoku.org/blog/2018/08/31/housebank026/",
+  "checked": "2026-12-11 10:29",
+  "checks": {
+   "floor_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "公開中 【No.068】県道沿いに建つこじんまりとした庭付き民家(大日向地区) ※2026年3月9日現在、こちらの物件は成約済みとなります。空家について役場へ問い合わせる 公開中 【No.066】静か"
+ },
+ "gunma-nanmoku-041": {
+  "url": "https://nanmoku.org/blog/2016/07/19/housebank041/",
+  "checked": "2026-12-11 10:30",
+  "checks": {
+   "floor_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "家バンク 【No.072】南牧村ではなかなか無い新しめの優良物件(磐戸地区) ※2026年5月18日現在、こちらの物件は成約済みとなります。空家について役場へ問い合わせる 公開中 【No.063】大き"
+ },
+ "gunma-midori-8-7": {
+  "url": "https://www.city.midori.gunma.jp/kankyo/1001623/1001722/1005000/1005962.html",
+  "checked": "2026-12-11 10:30",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": " 【受付中】物件8-4(大間々町桐原) 【受付中】物件7-7(大間々町大間々) 【受付中】物件8-3(大間々町浅原) 【成約済み】物件8-5(東町神戸) 【受付中】物件8-2(大間々町塩原) 【受付中"
+ },
+ "gunma-maebashi-r8-4": {
+  "url": "https://www.city.maebashi.gunma.jp/material/files/group/63/R8-4_2.pdf",
+  "checked": "2026-12-11 10:30",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gunma-nakanojo-563": {
+  "url": "https://www.town.nakanojo.gunma.jp/uploaded/attachment/5902.pdf",
+  "checked": "2026-12-11 10:30",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "gunma-ota-r7-35": {
+  "url": "https://www.city.ota.gunma.jp/uploaded/attachment/37408.pdf",
+  "checked": "2026-12-11 10:30",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
  }
 }
