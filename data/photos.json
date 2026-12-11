@@ -15581,7 +15581,7 @@
     {
      "file": "photos/gifu-hida-429/13.jpg",
      "caption": "",
-     "plan": true,
+     "plan": false,
      "w": 768,
      "h": 1365
     }

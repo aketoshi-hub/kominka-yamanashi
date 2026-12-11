@@ -10623,8 +10623,8 @@
   "land_note": "地目：宅地(その他田畑山林等あり)",
   "law": "",
   "checked": "2026-12-11",
-  "lat": 35.519463,
-  "lng": 137.18486
+  "lat": null,
+  "lng": null
  },
  {
   "id": "gifu-yaotsu-274",
@@ -10668,8 +10668,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-11",
-  "lat": 35.494083,
-  "lng": 137.148254
+  "lat": null,
+  "lng": null
  },
  {
   "id": "gifu-yaotsu-265",
@@ -10713,8 +10713,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-11",
-  "lat": 35.494083,
-  "lng": 137.148254
+  "lat": null,
+  "lng": null
  },
  {
   "id": "gifu-yaotsu-266",
@@ -10758,8 +10758,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-11",
-  "lat": 35.494083,
-  "lng": 137.148254
+  "lat": null,
+  "lng": null
  },
  {
   "id": "gifu-yaotsu-243",
@@ -10803,8 +10803,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-11",
-  "lat": 35.494083,
-  "lng": 137.148254
+  "lat": null,
+  "lng": null
  },
  {
   "id": "gifu-yaotsu-55",
@@ -10848,8 +10848,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-11",
-  "lat": 35.494083,
-  "lng": 137.148254
+  "lat": null,
+  "lng": null
  },
  {
   "id": "gifu-yaotsu-272",
@@ -10893,8 +10893,8 @@
   "land_note": "地目：宅地・畑・山林",
   "law": "接道がなく再建築不可（掲載）",
   "checked": "2026-12-11",
-  "lat": 35.519463,
-  "lng": 137.18486
+  "lat": null,
+  "lng": null
  },
  {
   "id": "gifu-yaotsu-62",
@@ -10938,8 +10938,8 @@
   "land_note": "宅地379.1㎡のほか畑776㎡",
   "law": "",
   "checked": "2026-12-11",
-  "lat": 35.519463,
-  "lng": 137.18486
+  "lat": null,
+  "lng": null
  },
  {
   "id": "gifu-nakatsugawa-r8-33",
@@ -10983,8 +10983,8 @@
   "land_note": "うち宅地 372.71㎡、畑 19.00㎡。別に畑284㎡と田1,122㎡を同時売却（価格に含む）",
   "law": "",
   "checked": "2026-12-11",
-  "lat": 35.523643,
-  "lng": 137.383011
+  "lat": null,
+  "lng": null
  },
  {
   "id": "gifu-nakatsugawa-r8-31",
@@ -11028,8 +11028,8 @@
   "land_note": "うち宅地 826.36㎡、畑 736㎡、田 2,529㎡、山林 28,890㎡",
   "law": "",
   "checked": "2026-12-11",
-  "lat": 35.733715,
-  "lng": 137.401413
+  "lat": null,
+  "lng": null
  },
  {
   "id": "gifu-nakatsugawa-r3-28",
@@ -11073,7 +11073,7 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-11",
-  "lat": 35.494965,
-  "lng": 137.478455
+  "lat": null,
+  "lng": null
  }
 ]
