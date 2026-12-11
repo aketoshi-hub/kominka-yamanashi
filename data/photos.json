@@ -14802,7 +14802,7 @@
     {
      "file": "photos/gunma-nanmoku-026/02.jpg",
      "caption": "",
-     "plan": false,
+     "plan": true,
      "w": 1024,
      "h": 519
     },
@@ -14849,79 +14849,10 @@
     }
    ]
   },
-  "gunma-midori-8-7": {
-   "credit": "写真：みどり市空き家バンクの物件資料",
-   "credit_url": "https://www.city.midori.gunma.jp/kankyo/1001623/1001722/1005000/1005962.html",
-   "images": [
-    {
-     "file": "photos/gunma-midori-8-7/01.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 245
-    },
-    {
-     "file": "photos/gunma-midori-8-7/02.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 245
-    },
-    {
-     "file": "photos/gunma-midori-8-7/03.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 1400,
-     "h": 244
-    },
-    {
-     "file": "photos/gunma-midori-8-7/04.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 606,
-     "h": 455
-    },
-    {
-     "file": "photos/gunma-midori-8-7/05.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 606,
-     "h": 455
-    },
-    {
-     "file": "photos/gunma-midori-8-7/06.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 606,
-     "h": 455
-    },
-    {
-     "file": "photos/gunma-midori-8-7/07.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 823,
-     "h": 617
-    }
-   ]
-  },
   "gunma-maebashi-r8-4": {
    "credit": "写真：前橋市空き家バンクの登録カード",
    "credit_url": "https://www.city.maebashi.gunma.jp/material/files/group/63/R8-4_2.pdf",
    "images": [
-    {
-     "file": "photos/gunma-maebashi-r8-4/01.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 945,
-     "h": 813
-    },
-    {
-     "file": "photos/gunma-maebashi-r8-4/02.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 900,
-     "h": 555
-    },
     {
      "file": "photos/gunma-maebashi-r8-4/03.jpg",
      "caption": "",
@@ -15005,6 +14936,13 @@
      "plan": false,
      "w": 506,
      "h": 380
+    },
+    {
+     "file": "photos/gunma-maebashi-r8-4/02.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 900,
+     "h": 555
     }
    ]
   },
@@ -15012,13 +14950,6 @@
    "credit": "写真：中之条町 空家バンクの物件資料",
    "credit_url": "https://www.town.nakanojo.gunma.jp/uploaded/attachment/5902.pdf",
    "images": [
-    {
-     "file": "photos/gunma-nakanojo-563/01.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 1100,
-     "h": 570
-    },
     {
      "file": "photos/gunma-nakanojo-563/02.jpg",
      "caption": "",
@@ -15048,11 +14979,11 @@
      "h": 548
     },
     {
-     "file": "photos/gunma-nakanojo-563/51.jpg",
-     "caption": "間取り図（元の掲載のPDF）",
+     "file": "photos/gunma-nakanojo-563/01.jpg",
+     "caption": "",
      "plan": true,
-     "w": 1400,
-     "h": 990
+     "w": 1100,
+     "h": 570
     }
    ]
   },
@@ -15073,13 +15004,6 @@
      "plan": false,
      "w": 1400,
      "h": 504
-    },
-    {
-     "file": "photos/gunma-ota-r7-35/03.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 1400,
-     "h": 525
     },
     {
      "file": "photos/gunma-ota-r7-35/04.jpg",

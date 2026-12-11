@@ -7347,7 +7347,10 @@
    "pdf": "https://www.city.midori.gunma.jp/_res/projects/default_project/_page_/001/005/962/akiya8-7.pdf",
    "credit": "写真：みどり市空き家バンクの物件資料",
    "credit_url": "https://www.city.midori.gunma.jp/kankyo/1001623/1001722/1005000/1005962.html",
-   "geo_q": "群馬県みどり市笠懸町西鹿田1365"
+   "geo_q": "群馬県みどり市笠懸町西鹿田1365",
+   "plan_pages": [
+    "https://www.city.midori.gunma.jp/_res/projects/default_project/_page_/001/005/962/akiya8-7.pdf"
+   ]
   },
   "gunma-maebashi-r8-4": {
    "pdf": "https://www.city.maebashi.gunma.jp/material/files/group/63/R8-4_2.pdf",
@@ -7359,10 +7362,7 @@
    "pdf": "https://www.town.nakanojo.gunma.jp/uploaded/attachment/5902.pdf",
    "credit": "写真：中之条町 空家バンクの物件資料",
    "credit_url": "https://www.town.nakanojo.gunma.jp/uploaded/attachment/5902.pdf",
-   "geo_q": "群馬県吾妻郡中之条町大字中之条町",
-   "plan_pages": [
-    "https://www.town.nakanojo.gunma.jp/uploaded/attachment/5902.pdf"
-   ]
+   "geo_q": "群馬県吾妻郡中之条町大字中之条町"
   },
   "gunma-ota-r7-35": {
    "pdf": "https://www.city.ota.gunma.jp/uploaded/attachment/37408.pdf",
