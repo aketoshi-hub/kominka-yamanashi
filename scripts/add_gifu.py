@@ -21,6 +21,13 @@ FIELDS = ["登録日", "住所地", "価格", "構造", "建築年", "建物面�
 LAND_NOTE = {"413": "山林8筆（約28,500坪）つき", "414": "山林8筆・原野1筆つき", "394": "山林・原野・農地あり（詳細は問い合わせ）"}
 
 
+# 間取り図の画像（目で確かめた番号）。小さい画像は間取りとして印を付けないと取り込みで落ちる
+PLAN = {"81362": ("41616", "41621"), "81288": ("48203",), "81279": ("48401",)}
+# 本文のリンクにだけある画像
+EXTRA = {"87835": ["https://www.city.hida.gifu.jp/uploaded/image/46756.jpg"]}
+PLAN["87835"] = ("46756",)
+
+
 def hida_fields(body):
     """表のラベルを上から順に探す（「下水道 下水道」のように値とラベルが同じ字でも切れないように）。"""
     b = re.sub(r"\s+", " ", body).replace("\u200b", "")
@@ -150,7 +157,8 @@ def main():
         assert p["floor_area"] and str(p["floor_area"]).rstrip("0").rstrip(".") in r["body"], p["id"]
         props.append(p)
         ims = list(dict.fromkeys(u for u in r.get("imgs", []) if "/uploaded/image/" in u))[:12]
-        phs["props"][p["id"]] = {"images": [{"url": u, "caption": ""} for u in ims], "credit": "写真：飛騨市住むとこネット（飛騨市空き家バンク）の物件ページ",
+        ims += [u for u in EXTRA.get(page, []) if u not in ims]
+        phs["props"][p["id"]] = {"images": [dict({"url": u, "caption": ""}, **({"plan": True} if u.rsplit("/", 1)[1].split(".")[0] in PLAN.get(page, ()) else {})) for u in ims], "credit": "写真：飛騨市住むとこネット（飛騨市空き家バンク）の物件ページ",
                                  "credit_url": p["url"], "geo_q": p["geo_q"]}
     PROPS.write_text(json.dumps(props, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     PHS.write_text(json.dumps(phs, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

@@ -7597,7 +7597,8 @@
     },
     {
      "url": "https://www.city.hida.gifu.jp/uploaded/image/41616.jpg",
-     "caption": ""
+     "caption": "",
+     "plan": true
     },
     {
      "url": "https://www.city.hida.gifu.jp/uploaded/image/41617.jpg",
@@ -7617,7 +7618,8 @@
     },
     {
      "url": "https://www.city.hida.gifu.jp/uploaded/image/41621.jpg",
-     "caption": ""
+     "caption": "",
+     "plan": true
     },
     {
      "url": "https://www.city.hida.gifu.jp/uploaded/image/41622.jpg",
@@ -7693,6 +7695,11 @@
     {
      "url": "https://www.city.hida.gifu.jp/uploaded/image/46761.jpg",
      "caption": ""
+    },
+    {
+     "url": "https://www.city.hida.gifu.jp/uploaded/image/46756.jpg",
+     "caption": "",
+     "plan": true
     }
    ],
    "credit": "写真：飛騨市住むとこネット（飛騨市空き家バンク）の物件ページ",
@@ -7805,7 +7812,8 @@
     },
     {
      "url": "https://www.city.hida.gifu.jp/uploaded/image/48203.jpg",
-     "caption": ""
+     "caption": "",
+     "plan": true
     },
     {
      "url": "https://www.city.hida.gifu.jp/uploaded/image/48204.jpg",
@@ -7848,7 +7856,8 @@
     },
     {
      "url": "https://www.city.hida.gifu.jp/uploaded/image/48401.jpg",
-     "caption": ""
+     "caption": "",
+     "plan": true
     },
     {
      "url": "https://www.city.hida.gifu.jp/uploaded/image/48402.jpg",
@@ -7882,6 +7891,567 @@
    "credit": "写真：飛騨市住むとこネット（飛騨市空き家バンク）の物件ページ",
    "credit_url": "https://www.city.hida.gifu.jp/site/sumutokonet/81279.html",
    "geo_q": "岐阜県飛騨市神岡町船津"
+  },
+  "gifu-yaotsu-283": {
+   "images": [
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/06/DSC00699.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/06/DSC00700.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/06/DSC00701.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/06/DSC00702.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/06/DSC00703.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/06/DSC00704.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/06/DSC00705.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/06/DSC00706.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/06/DSC00707.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/06/DSC00708.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/06/DSC00709.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/06/大澤邸（久田見池石）伊佐治鉄.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：八百津町空き家バンク（ほぼ山不動産）の物件ページ",
+   "credit_url": "https://akiya-yaotsu.jp/akiyabank/no-283-%e6%8c%91%e6%88%a6%e8%80%85%e6%b1%82%e3%82%80%ef%bc%81%e4%b8%80%e9%83%a8%e5%b1%8b%e6%a0%b9%e3%81%ab%e7%a9%b4%e3%81%8c%e9%96%8b%e3%81%84%e3%81%9f%e5%ae%b6%e3%80%82/",
+   "geo_q": "岐阜県加茂郡八百津町久田見"
+  },
+  "gifu-yaotsu-274": {
+   "images": [
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC00273-1.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC00307.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC00321-1.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC00309.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC00276.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC00277.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC00287.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC00278.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC00286-1.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC00299.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC00282.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/山田重雄邸（菅原）.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：八百津町空き家バンク（ほぼ山不動産）の物件ページ",
+   "credit_url": "https://akiya-yaotsu.jp/akiyabank/274%e3%80%80%e7%b8%81%e5%81%b4%e3%81%a7%e6%97%a5%e5%90%91%e3%81%bc%e3%81%a3%e3%81%93%e3%81%8c%e3%81%a7%e3%81%8d%e3%82%8b%e5%8f%a4%e6%b0%91%e5%ae%b6/",
+   "geo_q": "岐阜県加茂郡八百津町八百津"
+  },
+  "gifu-yaotsu-265": {
+   "images": [
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC09663.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC09704.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC09665.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC09679.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC09674.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC09666.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC09673.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC09669.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC09667.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC09670.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC09682.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/まるみの下の家.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：八百津町空き家バンク（ほぼ山不動産）の物件ページ",
+   "credit_url": "https://akiya-yaotsu.jp/akiyabank/265%e3%80%80%e5%9d%82%e3%82%92%e4%b8%8b%e3%81%a3%e3%81%9f%e5%85%88%e3%81%ab%e3%81%82%e3%82%8b%e5%ae%b6/",
+   "geo_q": "岐阜県加茂郡八百津町八百津"
+  },
+  "gifu-yaotsu-266": {
+   "images": [
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2025/11/DSC09598.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2025/12/DSC09598.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2025/12/DSC09601.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2025/12/DSC09604.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2025/12/DSC09631.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2025/12/DSC09644.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2025/12/DSC09617.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC09637.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2025/12/DSC09622.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC09636.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2025/12/DSC09621.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2025/12/266　小さな坂を上ったところにある玄関が二つある家.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：八百津町空き家バンク（ほぼ山不動産）の物件ページ",
+   "credit_url": "https://akiya-yaotsu.jp/akiyabank/265%e3%80%80%e5%9d%82%e3%82%92%e4%b8%8b%e3%81%a3%e3%81%9f%e5%85%88%e3%81%ab%e3%81%82%e3%82%8b%e5%ae%b6-3/",
+   "geo_q": "岐阜県加茂郡八百津町八百津"
+  },
+  "gifu-yaotsu-243": {
+   "images": [
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2024/07/DSC07979-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2024/07/DSC07981-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2024/07/DSC07982-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2024/07/DSC07983-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2024/07/DSC07984-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2024/07/DSC07985-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2024/07/DSC07986-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2024/07/DSC07988-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2024/07/DSC07989-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2024/07/DSC07990-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2024/07/DSC07991-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2024/07/NO.243永田邸（梅本屋）.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：八百津町空き家バンク（ほぼ山不動産）の物件ページ",
+   "credit_url": "https://akiya-yaotsu.jp/akiyabank/%e3%81%94%e3%81%b5%e3%81%8f%e3%82%84/",
+   "geo_q": "岐阜県加茂郡八百津町八百津"
+  },
+  "gifu-yaotsu-55": {
+   "images": [
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2020/10/CIMG0565-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2020/10/杉山邸　上石原j.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：八百津町空き家バンク（ほぼ山不動産）の物件ページ",
+   "credit_url": "https://akiya-yaotsu.jp/akiyabank/55%e3%80%80%e6%97%a7%e5%95%86%e5%ba%97%e8%a1%97%e3%81%ab%e3%81%82%e3%82%8b%e5%ba%97%e8%88%97%e5%85%bc%e4%bd%8f%e5%b1%85/",
+   "geo_q": "岐阜県加茂郡八百津町八百津"
+  },
+  "gifu-yaotsu-272": {
+   "images": [
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC00045.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC00087.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC00048.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC00050.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC00052.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC00051.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC00057.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC00055.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC00054.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC00053.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/DSC00056.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2026/03/久田見ア.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：八百津町空き家バンク（ほぼ山不動産）の物件ページ",
+   "credit_url": "https://akiya-yaotsu.jp/akiyabank/272%e3%80%80%e7%94%b0%e8%88%8e%e6%9a%ae%e3%82%89%e3%81%97%e5%8f%a4%e6%b0%91%e5%ae%b6%e3%82%92%e5%ae%9f%e6%84%9f%e3%81%a7%e3%81%8d%e3%82%8b%e5%ae%b6/",
+   "geo_q": "岐阜県加茂郡八百津町久田見"
+  },
+  "gifu-yaotsu-62": {
+   "images": [
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2020/10/CIMG0802-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2020/10/CIMG0780-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2020/10/CIMG0775-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2020/10/CIMG0770-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2020/10/CIMG0779-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2020/10/IMG_2940-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2020/10/image7.jpeg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2020/10/IMG_2938-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2020/10/IMG_2937-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2020/10/image8.jpeg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2020/10/IMG_2939-scaled.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://akiya-yaotsu.jp/wp-content/uploads/2020/10/久田見山口登美郎様.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：八百津町空き家バンク（ほぼ山不動産）の物件ページ",
+   "credit_url": "https://akiya-yaotsu.jp/akiyabank/%ef%bc%96%ef%bc%92/",
+   "geo_q": "岐阜県加茂郡八百津町久田見"
+  },
+  "gifu-nakatsugawa-r8-33": {
+   "images": [
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/d99e6e231cb8cf3215e2a9a1fb54a1a9-146.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/89540a3d4aebecbccd13680e45bf9182-153.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/cbae62d0a4f02baf5d0ac4a152bf0787-4.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/40163caebe86f81413fb8392fad8242b-4.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/4fd4656575b071db605cd6aa434c2772-21.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/086591d98fb81f951129b646b7b13ef1-2.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/2410cc024afafe13670e2122ab0c322e-13.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/eaf0e06f4e0acfcd8609cf9d96e64bd0-48.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/bfb8ee6aaf3a03b5267b00b044384862-75.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/b3dd9741847c7e8b526518135a414691-76.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/c4bf0be0dc73bcc8cb7608d0f4c5ef26-111.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/e12c23aa0265f7333e828104bca6e638-238.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：中津川市空き家バンク（中津川に住もう！）の物件ページ",
+   "credit_url": "https://www.nakatugawa.com/akiya/sellhouse/25980.html",
+   "geo_q": "岐阜県中津川市蛭川"
+  },
+  "gifu-nakatsugawa-r8-31": {
+   "images": [
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/d99e6e231cb8cf3215e2a9a1fb54a1a9-145.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/89540a3d4aebecbccd13680e45bf9182-152.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/a868c0c55cc0eec7ae9738b80231d784-59.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/d3c2857e4e24cecab72e5127e2efa440-12.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/816fd61450b1634a7761e894774b5d6a.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/1ad80b936afd5f683ef632586c722094.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/b6255b7fc6a29414788cb34395aec4ed.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/cbae62d0a4f02baf5d0ac4a152bf0787-3.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/40163caebe86f81413fb8392fad8242b-3.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/a90ae6b4f5fef42b53854c627adf6674-4.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/1f4b9d1efe25d0d187b44d5f44612d51.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/842c47bcf4890e7e1715183948260414-4.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/f7f284614142dd33ddd6b035dd643ffc.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/6ffe46185782547da9a9fa24a3a155de-183.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：中津川市空き家バンク（中津川に住もう！）の物件ページ",
+   "credit_url": "https://www.nakatugawa.com/akiya/sellhouse/25931.html",
+   "geo_q": "岐阜県中津川市加子母"
+  },
+  "gifu-nakatsugawa-r3-28": {
+   "images": [
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/1ef3ddeff6b0d1d2f8bdb1fb58087827-8.png",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/88de312e4658fb759e6b8a6a82599565-6.png",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/b5f2e164110e1721232676b588bcad4d.png",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/76064b1a51d9054af2e33424fd97dffa.png",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/c4bf0be0dc73bcc8cb7608d0f4c5ef26-7.png",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/e12c23aa0265f7333e828104bca6e638-10.png",
+     "caption": ""
+    },
+    {
+     "url": "https://www.nakatugawa.com/wp-content/uploads/6e871ff9b902181f3f016d8bae2359ee.png",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：中津川市空き家バンク（中津川に住もう！）の物件ページ",
+   "credit_url": "https://www.nakatugawa.com/akiya/sellhouse/12985.html",
+   "geo_q": "岐阜県中津川市駒場"
   }
  }
 }
