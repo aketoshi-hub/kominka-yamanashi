@@ -69,7 +69,7 @@ def main():
         b = body_of(raw, it["pdf"]).replace(",", "")
         for v in (it["fa"], it["la"]):
             s = f"{v:.2f}".rstrip("0").rstrip(".")
-            assert s in b or (it["id"] == "gifu-ibigawa-114" and v == 233 and "134 ㎡" in b and "99 ㎡" in b), (it["id"], v)
+            assert s in b or (it["id"] == "gifu-ibigawa-114" and v == 233 and "1階 134 m2" in b and "2階 99 m2" in b), (it["id"], v)
         assert f"{it['price']}万円" in b.replace(" ", "") or f"{it['price']} 万円" in b, (it["id"], "price")
         assert it["no"] in b, (it["id"], "no")
         office, tel = OFFICE[it["src"]]
