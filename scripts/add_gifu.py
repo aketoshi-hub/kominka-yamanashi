@@ -122,9 +122,9 @@ def main():
     raw = {x["url"]: x for x in json.loads((RAW / "gf_hida.json").read_text(encoding="utf-8"))["details"]}
     allp = json.loads(PROPS.read_text(encoding="utf-8"))
     old = {p["id"]: p for p in allp if p.get("pref") == PREF}
-    props = [p for p in allp if p.get("pref") != PREF]
+    props = [p for p in allp if not p["id"].startswith("gifu-hida-")]
     phs = json.loads(PHS.read_text(encoding="utf-8"))
-    phs["props"] = {k: v for k, v in phs["props"].items() if not k.startswith("gifu-")}
+    phs["props"] = {k: v for k, v in phs["props"].items() if not k.startswith("gifu-hida-")}
     for page, town, place, setting, snote, feats, ease, enote, eye in HIDA:
         r = raw[HB + page + ".html"]
         f = hida_fields(r["body"])
