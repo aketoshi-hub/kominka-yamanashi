@@ -78,6 +78,8 @@ SITES = {
     "ng_kurashi": (["https://niigatakurashi.com/akiya-search/"], r"/akiya-search/?(page/\d+/?)?(\?.*)?$", r"niigatakurashi\.com/akiya(-search)?/(?!page)[\w%-]+/?$"),
     "ng_aga": (["https://www.town.aga.niigata.jp/cgi-bin/recruit.php/2/list"], r"recruit\.php/\d+/list", r"recruit\.php/\d+/detail/\d+"),
     "ng_aga2": (["https://niigatakurashi.com/akiya/123776/", "https://niigatakurashi.com/akiya/123875/", "https://niigatakurashi.com/akiya/124072/", "https://niigatakurashi.com/akiya/123679/"] + [f"https://www.town.aga.niigata.jp/cgi-bin/recruit.php/2/list{x}" for x in ("?page=2", "?page=3", "/2", "/3", "?p=2", "?p=3", "?pg=2", "?pg=3")], r"^$", r"town\.aga\.niigata\.jp/cgi-bin/recruit\.php/\d+/detail/\d+"),
+    "ng_mitsuke": (["https://sumai-mitsuke.com/akiya/"], r"sumai-mitsuke\.com/akiya/(page/\d+/?)?$", r"sumai-mitsuke\.com/house/s70/?$"),
+    "ng_ojiya": (["https://www.city.ojiya.niigata.jp/site/iju/akiyabank.html"], r"/site/iju/akiyabank[\w-]*\.html$", r"\.pdf$"),
     "ng_tsubame": (["https://www.city.tsubame.niigata.jp/cgi-bin/recruit.php/3/list"], r"recruit\.php/\d+/list", r"recruit\.php/\d+/detail/\d+"),
     "gf_ena_pdf": (["https://kurashi.enalifebizsupport.jp/akiyabank/24223/", "https://kurashi.enalifebizsupport.jp/akiyabank/882/", "https://kurashi.enalifebizsupport.jp/akiyabank/878/", "https://kurashi.enalifebizsupport.jp/akiyabank/859/"], r"^$", r"/wp-content/uploads/20\d\d/\d\d/[0-9a-f]{32}(-1)?\.pdf$"),
     "gf_hida": (["https://www.city.hida.gifu.jp/site/sumutokonet/list288.html", "https://www.city.hida.gifu.jp/site/sumutokonet/list289.html", "https://www.city.hida.gifu.jp/site/sumutokonet/list290.html"], r"/sumutokonet/list\d+(-\d+)?\.html$", r"/sumutokonet/\d+\.html$"),
