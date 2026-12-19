@@ -68,6 +68,12 @@ SITES = {
     "tt_wakasa": (["https://www.town.wakasa.tottori.jp/ijuteiju_akiya_joho_site/sumai/932.html"], r"^$", r"/sumai/\d+\.html$|\.pdf$"),
     # 島根（ふるさと島根定住財団「くらしまねっと」の空き家一覧。市町村の空き家バンク物件を載せている）
     "sm_kurashima": (["https://www.kurashimanet.jp/home/vacant"], r"/home/vacant(/search)?\?.*page=\d+", r"/home/vacant/(detail/)?\d+/?$"),
+    # 神奈川（12/19 もう一度：西部と県西）
+    "kn_hadano": (["https://www.tanzawalife.net/vacanthousedatabase.html"], r"vacanthousedatabase.*\.html$", r"tanzawalife\.net/(?!vacanthousedatabase\.html).*\.(html|pdf)$"),
+    "kn_aikawa": (["https://www.town.aikawa.kanagawa.jp/kurashi/juutaku/akiya/7008.html"], r"^$", r"/material/files/group/15/.*\.pdf$"),
+    "kn_sagamihara": (["https://www.city.sagamihara.kanagawa.jp/kurashi/1026489/sumai/1026511/1016822.html"], r"^$", r"/001/016/822/2026/03\.pdf$|akiya.*\.pdf$"),
+    "kn_iesagami": (["https://ie-sagami.jp/search_odawara/", "https://ie-sagami.jp/search_minamiashigara/", "https://ie-sagami.jp/search_manazuru/", "https://ie-sagami.jp/search_yugawara/"], r"/search_\w+/(page/\d+/)?(\?.*)?$", r"ie-sagami\.jp/(?!search_|info/|category/)[\w-]+/[\w%-]+/?$"),
+    "kn_hakone": (["https://www.hakonetown-akiyabank.com/house"], r"^$", r"hakonetown-akiyabank\.com/(post|house)/[^/]+$"),
     "gf_ena_pdf": (["https://kurashi.enalifebizsupport.jp/akiyabank/24223/", "https://kurashi.enalifebizsupport.jp/akiyabank/882/", "https://kurashi.enalifebizsupport.jp/akiyabank/878/", "https://kurashi.enalifebizsupport.jp/akiyabank/859/"], r"^$", r"/wp-content/uploads/20\d\d/\d\d/[0-9a-f]{32}(-1)?\.pdf$"),
     "gf_hida": (["https://www.city.hida.gifu.jp/site/sumutokonet/list288.html", "https://www.city.hida.gifu.jp/site/sumutokonet/list289.html", "https://www.city.hida.gifu.jp/site/sumutokonet/list290.html"], r"/sumutokonet/list\d+(-\d+)?\.html$", r"/sumutokonet/\d+\.html$"),
     "gf_takayama": (["https://www.city.takayama.lg.jp/shisei/1015214/1015625/1018203/1018223/index.html"], r"/1018223/index(_\d+)?\.html$", r"/1018223/\d+\.html$|\.pdf$"),
