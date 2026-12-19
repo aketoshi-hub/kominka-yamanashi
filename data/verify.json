@@ -3738,5 +3738,205 @@
    "place": true
   },
   "status": "ok"
+ },
+ "niigata-aga-shika27": {
+  "url": "https://www.town.aga.niigata.jp/cgi-bin/recruit.php/2/detail/178?ck=1",
+  "checked": "2026-12-19 14:03",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "niigata-aga-tsu63": {
+  "url": "https://www.town.aga.niigata.jp/cgi-bin/recruit.php/2/detail/165?ck=1",
+  "checked": "2026-12-19 14:03",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "niigata-aga-mi46": {
+  "url": "https://www.town.aga.niigata.jp/cgi-bin/recruit.php/2/detail/198?ck=1",
+  "checked": "2026-12-19 14:03",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "niigata-aga-kami29": {
+  "url": "https://www.town.aga.niigata.jp/cgi-bin/recruit.php/2/detail/194?ck=1",
+  "checked": "2026-12-19 14:03",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "niigata-itoigawa-o63": {
+  "url": "https://niigatakurashi.com/akiya/75503/",
+  "checked": "2026-12-19 14:03",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "niigata-itoigawa-n100": {
+  "url": "https://niigatakurashi.com/akiya/85543/",
+  "checked": "2026-12-19 14:03",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "niigata-itoigawa-i156": {
+  "url": "https://niigatakurashi.com/akiya/85705/",
+  "checked": "2026-12-19 14:03",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "niigata-itoigawa-i266": {
+  "url": "https://niigatakurashi.com/akiya/85951/",
+  "checked": "2026-12-19 14:03",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "niigata-itoigawa-n116": {
+  "url": "https://niigatakurashi.com/akiya/108822/",
+  "checked": "2026-12-19 14:03",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "niigata-itoigawa-n113": {
+  "url": "https://niigatakurashi.com/akiya/109113/",
+  "checked": "2026-12-19 14:03",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "niigata-ojiya-238": {
+  "url": "https://www.city.ojiya.niigata.jp/uploaded/attachment/44136.pdf",
+  "checked": "2026-12-19 14:03",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "niigata-ojiya-172": {
+  "url": "https://www.city.ojiya.niigata.jp/uploaded/attachment/39590.pdf",
+  "checked": "2026-12-19 14:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "niigata-ojiya-154": {
+  "url": "https://www.city.ojiya.niigata.jp/uploaded/attachment/38243.pdf",
+  "checked": "2026-12-19 14:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "niigata-tainai-2023-001": {
+  "url": "https://niigatakurashi.com/akiya/124313/",
+  "checked": "2026-12-19 14:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "niigata-tainai-2026-003": {
+  "url": "https://niigatakurashi.com/akiya/124140/",
+  "checked": "2026-12-19 14:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "niigata-mitsuke-s70": {
+  "url": "https://sumai-mitsuke.com/house/s70/",
+  "checked": "2026-12-19 14:04",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
  }
 }
