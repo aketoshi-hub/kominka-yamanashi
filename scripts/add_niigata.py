@@ -53,7 +53,7 @@ def aga_imgs(no, names):
 
 P = [
  # 阿賀町（町の空き家バンク）
- dict(AGA, key="/detail/178?ck=1", no="鹿-空き家27", id="niigata-aga-shika27", place="水沢区", deal="売買", price=50, price_text="50万円（交渉可能）",
+ dict(AGA, key="/detail/178?ck=1", no="鹿-空き家27", id="niigata-aga-shika27", place="水沢区", geo="新潟県阿賀町日出谷", lnote="赤い円は大字日出谷の中心で、物件の場所そのものではありません（水沢区は日出谷の中の集落）。距離はそこからの直線距離です。", deal="売買", price=50, price_text="50万円（交渉可能）",
       built="1885年（明治18年）", year=1885, fa=183.04, la=446.93, cond=2, cnote="給湯機とお風呂は要修繕（町の掲載による）", structure="木造平屋建",
       util="水道、電気（契約中）、風呂、汲み取りトイレ", annex="駐車2台、家庭菜園ができる敷地", rooms="6K",
       access="磐越西線 日出谷駅まで約2.9km、温泉まで車で10分", land_note="",
@@ -80,7 +80,7 @@ P = [
       eye="昭和元年の2階建てに蔵と車庫がつき、自然農ができる田んぼ1.4町歩（小作）が一緒に出ている。スーパーもコンビニも20km先で、町なかの暮らしとは別物。米を作りながら住む人のための家。給排水の配管をつなぐ工事が要るので、見積もりを取ってから決めること。",
       imgs=aga_imgs(198, ["20261130110527445.JPG", "20261130110539202.JPG", "20261130110557807.JPG", "20261130110614733.JPG"]),
       plan_pages=[AG + "198/20261130105754933.pdf"]),
- dict(AGA, key="/detail/194?ck=1", no="上－空き家29", id="niigata-aga-kami29", place="原区", deal="売買", price=5, price_text="5万円（交渉可能）",
+ dict(AGA, key="/detail/194?ck=1", no="上－空き家29", id="niigata-aga-kami29", place="原区", geo="新潟県阿賀町日野川", lnote="赤い円は大字日野川の中心で、物件の場所そのものではありません（原区は日野川の中の集落）。距離はそこからの直線距離です。", deal="売買", price=5, price_text="5万円（交渉可能）",
       built="1944年（昭和19年）。1階の一部は昭和50年、2階は昭和56年", year=1944, fa=173.68, la=214, cond=2, cnote="お風呂のボイラーと燃料タンクの修繕が必要（町の掲載による）", structure="木造2階建て",
       util="水道、電気（契約中）、風呂、水洗トイレ", annex="駐車1台", rooms="7K",
       access="磐越西線 津川駅まで約11km、津川ICまで約10km", land_note="家の前の道は除雪路線（町の掲載による）",
@@ -235,7 +235,7 @@ def main():
             # 写真の載っている県のサイトの同じ物件ページでも番号と面積を照らす
             check(dict(q, must=[str(q["fa"]), str(q["year"])], la=None), raw("ng_kurashi", "/" + q["nk"] + "/")["body"])
         place = re.sub(r"（.*?）", "", q["place"])
-        p = {"id": q["id"], "pref": PREF, "muni": q["muni"], "place": q["place"], "geo_q": PREF + q["muni"] + place, "src": q["src"], "src_no": q["no"],
+        p = {"id": q["id"], "pref": PREF, "muni": q["muni"], "place": q["place"], "geo_q": q.get("geo") or PREF + q["muni"] + place, "src": q["src"], "src_no": q["no"],
              "url": r["url"], "office": q["office"], "tel": q["tel"], "deal": q["deal"], "price": q["price"], "price_text": q["price_text"], "built": q["built"],
              "year": q["year"], "structure": q.get("structure", "木造"), "roof": "", "floors": "", "floor_area": q["fa"], "land_area": q["la"], "rooms": q.get("rooms", ""),
              "annex": q["annex"], "cond": q["cond"], "cond_note": q["cnote"], "utilities": q["util"], "setting": q["setting"], "setting_note": q["snote"],
@@ -244,6 +244,8 @@ def main():
              "beams": "", "land_note": q["land_note"], "law": "", "checked": C}
         if q["src"] == "ng_ojiya":
             p["list_url"] = "https://www.city.ojiya.niigata.jp/site/iju/akiyabank-bukken.html"  # 築年は一覧表のほうに「大正3年築」と書かれている
+        if q.get("lnote"):
+            p["loc_note"] = q["lnote"]
         p["lat"], p["lng"] = old.get(p["id"], {}).get("lat"), old.get(p["id"], {}).get("lng")
         props.append(p)
         if q.get("imgs_from"):
