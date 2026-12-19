@@ -13282,8 +13282,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-19",
-  "lat": null,
-  "lng": null
+  "lat": 37.675606,
+  "lng": 139.458771
  },
  {
   "id": "niigata-aga-tsu63",
@@ -13327,8 +13327,8 @@
   "land_note": "駐車スペースがない（町の掲載による）",
   "law": "",
   "checked": "2026-12-19",
-  "lat": null,
-  "lng": null
+  "lat": 37.676235,
+  "lng": 139.450073
  },
  {
   "id": "niigata-aga-mi46",
@@ -13372,8 +13372,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-19",
-  "lat": null,
-  "lng": null
+  "lat": 37.795597,
+  "lng": 139.422531
  },
  {
   "id": "niigata-aga-kami29",
@@ -13417,8 +13417,8 @@
   "land_note": "家の前の道は除雪路線（町の掲載による）",
   "law": "",
   "checked": "2026-12-19",
-  "lat": null,
-  "lng": null
+  "lat": 37.675606,
+  "lng": 139.458771
  },
  {
   "id": "niigata-itoigawa-o63",
@@ -13462,8 +13462,8 @@
   "land_note": "いまは民泊施設として営業中（県のサイトの掲載による）",
   "law": "",
   "checked": "2026-12-19",
-  "lat": null,
-  "lng": null
+  "lat": 37.006401,
+  "lng": 137.783142
  },
  {
   "id": "niigata-itoigawa-n100",
@@ -13507,8 +13507,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-19",
-  "lat": null,
-  "lng": null
+  "lat": 37.101761,
+  "lng": 137.988083
  },
  {
   "id": "niigata-itoigawa-i156",
@@ -13552,8 +13552,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-19",
-  "lat": null,
-  "lng": null
+  "lat": 37.019505,
+  "lng": 137.842819
  },
  {
   "id": "niigata-itoigawa-i266",
@@ -13597,8 +13597,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-19",
-  "lat": null,
-  "lng": null
+  "lat": 37.042782,
+  "lng": 137.856659
  },
  {
   "id": "niigata-itoigawa-n116",
@@ -13642,8 +13642,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-19",
-  "lat": null,
-  "lng": null
+  "lat": 37.080769,
+  "lng": 138.050034
  },
  {
   "id": "niigata-itoigawa-n113",
@@ -13687,8 +13687,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-19",
-  "lat": null,
-  "lng": null
+  "lat": 37.050663,
+  "lng": 138.01918
  },
  {
   "id": "niigata-ojiya-238",
@@ -13733,8 +13733,8 @@
   "law": "",
   "checked": "2026-12-19",
   "list_url": "https://www.city.ojiya.niigata.jp/site/iju/akiyabank-bukken.html",
-  "lat": null,
-  "lng": null
+  "lat": 37.336655,
+  "lng": 138.85144
  },
  {
   "id": "niigata-ojiya-172",
@@ -13779,8 +13779,8 @@
   "law": "",
   "checked": "2026-12-19",
   "list_url": "https://www.city.ojiya.niigata.jp/site/iju/akiyabank-bukken.html",
-  "lat": null,
-  "lng": null
+  "lat": 37.368465,
+  "lng": 138.780243
  },
  {
   "id": "niigata-ojiya-154",
@@ -13825,8 +13825,8 @@
   "law": "",
   "checked": "2026-12-19",
   "list_url": "https://www.city.ojiya.niigata.jp/site/iju/akiyabank-bukken.html",
-  "lat": null,
-  "lng": null
+  "lat": 37.368465,
+  "lng": 138.780243
  },
  {
   "id": "niigata-tainai-2023-001",
@@ -13870,8 +13870,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-19",
-  "lat": null,
-  "lng": null
+  "lat": 38.113079,
+  "lng": 139.382904
  },
  {
   "id": "niigata-tainai-2026-003",
@@ -13915,8 +13915,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-19",
-  "lat": null,
-  "lng": null
+  "lat": 38.102158,
+  "lng": 139.393188
  },
  {
   "id": "niigata-mitsuke-s70",
@@ -13960,7 +13960,7 @@
   "land_note": "敷地の入り口付近に赤道（里道）がある（市の掲載による）。延床は1階99.16㎡と2階29.81㎡の合計",
   "law": "",
   "checked": "2026-12-19",
-  "lat": null,
-  "lng": null
+  "lat": 37.505165,
+  "lng": 138.940323
  }
 ]

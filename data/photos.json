@@ -21106,6 +21106,865 @@
      "h": 535
     }
    ]
+  },
+  "niigata-aga-shika27": {
+   "credit": "写真：阿賀町空き家バンクの物件ページ",
+   "credit_url": "https://www.town.aga.niigata.jp/cgi-bin/recruit.php/2/detail/178?ck=1",
+   "images": [
+    {
+     "file": "photos/niigata-aga-shika27/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 450
+    },
+    {
+     "file": "photos/niigata-aga-shika27/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 450
+    },
+    {
+     "file": "photos/niigata-aga-shika27/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 450
+    },
+    {
+     "file": "photos/niigata-aga-shika27/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 450
+    },
+    {
+     "file": "photos/niigata-aga-shika27/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 450
+    },
+    {
+     "file": "photos/niigata-aga-shika27/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1400,
+     "h": 990
+    }
+   ]
+  },
+  "niigata-aga-tsu63": {
+   "credit": "写真：阿賀町空き家バンクの物件ページ",
+   "credit_url": "https://www.town.aga.niigata.jp/cgi-bin/recruit.php/2/detail/165?ck=1",
+   "images": [
+    {
+     "file": "photos/niigata-aga-tsu63/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 450
+    },
+    {
+     "file": "photos/niigata-aga-tsu63/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 599,
+     "h": 450
+    },
+    {
+     "file": "photos/niigata-aga-tsu63/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 450
+    },
+    {
+     "file": "photos/niigata-aga-tsu63/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 450
+    },
+    {
+     "file": "photos/niigata-aga-tsu63/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1400,
+     "h": 991
+    },
+    {
+     "file": "photos/niigata-aga-tsu63/52.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1241,
+     "h": 1754
+    }
+   ]
+  },
+  "niigata-aga-mi46": {
+   "credit": "写真：阿賀町空き家バンクの物件ページ",
+   "credit_url": "https://www.town.aga.niigata.jp/cgi-bin/recruit.php/2/detail/198?ck=1",
+   "images": [
+    {
+     "file": "photos/niigata-aga-mi46/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 450
+    },
+    {
+     "file": "photos/niigata-aga-mi46/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 450
+    },
+    {
+     "file": "photos/niigata-aga-mi46/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 450
+    },
+    {
+     "file": "photos/niigata-aga-mi46/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 450
+    },
+    {
+     "file": "photos/niigata-aga-mi46/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1240,
+     "h": 1754
+    }
+   ]
+  },
+  "niigata-aga-kami29": {
+   "credit": "写真：阿賀町空き家バンクの物件ページ",
+   "credit_url": "https://www.town.aga.niigata.jp/cgi-bin/recruit.php/2/detail/194?ck=1",
+   "images": [
+    {
+     "file": "photos/niigata-aga-kami29/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 450
+    },
+    {
+     "file": "photos/niigata-aga-kami29/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 450
+    },
+    {
+     "file": "photos/niigata-aga-kami29/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 450
+    },
+    {
+     "file": "photos/niigata-aga-kami29/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 450
+    },
+    {
+     "file": "photos/niigata-aga-kami29/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 600,
+     "h": 450
+    },
+    {
+     "file": "photos/niigata-aga-kami29/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1400,
+     "h": 989
+    }
+   ]
+  },
+  "niigata-itoigawa-o63": {
+   "credit": "写真：にいがた暮らし 空き家情報検索（新潟県）の物件ページ",
+   "credit_url": "https://niigatakurashi.com/akiya/75503/",
+   "images": [
+    {
+     "file": "photos/niigata-itoigawa-o63/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "file": "photos/niigata-itoigawa-o63/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-itoigawa-o63/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-itoigawa-o63/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-itoigawa-o63/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-itoigawa-o63/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-itoigawa-o63/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-itoigawa-o63/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-itoigawa-o63/09.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 644,
+     "h": 529
+    }
+   ]
+  },
+  "niigata-itoigawa-n100": {
+   "credit": "写真：にいがた暮らし 空き家情報検索（新潟県）の物件ページ",
+   "credit_url": "https://niigatakurashi.com/akiya/85543/",
+   "images": [
+    {
+     "file": "photos/niigata-itoigawa-n100/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "file": "photos/niigata-itoigawa-n100/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-itoigawa-n100/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-itoigawa-n100/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "file": "photos/niigata-itoigawa-n100/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-itoigawa-n100/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-itoigawa-n100/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-itoigawa-n100/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-itoigawa-n100/09.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 1080,
+     "h": 1372
+    }
+   ]
+  },
+  "niigata-itoigawa-i156": {
+   "credit": "写真：にいがた暮らし 空き家情報検索（新潟県）の物件ページ",
+   "credit_url": "https://niigatakurashi.com/akiya/85705/",
+   "images": [
+    {
+     "file": "photos/niigata-itoigawa-i156/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "file": "photos/niigata-itoigawa-i156/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "file": "photos/niigata-itoigawa-i156/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "file": "photos/niigata-itoigawa-i156/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "file": "photos/niigata-itoigawa-i156/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 960,
+     "h": 1706
+    },
+    {
+     "file": "photos/niigata-itoigawa-i156/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "file": "photos/niigata-itoigawa-i156/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "file": "photos/niigata-itoigawa-i156/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "file": "photos/niigata-itoigawa-i156/09.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 1200,
+     "h": 900
+    }
+   ]
+  },
+  "niigata-itoigawa-i266": {
+   "credit": "写真：にいがた暮らし 空き家情報検索（新潟県）の物件ページ",
+   "credit_url": "https://niigatakurashi.com/akiya/85951/",
+   "images": [
+    {
+     "file": "photos/niigata-itoigawa-i266/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "file": "photos/niigata-itoigawa-i266/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1080,
+     "h": 810
+    },
+    {
+     "file": "photos/niigata-itoigawa-i266/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1080,
+     "h": 810
+    },
+    {
+     "file": "photos/niigata-itoigawa-i266/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1080,
+     "h": 810
+    },
+    {
+     "file": "photos/niigata-itoigawa-i266/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1080,
+     "h": 810
+    },
+    {
+     "file": "photos/niigata-itoigawa-i266/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1080,
+     "h": 810
+    },
+    {
+     "file": "photos/niigata-itoigawa-i266/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1080,
+     "h": 810
+    },
+    {
+     "file": "photos/niigata-itoigawa-i266/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1080,
+     "h": 810
+    },
+    {
+     "file": "photos/niigata-itoigawa-i266/09.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 1080,
+     "h": 1598
+    }
+   ]
+  },
+  "niigata-itoigawa-n116": {
+   "credit": "写真：にいがた暮らし 空き家情報検索（新潟県）の物件ページ",
+   "credit_url": "https://niigatakurashi.com/akiya/108822/",
+   "images": [
+    {
+     "file": "photos/niigata-itoigawa-n116/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "file": "photos/niigata-itoigawa-n116/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1080,
+     "h": 810
+    },
+    {
+     "file": "photos/niigata-itoigawa-n116/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1080,
+     "h": 810
+    },
+    {
+     "file": "photos/niigata-itoigawa-n116/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1080,
+     "h": 810
+    },
+    {
+     "file": "photos/niigata-itoigawa-n116/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "file": "photos/niigata-itoigawa-n116/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "file": "photos/niigata-itoigawa-n116/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "file": "photos/niigata-itoigawa-n116/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "file": "photos/niigata-itoigawa-n116/09.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 640,
+     "h": 440
+    }
+   ]
+  },
+  "niigata-itoigawa-n113": {
+   "credit": "写真：にいがた暮らし 空き家情報検索（新潟県）の物件ページ",
+   "credit_url": "https://niigatakurashi.com/akiya/109113/",
+   "images": [
+    {
+     "file": "photos/niigata-itoigawa-n113/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 675
+    },
+    {
+     "file": "photos/niigata-itoigawa-n113/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-itoigawa-n113/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "file": "photos/niigata-itoigawa-n113/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-itoigawa-n113/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-itoigawa-n113/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-itoigawa-n113/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "file": "photos/niigata-itoigawa-n113/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "file": "photos/niigata-itoigawa-n113/09.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 961,
+     "h": 921
+    }
+   ]
+  },
+  "niigata-ojiya-238": {
+   "credit": "写真：にいがた暮らし 空き家情報検索（新潟県）の物件ページ",
+   "credit_url": "https://niigatakurashi.com/akiya/124424/",
+   "images": [
+    {
+     "file": "photos/niigata-ojiya-238/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 996,
+     "h": 747
+    },
+    {
+     "file": "photos/niigata-ojiya-238/02.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 469,
+     "h": 732
+    }
+   ]
+  },
+  "niigata-ojiya-172": {
+   "credit": "写真：にいがた暮らし 空き家情報検索（新潟県）の物件ページ",
+   "credit_url": "https://niigatakurashi.com/akiya/122682/",
+   "images": [
+    {
+     "file": "photos/niigata-ojiya-172/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-ojiya-172/02.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 580,
+     "h": 792
+    }
+   ]
+  },
+  "niigata-ojiya-154": {
+   "credit": "写真：にいがた暮らし 空き家情報検索（新潟県）の物件ページ",
+   "credit_url": "https://niigatakurashi.com/akiya/122691/",
+   "images": [
+    {
+     "file": "photos/niigata-ojiya-154/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 834
+    }
+   ]
+  },
+  "niigata-tainai-2023-001": {
+   "credit": "写真：にいがた暮らし 空き家情報検索（新潟県）の物件ページ",
+   "credit_url": "https://niigatakurashi.com/akiya/124313/",
+   "images": [
+    {
+     "file": "photos/niigata-tainai-2023-001/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-tainai-2023-001/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-tainai-2023-001/03.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 856,
+     "h": 906
+    },
+    {
+     "file": "photos/niigata-tainai-2023-001/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-tainai-2023-001/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-tainai-2023-001/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-tainai-2023-001/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-tainai-2023-001/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-tainai-2023-001/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    }
+   ]
+  },
+  "niigata-tainai-2026-003": {
+   "credit": "写真：にいがた暮らし 空き家情報検索（新潟県）の物件ページ",
+   "credit_url": "https://niigatakurashi.com/akiya/124140/",
+   "images": [
+    {
+     "file": "photos/niigata-tainai-2026-003/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-tainai-2026-003/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-tainai-2026-003/03.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 760,
+     "h": 732
+    },
+    {
+     "file": "photos/niigata-tainai-2026-003/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-tainai-2026-003/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-tainai-2026-003/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-tainai-2026-003/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-tainai-2026-003/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-tainai-2026-003/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "file": "photos/niigata-tainai-2026-003/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1200,
+     "h": 900
+    }
+   ]
+  },
+  "niigata-mitsuke-s70": {
+   "credit": "写真：見附市公式中古住宅紹介サイト 豊かな住まいの物件ページ",
+   "credit_url": "https://sumai-mitsuke.com/house/s70/",
+   "images": [
+    {
+     "file": "photos/niigata-mitsuke-s70/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 768
+    },
+    {
+     "file": "photos/niigata-mitsuke-s70/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/niigata-mitsuke-s70/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/niigata-mitsuke-s70/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/niigata-mitsuke-s70/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/niigata-mitsuke-s70/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/niigata-mitsuke-s70/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/niigata-mitsuke-s70/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1400,
+     "h": 990
+    }
+   ]
   }
  }
 }
