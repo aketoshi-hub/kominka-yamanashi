@@ -74,6 +74,10 @@ SITES = {
     "kn_sagamihara": (["https://www.city.sagamihara.kanagawa.jp/kurashi/1026489/sumai/1026511/1016822.html"], r"^$", r"/001/016/822/2026/03\.pdf$|akiya.*\.pdf$"),
     "kn_iesagami": (["https://ie-sagami.jp/search_odawara/", "https://ie-sagami.jp/search_minamiashigara/", "https://ie-sagami.jp/search_manazuru/", "https://ie-sagami.jp/search_yugawara/"], r"/search_\w+/(page/\d+/)?(\?.*)?$", r"ie-sagami\.jp/(?!search_|info/|category/)[\w-]+/[\w%-]+/?$"),
     "kn_hakone": (["https://www.hakonetown-akiyabank.com/house"], r"^$", r"hakonetown-akiyabank\.com/(post|house)/[^/]+$"),
+    # 新潟（県の「にいがた暮らし」空き家情報検索。県ページ pref.niigata.lg.jp/sec/toshiseisaku/akiya-bank.html に30市町村のバンク一覧）
+    "ng_kurashi": (["https://niigatakurashi.com/akiya-search/"], r"/akiya-search/?(page/\d+/?)?(\?.*)?$", r"niigatakurashi\.com/akiya(-search)?/(?!page)[\w%-]+/?$"),
+    "ng_aga": (["https://www.town.aga.niigata.jp/cgi-bin/recruit.php/2/list"], r"recruit\.php/\d+/list", r"recruit\.php/\d+/detail/\d+"),
+    "ng_tsubame": (["https://www.city.tsubame.niigata.jp/cgi-bin/recruit.php/3/list"], r"recruit\.php/\d+/list", r"recruit\.php/\d+/detail/\d+"),
     "gf_ena_pdf": (["https://kurashi.enalifebizsupport.jp/akiyabank/24223/", "https://kurashi.enalifebizsupport.jp/akiyabank/882/", "https://kurashi.enalifebizsupport.jp/akiyabank/878/", "https://kurashi.enalifebizsupport.jp/akiyabank/859/"], r"^$", r"/wp-content/uploads/20\d\d/\d\d/[0-9a-f]{32}(-1)?\.pdf$"),
     "gf_hida": (["https://www.city.hida.gifu.jp/site/sumutokonet/list288.html", "https://www.city.hida.gifu.jp/site/sumutokonet/list289.html", "https://www.city.hida.gifu.jp/site/sumutokonet/list290.html"], r"/sumutokonet/list\d+(-\d+)?\.html$", r"/sumutokonet/\d+\.html$"),
     "gf_takayama": (["https://www.city.takayama.lg.jp/shisei/1015214/1015625/1018203/1018223/index.html"], r"/1018223/index(_\d+)?\.html$", r"/1018223/\d+\.html$|\.pdf$"),
