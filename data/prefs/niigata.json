@@ -1,0 +1,32 @@
+{
+ "pref": "新潟県",
+ "slug": "niigata",
+ "center": [37.45, 138.85],
+ "zoom": 8,
+ "lead": "新潟は雪の国で、雁木の町家と、太い梁で雪を受け止める農家が残る。糸魚川には明治の町家や江戸の終わりの古民家が百万円台で出ていて、阿賀野川沿いの阿賀町では明治18年の平屋が50万円。錦鯉と花火の小千谷にも大正の家がある。",
+ "muni_intro": "いま古民家・戦前の家が出ている市町だけを並べた。物件は市町の空き家バンクと、県の「にいがた暮らし 空き家情報検索」に載っているもので、内覧の申し込みは書かれた窓口へ。",
+ "extra_note": "新潟県は「にいがた暮らし」のサイトで、県内の市町村の空き家バンクの物件をまとめて検索できるようにしている。糸魚川市・小千谷市・見附市は、見学や契約を市と協定を結んだ宅建業者が仲介する。どの家も雪下ろしと冬の除雪が前提になるので、屋根の形と雪の落とし場所は見学で必ず見ること。",
+ "nobank": "{name}の空き家は、市町村の空き家バンクか、県の「にいがた暮らし 空き家情報検索」で探してください。",
+ "nobank_url": "https://niigatakurashi.com/akiya-search/",
+ "nobank_label": "にいがた暮らし 空き家情報検索（新潟県）",
+ "desc": "新潟県で買える古民家を市町別に。糸魚川市・阿賀町・小千谷市・胎内市・見附市の空き家バンクから、明治・大正・昭和初期の家を改修目線で整理。",
+ "refs": [],
+ "regions": [
+  {"name": "下越", "desc": "阿賀町・胎内市。阿賀野川の山あいと、日本海沿いの集落", "munis": ["阿賀町", "胎内市"]},
+  {"name": "中越", "desc": "小千谷市・見附市。錦鯉と片貝の花火、田園の広がる平野", "munis": ["小千谷市", "見附市"]},
+  {"name": "上越", "desc": "糸魚川市。ヒスイの海岸と、雁木の残る町家、山あいの古民家", "munis": ["糸魚川市"]}
+ ],
+ "munis": {
+  "阿賀町": {"slug": "aga", "bank": "阿賀町空き家バンク", "office": "阿賀町 まちづくり観光課", "tel": "0254-92-4766", "url": "https://www.town.aga.niigata.jp/cgi-bin/recruit.php/2/list", "url_label": "阿賀町 空き家バンク 物件一覧", "note": ""},
+  "胎内市": {"slug": "tainai", "bank": "胎内市空き家バンク", "office": "胎内市 市民生活課 生活環境係", "tel": "0254-43-6111", "url": "https://www.city.tainai.niigata.jp/kurashi/sekatsu/sumai/akiyabank.html", "url_label": "胎内市 空き家バンク", "note": "物件は県の「にいがた暮らし 空き家情報検索」に写真つきで載っている"},
+  "小千谷市": {"slug": "ojiya", "bank": "小千谷市空き家情報バンク", "office": "小千谷市 商工振興課 U・Iターン支援室", "tel": "0258-83-3556", "url": "https://www.city.ojiya.niigata.jp/site/iju/akiyabank-bukken.html", "url_label": "小千谷市空き家情報バンク 物件情報", "note": "見学や契約は市と協定を結んだ宅建業者が仲介する"},
+  "見附市": {"slug": "mitsuke", "bank": "見附市空き家バンク（豊かな住まい）", "office": "見附市 都市環境課", "tel": "0258-62-1700", "url": "https://sumai-mitsuke.com/houselist/", "url_label": "見附市公式中古住宅紹介サイト 物件一覧", "note": "内部見学は物件ごとに書かれた不動産業者へ直接電話する"},
+  "糸魚川市": {"slug": "itoigawa", "bank": "糸魚川市空き家バンク", "office": "糸魚川市（物件ごとの仲介業者）", "tel": "", "url": "https://www.city.itoigawa.lg.jp/page/1541.html", "url_label": "糸魚川市 空き家バンク", "note": "物件ごとに仲介の不動産業者が決まっている。県の「にいがた暮らし 空き家情報検索」に写真と間取りが載っている"}
+ },
+ "sources": {
+  "ng_aga": {"name": "阿賀町空き家バンク", "url": "https://www.town.aga.niigata.jp/cgi-bin/recruit.php/2/list", "office": "阿賀町 まちづくり観光課", "tel": "0254-92-4766", "how": "町のまちづくり観光課に物件番号（例：鹿-空き家27）を伝えて問い合わせる", "checked": "2026-12-19"},
+  "ng_kurashi": {"name": "にいがた暮らし 空き家情報検索（新潟県）", "url": "https://niigatakurashi.com/akiya-search/", "office": "物件ごとに書かれた市町の窓口・仲介業者", "tel": "", "how": "物件ページに書かれた窓口に物件名を伝えて問い合わせる", "checked": "2026-12-19"},
+  "ng_ojiya": {"name": "小千谷市空き家情報バンク", "url": "https://www.city.ojiya.niigata.jp/site/iju/akiyabank-bukken.html", "office": "小千谷市 商工振興課 U・Iターン支援室", "tel": "0258-83-3556", "how": "市の商工振興課に物件No.を伝えて問い合わせる。見学は協定の宅建業者が案内する", "checked": "2026-12-19"},
+  "ng_mitsuke": {"name": "見附市公式中古住宅紹介サイト 豊かな住まい", "url": "https://sumai-mitsuke.com/houselist/", "office": "見附市 都市環境課", "tel": "0258-62-1700", "how": "内部見学は物件ページの不動産業者へ電話。市の担当にメールで聞くこともできる", "checked": "2026-12-19"}
+ }
+}
