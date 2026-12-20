@@ -22438,44 +22438,10 @@
     }
    ]
   },
-  "toyama-takaoka-542": {
-   "credit": "写真：高岡市 空き家情報バンクの物件資料",
-   "credit_url": "https://www.city.takaoka.toyama.jp/material/recruit/1/436/20261202094120031.pdf",
-   "images": [
-    {
-     "file": "photos/toyama-takaoka-542/01.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 903,
-     "h": 705
-    },
-    {
-     "file": "photos/toyama-takaoka-542/51.jpg",
-     "caption": "間取り図（元の掲載のPDF）",
-     "plan": true,
-     "w": 1400,
-     "h": 989
-    }
-   ]
-  },
   "toyama-oyabe-350": {
    "credit": "写真：小矢部市 空き家情報バンクの物件資料",
    "credit_url": "https://www.city.oyabe.toyama.jp/_res/projects/default_project/_page_/001/004/072/350syousai.pdf",
    "images": [
-    {
-     "file": "photos/toyama-oyabe-350/01.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 1400,
-     "h": 692
-    },
-    {
-     "file": "photos/toyama-oyabe-350/02.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 995,
-     "h": 945
-    },
     {
      "file": "photos/toyama-oyabe-350/03.jpg",
      "caption": "",
@@ -22561,11 +22527,11 @@
      "h": 301
     },
     {
-     "file": "photos/toyama-oyabe-350/51.jpg",
+     "file": "photos/toyama-oyabe-350/02.jpg",
      "caption": "間取り図（元の掲載のPDF）",
      "plan": true,
-     "w": 1241,
-     "h": 1754
+     "w": 995,
+     "h": 945
     }
    ]
   },
@@ -22573,20 +22539,6 @@
    "credit": "写真：小矢部市 空き家情報バンクの物件資料",
    "credit_url": "https://www.city.oyabe.toyama.jp/_res/projects/default_project/_page_/001/004/072/337.syousai.pdf",
    "images": [
-    {
-     "file": "photos/toyama-oyabe-337/01.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 620,
-     "h": 526
-    },
-    {
-     "file": "photos/toyama-oyabe-337/02.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 1400,
-     "h": 757
-    },
     {
      "file": "photos/toyama-oyabe-337/03.jpg",
      "caption": "",
@@ -22658,11 +22610,11 @@
      "h": 338
     },
     {
-     "file": "photos/toyama-oyabe-337/51.jpg",
+     "file": "photos/toyama-oyabe-337/01.jpg",
      "caption": "間取り図（元の掲載のPDF）",
      "plan": true,
-     "w": 1241,
-     "h": 1754
+     "w": 620,
+     "h": 526
     }
    ]
   },
@@ -22670,20 +22622,6 @@
    "credit": "写真：小矢部市 空き家情報バンクの物件資料",
    "credit_url": "https://www.city.oyabe.toyama.jp/_res/projects/default_project/_page_/001/004/072/no.108.pdf",
    "images": [
-    {
-     "file": "photos/toyama-oyabe-108/01.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 1028,
-     "h": 626
-    },
-    {
-     "file": "photos/toyama-oyabe-108/02.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 677,
-     "h": 866
-    },
     {
      "file": "photos/toyama-oyabe-108/03.jpg",
      "caption": "",
@@ -22727,11 +22665,11 @@
      "h": 293
     },
     {
-     "file": "photos/toyama-oyabe-108/51.jpg",
+     "file": "photos/toyama-oyabe-108/02.jpg",
      "caption": "間取り図（元の掲載のPDF）",
      "plan": true,
-     "w": 1241,
-     "h": 1755
+     "w": 677,
+     "h": 866
     }
    ]
   },
