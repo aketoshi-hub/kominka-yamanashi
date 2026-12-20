@@ -81,6 +81,9 @@ SITES = {
     "ng_mitsuke": (["https://sumai-mitsuke.com/house/", "https://sumai-mitsuke.com/house/s70/", "https://sumai-mitsuke.com/"], r"sumai-mitsuke\.com/(house|akiya)/?(page/\d+/?)?$", r"(?i)sumai-mitsuke\.com/house/[^/]*s-?70/?$"),
     "ng_ojiya": (["https://www.city.ojiya.niigata.jp/site/iju/akiyabank.html"], r"/site/iju/akiyabank[\w-]*\.html$", r"\.pdf$"),
     "ng_mitsuke2": (["https://sumai-mitsuke.com/houselist/"], r"sumai-mitsuke\.com/houselist/?(page/\d+/?)?(\?.*)?$", r"(?i)sumai-mitsuke\.com/(house/[^/]*s-?70/?|wp-content/uploads/.*\.(pdf|jpe?g|png))$"),
+    # 富山・石川（12/20）
+    "tm_seed": (["https://www.pref.toyama.jp/documents/21015/20240901support.pdf", "https://www.chisou.go.jp/iikamo/search/area16.html"], r"^$", r"^$"),
+    "is_komatsu": (["https://www.city.komatsu.lg.jp/material/files/group/21/AkiyaBank20260514.pdf"], r"^$", r"^$"),
     "ng_tsubame": (["https://www.city.tsubame.niigata.jp/cgi-bin/recruit.php/3/list"], r"recruit\.php/\d+/list", r"recruit\.php/\d+/detail/\d+"),
     "gf_ena_pdf": (["https://kurashi.enalifebizsupport.jp/akiyabank/24223/", "https://kurashi.enalifebizsupport.jp/akiyabank/882/", "https://kurashi.enalifebizsupport.jp/akiyabank/878/", "https://kurashi.enalifebizsupport.jp/akiyabank/859/"], r"^$", r"/wp-content/uploads/20\d\d/\d\d/[0-9a-f]{32}(-1)?\.pdf$"),
     "gf_hida": (["https://www.city.hida.gifu.jp/site/sumutokonet/list288.html", "https://www.city.hida.gifu.jp/site/sumutokonet/list289.html", "https://www.city.hida.gifu.jp/site/sumutokonet/list290.html"], r"/sumutokonet/list\d+(-\d+)?\.html$", r"/sumutokonet/\d+\.html$"),
@@ -113,7 +116,7 @@ def run(name, cap_list=60, cap_detail=260):
             lists.append({"url": u, "error": str(ex)[:200]}); continue
         finally:
             time.sleep(0.6)
-        lists.append({"url": rec["url"], "body": rec.get("body", "")[:40000 if name.startswith("ng_") else 4000]})
+        lists.append({"url": rec["url"], "body": rec.get("body", "")[:40000]})
         print("list", len(lists), u[:100], flush=True)
         for t, h in links:
             if h in seen or not h.startswith("http"):
