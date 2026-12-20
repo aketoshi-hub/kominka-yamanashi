@@ -14007,8 +14007,8 @@
   "land_note": "上水道・下水道が接続されていない。敷地が広いので引き込みに通常より費用がかかる（市の掲載による）",
   "law": "",
   "checked": "2026-12-20",
-  "lat": null,
-  "lng": null
+  "lat": 36.840313,
+  "lng": 136.992065
  },
  {
   "id": "toyama-himi-525",
@@ -14052,8 +14052,8 @@
   "land_note": "建物内の家具家電は使ってよい（市の掲載による）",
   "law": "",
   "checked": "2026-12-20",
-  "lat": null,
-  "lng": null
+  "lat": 36.860466,
+  "lng": 136.986862
  },
  {
   "id": "toyama-tonami-670",
@@ -14097,8 +14097,8 @@
   "land_note": "平成27年3月ごろから空き家。仲介は小西不動産株式会社 0763-82-0755（市の掲載による）",
   "law": "",
   "checked": "2026-12-20",
-  "lat": null,
-  "lng": null
+  "lat": 36.569954,
+  "lng": 136.986481
  },
  {
   "id": "toyama-tonami-1344",
@@ -14142,8 +14142,8 @@
   "land_note": "住まいとしてだけでなく、地域にも開かれた場所として使ってほしいと所有者が望んでいる（市の掲載による）",
   "law": "",
   "checked": "2026-12-20",
-  "lat": null,
-  "lng": null
+  "lat": 36.621006,
+  "lng": 136.991821
  },
  {
   "id": "toyama-takaoka-542",
@@ -14189,8 +14189,8 @@
   "checked": "2026-12-20",
   "pdf": "https://www.city.takaoka.toyama.jp/material/recruit/1/436/20261202094120031.pdf",
   "list_url": "https://www.city.takaoka.toyama.jp/cgi-bin/recruit.php/1/list",
-  "lat": null,
-  "lng": null
+  "lat": 36.750164,
+  "lng": 137.005249
  },
  {
   "id": "toyama-oyabe-350",
@@ -14236,8 +14236,8 @@
   "checked": "2026-12-20",
   "pdf": "https://www.city.oyabe.toyama.jp/_res/projects/default_project/_page_/001/004/072/350syousai.pdf",
   "list_url": "https://www.city.oyabe.toyama.jp/ijyu/1001572/1003141/1004072.html",
-  "lat": null,
-  "lng": null
+  "lat": 36.666515,
+  "lng": 136.838852
  },
  {
   "id": "toyama-oyabe-337",
@@ -14283,8 +14283,8 @@
   "checked": "2026-12-20",
   "pdf": "https://www.city.oyabe.toyama.jp/_res/projects/default_project/_page_/001/004/072/337.syousai.pdf",
   "list_url": "https://www.city.oyabe.toyama.jp/ijyu/1001572/1003141/1004072.html",
-  "lat": null,
-  "lng": null
+  "lat": 36.620003,
+  "lng": 136.89473
  },
  {
   "id": "toyama-oyabe-108",
@@ -14330,8 +14330,8 @@
   "checked": "2026-12-20",
   "pdf": "https://www.city.oyabe.toyama.jp/_res/projects/default_project/_page_/001/004/072/no.108.pdf",
   "list_url": "https://www.city.oyabe.toyama.jp/ijyu/1001572/1003141/1004072.html",
-  "lat": null,
-  "lng": null
+  "lat": 36.67577,
+  "lng": 136.871948
  },
  {
   "id": "ishikawa-hodatsushimizu-1365",
@@ -14375,8 +14375,8 @@
   "land_note": "下水道未接続で接続工事が必要（100万円以上）。床の全体にへこみがある（県の空き家情報ナビによる）",
   "law": "",
   "checked": "2026-12-20",
-  "lat": null,
-  "lng": null
+  "lat": 36.862045,
+  "lng": 136.788376
  },
  {
   "id": "ishikawa-kahoku-1490",
@@ -14420,7 +14420,7 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-20",
-  "lat": null,
-  "lng": null
+  "lat": 36.766922,
+  "lng": 136.718781
  }
 ]
