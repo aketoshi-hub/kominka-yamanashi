@@ -82,14 +82,14 @@ def fetch_pdf(key, url, limit=14):
     return out
 
 
-def fetch_plan_pages(key, urls, start):
+def fetch_plan_pages(key, urls, start, nums=None):
     """間取り図だけのPDF（長南町の「物件間取り」など）を、ページごと画像にして間取り図として足す。"""
     import fitz
     out, n = [], start
     for u in urls:
         try:
             doc = fitz.open(stream=get(u), filetype="pdf")
-            for page in list(doc)[:4]:
+            for page in ([doc[i] for i in nums if i < len(doc)] if nums else list(doc)[:4]):
                 n += 1
                 size = save(page.get_pixmap(dpi=150).tobytes("png"), OUT / key / f"{n:02d}.jpg", small_ok=True)
                 if size:
@@ -111,7 +111,7 @@ def main():
         try:
             imgs = fetch_pdf(key, s["pdf"]) if s.get("pdf") else fetch_list(key, s["images"])
             if s.get("plan_pages"):
-                imgs += fetch_plan_pages(key, s["plan_pages"], 50)
+                imgs += fetch_plan_pages(key, s["plan_pages"], 50, s.get("plan_page_nums"))
         except Exception as ex:
             print("fail", key, ex, file=sys.stderr)
             imgs = []
