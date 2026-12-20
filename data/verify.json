@@ -3938,5 +3938,139 @@
    "place": true
   },
   "status": "ok"
+ },
+ "toyama-himi-472": {
+  "url": "https://himi-akiya.net/property/8622/",
+  "checked": "2026-12-20 14:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "toyama-himi-525": {
+  "url": "https://himi-akiya.net/property/9896/",
+  "checked": "2026-12-20 14:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "toyama-tonami-670": {
+  "url": "https://www.tonami-life.net/archives/15308",
+  "checked": "2026-12-20 14:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "toyama-tonami-1344": {
+  "url": "https://www.tonami-life.net/archives/15128",
+  "checked": "2026-12-20 14:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "toyama-takaoka-542": {
+  "url": "https://www.city.takaoka.toyama.jp/material/recruit/1/436/20261202094120031.pdf",
+  "checked": "2026-12-20 14:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "toyama-oyabe-350": {
+  "url": "https://www.city.oyabe.toyama.jp/_res/projects/default_project/_page_/001/004/072/350syousai.pdf",
+  "checked": "2026-12-20 14:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "toyama-oyabe-337": {
+  "url": "https://www.city.oyabe.toyama.jp/_res/projects/default_project/_page_/001/004/072/337.syousai.pdf",
+  "checked": "2026-12-20 14:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "toyama-oyabe-108": {
+  "url": "https://www.city.oyabe.toyama.jp/_res/projects/default_project/_page_/001/004/072/no.108.pdf",
+  "checked": "2026-12-20 14:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "ishikawa-hodatsushimizu-1365": {
+  "url": "https://iju.ishikawa.jp/akiya/ak_detail.php?ak_id=1365",
+  "checked": "2026-12-20 14:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "と異なる場合がありますので、実際の状況を必ずご確認ください。 ・随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ・いしかわ「第二のふるさと」推進"
+ },
+ "ishikawa-kahoku-1490": {
+  "url": "https://iju.ishikawa.jp/akiya/ak_detail.php?ak_id=1490",
+  "checked": "2026-12-20 14:12",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "と異なる場合がありますので、実際の状況を必ずご確認ください。 ・随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ・いしかわ「第二のふるさと」推進"
  }
 }
