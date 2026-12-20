@@ -22443,25 +22443,67 @@
    "credit_url": "https://www.city.takaoka.toyama.jp/material/recruit/1/436/20261202094120031.pdf",
    "images": [
     {
-     "file": "photos/toyama-takaoka-542/01.jpg",
-     "caption": "",
+     "file": "photos/toyama-takaoka-542/10.jpg",
+     "caption": "外観",
      "plan": false,
+     "w": 294,
+     "h": 219
+    },
+    {
+     "file": "photos/toyama-takaoka-542/11.jpg",
+     "caption": "1階和室",
+     "plan": false,
+     "w": 294,
+     "h": 219
+    },
+    {
+     "file": "photos/toyama-takaoka-542/12.jpg",
+     "caption": "1階洋室",
+     "plan": false,
+     "w": 294,
+     "h": 219
+    },
+    {
+     "file": "photos/toyama-takaoka-542/13.jpg",
+     "caption": "キッチン",
+     "plan": false,
+     "w": 294,
+     "h": 219
+    },
+    {
+     "file": "photos/toyama-takaoka-542/14.jpg",
+     "caption": "浴室",
+     "plan": false,
+     "w": 237,
+     "h": 315
+    },
+    {
+     "file": "photos/toyama-takaoka-542/15.jpg",
+     "caption": "洗濯機置場",
+     "plan": false,
+     "w": 237,
+     "h": 315
+    },
+    {
+     "file": "photos/toyama-takaoka-542/16.jpg",
+     "caption": "2階和室",
+     "plan": false,
+     "w": 294,
+     "h": 219
+    },
+    {
+     "file": "photos/toyama-takaoka-542/17.jpg",
+     "caption": "前面道路",
+     "plan": false,
+     "w": 294,
+     "h": 219
+    },
+    {
+     "file": "photos/toyama-takaoka-542/01.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
      "w": 903,
      "h": 705
-    },
-    {
-     "file": "photos/toyama-takaoka-542/51.jpg",
-     "caption": "間取り図（元の掲載のPDF）",
-     "plan": true,
-     "w": 1400,
-     "h": 989
-    },
-    {
-     "file": "photos/toyama-takaoka-542/52.jpg",
-     "caption": "間取り図（元の掲載のPDF）",
-     "plan": true,
-     "w": 1400,
-     "h": 989
     }
    ]
   },
