@@ -22438,6 +22438,33 @@
     }
    ]
   },
+  "toyama-takaoka-542": {
+   "credit": "写真：高岡市 空き家情報バンクの物件資料",
+   "credit_url": "https://www.city.takaoka.toyama.jp/material/recruit/1/436/20261202094120031.pdf",
+   "images": [
+    {
+     "file": "photos/toyama-takaoka-542/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 903,
+     "h": 705
+    },
+    {
+     "file": "photos/toyama-takaoka-542/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1400,
+     "h": 989
+    },
+    {
+     "file": "photos/toyama-takaoka-542/52.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1400,
+     "h": 989
+    }
+   ]
+  },
   "toyama-oyabe-350": {
    "credit": "写真：小矢部市 空き家情報バンクの物件資料",
    "credit_url": "https://www.city.oyabe.toyama.jp/_res/projects/default_project/_page_/001/004/072/350syousai.pdf",
