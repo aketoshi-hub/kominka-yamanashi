@@ -13,8 +13,8 @@ for det in d["details"]:
     if not key: continue
     urls = [det["url"]] if det["url"].lower().endswith(".pdf") else []
     for u in det.get("imgs", []) + det.get("links", []) + det.get("pdfs", []):
-        u = u if isinstance(u, str) else u.get("url", "")
-        if u and u not in urls and "noimg" not in u: urls.append(u)
+        u = u if isinstance(u, str) else (u[1] if isinstance(u, list) else u.get("url", ""))
+        if u and u not in urls and "noimg" not in u and "menu_i_" not in u and "150x150" not in u: urls.append(u)
     thumbs = []
     for u in urls:
         try:
