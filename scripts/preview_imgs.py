@@ -9,8 +9,8 @@ d = json.load(open(f"data/raw/banks/{bank}.json"))
 LOG = open(f"data/raw/preview/{bank}.txt", "a")
 UA = {"User-Agent": "Mozilla/5.0"}
 for det in d["details"]:
-    m = re.search(r"/(\d+)/?$", det["url"])
-    if not m or m.group(1) not in ids: continue
+    key = next((i for i in ids if re.search(r"(/|=)" + re.escape(i) + r"(/|\.pdf)?/?$", det["url"]) or det["url"].endswith(i)), None)
+    if not key: continue
     urls = []
     for u in det.get("imgs", []) + det.get("links", []) + det.get("pdfs", []):
         u = u if isinstance(u, str) else u.get("url", "")
@@ -31,7 +31,7 @@ for det in d["details"]:
     W = 360; cols = 4; rows = (len(thumbs)+cols-1)//cols
     sheet = Image.new("RGB", (W*cols, 300*rows), "white"); dr = ImageDraw.Draw(sheet)
     for i, (u, im) in enumerate(thumbs):
-        print(m.group(1), i, im.size, u, file=LOG)
+        print(re.sub(r"\W", "_", key), i, im.size, u, file=LOG)
         im.thumbnail((W-10, 270)); x, y = (i%cols)*W, (i//cols)*300
         sheet.paste(im, (x+5, y+25)); dr.text((x+5, y+5), f"{i} {im.size}", fill="red")
-    sheet.save(f"data/raw/preview/{bank}_{m.group(1)}.jpg", quality=70)
+    sheet.save(f"data/raw/preview/{bank}_{re.sub(r"\W", "_", key)}.jpg", quality=70)
