@@ -11,7 +11,7 @@ UA = {"User-Agent": "Mozilla/5.0"}
 for det in d["details"]:
     key = next((i for i in ids if re.search(r"(/|=)" + re.escape(i) + r"(/|\.pdf)?/?$", det["url"]) or det["url"].endswith(i)), None)
     if not key: continue
-    urls = []
+    urls = [det["url"]] if det["url"].lower().endswith(".pdf") else []
     for u in det.get("imgs", []) + det.get("links", []) + det.get("pdfs", []):
         u = u if isinstance(u, str) else u.get("url", "")
         if u and u not in urls and "noimg" not in u: urls.append(u)
