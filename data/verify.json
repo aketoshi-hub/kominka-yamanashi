@@ -1,7 +1,7 @@
 {
  "hokuto-sudama-anadaira": {
   "url": "https://www.pref.yamanashi.jp/documents/110897/no28.pdf",
-  "checked": "2026-12-14 16:36",
+  "checked": "2026-12-21 06:22",
   "checks": {
    "floor_area": true,
    "land_area": true,
@@ -13,7 +13,7 @@
  },
  "hokuto-hakushu-daigahara": {
   "url": "https://www.pref.yamanashi.jp/documents/110897/1128documents8.pdf",
-  "checked": "2026-12-14 16:36",
+  "checked": "2026-12-21 06:22",
   "checks": {
    "src_no": true,
    "place": false
@@ -22,7 +22,7 @@
  },
  "yamanashi-makioka-murobushi": {
   "url": "https://www.pref.yamanashi.jp/documents/110897/no11.pdf",
-  "checked": "2026-12-14 16:36",
+  "checked": "2026-12-21 06:22",
   "checks": {
    "floor_area": true,
    "land_area": true,
@@ -34,7 +34,7 @@
  },
  "yamanashi-higashi": {
   "url": "https://www.pref.yamanashi.jp/documents/110897/no30.pdf",
-  "checked": "2026-12-14 16:36",
+  "checked": "2026-12-21 06:22",
   "checks": {
    "floor_area": true,
    "land_area": true,
@@ -46,7 +46,7 @@
  },
  "minamialps-doudou": {
   "url": "https://www.pref.yamanashi.jp/documents/110897/no13.pdf",
-  "checked": "2026-12-14 16:36",
+  "checked": "2026-12-21 06:22",
   "checks": {
    "floor_area": true,
    "land_area": true,
@@ -58,7 +58,7 @@
  },
  "tsuru-tokaichiba": {
   "url": "https://www.pref.yamanashi.jp/documents/110897/documents110897no_19.pdf",
-  "checked": "2026-12-14 16:36",
+  "checked": "2026-12-21 06:22",
   "checks": {
    "floor_area": true,
    "land_area": true,
@@ -70,7 +70,7 @@
  },
  "minobu-kubo": {
   "url": "https://www.pref.yamanashi.jp/documents/110897/no21.pdf",
-  "checked": "2026-12-14 16:37",
+  "checked": "2026-12-21 06:22",
   "checks": {
    "floor_area": true,
    "land_area": true,
@@ -82,7 +82,7 @@
  },
  "minobu-tokiwa": {
   "url": "https://www.pref.yamanashi.jp/documents/110897/no29.pdf",
-  "checked": "2026-12-14 16:37",
+  "checked": "2026-12-21 06:22",
   "checks": {
    "floor_area": true,
    "land_area": true,
@@ -94,7 +94,7 @@
  },
  "kai-ryuji": {
   "url": "https://www.pref.yamanashi.jp/documents/110897/no23-1.pdf",
-  "checked": "2026-12-14 16:37",
+  "checked": "2026-12-21 06:22",
   "checks": {
    "floor_area": true,
    "land_area": true,
@@ -106,7 +106,7 @@
  },
  "otsuki-nakahatsukari": {
   "url": "https://www.pref.yamanashi.jp/documents/110897/no32.pdf",
-  "checked": "2026-12-14 16:37",
+  "checked": "2026-12-21 06:22",
   "checks": {
    "floor_area": true,
    "year": true,
@@ -117,7 +117,7 @@
  },
  "nirasaki-kamiyama-takeda": {
   "url": "https://www.pref.yamanashi.jp/documents/110897/no33.pdf",
-  "checked": "2026-12-14 16:37",
+  "checked": "2026-12-21 06:22",
   "checks": {
    "floor_area": true,
    "land_area": true,
@@ -129,7 +129,7 @@
  },
  "hokuto-sudama-omamyuda": {
   "url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/34782.html",
-  "checked": "2026-12-14 16:37",
+  "checked": "2026-12-21 06:22",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -142,7 +142,7 @@
  },
  "hokuto-nagasaka-tsukagawa": {
   "url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/32074.html",
-  "checked": "2026-12-14 16:37",
+  "checked": "2026-12-21 06:22",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -155,7 +155,7 @@
  },
  "hokuto-sudama-higashimuki": {
   "url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/30409.html",
-  "checked": "2026-12-14 16:37",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -167,7 +167,7 @@
  },
  "hokuto-akeno-kamite": {
   "url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/28020.html",
-  "checked": "2026-12-14 16:37",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -180,7 +180,7 @@
  },
  "hokuto-sudama-hishi": {
   "url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/33280.html",
-  "checked": "2026-12-14 16:37",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -192,7 +192,7 @@
  },
  "hokuto-mukawa-mibuki": {
   "url": "https://www.city.hokuto.yamanashi.jp/teijyu_ijyu/bank/bukkenn/33442.html",
-  "checked": "2026-12-14 16:37",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -205,20 +205,13 @@
  },
  "minobu-seto": {
   "url": "https://www.town.minobu.lg.jp/akiya/ijyu/10838.html",
-  "checked": "2026-12-14 16:37",
-  "checks": {
-   "price": true,
-   "floor_area": true,
-   "land_area": true,
-   "year": true,
-   "src_no": true,
-   "place": true
-  },
-  "status": "ok"
+  "checked": "2026-12-21 06:23",
+  "status": "gone",
+  "error": "HTTP 404"
  },
  "nagano-419677": {
   "url": "https://rakuen-akiya.jp/bukken/419677/",
-  "checked": "2026-12-14 16:37",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -231,7 +224,7 @@
  },
  "nagano-434505": {
   "url": "https://rakuen-akiya.jp/bukken/434505/",
-  "checked": "2026-12-14 16:37",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -244,7 +237,7 @@
  },
  "nagano-428258": {
   "url": "https://rakuen-akiya.jp/bukken/428258/",
-  "checked": "2026-12-14 16:37",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -257,7 +250,7 @@
  },
  "nagano-418012": {
   "url": "https://rakuen-akiya.jp/bukken/418012/",
-  "checked": "2026-12-14 16:37",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -270,7 +263,7 @@
  },
  "nagano-459119": {
   "url": "https://rakuen-akiya.jp/bukken/459119/",
-  "checked": "2026-12-14 16:37",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -283,7 +276,7 @@
  },
  "nagano-459852": {
   "url": "https://rakuen-akiya.jp/bukken/459852/",
-  "checked": "2026-12-14 16:37",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -296,7 +289,7 @@
  },
  "nagano-459513": {
   "url": "https://rakuen-akiya.jp/bukken/459513/",
-  "checked": "2026-12-14 16:37",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -309,7 +302,7 @@
  },
  "nagano-441806": {
   "url": "https://rakuen-akiya.jp/bukken/441806/",
-  "checked": "2026-12-14 16:37",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -321,7 +314,7 @@
  },
  "nagano-421648": {
   "url": "https://rakuen-akiya.jp/bukken/421648/",
-  "checked": "2026-12-14 16:37",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -333,7 +326,7 @@
  },
  "nagano-437604": {
   "url": "https://rakuen-akiya.jp/bukken/437604/",
-  "checked": "2026-12-14 16:38",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -345,7 +338,7 @@
  },
  "nagano-454772": {
   "url": "https://rakuen-akiya.jp/bukken/454772/",
-  "checked": "2026-12-14 16:38",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -357,7 +350,7 @@
  },
  "nagano-448825": {
   "url": "https://rakuen-akiya.jp/bukken/448825/",
-  "checked": "2026-12-14 16:38",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -369,7 +362,7 @@
  },
  "nagano-435118": {
   "url": "https://rakuen-akiya.jp/bukken/435118/",
-  "checked": "2026-12-14 16:38",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -381,7 +374,7 @@
  },
  "nagano-439442": {
   "url": "https://rakuen-akiya.jp/bukken/439442/",
-  "checked": "2026-12-14 16:38",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -393,7 +386,7 @@
  },
  "nagano-457215": {
   "url": "https://rakuen-akiya.jp/bukken/457215/",
-  "checked": "2026-12-14 16:38",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -406,7 +399,7 @@
  },
  "nagano-452597": {
   "url": "https://rakuen-akiya.jp/bukken/452597/",
-  "checked": "2026-12-14 16:38",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -418,7 +411,7 @@
  },
  "nagano-416466": {
   "url": "https://rakuen-akiya.jp/bukken/416466/",
-  "checked": "2026-12-14 16:38",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -430,7 +423,7 @@
  },
  "nagano-454002": {
   "url": "https://rakuen-akiya.jp/bukken/454002/",
-  "checked": "2026-12-14 16:38",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -443,7 +436,7 @@
  },
  "nagano-431312": {
   "url": "https://rakuen-akiya.jp/bukken/431312/",
-  "checked": "2026-12-14 16:38",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -456,7 +449,7 @@
  },
  "nagano-420389": {
   "url": "https://rakuen-akiya.jp/bukken/420389/",
-  "checked": "2026-12-14 16:38",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -469,7 +462,7 @@
  },
  "nagano-435486": {
   "url": "https://rakuen-akiya.jp/bukken/435486/",
-  "checked": "2026-12-14 16:38",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -482,7 +475,7 @@
  },
  "nagano-455361": {
   "url": "https://rakuen-akiya.jp/bukken/455361/",
-  "checked": "2026-12-14 16:38",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": false,
    "floor_area": false,
@@ -497,7 +490,7 @@
  },
  "nagano-450771": {
   "url": "https://rakuen-akiya.jp/bukken/450771/",
-  "checked": "2026-12-14 16:38",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -510,7 +503,7 @@
  },
  "nagano-432631": {
   "url": "https://rakuen-akiya.jp/bukken/432631/",
-  "checked": "2026-12-14 16:38",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -522,7 +515,7 @@
  },
  "nagano-454643": {
   "url": "https://rakuen-akiya.jp/bukken/454643/",
-  "checked": "2026-12-14 16:38",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -534,7 +527,7 @@
  },
  "nagano-456778": {
   "url": "https://rakuen-akiya.jp/bukken/456778/",
-  "checked": "2026-12-14 16:38",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -546,7 +539,7 @@
  },
  "nagano-441825": {
   "url": "https://rakuen-akiya.jp/bukken/441825/",
-  "checked": "2026-12-14 16:38",
+  "checked": "2026-12-21 06:23",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -558,7 +551,7 @@
  },
  "nagano-431937": {
   "url": "https://rakuen-akiya.jp/bukken/431937/",
-  "checked": "2026-12-14 16:38",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -570,7 +563,7 @@
  },
  "nagano-458076": {
   "url": "https://rakuen-akiya.jp/bukken/458076/",
-  "checked": "2026-12-14 16:38",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -582,7 +575,7 @@
  },
  "nagano-384706": {
   "url": "https://rakuen-akiya.jp/bukken/384706/",
-  "checked": "2026-12-14 16:38",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -594,7 +587,7 @@
  },
  "nagano-399005": {
   "url": "https://rakuen-akiya.jp/bukken/399005/",
-  "checked": "2026-12-14 16:38",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -606,7 +599,7 @@
  },
  "nagano-459705": {
   "url": "https://rakuen-akiya.jp/bukken/459705/",
-  "checked": "2026-12-14 16:38",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -618,7 +611,7 @@
  },
  "nagano-418106": {
   "url": "https://rakuen-akiya.jp/bukken/418106/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -630,7 +623,7 @@
  },
  "nagano-460431": {
   "url": "https://rakuen-akiya.jp/bukken/460431/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -642,7 +635,7 @@
  },
  "kyoto-ca0470": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_37740-2-2/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -654,7 +647,7 @@
  },
  "kyoto-ca0659": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_45521-5/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -666,7 +659,7 @@
  },
  "kyoto-ca0159": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/ca0159-2/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -678,7 +671,7 @@
  },
  "kyoto-ca0653": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_49708-2-2/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -690,7 +683,7 @@
  },
  "kyoto-ca0654": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_41811-2/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -702,7 +695,7 @@
  },
  "kyoto-ca0552": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_44710-2/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -714,7 +707,7 @@
  },
  "kyoto-ca0521": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_45521-2/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -726,7 +719,7 @@
  },
  "kyoto-ca0513": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_49715-2/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -738,7 +731,7 @@
  },
  "kyoto-ca0665": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_41353-3-3-3/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -750,7 +743,7 @@
  },
  "kyoto-ca0574": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/ca0320-2-2-2-2/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -762,7 +755,7 @@
  },
  "kyoto-ca0566": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/ca0271-2-2/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -774,7 +767,7 @@
  },
  "kyoto-ba0839": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/t-654/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -786,7 +779,7 @@
  },
  "kyoto-ba0834": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/t-589/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -798,7 +791,7 @@
  },
  "kyoto-ba0810": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/tk-113/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -810,7 +803,7 @@
  },
  "kyoto-ba0814": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/t-620/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -822,7 +815,7 @@
  },
  "kyoto-ba0791": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/t-628/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -834,7 +827,7 @@
  },
  "kyoto-ba0778": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/t-602/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -846,7 +839,7 @@
  },
  "kyoto-ba0794": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/t-623/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -858,7 +851,7 @@
  },
  "kyoto-ba0797": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/t-629/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -870,7 +863,7 @@
  },
  "kyoto-ba0747": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/t-595/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -882,7 +875,7 @@
  },
  "kyoto-ba0611": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_45334/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -894,7 +887,7 @@
  },
  "kyoto-ca0635": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_56902/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -906,7 +899,7 @@
  },
  "kyoto-ca0629": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_56707/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -918,7 +911,7 @@
  },
  "kyoto-ca0587": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_54637/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -930,7 +923,7 @@
  },
  "kyoto-ca0624": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_56583/",
-  "checked": "2026-12-14 16:39",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -942,7 +935,7 @@
  },
  "kyoto-aa0497": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_58463/",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:24",
   "checks": {
    "price": true,
    "land_area": true,
@@ -953,7 +946,7 @@
  },
  "kyoto-aa0495": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_58330/",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -965,7 +958,7 @@
  },
  "kyoto-aa0471": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_57057-2/",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -977,7 +970,7 @@
  },
  "kyoto-aa0465": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/56871/",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -989,7 +982,7 @@
  },
  "kyoto-aa0526": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_59354/",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1001,7 +994,7 @@
  },
  "kyoto-aa0458": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_56640/",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1013,7 +1006,7 @@
  },
  "kyoto-aa0405": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_46880-2-2-2-2-2-2-2-5-8-2-11/",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1025,7 +1018,7 @@
  },
  "kyoto-ca0590": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/42414-2-2/",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1037,7 +1030,7 @@
  },
  "kyoto-ba0562": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_44044/",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1049,7 +1042,7 @@
  },
  "kyoto-ba0621": {
   "url": "https://www.kyoto-iju.jp/akiya_bank/akiya_bank_44485-2-2-2-2-2/",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1061,7 +1054,7 @@
  },
  "tokyo-hinohara-32": {
   "url": "https://www.vill.hinohara.tokyo.jp/cmsfiles/contents/0000000/581/oozawa32-3.pdf",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1073,7 +1066,7 @@
  },
  "tokyo-hinohara-31": {
   "url": "https://www.vill.hinohara.tokyo.jp/cmsfiles/contents/0000000/581/shimomotogou31-2.pdf",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1086,13 +1079,13 @@
  },
  "tokyo-hinohara-19": {
   "url": "https://www.vill.hinohara.tokyo.jp/cmsfiles/contents/0000000/581/mitsugou19.pdf",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "status": "gone",
   "error": "HTTP 404"
  },
  "shizuoka-ikawa10": {
   "url": "https://www.city.shizuoka.lg.jp/documents/51152/ikawa10_buken.pdf",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1105,7 +1098,7 @@
  },
  "shizuoka-ikawa13": {
   "url": "https://www.city.shizuoka.lg.jp/documents/51152/ikawa13_bukenjoho.pdf",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1117,7 +1110,7 @@
  },
  "shizuoka-tamakawa31": {
   "url": "https://www.city.shizuoka.lg.jp/documents/51152/tamakawa31_bukenjoho.pdf",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1130,7 +1123,7 @@
  },
  "shizuoka-okawa5": {
   "url": "https://www.city.shizuoka.lg.jp/documents/51152/okawa5_bukkenjoho.pdf",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1142,7 +1135,7 @@
  },
  "shizuoka-okawa7": {
   "url": "https://www.city.shizuoka.lg.jp/documents/51152/86f46ac0f1c546510a0d5417850908c756e8b820.pdf",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1155,7 +1148,7 @@
  },
  "shizuoka-okawa8": {
   "url": "https://www.city.shizuoka.lg.jp/documents/51152/70ee706051bca40b59f768128bb0f157f9bb4142.pdf",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1168,7 +1161,7 @@
  },
  "shizuoka-okochi1": {
   "url": "https://www.city.shizuoka.lg.jp/documents/51152/84db34a12c4ff0e1f68dfd391fc1620194cbead7.pdf",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1181,7 +1174,7 @@
  },
  "shizuoka-sonota33": {
   "url": "https://www.city.shizuoka.lg.jp/documents/51152/sonota33_bukkenjoho.pdf",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1194,19 +1187,13 @@
  },
  "shizuoka-mori-130": {
   "url": "https://www.town.morimachi.shizuoka.jp/material/files/group/10/130_tanoubukkennsyousai.pdf",
-  "checked": "2026-12-14 16:40",
-  "checks": {
-   "floor_area": true,
-   "land_area": true,
-   "year": true,
-   "src_no": true,
-   "place": true
-  },
-  "status": "ok"
+  "checked": "2026-12-21 06:25",
+  "status": "gone",
+  "error": "HTTP 404"
  },
  "shizuoka-matsuzaki-160": {
   "url": "https://izu-iju.jp/sell/3972/",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1219,7 +1206,7 @@
  },
  "shizuoka-matsuzaki-159": {
   "url": "https://izu-iju.jp/sell/3961/",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1232,7 +1219,7 @@
  },
  "shizuoka-matsuzaki-105": {
   "url": "https://izu-iju.jp/sell/2707/",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1245,7 +1232,7 @@
  },
  "shizuoka-matsuzaki-133": {
   "url": "https://izu-iju.jp/sell/542/",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1258,7 +1245,7 @@
  },
  "saitama-hanno-s6-13": {
   "url": "https://www.city.hanno.lg.jp/material/files/group/36/S6-13.pdf",
-  "checked": "2026-12-14 16:40",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1270,7 +1257,7 @@
  },
  "saitama-hanno-s5-19": {
   "url": "https://www.city.hanno.lg.jp/material/files/group/36/S5-19_.pdf",
-  "checked": "2026-12-14 16:41",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1282,7 +1269,7 @@
  },
  "saitama-chichibu-25132": {
   "url": "https://chichibuakiyabank.com/property/25132",
-  "checked": "2026-12-14 16:41",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1294,7 +1281,7 @@
  },
  "saitama-chichibu-19669": {
   "url": "https://chichibuakiyabank.com/property/19669",
-  "checked": "2026-12-14 16:41",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1306,7 +1293,7 @@
  },
  "saitama-chichibu-21970": {
   "url": "https://chichibuakiyabank.com/property/21970",
-  "checked": "2026-12-14 16:41",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1318,7 +1305,7 @@
  },
  "saitama-chichibu-23175": {
   "url": "https://chichibuakiyabank.com/property/23175",
-  "checked": "2026-12-14 16:41",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1331,7 +1318,7 @@
  },
  "aichi-toyota-asahi-123": {
   "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/004/asahi123-gai.pdf",
-  "checked": "2026-12-14 16:41",
+  "checked": "2026-12-21 06:25",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1344,7 +1331,7 @@
  },
  "aichi-toyota-asahi-126": {
   "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/004/asahi126-gai.pdf",
-  "checked": "2026-12-14 16:41",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1357,7 +1344,7 @@
  },
  "aichi-toyota-asahi-122": {
   "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/004/asahi122-gai.pdf",
-  "checked": "2026-12-14 16:41",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1370,7 +1357,7 @@
  },
  "aichi-toyota-asahi-125": {
   "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/004/asahi125-gai.pdf",
-  "checked": "2026-12-14 16:41",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1383,7 +1370,7 @@
  },
  "aichi-toyota-asahi-20": {
   "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/004/asahi20sai-gai.pdf",
-  "checked": "2026-12-14 16:41",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1396,7 +1383,7 @@
  },
  "aichi-toyota-asuke-99": {
   "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/005/asuke-99gai.pdf",
-  "checked": "2026-12-14 16:41",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1408,7 +1395,7 @@
  },
  "aichi-toyota-asuke-120": {
   "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/005/asuke120-gai.pdf",
-  "checked": "2026-12-14 16:41",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1421,7 +1408,7 @@
  },
  "aichi-toyota-inabu-91": {
   "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/006/inabu91-gai.pdf",
-  "checked": "2026-12-14 16:41",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1434,7 +1421,7 @@
  },
  "aichi-toyota-inabu-73": {
   "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/006/inabu-72gai1224.pdf",
-  "checked": "2026-12-14 16:41",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "floor_area": true,
    "land_area": true,
@@ -1446,7 +1433,7 @@
  },
  "aichi-toyota-obara-90": {
   "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/007/obara90-gai.pdf",
-  "checked": "2026-12-14 16:41",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1458,7 +1445,7 @@
  },
  "aichi-toyota-obara-72": {
   "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/007/obara72-gaiyou2.pdf",
-  "checked": "2026-12-14 16:41",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1470,7 +1457,7 @@
  },
  "aichi-toyota-obara-74": {
   "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/007/obara74-gaicolor.pdf",
-  "checked": "2026-12-14 16:41",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1482,7 +1469,7 @@
  },
  "aichi-toyota-obara-14": {
   "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/007/obara-14-butsu.pdf",
-  "checked": "2026-12-14 16:41",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1494,7 +1481,7 @@
  },
  "aichi-toyota-shimoyama-65": {
   "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/008/simoyama65-gai.pdf",
-  "checked": "2026-12-14 16:41",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1507,7 +1494,7 @@
  },
  "aichi-toyota-shimoyama-50": {
   "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/008/simoyama50gaihennkou.pdf",
-  "checked": "2026-12-14 16:41",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1520,7 +1507,7 @@
  },
  "aichi-toyota-sanage-12": {
   "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/009/sanage12-gai.pdf",
-  "checked": "2026-12-14 16:41",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1533,7 +1520,7 @@
  },
  "aichi-toyota-matsudaira-21": {
   "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/010/matsu-21gai2.pdf",
-  "checked": "2026-12-14 16:41",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1546,7 +1533,7 @@
  },
  "aichi-toyota-fujioka-5": {
   "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/028/012/hujioka5-syuuseigai.pdf",
-  "checked": "2026-12-14 16:41",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1559,7 +1546,7 @@
  },
  "hiroshima-takehara-219": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cmx43n6w40w30cvt1ikm7q77l",
-  "checked": "2026-12-14 16:42",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1574,7 +1561,7 @@
  },
  "hiroshima-hatsukaichi-r4b-15": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cm8sbdz7w01ol3dukr09dunoz",
-  "checked": "2026-12-14 16:42",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1589,7 +1576,7 @@
  },
  "hiroshima-miyoshi-284": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cmweoexu004sycvt1fm15wwsi",
-  "checked": "2026-12-14 16:42",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1604,7 +1591,7 @@
  },
  "hiroshima-akitakata-686": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cmx5itgvt0xpdcvt1chzs7u9y",
-  "checked": "2026-12-14 16:42",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1619,7 +1606,7 @@
  },
  "hiroshima-miyoshi-286": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cmwletsn10ayxcvt12thre1m8",
-  "checked": "2026-12-14 16:42",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1634,7 +1621,7 @@
  },
  "hiroshima-akitakata-666": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cmsy6o0at0ma7hdtu3fll4gxn",
-  "checked": "2026-12-14 16:42",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1649,7 +1636,7 @@
  },
  "hiroshima-mihara-325": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cmgsyk0a0069i1oqbikg5ud2l",
-  "checked": "2026-12-14 16:42",
+  "checked": "2026-12-21 06:26",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1664,7 +1651,7 @@
  },
  "hiroshima-kitahiroshima-369": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cmu0tfn830moi451s573mxlaw",
-  "checked": "2026-12-14 16:42",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1679,7 +1666,7 @@
  },
  "hiroshima-takehara-225": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cmvyo2y590f2avn90jjiaoo1w",
-  "checked": "2026-12-14 16:42",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1694,7 +1681,7 @@
  },
  "hiroshima-miyoshi-233": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cme0xedtn00p2r1y2y3d07lz5",
-  "checked": "2026-12-14 16:42",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1709,7 +1696,7 @@
  },
  "hiroshima-miyoshi-261": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cmla4p43u0ffzdccrjeyubak5",
-  "checked": "2026-12-14 16:42",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1724,7 +1711,7 @@
  },
  "hiroshima-kitahiroshima-568": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cmu27o76s0oe8451s42689iju",
-  "checked": "2026-12-14 16:42",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1739,7 +1726,7 @@
  },
  "hiroshima-mihara-335": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cmgt0hgdq06du1oqb6s7yzgn3",
-  "checked": "2026-12-14 16:42",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": false,
    "floor_area": true,
@@ -1754,7 +1741,7 @@
  },
  "hiroshima-higashihiroshima-b26-017": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cmttmiopo0ebc451s36xkx1t8",
-  "checked": "2026-12-14 16:42",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1769,7 +1756,7 @@
  },
  "hiroshima-mihara-315": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cmgsx3ltw067h1oqbwi8aafxl",
-  "checked": "2026-12-14 16:42",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1784,7 +1771,7 @@
  },
  "hiroshima-kitahiroshima-559": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cmritknrg0eak12b80kb9e8ch",
-  "checked": "2026-12-14 16:42",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1799,7 +1786,7 @@
  },
  "hiroshima-kitahiroshima-541": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cmpdje9jk0gnf743rknen8end",
-  "checked": "2026-12-14 16:42",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1814,7 +1801,7 @@
  },
  "hiroshima-kitahiroshima-558": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cmro79w8p0jul12b8v00ia36m",
-  "checked": "2026-12-14 16:42",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1829,7 +1816,7 @@
  },
  "hiroshima-miyoshi-168": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cmqeqj6h90hl542ymexxyu78u",
-  "checked": "2026-12-14 16:42",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1844,7 +1831,7 @@
  },
  "hiroshima-kitahiroshima-516": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cmo29k66k0jj3x3cjy9kpyzn7",
-  "checked": "2026-12-14 16:42",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1859,7 +1846,7 @@
  },
  "hiroshima-miyoshi-276": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cmow8v3ji1ilzx3cjtxm98eu2",
-  "checked": "2026-12-14 16:42",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1874,7 +1861,7 @@
  },
  "hiroshima-miyoshi-240": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cme0xppgp00rbr1y2ofyf9o5q",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1889,7 +1876,7 @@
  },
  "hiroshima-miyoshi-190": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cm8sb51um00lb3duk94d5b4ax",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1904,7 +1891,7 @@
  },
  "hiroshima-miyoshi-215": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cm8sb0j1500373dukmi5vib5c",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1919,7 +1906,7 @@
  },
  "hiroshima-sera-6-12": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cmmub3imj0nbms5w8j4bu56mg",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1934,7 +1921,7 @@
  },
  "hiroshima-kitahiroshima-527": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cmk4r95mk0fh056crlo03hhah",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1949,7 +1936,7 @@
  },
  "hiroshima-kitahiroshima-496": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cmeap83zz04benyz76mpn3rth",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1964,7 +1951,7 @@
  },
  "hiroshima-akitakata-116": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cm8sbkh3k02oy3dukmgw8hy5b",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1979,7 +1966,7 @@
  },
  "hiroshima-takehara-131": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cm8sbjb5f029c3duk8z7jhhd6",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -1993,7 +1980,7 @@
  },
  "hiroshima-akiota-334": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cm8sbcgnb01iy3dukxttgs8up",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2008,7 +1995,7 @@
  },
  "hiroshima-takehara-169": {
   "url": "https://minto-hiroshima.jp/akiya/details/?id=cm8sbagbr01c43dukdzetvcwp",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2023,7 +2010,7 @@
  },
  "hokkaido-mashike-110": {
   "url": "https://www.hokkaido-akiya.com/detail?id=110",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:27",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2035,7 +2022,7 @@
  },
  "hokkaido-otofuke-3059": {
   "url": "https://www.hokkaido-akiya.com/detail?id=3059",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2048,7 +2035,7 @@
  },
  "okayama-takahashi-267": {
   "url": "https://takahashi-akiyabank.com/bank/267/",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2061,7 +2048,7 @@
  },
  "okayama-takahashi-733": {
   "url": "https://takahashi-akiyabank.com/bank/733/",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2074,7 +2061,7 @@
  },
  "okayama-takahashi-739": {
   "url": "https://takahashi-akiyabank.com/bank/739/",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2087,7 +2074,7 @@
  },
  "okayama-takahashi-488": {
   "url": "https://takahashi-akiyabank.com/bank/488-2/",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2099,7 +2086,7 @@
  },
  "okayama-takahashi-720": {
   "url": "https://takahashi-akiyabank.com/bank/720/",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2112,19 +2099,19 @@
  },
  "okayama-takahashi-736": {
   "url": "https://takahashi-akiyabank.com/bank/736/",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:28",
   "checks": {
-   "price": true,
+   "price": false,
    "floor_area": true,
    "land_area": true,
    "src_no": true,
    "place": true
   },
-  "status": "ok"
+  "status": "mismatch"
  },
  "okayama-takahashi-687": {
   "url": "https://takahashi-akiyabank.com/bank/687/",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2137,7 +2124,7 @@
  },
  "okayama-takahashi-510": {
   "url": "https://takahashi-akiyabank.com/bank/510/",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2149,7 +2136,7 @@
  },
  "okayama-takahashi-484": {
   "url": "https://takahashi-akiyabank.com/bank/484/",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2162,7 +2149,7 @@
  },
  "okayama-takahashi-678": {
   "url": "https://takahashi-akiyabank.com/bank/678/",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2174,7 +2161,7 @@
  },
  "okayama-takahashi-662": {
   "url": "https://takahashi-akiyabank.com/bank/662/",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2187,7 +2174,7 @@
  },
  "okayama-takahashi-594": {
   "url": "https://takahashi-akiyabank.com/bank/594/",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2200,7 +2187,7 @@
  },
  "okayama-takahashi-565": {
   "url": "https://takahashi-akiyabank.com/bank/565/",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2213,7 +2200,7 @@
  },
  "okayama-takahashi-627": {
   "url": "https://takahashi-akiyabank.com/bank/627/",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2226,7 +2213,7 @@
  },
  "okayama-misaki-my049": {
   "url": "https://misaki-akiyabank.com/bank/my049/",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2239,7 +2226,7 @@
  },
  "okayama-misaki-my042": {
   "url": "https://misaki-akiyabank.com/bank/my042/",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2252,7 +2239,7 @@
  },
  "okayama-misaki-ma013": {
   "url": "https://misaki-akiyabank.com/bank/ma013/",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "land_area": true,
@@ -2264,7 +2251,7 @@
  },
  "okayama-misaki-my041": {
   "url": "https://misaki-akiyabank.com/bank/my041/",
-  "checked": "2026-12-14 16:43",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2277,7 +2264,7 @@
  },
  "okayama-misaki-mc043": {
   "url": "https://misaki-akiyabank.com/bank/mc043/",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2290,7 +2277,7 @@
  },
  "okayama-misaki-mc041": {
   "url": "https://misaki-akiyabank.com/bank/mc041/",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2303,7 +2290,7 @@
  },
  "nara-uda-ud88": {
   "url": "https://udacity-akiyabank.com/bank/88/",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2316,7 +2303,7 @@
  },
  "nara-uda-ud82": {
   "url": "https://udacity-akiyabank.com/bank/ud%e2%97%8b%e2%97%8b/",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2328,7 +2315,7 @@
  },
  "nara-uda-ud50": {
   "url": "https://udacity-akiyabank.com/bank/ud50/",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2340,7 +2327,7 @@
  },
  "nara-shimoichi-si60": {
   "url": "https://shimoichi-akiyabank.com/bank/si60/",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2352,7 +2339,7 @@
  },
  "nara-shimoichi-si72": {
   "url": "https://shimoichi-akiyabank.com/bank/si72/",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2364,7 +2351,7 @@
  },
  "nara-shimoichi-si57": {
   "url": "https://shimoichi-akiyabank.com/bank/si57/",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "year": true,
@@ -2375,7 +2362,7 @@
  },
  "nara-tenkawa-t35": {
   "url": "https://tenkawa-akiyabank.com/bank/t35/",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2387,7 +2374,7 @@
  },
  "nara-yamazoe-ya59": {
   "url": "https://yamazoe-akiyabank.com/bank/ya59/",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2399,7 +2386,7 @@
  },
  "nara-gojo-gj51": {
   "url": "https://gojocity-akiyabank.com/bank/gj51/",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2411,7 +2398,7 @@
  },
  "nara-yamatokoriyama-yk21": {
   "url": "https://yamatokoriyama-akiyabank.com/bank/yk21/",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2423,7 +2410,7 @@
  },
  "okayama-kumenan-185": {
   "url": "https://www.town.kumenan.lg.jp/iju/property/185.html",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2436,7 +2423,7 @@
  },
  "okayama-kumenan-176": {
   "url": "https://www.town.kumenan.lg.jp/iju/property/176.html",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2449,7 +2436,7 @@
  },
  "okayama-kumenan-015": {
   "url": "https://www.town.kumenan.lg.jp/iju/property/015.html",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2462,7 +2449,7 @@
  },
  "okayama-kumenan-174": {
   "url": "https://www.town.kumenan.lg.jp/iju/property/174.html",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2475,7 +2462,7 @@
  },
  "okayama-kumenan-145": {
   "url": "https://www.town.kumenan.lg.jp/iju/property/145.html",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:28",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2488,7 +2475,7 @@
  },
  "okayama-kumenan-169": {
   "url": "https://www.town.kumenan.lg.jp/iju/property/169.html",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2501,7 +2488,7 @@
  },
  "okayama-kumenan-166": {
   "url": "https://www.town.kumenan.lg.jp/iju/property/166.html",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2514,7 +2501,7 @@
  },
  "okayama-kumenan-162": {
   "url": "https://www.town.kumenan.lg.jp/iju/property/162.html",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2527,7 +2514,7 @@
  },
  "okayama-ibara-b0317": {
   "url": "https://ibaragurashi.jp/house-detail/akiya/eb34cd74ee04e0e9434d9044b09ef8d5454042a3.html",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "price": true,
    "year": true,
@@ -2538,7 +2525,7 @@
  },
  "okayama-ibara-b0226": {
   "url": "https://ibaragurashi.jp/house-detail/akiya/B0226.html",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "price": true,
    "year": true,
@@ -2549,7 +2536,7 @@
  },
  "okayama-ibara-b0190": {
   "url": "https://ibaragurashi.jp/house-detail/akiya/B0190.html",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "price": true,
    "year": true,
@@ -2560,7 +2547,7 @@
  },
  "okayama-ibara-b0313": {
   "url": "https://ibaragurashi.jp/house-detail/akiya/8011e16133fb1046f34299257ecbb3e0d6a62c71.html",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "price": true,
    "year": true,
@@ -2571,7 +2558,7 @@
  },
  "okayama-ibara-b0312": {
   "url": "https://ibaragurashi.jp/house-detail/akiya/ada0141c19d93757c9d61753330d9406fcd8ea79.html",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "year": true,
    "src_no": true,
@@ -2581,7 +2568,7 @@
  },
  "okayama-ibara-b0309": {
   "url": "https://ibaragurashi.jp/house-detail/akiya/4f8b68bdf8a890e615f2d5c4d17e92bddf7f546b.html",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "price": true,
    "src_no": true,
@@ -2591,7 +2578,7 @@
  },
  "okayama-ibara-b0186": {
   "url": "https://ibaragurashi.jp/house-detail/akiya/B0186.html",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "price": true,
    "year": true,
@@ -2602,7 +2589,7 @@
  },
  "okayama-ibara-b0239": {
   "url": "https://ibaragurashi.jp/house-detail/akiya/B0239.html",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "price": true,
    "year": true,
@@ -2613,7 +2600,7 @@
  },
  "okayama-ibara-b0263": {
   "url": "https://ibaragurashi.jp/house-detail/akiya/B0263.html",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "price": true,
    "year": true,
@@ -2624,7 +2611,7 @@
  },
  "okayama-ibara-b0259": {
   "url": "https://ibaragurashi.jp/house-detail/akiya/B0259.html",
-  "checked": "2026-12-14 16:44",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "price": true,
    "year": true,
@@ -2635,7 +2622,7 @@
  },
  "osaka-yao-1-005": {
   "url": "https://www.city.yao.osaka.jp/_res/projects/default_project/_page_/001/023/130/1-005.pdf",
-  "checked": "2026-12-14 16:45",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2646,7 +2633,7 @@
  },
  "chiba-kamogawa-32313": {
   "url": "https://www.city.kamogawa.lg.jp/site/iju/32313.html",
-  "checked": "2026-12-14 16:45",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2659,7 +2646,7 @@
  },
  "chiba-kamogawa-29283": {
   "url": "https://www.city.kamogawa.lg.jp/site/iju/29283.html",
-  "checked": "2026-12-14 16:45",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "floor_area": true,
    "land_area": true,
@@ -2670,7 +2657,7 @@
  },
  "chiba-minamiboso-152": {
   "url": "https://www.minamibosocity-iju.jp/vacant/4138/",
-  "checked": "2026-12-14 16:45",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2683,7 +2670,7 @@
  },
  "chiba-chonan-80": {
   "url": "https://www.town.chonan.chiba.jp/wp-content/uploads/2022/04/e0af721f5de3e16bee0db2086dc94627.pdf",
-  "checked": "2026-12-14 16:45",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2695,7 +2682,7 @@
  },
  "chiba-chonan-82": {
   "url": "https://www.town.chonan.chiba.jp/wp-content/uploads/2026/05/39239bd1ab04d910fe34e2ddcdf2dfbe.pdf",
-  "checked": "2026-12-14 16:45",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2707,7 +2694,7 @@
  },
  "gunma-nanmoku-096": {
   "url": "https://nanmoku.org/blog/2026/10/23/%e3%80%90no-096%e3%80%91%e3%81%93%e3%82%8c%e3%81%9e%e9%a4%8a%e8%9a%95%e8%be%b2%e5%ae%b6%e3%80%82%e7%9f%b3%e5%9e%a3%e3%81%ae%e9%9b%86%e8%90%bd%e3%81%ab%e5%bb%ba%e3%81%a4%e5%a4%a7%e3%81%8d%e3%81%aa/",
-  "checked": "2026-12-14 16:45",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "floor_area": true,
    "src_no": true,
@@ -2715,11 +2702,11 @@
   },
   "status": "ok",
   "gone_word": "成約済",
-  "gone_ctx": "80】囲炉裏付き・畑付き・駐車場つき!憧れの自給自足を叶える古民家(桧沢地区) ※2026年2月2日現在、こちらの物件は成約済みとなります。空家について役場へ問い合わせる 公開中 【No.073】床や"
+  "gone_ctx": ".073】床や壁等かなりの修繕が必要だが格安で手に入る物件!?(大塩沢地区) ※2026年11月1日現在、こちらの物件は成約済みとなります空家について役場へ問い合わせる 公開中 【No.018】かなり"
  },
  "gunma-nanmoku-089": {
   "url": "https://nanmoku.org/blog/2026/06/23/%e3%80%90no-089%e3%80%91%e3%81%8a%e9%a2%a8%e5%91%82%e3%81%af%e7%9f%b3%e6%b2%b9%e3%81%a7%e6%b2%b8%e3%81%8b%e3%81%99%e5%9b%b2%e7%82%89%e8%a3%8f%e3%82%82%e4%ba%8c%e9%9a%8e%e3%82%82%e3%81%82%e3%82%8b/",
-  "checked": "2026-12-14 16:45",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "floor_area": true,
    "src_no": true,
@@ -2727,11 +2714,11 @@
   },
   "status": "ok",
   "gone_word": "成約済",
-  "gone_ctx": "o.086】ゼロから古民家を楽しみたい方向け!大黒柱が立派な家(勧能地区) ※2026年10月15日現在、こちらの物件は成約済みとなります空家について役場へ問い合わせる 古民家バンク 【No.072】"
+  "gone_ctx": "公開中 【No.068】県道沿いに建つこじんまりとした庭付き民家(大日向地区) ※2026年3月9日現在、こちらの物件は成約済みとなります。空家について役場へ問い合わせる 公開中 【No.086】ゼロ"
  },
  "gunma-nanmoku-087": {
   "url": "https://nanmoku.org/blog/2026/06/09/%e3%80%90no-087%e3%80%91%e3%81%8a%e9%a2%a8%e5%91%82%e3%81%af%e3%83%af%e3%82%a4%e3%83%ab%e3%83%89%e3%80%82%e9%a2%a8%e9%80%9a%e3%81%97%e3%81%ae%e8%89%af%e3%81%84%e3%81%93%e3%81%98%e3%82%93%e3%81%be/",
-  "checked": "2026-12-14 16:45",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "floor_area": true,
    "src_no": true,
@@ -2739,11 +2726,11 @@
   },
   "status": "ok",
   "gone_word": "成約済",
-  "gone_ctx": "o.086】ゼロから古民家を楽しみたい方向け!大黒柱が立派な家(勧能地区) ※2026年10月15日現在、こちらの物件は成約済みとなります空家について役場へ問い合わせる 公開中 【No.080】囲炉裏"
+  "gone_ctx": "公開中 【No.068】県道沿いに建つこじんまりとした庭付き民家(大日向地区) ※2026年3月9日現在、こちらの物件は成約済みとなります。空家について役場へ問い合わせる 公開中 【No.089】お風"
  },
  "gunma-nanmoku-084": {
   "url": "https://nanmoku.org/blog/2026/04/01/%e3%80%90no-084%e3%80%91%e9%95%b7%e9%87%8e%e7%9c%8c%e3%81%a8%e3%81%ae%e7%9c%8c%e5%a2%83%e3%81%ab%e3%81%82%e3%82%8b%e7%ab%8b%e6%b4%be%e3%81%aa%e5%ba%ad%e4%bb%98%e3%81%8d%e5%8f%a4%e6%b0%91%e5%ae%b6/",
-  "checked": "2026-12-14 16:45",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "floor_area": true,
    "src_no": true,
@@ -2751,11 +2738,11 @@
   },
   "status": "ok",
   "gone_word": "成約済",
-  "gone_ctx": ".073】床や壁等かなりの修繕が必要だが格安で手に入る物件!?(大塩沢地区) ※2026年11月1日現在、こちらの物件は成約済みとなります空家について役場へ問い合わせる 公開中 【No.095】家庭菜"
+  "gone_ctx": "家バンク 【No.072】南牧村ではなかなか無い新しめの優良物件(磐戸地区) ※2026年5月18日現在、こちらの物件は成約済みとなります。空家について役場へ問い合わせる 公開中 【No.095】家庭"
  },
  "gunma-nanmoku-081": {
   "url": "https://nanmoku.org/blog/2025/07/23/81/",
-  "checked": "2026-12-14 16:45",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "floor_area": true,
    "src_no": true,
@@ -2763,21 +2750,11 @@
   },
   "status": "ok",
   "gone_word": "成約済",
-  "gone_ctx": ".073】床や壁等かなりの修繕が必要だが格安で手に入る物件!?(大塩沢地区) ※2026年11月1日現在、こちらの物件は成約済みとなります空家について役場へ問い合わせる 南牧村ふるさとまつりのお知らせ"
+  "gone_ctx": ".073】床や壁等かなりの修繕が必要だが格安で手に入る物件!?(大塩沢地区) ※2026年11月1日現在、こちらの物件は成約済みとなります空家について役場へ問い合わせる 公開中 【No.089】お風呂"
  },
  "gunma-nanmoku-026": {
   "url": "https://nanmoku.org/blog/2018/08/31/housebank026/",
-  "checked": "2026-12-14 16:45",
-  "checks": {
-   "floor_area": true,
-   "src_no": true,
-   "place": true
-  },
-  "status": "ok"
- },
- "gunma-nanmoku-041": {
-  "url": "https://nanmoku.org/blog/2016/07/19/housebank041/",
-  "checked": "2026-12-14 16:45",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "floor_area": true,
    "src_no": true,
@@ -2785,11 +2762,23 @@
   },
   "status": "ok",
   "gone_word": "成約済",
-  "gone_ctx": "o.086】ゼロから古民家を楽しみたい方向け!大黒柱が立派な家(勧能地区) ※2026年10月15日現在、こちらの物件は成約済みとなります空家について役場へ問い合わせる 公開中 【No.066】静かな"
+  "gone_ctx": "80】囲炉裏付き・畑付き・駐車場つき!憧れの自給自足を叶える古民家(桧沢地区) ※2026年2月2日現在、こちらの物件は成約済みとなります。空家について役場へ問い合わせる 公開中 【No.063】大き"
+ },
+ "gunma-nanmoku-041": {
+  "url": "https://nanmoku.org/blog/2016/07/19/housebank041/",
+  "checked": "2026-12-21 06:29",
+  "checks": {
+   "floor_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "成約済",
+  "gone_ctx": "o.086】ゼロから古民家を楽しみたい方向け!大黒柱が立派な家(勧能地区) ※2026年10月15日現在、こちらの物件は成約済みとなります空家について役場へ問い合わせる 公開中 【No.084】長野県"
  },
  "gunma-midori-8-7": {
   "url": "https://www.city.midori.gunma.jp/kankyo/1001623/1001722/1005000/1005962.html",
-  "checked": "2026-12-14 16:45",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2804,7 +2793,7 @@
  },
  "gunma-maebashi-r8-4": {
   "url": "https://www.city.maebashi.gunma.jp/material/files/group/63/R8-4_2.pdf",
-  "checked": "2026-12-14 16:45",
+  "checked": "2026-12-21 06:29",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2817,7 +2806,7 @@
  },
  "gunma-nakanojo-563": {
   "url": "https://www.town.nakanojo.gunma.jp/uploaded/attachment/5902.pdf",
-  "checked": "2026-12-14 16:45",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2830,7 +2819,7 @@
  },
  "gunma-ota-r7-35": {
   "url": "https://www.city.ota.gunma.jp/uploaded/attachment/37408.pdf",
-  "checked": "2026-12-14 16:45",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2843,7 +2832,7 @@
  },
  "gifu-hida-413": {
   "url": "https://www.city.hida.gifu.jp/site/sumutokonet/84037.html",
-  "checked": "2026-12-14 16:45",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2856,7 +2845,7 @@
  },
  "gifu-hida-414": {
   "url": "https://www.city.hida.gifu.jp/site/sumutokonet/84177.html",
-  "checked": "2026-12-14 16:45",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2869,7 +2858,7 @@
  },
  "gifu-hida-411": {
   "url": "https://www.city.hida.gifu.jp/site/sumutokonet/82858.html",
-  "checked": "2026-12-14 16:45",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2882,7 +2871,7 @@
  },
  "gifu-hida-340": {
   "url": "https://www.city.hida.gifu.jp/site/sumutokonet/81757.html",
-  "checked": "2026-12-14 16:45",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2895,7 +2884,7 @@
  },
  "gifu-hida-334": {
   "url": "https://www.city.hida.gifu.jp/site/sumutokonet/81742.html",
-  "checked": "2026-12-14 16:46",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2908,7 +2897,7 @@
  },
  "gifu-hida-394": {
   "url": "https://www.city.hida.gifu.jp/site/sumutokonet/81362.html",
-  "checked": "2026-12-14 16:46",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2921,7 +2910,7 @@
  },
  "gifu-hida-429": {
   "url": "https://www.city.hida.gifu.jp/site/sumutokonet/87835.html",
-  "checked": "2026-12-14 16:46",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2934,7 +2923,7 @@
  },
  "gifu-hida-426": {
   "url": "https://www.city.hida.gifu.jp/site/sumutokonet/86910.html",
-  "checked": "2026-12-14 16:46",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "floor_area": true,
    "year": true,
@@ -2945,7 +2934,7 @@
  },
  "gifu-hida-281": {
   "url": "https://www.city.hida.gifu.jp/site/sumutokonet/79671.html",
-  "checked": "2026-12-14 16:46",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2958,7 +2947,7 @@
  },
  "gifu-hida-385": {
   "url": "https://www.city.hida.gifu.jp/site/sumutokonet/81288.html",
-  "checked": "2026-12-14 16:46",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2971,7 +2960,7 @@
  },
  "gifu-hida-369": {
   "url": "https://www.city.hida.gifu.jp/site/sumutokonet/81279.html",
-  "checked": "2026-12-14 16:46",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2984,7 +2973,7 @@
  },
  "gifu-yaotsu-283": {
   "url": "https://akiya-yaotsu.jp/akiyabank/no-283-%e6%8c%91%e6%88%a6%e8%80%85%e6%b1%82%e3%82%80%ef%bc%81%e4%b8%80%e9%83%a8%e5%b1%8b%e6%a0%b9%e3%81%ab%e7%a9%b4%e3%81%8c%e9%96%8b%e3%81%84%e3%81%9f%e5%ae%b6%e3%80%82/",
-  "checked": "2026-12-14 16:46",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -2997,7 +2986,7 @@
  },
  "gifu-yaotsu-274": {
   "url": "https://akiya-yaotsu.jp/akiyabank/274%e3%80%80%e7%b8%81%e5%81%b4%e3%81%a7%e6%97%a5%e5%90%91%e3%81%bc%e3%81%a3%e3%81%93%e3%81%8c%e3%81%a7%e3%81%8d%e3%82%8b%e5%8f%a4%e6%b0%91%e5%ae%b6/",
-  "checked": "2026-12-14 16:46",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3010,7 +2999,7 @@
  },
  "gifu-yaotsu-265": {
   "url": "https://akiya-yaotsu.jp/akiyabank/265%e3%80%80%e5%9d%82%e3%82%92%e4%b8%8b%e3%81%a3%e3%81%9f%e5%85%88%e3%81%ab%e3%81%82%e3%82%8b%e5%ae%b6/",
-  "checked": "2026-12-14 16:46",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3023,7 +3012,7 @@
  },
  "gifu-yaotsu-266": {
   "url": "https://akiya-yaotsu.jp/akiyabank/265%e3%80%80%e5%9d%82%e3%82%92%e4%b8%8b%e3%81%a3%e3%81%9f%e5%85%88%e3%81%ab%e3%81%82%e3%82%8b%e5%ae%b6-3/",
-  "checked": "2026-12-14 16:46",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3036,7 +3025,7 @@
  },
  "gifu-yaotsu-243": {
   "url": "https://akiya-yaotsu.jp/akiyabank/%e3%81%94%e3%81%b5%e3%81%8f%e3%82%84/",
-  "checked": "2026-12-14 16:46",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3049,7 +3038,7 @@
  },
  "gifu-yaotsu-55": {
   "url": "https://akiya-yaotsu.jp/akiyabank/55%e3%80%80%e6%97%a7%e5%95%86%e5%ba%97%e8%a1%97%e3%81%ab%e3%81%82%e3%82%8b%e5%ba%97%e8%88%97%e5%85%bc%e4%bd%8f%e5%b1%85/",
-  "checked": "2026-12-14 16:46",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3062,7 +3051,7 @@
  },
  "gifu-yaotsu-272": {
   "url": "https://akiya-yaotsu.jp/akiyabank/272%e3%80%80%e7%94%b0%e8%88%8e%e6%9a%ae%e3%82%89%e3%81%97%e5%8f%a4%e6%b0%91%e5%ae%b6%e3%82%92%e5%ae%9f%e6%84%9f%e3%81%a7%e3%81%8d%e3%82%8b%e5%ae%b6/",
-  "checked": "2026-12-14 16:46",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3075,7 +3064,7 @@
  },
  "gifu-yaotsu-62": {
   "url": "https://akiya-yaotsu.jp/akiyabank/%ef%bc%96%ef%bc%92/",
-  "checked": "2026-12-14 16:46",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "land_area": true,
@@ -3086,7 +3075,7 @@
  },
  "gifu-nakatsugawa-r8-33": {
   "url": "https://www.nakatugawa.com/akiya/sellhouse/25980.html",
-  "checked": "2026-12-14 16:46",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3099,7 +3088,7 @@
  },
  "gifu-nakatsugawa-r8-31": {
   "url": "https://www.nakatugawa.com/akiya/sellhouse/25931.html",
-  "checked": "2026-12-14 16:46",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3112,7 +3101,7 @@
  },
  "gifu-nakatsugawa-r3-28": {
   "url": "https://www.nakatugawa.com/akiya/sellhouse/12985.html",
-  "checked": "2026-12-14 16:46",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3125,7 +3114,7 @@
  },
  "gifu-ena-904": {
   "url": "https://kurashi.enalifebizsupport.jp/wp-content/uploads/2025/10/85dd60a0424826b952a15d34eac18744.pdf",
-  "checked": "2026-12-14 16:46",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3138,7 +3127,7 @@
  },
  "gifu-ena-882": {
   "url": "https://kurashi.enalifebizsupport.jp/wp-content/uploads/2024/11/6dc8e65073eadc8c5440f0e5cd9dd875-1.pdf",
-  "checked": "2026-12-14 16:46",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3151,7 +3140,7 @@
  },
  "gifu-ena-859": {
   "url": "https://kurashi.enalifebizsupport.jp/wp-content/uploads/2024/09/4583de822efbd4e1aeec59c23ccabc4e.pdf",
-  "checked": "2026-12-14 16:46",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3164,7 +3153,7 @@
  },
  "gifu-ibigawa-114": {
   "url": "https://www.town.ibigawa.lg.jp/uploaded/attachment/7496.pdf",
-  "checked": "2026-12-14 16:46",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3177,7 +3166,7 @@
  },
  "hyogo-yabu-a819": {
   "url": "https://www.yabuakiyabank.jp/12048/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3190,7 +3179,7 @@
  },
  "hyogo-yabu-a818": {
   "url": "https://www.yabuakiyabank.jp/12018/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3203,7 +3192,7 @@
  },
  "hyogo-yabu-a815": {
   "url": "https://www.yabuakiyabank.jp/11914/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:30",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3216,7 +3205,7 @@
  },
  "hyogo-yabu-a814": {
   "url": "https://www.yabuakiyabank.jp/11872/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3229,7 +3218,7 @@
  },
  "hyogo-yabu-a709": {
   "url": "https://www.yabuakiyabank.jp/10889/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3242,7 +3231,7 @@
  },
  "hyogo-yabu-a615": {
   "url": "https://www.yabuakiyabank.jp/10071/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3255,7 +3244,7 @@
  },
  "hyogo-yabu-a614": {
   "url": "https://www.yabuakiyabank.jp/10021/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3268,7 +3257,7 @@
  },
  "hyogo-yabu-a533": {
   "url": "https://www.yabuakiyabank.jp/8931/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3281,7 +3270,7 @@
  },
  "hyogo-yabu-a520": {
   "url": "https://www.yabuakiyabank.jp/8409/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3294,7 +3283,7 @@
  },
  "hyogo-yabu-a514": {
   "url": "https://www.yabuakiyabank.jp/8216/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3307,7 +3296,7 @@
  },
  "hyogo-asago-s3808-417": {
   "url": "https://www.asago-akiyabank.jp/house/20260821093722/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3320,7 +3309,7 @@
  },
  "hyogo-asago-w3806-404": {
   "url": "https://www.asago-akiyabank.jp/house/20260908151858/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3333,7 +3322,7 @@
  },
  "hyogo-asago-s3311-234": {
   "url": "https://www.asago-akiyabank.jp/house/20211206100056/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3346,7 +3335,7 @@
  },
  "hyogo-asago-w3806-408": {
   "url": "https://www.asago-akiyabank.jp/house/20260717114426/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3359,7 +3348,7 @@
  },
  "hyogo-asago-w3607-348": {
   "url": "https://www.asago-akiyabank.jp/house/20240801100615/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3372,7 +3361,7 @@
  },
  "hyogo-asago-s3605-333": {
   "url": "https://www.asago-akiyabank.jp/house/20240603115108/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3385,7 +3374,7 @@
  },
  "hyogo-asago-a3607-341": {
   "url": "https://www.asago-akiyabank.jp/house/20250115100111/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3398,7 +3387,7 @@
  },
  "hyogo-asago-a3706-375": {
   "url": "https://www.asago-akiyabank.jp/house/20250814085549/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3411,7 +3400,7 @@
  },
  "hyogo-asago-s3607-344": {
   "url": "https://www.asago-akiyabank.jp/house/20240724092343/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3424,7 +3413,7 @@
  },
  "hyogo-asago-w3703-364": {
   "url": "https://www.asago-akiyabank.jp/house/20251121094421/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3437,7 +3426,7 @@
  },
  "hyogo-asago-a3709-388": {
   "url": "https://www.asago-akiyabank.jp/house/20250930094258/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3450,7 +3439,7 @@
  },
  "hyogo-asago-w3707-378": {
   "url": "https://www.asago-akiyabank.jp/house/20250725133624/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3463,7 +3452,7 @@
  },
  "hyogo-asago-w3509-306": {
   "url": "https://www.asago-akiyabank.jp/house/20231006171435/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3476,7 +3465,7 @@
  },
  "hyogo-asago-i3411-267": {
   "url": "https://www.asago-akiyabank.jp/house/20221116104831/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3489,7 +3478,7 @@
  },
  "hyogo-asago-i3103-149": {
   "url": "https://www.asago-akiyabank.jp/house/20190327134533/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3502,7 +3491,7 @@
  },
  "hyogo-asago-i2810-064": {
   "url": "https://www.asago-akiyabank.jp/house/20161011151026/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3515,7 +3504,7 @@
  },
  "hyogo-asago-w3403-239": {
   "url": "https://www.asago-akiyabank.jp/house/20210121153049/",
-  "checked": "2026-12-14 16:47",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3528,7 +3517,7 @@
  },
  "hyogo-asago-w2909-097": {
   "url": "https://www.asago-akiyabank.jp/house/20170920155426/",
-  "checked": "2026-12-14 16:48",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3541,7 +3530,7 @@
  },
  "hyogo-kami-r8-o-5": {
   "url": "https://kamicho-ijyu.com/house/%e8%a8%ba%e7%99%82%e6%89%80%e8%bf%91%e3%81%8f%e3%81%a7%e5%ae%89%e5%bf%83%e3%81%ae%e7%94%b0%e8%88%8e%e6%9a%ae%e3%82%89%e3%81%97%e3%80%82%e7%af%89128%e5%b9%b4%e3%81%ae%e8%94%b5%e4%bb%98%e3%81%8d/",
-  "checked": "2026-12-14 16:48",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "land_area": true,
@@ -3553,7 +3542,7 @@
  },
  "hyogo-kami-r7-m-2": {
   "url": "https://kamicho-ijyu.com/house/%e5%b1%b1%e3%80%85%e3%81%ab%e5%9b%b2%e3%81%be%e3%82%8c%e3%81%9f%e3%81%ae%e3%81%a9%e3%81%8b%e3%81%aa%e5%8f%a4%e6%b0%91%e5%ae%b6%e7%94%b0%e8%88%8e%e6%9a%ae%e3%82%89%e3%81%97r7-m-2/",
-  "checked": "2026-12-14 16:48",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "land_area": true,
@@ -3564,18 +3553,13 @@
  },
  "hyogo-kami-r6-m-6": {
   "url": "https://kamicho-ijyu.com/house/%e3%82%b3%e3%83%b3%e3%83%93%e3%83%8b%e3%81%8c%e8%bf%91%e3%81%8f%e3%81%a6%e4%be%bf%e5%88%a9%e3%81%aa%e7%af%89%ef%bc%91%ef%bc%90%ef%bc%90%e5%b9%b4%e3%81%ae%e5%8f%a4%e6%b0%91%e5%ae%b6%ef%bc%88r6-m-6/",
-  "checked": "2026-12-14 16:48",
-  "checks": {
-   "price": true,
-   "land_area": true,
-   "src_no": true,
-   "place": true
-  },
-  "status": "ok"
+  "checked": "2026-12-21 06:31",
+  "status": "gone",
+  "error": "HTTP 404"
  },
  "hyogo-shinonsen-a-88": {
   "url": "https://ijyu.shinonsen.com/akiya/a-88-%e5%8f%a4%e6%b0%91%e5%ae%b6%e9%a2%a8%e3%81%ae%e5%ba%83%e3%80%85%e3%81%a8%e3%81%97%e3%81%9f%e7%89%a9%e4%bb%b6/",
-  "checked": "2026-12-14 16:48",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3588,7 +3572,7 @@
  },
  "hyogo-shinonsen-a-3": {
   "url": "https://ijyu.shinonsen.com/akiya/a-3-%e5%80%89%e5%ba%ab2%e6%a3%9f%e3%80%81%e8%94%b53%e6%a3%9f%e3%80%81%e8%be%b2%e5%9c%b0%e3%83%bb%e5%ba%ad%e4%bb%98%e3%81%8d%e3%81%ae%e3%81%8a%e5%b1%8b%e6%95%b7/",
-  "checked": "2026-12-14 16:48",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3601,7 +3585,7 @@
  },
  "hyogo-shiso-c-67": {
   "url": "https://www.city.shiso.lg.jp/cgi-bin/recruit.php/2/detail/795?ck=1",
-  "checked": "2026-12-14 16:48",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3614,7 +3598,7 @@
  },
  "hyogo-shiso-c-66": {
   "url": "https://www.city.shiso.lg.jp/cgi-bin/recruit.php/2/detail/791?ck=1",
-  "checked": "2026-12-14 16:48",
+  "checked": "2026-12-21 06:31",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3627,7 +3611,7 @@
  },
  "hyogo-sasayama-g1359u": {
   "url": "https://classo.jp/house/g1359u/",
-  "checked": "2026-12-14 16:48",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3640,7 +3624,7 @@
  },
  "tottori-kurayoshi-309": {
   "url": "https://www.city.kurayoshi.lg.jp/9252.htm",
-  "checked": "2026-12-14 16:48",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3653,7 +3637,7 @@
  },
  "tottori-kurayoshi-358": {
   "url": "https://www.city.kurayoshi.lg.jp/13130.htm",
-  "checked": "2026-12-14 16:48",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3666,7 +3650,7 @@
  },
  "tottori-kurayoshi-330": {
   "url": "https://www.city.kurayoshi.lg.jp/12000.htm",
-  "checked": "2026-12-14 16:48",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3678,7 +3662,7 @@
  },
  "tottori-kurayoshi-340": {
   "url": "https://www.city.kurayoshi.lg.jp/11963.htm",
-  "checked": "2026-12-14 16:48",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3691,7 +3675,7 @@
  },
  "tottori-kurayoshi-3": {
   "url": "https://www.city.kurayoshi.lg.jp/6510.htm",
-  "checked": "2026-12-14 16:48",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3704,7 +3688,7 @@
  },
  "tottori-yazu-202": {
   "url": "https://www.yyp.or.jp/bukken202/",
-  "checked": "2026-12-14 16:48",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3717,7 +3701,7 @@
  },
  "tottori-yazu-177": {
   "url": "https://www.yyp.or.jp/bukken177/",
-  "checked": "2026-12-14 16:48",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3730,7 +3714,7 @@
  },
  "tottori-hokuei-63": {
   "url": "https://www.e-hokuei.net/soshiki/9/1786.html",
-  "checked": "2026-12-14 16:48",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "land_area": true,
@@ -3741,7 +3725,7 @@
  },
  "niigata-aga-shika27": {
   "url": "https://www.town.aga.niigata.jp/cgi-bin/recruit.php/2/detail/178?ck=1",
-  "checked": "2026-12-19 14:03",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3754,7 +3738,7 @@
  },
  "niigata-aga-tsu63": {
   "url": "https://www.town.aga.niigata.jp/cgi-bin/recruit.php/2/detail/165?ck=1",
-  "checked": "2026-12-19 14:03",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3767,7 +3751,7 @@
  },
  "niigata-aga-mi46": {
   "url": "https://www.town.aga.niigata.jp/cgi-bin/recruit.php/2/detail/198?ck=1",
-  "checked": "2026-12-19 14:03",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3780,7 +3764,7 @@
  },
  "niigata-aga-kami29": {
   "url": "https://www.town.aga.niigata.jp/cgi-bin/recruit.php/2/detail/194?ck=1",
-  "checked": "2026-12-19 14:03",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3793,7 +3777,7 @@
  },
  "niigata-itoigawa-o63": {
   "url": "https://niigatakurashi.com/akiya/75503/",
-  "checked": "2026-12-19 14:03",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3805,7 +3789,7 @@
  },
  "niigata-itoigawa-n100": {
   "url": "https://niigatakurashi.com/akiya/85543/",
-  "checked": "2026-12-19 14:03",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3817,7 +3801,7 @@
  },
  "niigata-itoigawa-i156": {
   "url": "https://niigatakurashi.com/akiya/85705/",
-  "checked": "2026-12-19 14:03",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3829,7 +3813,7 @@
  },
  "niigata-itoigawa-i266": {
   "url": "https://niigatakurashi.com/akiya/85951/",
-  "checked": "2026-12-19 14:03",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3841,7 +3825,7 @@
  },
  "niigata-itoigawa-n116": {
   "url": "https://niigatakurashi.com/akiya/108822/",
-  "checked": "2026-12-19 14:03",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3853,7 +3837,7 @@
  },
  "niigata-itoigawa-n113": {
   "url": "https://niigatakurashi.com/akiya/109113/",
-  "checked": "2026-12-19 14:03",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3865,7 +3849,7 @@
  },
  "niigata-ojiya-238": {
   "url": "https://www.city.ojiya.niigata.jp/uploaded/attachment/44136.pdf",
-  "checked": "2026-12-19 14:03",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3878,7 +3862,7 @@
  },
  "niigata-ojiya-172": {
   "url": "https://www.city.ojiya.niigata.jp/uploaded/attachment/39590.pdf",
-  "checked": "2026-12-19 14:04",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3891,7 +3875,7 @@
  },
  "niigata-ojiya-154": {
   "url": "https://www.city.ojiya.niigata.jp/uploaded/attachment/38243.pdf",
-  "checked": "2026-12-19 14:04",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3904,7 +3888,7 @@
  },
  "niigata-tainai-2023-001": {
   "url": "https://niigatakurashi.com/akiya/124313/",
-  "checked": "2026-12-19 14:04",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3916,7 +3900,7 @@
  },
  "niigata-tainai-2026-003": {
   "url": "https://niigatakurashi.com/akiya/124140/",
-  "checked": "2026-12-19 14:04",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3928,7 +3912,7 @@
  },
  "niigata-mitsuke-s70": {
   "url": "https://sumai-mitsuke.com/house/s70/",
-  "checked": "2026-12-19 14:04",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3941,7 +3925,7 @@
  },
  "toyama-himi-472": {
   "url": "https://himi-akiya.net/property/8622/",
-  "checked": "2026-12-20 14:12",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3954,7 +3938,7 @@
  },
  "toyama-himi-525": {
   "url": "https://himi-akiya.net/property/9896/",
-  "checked": "2026-12-20 14:12",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3967,7 +3951,7 @@
  },
  "toyama-tonami-670": {
   "url": "https://www.tonami-life.net/archives/15308",
-  "checked": "2026-12-20 14:12",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3980,7 +3964,7 @@
  },
  "toyama-tonami-1344": {
   "url": "https://www.tonami-life.net/archives/15128",
-  "checked": "2026-12-20 14:12",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -3993,7 +3977,7 @@
  },
  "toyama-takaoka-542": {
   "url": "https://www.city.takaoka.toyama.jp/material/recruit/1/436/20261202094120031.pdf",
-  "checked": "2026-12-20 14:12",
+  "checked": "2026-12-21 06:32",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -4006,7 +3990,7 @@
  },
  "toyama-oyabe-350": {
   "url": "https://www.city.oyabe.toyama.jp/_res/projects/default_project/_page_/001/004/072/350syousai.pdf",
-  "checked": "2026-12-20 14:12",
+  "checked": "2026-12-21 06:33",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -4019,7 +4003,7 @@
  },
  "toyama-oyabe-337": {
   "url": "https://www.city.oyabe.toyama.jp/_res/projects/default_project/_page_/001/004/072/337.syousai.pdf",
-  "checked": "2026-12-20 14:12",
+  "checked": "2026-12-21 06:33",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -4032,7 +4016,7 @@
  },
  "toyama-oyabe-108": {
   "url": "https://www.city.oyabe.toyama.jp/_res/projects/default_project/_page_/001/004/072/no.108.pdf",
-  "checked": "2026-12-20 14:12",
+  "checked": "2026-12-21 06:33",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -4045,7 +4029,7 @@
  },
  "ishikawa-hodatsushimizu-1365": {
   "url": "https://iju.ishikawa.jp/akiya/ak_detail.php?ak_id=1365",
-  "checked": "2026-12-20 14:12",
+  "checked": "2026-12-21 06:33",
   "checks": {
    "price": true,
    "floor_area": true,
@@ -4060,7 +4044,7 @@
  },
  "ishikawa-kahoku-1490": {
   "url": "https://iju.ishikawa.jp/akiya/ak_detail.php?ak_id=1490",
-  "checked": "2026-12-20 14:12",
+  "checked": "2026-12-21 06:33",
   "checks": {
    "price": true,
    "floor_area": true,
