@@ -8,12 +8,14 @@ d = json.load(open(f"data/raw/banks/{bank}.json"))
 
 LOG = open(f"data/raw/preview/{bank}.txt", "a")
 UA = {"User-Agent": "Mozilla/5.0"}
+FILT = sys.argv[3] if len(sys.argv) > 3 else ""
 for det in d["details"]:
     key = next((i for i in ids if re.search(r"(/|=)" + re.escape(i) + r"(/|\.pdf)?/?$", det["url"]) or det["url"].endswith(i)), None)
     if not key: continue
     urls = [det["url"]] if det["url"].lower().endswith(".pdf") else []
     for u in det.get("imgs", []) + det.get("links", []) + det.get("pdfs", []):
         u = u if isinstance(u, str) else (u[1] if isinstance(u, list) else u.get("url", ""))
+        if FILT and not re.search(FILT, u): continue
         if u and u not in urls and "noimg" not in u and "menu_i_" not in u and "150x150" not in u: urls.append(u)
     thumbs = []
     for u in urls:
