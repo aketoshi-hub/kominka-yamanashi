@@ -5,6 +5,10 @@ let ready = false;
 async function init(db) {
   if (ready) return;
   await db.prepare("CREATE TABLE IF NOT EXISTS ev (day TEXT NOT NULL, id TEXT NOT NULL, kind TEXT NOT NULL, lang TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, id, kind, lang))").run();
+  // 押した数・外した数を別々に数える列（あとから足した）
+  for (const c of ["up", "down"]) {
+    try { await db.prepare(`ALTER TABLE ev ADD COLUMN ${c} INTEGER NOT NULL DEFAULT 0`).run(); } catch (e) { /* もうある */ }
+  }
   ready = true;
 }
 
@@ -17,7 +21,7 @@ export async function onRequestPost({ request, env }) {
     return new Response(null, { status: 400 });
   const day = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); // 日本時間の日付
   await init(env.DB);
-  await env.DB.prepare("INSERT INTO ev (day, id, kind, lang, n) VALUES (?1, ?2, ?3, ?4, ?5) ON CONFLICT (day, id, kind, lang) DO UPDATE SET n = n + ?5")
-    .bind(day, id, kind, lang, d).run();
+  await env.DB.prepare("INSERT INTO ev (day, id, kind, lang, n, up, down) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7) ON CONFLICT (day, id, kind, lang) DO UPDATE SET n = n + ?5, up = up + ?6, down = down + ?7")
+    .bind(day, id, kind, lang, d, d > 0 ? 1 : 0, d < 0 ? 1 : 0).run();
   return new Response(null, { status: 204 });
 }

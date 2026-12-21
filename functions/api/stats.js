@@ -34,11 +34,11 @@ export async function onRequestGet({ request, env }) {
   const since = new Date(day - 6 * 86400e3).toISOString().slice(0, 10);
   try {
     const all = await env.DB.prepare("SELECT id, kind, SUM(n) AS n, SUM(CASE WHEN day >= ?1 THEN n ELSE 0 END) AS w FROM ev GROUP BY id, kind").bind(since).all();
-    const daily = await env.DB.prepare("SELECT day, kind, SUM(CASE WHEN n > 0 THEN n ELSE 0 END) AS up, SUM(CASE WHEN n < 0 THEN -n ELSE 0 END) AS down FROM ev WHERE day >= ?1 GROUP BY day, kind ORDER BY day").bind(new Date(day - 29 * 86400e3).toISOString().slice(0, 10)).all();
+    const daily = await env.DB.prepare("SELECT day, kind, SUM(up) AS up, SUM(down) AS down FROM ev WHERE day >= ?1 GROUP BY day, kind ORDER BY day").bind(new Date(day - 29 * 86400e3).toISOString().slice(0, 10)).all();
     const langs = await env.DB.prepare("SELECT lang, kind, SUM(n) AS n FROM ev GROUP BY lang, kind").all();
     return json({ who, since, rows: all.results, daily: daily.results, langs: langs.results });
   } catch (e) {
-    if (String(e).includes("no such table")) return json({ who, since, rows: [], daily: [], langs: [] });
+    if (/no such (table|column)/.test(String(e))) return json({ who, since, rows: [], daily: [], langs: [] });
     throw e;
   }
 }

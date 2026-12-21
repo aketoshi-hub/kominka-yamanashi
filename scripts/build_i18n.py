@@ -4,6 +4,8 @@
 """
 from __future__ import annotations
 import json
+import hashlib as _hl, pathlib as _pl
+FAV_V = _hl.md5((_pl.Path(__file__).resolve().parent.parent / "site" / "static" / "fav.js").read_bytes()).hexdigest()[:8]
 import re
 from pathlib import Path
 import build as B
@@ -57,7 +59,7 @@ def page(lang, path, title, body, desc, path_for, extra_head="", scripts="", ima
 {hreflang_tags(path_for)}{B.FONTS}<style>{B.CSS}{CSS2}</style>{extra_head}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="/{lang}/">{e(u["site"])}<small>{e(u["tagline"])}</small></a><nav class="g"><a href="/{lang}/">{e(u["nav_houses"])}</a><a href="/{lang}/services/">{e(u["nav_services"])}</a><a href="/{lang}/contact/">{e(u["nav_contact"])}</a><a href="/{lang}/saved/">♡ {e(u["nav_saved"])}</a></nav>{switcher(lang, path_for)}</div></header>
 <main class="wrap">{body}<p class="sample">{e(u["sample"].format(n=len([i for i in L["props"] if i in B.ids]), total=len(B.props)))}</p></main>
-<footer><div class="wrap"><p>{e(u["not_official"])}</p><p>{e(u["footer"])}</p></div></footer>{scripts}<script src="/static/fav.js" defer></script></body></html>"""
+<footer><div class="wrap"><p>{e(u["not_official"])}</p><p>{e(u["footer"])}</p></div></footer>{scripts}<script src="/static/fav.js?v={FAV_V}" defer></script></body></html>"""
     out = B.OUT / lang / path
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(doc, encoding="utf-8")

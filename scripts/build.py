@@ -8,6 +8,8 @@ import sys as _sys; _sys.path.insert(0, str(__import__("pathlib").Path(__file__)
 
 import html
 import json
+import hashlib as _hl, pathlib as _pl
+FAV_V = _hl.md5((_pl.Path(__file__).resolve().parent.parent / "site" / "static" / "fav.js").read_bytes()).hexdigest()[:8]
 import re
 import shutil
 import sys
@@ -324,7 +326,7 @@ def page(path, title, body, desc, depth, extra_head="", scripts="", image=None):
 <p>{SITE_NAME}は、全国の自治体が公開している空き家バンク等の情報から古民家だけを選び、改修する人の目で整理したサイトです。自治体が運営するものではありません。物件の申込・内覧・契約は、各物件ページにある窓口（県・市町村）へ。このサイトでは物件のお問い合わせを受け付けていません。</p>
 <p>掲載情報は確認日時点のものです。契約済み・掲載終了になっている場合や、内容が変わっている場合があります。必ず元の窓口で最新の情報を確かめてください。</p>
 <p>運営：未来エージェンシー株式会社・一級建築士事務所 有限会社ATA企画　｜　<a href="{rel}about/">このサイトについて</a>　｜　<a href="{rel}partners/">空き家バンクご担当の方へ</a>　｜　<a href="{rel}policy/">プライバシーと広告</a>　｜　地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">国土地理院</a></p>
-</div></footer>{scripts}<script src="{rel}static/fav.js" defer></script></body></html>"""
+</div></footer>{scripts}<script src="{rel}static/fav.js?v={FAV_V}" defer></script></body></html>"""
     out = OUT / path
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(doc, encoding="utf-8")
