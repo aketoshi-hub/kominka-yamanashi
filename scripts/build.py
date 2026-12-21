@@ -660,8 +660,46 @@ def build_saved_page():
     page("saved/index.html", "いいね・保存した家", body, "古民家帖でいいね・保存した家の一覧。この端末のブラウザにだけ記録されます。", 1, '<meta name="robots" content="noindex">')
 
 
+def build_admin_page():
+    """運営だけが見る いいね・保存の集計（/admin/、Cloudflare Access で守る。数字は /api/stats から）"""
+    names = {p["id"]: [f'{p.get("place", "")} {title_of(p)}（{p["id"]}）', p.get("pref", ""), p.get("muni", "")] for p in props}
+    js = json.dumps(names, ensure_ascii=False).replace("</", "<\\/")
+    body = '''<h1 style="font-size:28px;margin-top:24px">いいね・保存の集計（運営用）</h1>
+<p id="st" style="color:var(--ink2)">読み込み中…</p>
+<div id="sum"></div><div id="daily"></div><div id="tbl"></div>
+<style>.adm{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0 28px}.adm th,.adm td{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left}.adm td.n{text-align:right;font-variant-numeric:tabular-nums}.adm th{cursor:pointer;white-space:nowrap}.tot{display:flex;gap:16px;flex-wrap:wrap;margin:10px 0 20px}.tot div{border:1px solid var(--line);border-radius:8px;padding:10px 16px;background:#fff}.tot b{display:block;font-size:24px;font-weight:600}</style>
+<script>
+var NAMES = ''' + js + ''';
+(function(){
+function E(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+fetch("/api/stats",{credentials:"same-origin"}).then(function(r){return r.json().then(function(j){return [r.status,j]})}).then(function(a){
+ var j=a[1];
+ if(a[0]!==200){document.getElementById("st").textContent=j.error==="not_configured"?"まだ設定が終わっていません（Access の設定待ち）。":j.error==="forbidden"?"見る権限がありません。":"読み込めませんでした（"+(j.error||a[0])+"）";return}
+ document.getElementById("st").textContent="ログイン中："+j.who+"　｜　直近7日＝"+j.since+" から今日まで（日本時間）";
+ var M={};j.rows.forEach(function(r){var m=M[r.id]||(M[r.id]={id:r.id,like:0,save:0,lw:0,sw:0});if(r.kind==="like"){m.like=r.n;m.lw=r.w}else{m.save=r.n;m.sw=r.w}});
+ var L=Object.keys(M).map(function(k){var m=M[k],n=NAMES[k]||["（掲載終了）"+k,"",""];m.t=n[0];m.pref=n[1];m.muni=n[2];return m});
+ var T={like:0,save:0,lw:0,sw:0};L.forEach(function(m){T.like+=m.like;T.save+=m.save;T.lw+=m.lw;T.sw+=m.sw});
+ var P={};L.forEach(function(m){var p=P[m.pref||"不明"]||(P[m.pref||"不明"]={like:0,save:0});p.like+=m.like;p.save+=m.save});
+ var lg={};j.langs.forEach(function(r){lg[r.lang]=(lg[r.lang]||"")+(r.kind==="like"?" いいね":" 保存")+r.n});
+ document.getElementById("sum").innerHTML='<div class="tot"><div>いいね（いま付いている数）<b>'+T.like+'</b>直近7日 '+(T.lw>=0?"+":"")+T.lw+'</div><div>保存<b>'+T.save+'</b>直近7日 '+(T.sw>=0?"+":"")+T.sw+'</div></div>'+
+  '<h2 style="font-size:20px">県別</h2><table class="adm"><tr><th>県</th><th>いいね</th><th>保存</th></tr>'+Object.keys(P).sort(function(a,b){return (P[b].like+P[b].save)-(P[a].like+P[a].save)}).map(function(k){return '<tr><td>'+E(k)+'</td><td class="n">'+P[k].like+'</td><td class="n">'+P[k].save+'</td></tr>'}).join("")+'</table>'+
+  '<p style="font-size:13px;color:var(--ink2)">言語別：'+Object.keys(lg).map(function(k){return E(k)+lg[k]}).join("　/　")+'</p>';
+ var D={};j.daily.forEach(function(r){var d=D[r.day]||(D[r.day]={lu:0,ld:0,su:0,sd:0});if(r.kind==="like"){d.lu=r.up;d.ld=r.down}else{d.su=r.up;d.sd=r.down}});
+ document.getElementById("daily").innerHTML='<h2 style="font-size:20px">日別（直近30日、押した／外した）</h2><table class="adm"><tr><th>日付</th><th>いいね</th><th>保存</th></tr>'+Object.keys(D).sort().reverse().map(function(k){var d=D[k];return '<tr><td>'+k+'</td><td class="n">+'+d.lu+' / -'+d.ld+'</td><td class="n">+'+d.su+' / -'+d.sd+'</td></tr>'}).join("")+'</table>';
+ var key="save";
+ function draw(){L.sort(function(a,b){return (b[key]-a[key])||(b.like+b.save-a.like-a.save)});
+  document.getElementById("tbl").innerHTML='<h2 style="font-size:20px">物件ごと（見出しを押すと並べ替え）</h2><table class="adm"><tr><th>物件</th><th data-k="like">いいね</th><th data-k="lw">7日</th><th data-k="save">保存</th><th data-k="sw">7日</th></tr>'+L.map(function(m){return '<tr><td><a href="/p/'+E(m.id)+'/" target="_blank" rel="noopener">'+E(m.t)+'</a><br><small style="color:var(--ink2)">'+E(m.pref+" "+m.muni)+'</small></td><td class="n">'+m.like+'</td><td class="n">'+m.lw+'</td><td class="n">'+m.save+'</td><td class="n">'+m.sw+'</td></tr>'}).join("")+'</table>';
+  document.querySelectorAll("#tbl th[data-k]").forEach(function(th){th.onclick=function(){key=th.dataset.k;draw()}})}
+ draw();
+}).catch(function(){document.getElementById("st").textContent="読み込めませんでした。"});
+})();
+</script>'''
+    page("admin/index.html", "集計（運営用）", body, "", 1, '<meta name="robots" content="noindex,nofollow">')
+
+
 def build_static_pages():
     build_saved_page()
+    build_admin_page()
     guide = f'''<div class="prose"><div class="crumb" style="margin-top:24px"><a href="../">トップ</a> › 古民家の見方</div>
 <h1 style="font-size:32px">古民家の見方 ― 改修する側から</h1>
 <p>写真で惚れて、現地で迷う。古民家探しはだいたいそうなる。古い家を直して住んでいる側から、最初に見ておけばよかったと思うことを書いておく。</p>
@@ -733,6 +771,7 @@ def build_static_pages():
 <h1 style="font-size:32px">プライバシーと広告について</h1>
 <h2>運営者</h2><p>未来エージェンシー株式会社・一級建築士事務所 有限会社ATA企画。連絡先 info@mirai-agency.com</p>
 <h2>アクセスの計測</h2><p>閲覧数を知るために Cloudflare Web Analytics を使っています。Cookie を使わず、個人を特定する情報は集めていません。</p>
+<h2>いいね・保存の集計</h2><p>♡ いいね・しおり（保存）を押したり外したりすると、どの物件が何回押されたかを数えるために、物件の番号・押したか外したか・表示言語だけを送っています。IP アドレスや端末の情報は保存せず、だれが押したかはわかりません。いいね・保存した家の一覧そのものは、お使いの端末のブラウザにだけ記録されます。</p>
 <h2>広告</h2><p>{SITE_NAME}は運営費をまかなうため、第三者配信の広告サービス（Google アドセンス）を使うことがあります。広告配信事業者は、Cookie を使って、このサイトや他のサイトへの過去のアクセスにもとづく広告を表示することがあります。パーソナライズ広告は <a href="https://adssettings.google.com/" target="_blank" rel="noopener">Google の広告設定</a> で無効にできます。詳しくは <a href="https://policies.google.com/technologies/ads?hl=ja" target="_blank" rel="noopener">Google の広告に関するポリシー</a> をご覧ください。広告には「広告」と表示し、物件の写真や間取り図より前には置きません。</p>
 <h2>紹介リンク（アフィリエイト）</h2><p>物件ページの「この家を検討するときに」には、建物診断・リフォームの見積もり・引越し・保険・宿などの外部サービスへの紹介リンクを置くことがあります。「PR」と表示し、申し込みがあると{SITE_NAME}に紹介料が入ることがあります。紹介料の有無で物件の並び順や見立ての内容を変えることはありません。</p>
 <h2>物件の情報</h2><p>物件の情報は、自治体の空き家バンク等が公開している資料から作っています。物件の問い合わせはこのサイトでは受け付けず、各物件ページの窓口へご案内しています。</p>

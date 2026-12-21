@@ -1,5 +1,6 @@
 /* 古民家帖：いいね・保存・シェア。
-   いいねと保存はこの端末のブラウザ（localStorage）にだけ記録する。ログインなし、サーバーには何も送らない。 */
+   いいねと保存の中身はこの端末のブラウザ（localStorage）にだけ記録する。ログインなし。
+   押した/外した時は、運営の集計用に「物件ID・種類・+1/-1・言語」だけを /api/react へ匿名で送る。 */
 (function () {
   var M = location.pathname.match(/^\/(en|zh-hant|fi)\//);
   var LANG = M ? M[1] : "ja";
@@ -46,9 +47,16 @@
   function txt(el) { return el ? el.textContent.replace(/\s+/g, " ").trim() : ""; }
   function path(u) { try { return new URL(u, location.href).pathname; } catch (x) { return u; } }
 
+  function count(kind, id, d) {
+    try {
+      var body = JSON.stringify({ id: id, kind: kind, d: d, lang: LANG });
+      if (navigator.sendBeacon) navigator.sendBeacon("/api/react", new Blob([body], { type: "text/plain" }));
+      else fetch("/api/react", { method: "POST", body: body, keepalive: true });
+    } catch (x) {}
+  }
   function toggle(kind, id, snap) {
     D = load();
-    if (D[kind][id]) delete D[kind][id]; else { snap.ts = Date.now(); D[kind][id] = snap; }
+    if (D[kind][id]) { delete D[kind][id]; count(kind, id, -1); } else { snap.ts = Date.now(); D[kind][id] = snap; count(kind, id, 1); }
     store(D); paint();
   }
   function paint() {
@@ -144,8 +152,8 @@
       }).join("") + "</div>" : '<p class="fempty">' + (cur === "like" ? T.emptyLike : T.emptySave) + "</p>";
       box.innerHTML = tabs + html + '<p class="fnote">' + T.note + "</p>";
       box.querySelectorAll("[data-t]").forEach(function (b) { b.onclick = function () { cur = b.dataset.t; history.replaceState(null, "", "#" + cur); render(); }; });
-      box.querySelectorAll("[data-rm]").forEach(function (b) { b.onclick = function () { D = load(); delete D[cur][b.dataset.rm]; store(D); render(); }; });
-      box.querySelectorAll("[data-mv]").forEach(function (b) { b.onclick = function () { D = load(); var s = D.like[b.dataset.mv]; if (s) { s.ts = Date.now(); D.save[b.dataset.mv] = s; } store(D); render(); }; });
+      box.querySelectorAll("[data-rm]").forEach(function (b) { b.onclick = function () { D = load(); if (D[cur][b.dataset.rm]) count(cur, b.dataset.rm, -1); delete D[cur][b.dataset.rm]; store(D); render(); }; });
+      box.querySelectorAll("[data-mv]").forEach(function (b) { b.onclick = function () { D = load(); var s = D.like[b.dataset.mv]; if (s && !D.save[b.dataset.mv]) { s.ts = Date.now(); D.save[b.dataset.mv] = s; count("save", b.dataset.mv, 1); } store(D); render(); }; });
     };
     render();
   }
