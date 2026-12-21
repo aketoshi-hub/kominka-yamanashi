@@ -23542,6 +23542,46 @@
      "h": 539
     }
    ]
+  },
+  "shiga-hino-189": {
+   "credit": "写真：日野町 空き家・空き地情報登録制度の物件ページ",
+   "credit_url": "https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000002/2170/189gaiyou.pdf",
+   "images": [
+    {
+     "file": "photos/shiga-hino-189/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1240,
+     "h": 1755
+    },
+    {
+     "file": "photos/shiga-hino-189/52.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1240,
+     "h": 1754
+    }
+   ]
+  },
+  "shiga-hino-188": {
+   "credit": "写真：日野町 空き家・空き地情報登録制度の物件ページ",
+   "credit_url": "https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000002/2170/188gaiyou.pdf",
+   "images": [
+    {
+     "file": "photos/shiga-hino-188/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1240,
+     "h": 1755
+    },
+    {
+     "file": "photos/shiga-hino-188/52.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1240,
+     "h": 1754
+    }
+   ]
   }
  }
 }
