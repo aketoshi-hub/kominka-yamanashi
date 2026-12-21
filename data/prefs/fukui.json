@@ -1,0 +1,32 @@
+{
+ "pref": "福井県",
+ "slug": "fukui",
+ "center": [35.85, 136.1],
+ "zoom": 8,
+ "lead": "福井は県が古民家に本気の土地で、空き家バンクの古民家には県の調査報告書と耐震改修の計画書がつき、設計事務所の改修案まで並ぶ。北国街道の宿場町・今庄の昭和9年の町家が350万円、北前船の三国に明治元年の診療所だった町家が250万円。若狭には明治元年の農家住宅が、土蔵と納屋ごと出ている。",
+ "muni_intro": "いま古民家・戦前の家が出ている市町だけを並べた。物件は県の「ふくい空き家情報バンク」に市町と宅建業者が登録したもので、問い合わせは物件ごとに書かれた宅建業者へ。",
+ "extra_note": "ふくい空き家情報バンクには「古民家ナビ」という県の仕組みがあり、古民家として登録された家には、古民家再生総合調査報告書と古民家再築耐震改修計画書（耐震補強の案と概算費用）がついている。設計事務所が出した改修提案書と概算工事費も見られる。買う前に、直すのにいくらかかるかの目安が手に入る珍しい県。延床面積ではなく建築面積で載っている物件が多い。",
+ "nobank": "{name}の空き家は、県の「ふくい空き家情報バンク」か市町の空き家バンクで探してください。",
+ "nobank_url": "https://akiya.pref.fukui.lg.jp/",
+ "nobank_label": "ふくい空き家情報バンク（福井県）",
+ "desc": "福井県で買える古民家を市町別に。県の「ふくい空き家情報バンク」古民家ナビから、明治・大正・昭和初期の家を、県の調査報告書と改修案つきで整理。",
+ "refs": [],
+ "regions": [
+  {"name": "嶺北", "desc": "福井市・鯖江市・越前市・坂井市・あわら市・永平寺町・南越前町。越前の平野と、三国湊、今庄宿", "munis": ["福井市", "鯖江市", "越前市", "坂井市", "あわら市", "永平寺町", "南越前町"]},
+  {"name": "嶺南", "desc": "若狭町・おおい町。若狭の里山と海辺の集落", "munis": ["若狭町", "おおい町"]}
+ ],
+ "munis": {
+  "福井市": {"slug": "fukui-city", "bank": "ふくい空き家情報バンク（福井市の物件）", "office": "物件ごとの宅建業者", "tel": "", "url": "https://akiya.pref.fukui.lg.jp/webroot/public/search", "url_label": "ふくい空き家情報バンク 物件検索", "note": ""},
+  "鯖江市": {"slug": "sabae", "bank": "ふくい空き家情報バンク（鯖江市の物件）", "office": "物件ごとの宅建業者", "tel": "", "url": "https://akiya.pref.fukui.lg.jp/webroot/public/search", "url_label": "ふくい空き家情報バンク 物件検索", "note": ""},
+  "越前市": {"slug": "echizen-city", "bank": "ふくい空き家情報バンク（越前市の物件）", "office": "物件ごとの宅建業者", "tel": "", "url": "https://akiya.pref.fukui.lg.jp/webroot/public/search", "url_label": "ふくい空き家情報バンク 物件検索", "note": ""},
+  "坂井市": {"slug": "sakai", "bank": "ふくい空き家情報バンク（坂井市の物件）", "office": "物件ごとの宅建業者", "tel": "", "url": "https://akiya.pref.fukui.lg.jp/webroot/public/search", "url_label": "ふくい空き家情報バンク 物件検索", "note": ""},
+  "あわら市": {"slug": "awara", "bank": "ふくい空き家情報バンク（あわら市の物件）", "office": "物件ごとの宅建業者", "tel": "", "url": "https://akiya.pref.fukui.lg.jp/webroot/public/search", "url_label": "ふくい空き家情報バンク 物件検索", "note": ""},
+  "永平寺町": {"slug": "eiheiji", "bank": "ふくい空き家情報バンク（永平寺町の物件）", "office": "物件ごとの宅建業者", "tel": "", "url": "https://akiya.pref.fukui.lg.jp/webroot/public/search", "url_label": "ふくい空き家情報バンク 物件検索", "note": ""},
+  "南越前町": {"slug": "minamiechizen", "bank": "ふくい空き家情報バンク（南越前町の物件）", "office": "物件ごとの宅建業者", "tel": "", "url": "https://akiya.pref.fukui.lg.jp/webroot/public/search", "url_label": "ふくい空き家情報バンク 物件検索", "note": "今庄宿は重要伝統的建造物群保存地区"},
+  "若狭町": {"slug": "wakasa", "bank": "ふくい空き家情報バンク（若狭町の物件）", "office": "物件ごとの宅建業者", "tel": "", "url": "https://akiya.pref.fukui.lg.jp/webroot/public/search", "url_label": "ふくい空き家情報バンク 物件検索", "note": ""},
+  "おおい町": {"slug": "ohi", "bank": "ふくい空き家情報バンク（おおい町の物件）", "office": "物件ごとの宅建業者", "tel": "", "url": "https://akiya.pref.fukui.lg.jp/webroot/public/search", "url_label": "ふくい空き家情報バンク 物件検索", "note": ""}
+ },
+ "sources": {
+  "fk_pref": {"name": "ふくい空き家情報バンク（福井県）", "url": "https://akiya.pref.fukui.lg.jp/", "office": "物件ごとに書かれた宅建業者", "tel": "", "how": "物件ページの「この物件へのお問い合わせ先」の宅建業者に、物件問い合わせ番号を伝えて問い合わせる", "checked": "2026-12-21"}
+ }
+}
