@@ -90,6 +90,7 @@ SITES = {
     "is_kaga": (["https://www.city.kaga.ishikawa.jp/kurashi/sumai/akiya/index.html"], r"/kurashi/sumai/akiya/(index|\d+)\.html$", r"\.pdf$|/kurashi/sumai/akiya/\d+\.html$"),
     "is_hakui": (["https://www.city.hakui.lg.jp/iju/house/akiya/index.html"], r"/iju/house/akiya/(index|\d+)\.html$", r"\.pdf$|/iju/house/akiya/\d+\.html$"),
     "is_anamizu": (["https://www.town.anamizu.lg.jp/akiyabank/"], r"/akiyabank/?(page/\d+/?)?(\?.*)?$", r"/akiyabank/(?!page)[^/?#]+/?$|\.pdf$"),
+    "fk_cards": ([f"https://akiya.pref.fukui.lg.jp/webroot/public/estate/detail/{i}" for i in (6, 7, 23, 24, 25, 76, 77, 79, 87, 88, 92)], r"^$", r"storage/item/\d+/(certificate|registration-card)/[^?#]*\.pdf$"),
     "sg_takashima": (["https://move-takashima.jp/sumai", "https://move-takashima.jp/house/"], r"move-takashima\.jp/(sumai|house)/?(page/\d+/?)?(\?.*)?$", r"move-takashima\.jp/house/\d+/?$"),
     "sg_maibara": (["https://koisuru-akiya.com/"], r"koisuru-akiya\.com/((category|tag)/[^?#]*|page/\d+/?)?$", r"koisuru-akiya\.com/\d{4}/\d{2}/\d{2}/[a-z]+-\d+/?$"),
     "sg_hino": (["https://www.town.shiga-hino.lg.jp/0000002170.html"], r"0000002170\.html$", r"shiga-hino\.lg\.jp/.*\.pdf$"),
