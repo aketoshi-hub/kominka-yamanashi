@@ -23548,18 +23548,25 @@
    "credit_url": "https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000002/2170/189gaiyou.pdf",
    "images": [
     {
+     "file": "photos/shiga-hino-189/01.jpg",
+     "caption": "外観",
+     "plan": false,
+     "w": 493,
+     "h": 324
+    },
+    {
+     "file": "photos/shiga-hino-189/02.jpg",
+     "caption": "外観",
+     "plan": false,
+     "w": 495,
+     "h": 324
+    },
+    {
      "file": "photos/shiga-hino-189/51.jpg",
      "caption": "間取り図（元の掲載のPDF）",
      "plan": true,
      "w": 1240,
      "h": 1755
-    },
-    {
-     "file": "photos/shiga-hino-189/52.jpg",
-     "caption": "間取り図（元の掲載のPDF）",
-     "plan": true,
-     "w": 1240,
-     "h": 1754
     }
    ]
   },
@@ -23568,18 +23575,25 @@
    "credit_url": "https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000002/2170/188gaiyou.pdf",
    "images": [
     {
+     "file": "photos/shiga-hino-188/01.jpg",
+     "caption": "外観",
+     "plan": false,
+     "w": 493,
+     "h": 372
+    },
+    {
+     "file": "photos/shiga-hino-188/02.jpg",
+     "caption": "外観",
+     "plan": false,
+     "w": 483,
+     "h": 372
+    },
+    {
      "file": "photos/shiga-hino-188/51.jpg",
      "caption": "間取り図（元の掲載のPDF）",
      "plan": true,
      "w": 1240,
      "h": 1755
-    },
-    {
-     "file": "photos/shiga-hino-188/52.jpg",
-     "caption": "間取り図（元の掲載のPDF）",
-     "plan": true,
-     "w": 1240,
-     "h": 1754
     }
    ]
   }
