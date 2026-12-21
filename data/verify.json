@@ -4188,5 +4188,130 @@
    "place": true
   },
   "status": "ok"
+ },
+ "fukui-6": {
+  "url": "https://akiya.pref.fukui.lg.jp/webroot/public/estate/detail/6",
+  "checked": "2026-12-21 15:19",
+  "checks": {
+   "price": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "fukui-7": {
+  "url": "https://akiya.pref.fukui.lg.jp/webroot/public/estate/detail/7",
+  "checked": "2026-12-21 15:19",
+  "checks": {
+   "price": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "fukui-23": {
+  "url": "https://akiya.pref.fukui.lg.jp/webroot/public/estate/detail/23",
+  "checked": "2026-12-21 15:19",
+  "checks": {
+   "price": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "fukui-24": {
+  "url": "https://akiya.pref.fukui.lg.jp/webroot/public/estate/detail/24",
+  "checked": "2026-12-21 15:19",
+  "checks": {
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "fukui-25": {
+  "url": "https://akiya.pref.fukui.lg.jp/webroot/public/estate/detail/25",
+  "checked": "2026-12-21 15:20",
+  "checks": {
+   "price": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "fukui-76": {
+  "url": "https://akiya.pref.fukui.lg.jp/webroot/public/estate/detail/76",
+  "checked": "2026-12-21 15:20",
+  "checks": {
+   "price": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "fukui-77": {
+  "url": "https://akiya.pref.fukui.lg.jp/webroot/public/estate/detail/77",
+  "checked": "2026-12-21 15:20",
+  "checks": {
+   "price": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "fukui-79": {
+  "url": "https://akiya.pref.fukui.lg.jp/webroot/public/estate/detail/79",
+  "checked": "2026-12-21 15:20",
+  "checks": {
+   "price": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "fukui-87": {
+  "url": "https://akiya.pref.fukui.lg.jp/webroot/public/estate/detail/87",
+  "checked": "2026-12-21 15:20",
+  "checks": {
+   "price": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "fukui-88": {
+  "url": "https://akiya.pref.fukui.lg.jp/webroot/public/estate/detail/88",
+  "checked": "2026-12-21 15:20",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "fukui-92": {
+  "url": "https://akiya.pref.fukui.lg.jp/webroot/public/estate/detail/92",
+  "checked": "2026-12-21 15:20",
+  "checks": {
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
  }
 }
