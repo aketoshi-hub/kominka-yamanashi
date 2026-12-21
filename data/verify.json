@@ -4056,5 +4056,137 @@
   "status": "ok",
   "gone_word": "成約済",
   "gone_ctx": "と異なる場合がありますので、実際の状況を必ずご確認ください。 ・随時、最新情報に更新しておりますが、不動産の性質上、既に成約済みの場合がありますので、ご了承ください。 ・いしかわ「第二のふるさと」推進"
+ },
+ "shiga-maibara-390": {
+  "url": "https://koisuru-akiya.com/2026/05/01/ibuki-390/",
+  "checked": "2026-12-21 14:06",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shiga-maibara-302": {
+  "url": "https://koisuru-akiya.com/2023/12/22/ibuki-302/",
+  "checked": "2026-12-21 14:06",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shiga-maibara-190": {
+  "url": "https://koisuru-akiya.com/2020/12/16/ibuki-190/",
+  "checked": "2026-12-21 14:06",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shiga-maibara-375": {
+  "url": "https://koisuru-akiya.com/2025/11/17/santou-375/",
+  "checked": "2026-12-21 14:06",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shiga-maibara-372": {
+  "url": "https://koisuru-akiya.com/2025/11/07/santou-372/",
+  "checked": "2026-12-21 14:06",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shiga-maibara-107": {
+  "url": "https://koisuru-akiya.com/2022/03/26/oumi-107/",
+  "checked": "2026-12-21 14:06",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shiga-maibara-398": {
+  "url": "https://koisuru-akiya.com/2026/08/22/maibara-398/",
+  "checked": "2026-12-21 14:06",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shiga-maibara-274": {
+  "url": "https://koisuru-akiya.com/2023/05/30/maibara-274/",
+  "checked": "2026-12-21 14:06",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shiga-maibara-408": {
+  "url": "https://koisuru-akiya.com/2026/11/24/santou-408/",
+  "checked": "2026-12-21 14:06",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shiga-hino-189": {
+  "url": "https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000002/2170/189gaiyou.pdf",
+  "checked": "2026-12-21 14:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shiga-hino-188": {
+  "url": "https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000002/2170/188gaiyou.pdf",
+  "checked": "2026-12-21 14:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
  }
 }
