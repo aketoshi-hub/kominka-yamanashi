@@ -22,7 +22,9 @@ KM = "https://koisuru-akiya.com/wp-content/uploads/"
 HN = "https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000002/2170/"
 
 # 福井：物件写真（item/{番号}/now/）の何番目が間取りか（preview_imgs で確かめた）。None は写真に間取りがなく、登録カードPDFを間取りとして描く
-FK_PLAN = {}
+# 県バンクの /now/ 画像のうち間取り図の番号（0から）と、登録カードPDFで間取りのあるページ（0から）
+FK_PLAN = {24: [19, 20], 87: [2, 3], 88: [8], 92: [19, 20]}
+FK_CARD = {7: [1], 23: [2], 25: [1], 76: [2], 77: [2], 79: [2]}
 
 
 def fk(n, **k):
@@ -224,10 +226,10 @@ def check(q, body):
 
 def fk_imgs(q, r):
     urls = [u for u in r.get("imgs", []) if f"/storage/item/{q['fkno']}/now/" in u]
-    pi = FK_PLAN.get(q["fkno"])
-    out = [{"url": u, "caption": ""} for i, u in enumerate(urls) if i != pi]
-    if pi is not None:
-        out.append({"url": urls[pi], "caption": "間取り図（元の掲載）", "plan": True})
+    pi = FK_PLAN.get(q["fkno"], [])
+    out = [{"url": u, "caption": ""} for i, u in enumerate(urls) if i not in pi]
+    for i in pi:
+        out.append({"url": urls[i], "caption": "間取り図（元の掲載）", "plan": True})
     return out
 
 
@@ -270,10 +272,10 @@ def main():
             ph = {"pdf": r["url"], "plan_pages": [q["plan_pdf"]]}
         elif q["src"] == "fk_pref":
             ph = {"images": fk_imgs(q, r)}
-            if FK_PLAN.get(q["fkno"]) is None:
+            if q["fkno"] in FK_CARD:
                 card = [l[1] for l in r.get("links", []) if "registration-card" in l[1]]
-                if card:
-                    ph["plan_pages"] = card[:1]
+                ph["plan_pages"] = card[:1]
+                ph["plan_page_nums"] = FK_CARD[q["fkno"]]
         else:
             ph = {"images": q["imgs"]}
         ph.update(credit="写真：" + CREDIT[q["src"]] + "の物件ページ", credit_url=r["url"], geo_q=geo)
