@@ -140,7 +140,10 @@
     "Videopuhelu arkkitehtimme kanssa: talo, remonttiideat, suuntaa-antavat kustannukset ja ostoprosessi."
    ]
   ],
-  "svc_price_note": "Maksullisten palvelujen hinnat ovat vielä viimeistelyssä. Lähetä pyyntö, niin annamme tarjouksen ennen kuin mitään työtä aloitetaan. Maksua ei peritä ilman suostumustasi."
+  "svc_price_note": "Maksullisten palvelujen hinnat ovat vielä viimeistelyssä. Lähetä pyyntö, niin annamme tarjouksen ennen kuin mitään työtä aloitetaan. Maksua ei peritä ilman suostumustasi.",
+  "nav_saved": "Tallennetut",
+  "saved_title": "Tykätyt ja tallennetut talot",
+  "saved_lead": "Napauta ♡, kun talo kiinnostaa, ja kirjanmerkkiä, kun harkitset sitä tosissasi. Kirjautumista ei tarvita."
  },
  "names": {
   "愛知県": "Aichi",

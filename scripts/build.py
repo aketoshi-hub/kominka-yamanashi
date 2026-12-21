@@ -318,13 +318,13 @@ def page(path, title, body, desc, depth, extra_head="", scripts="", image=None):
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232a2621'/%3E%3Cpath d='M4 16L16 6l12 10' stroke='%23fbf9f4' stroke-width='3' fill='none'/%3E%3Cpath d='M9 15v11M16 15v11M23 15v11' stroke='%23fbf9f4' stroke-width='2.5'/%3E%3C/svg%3E">
 {FONTS}<style>{CSS}</style>{extra_head}{(f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={e(MON["adsense_client"])}" crossorigin="anonymous"></script>' if MON.get("adsense_client") else "")}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="{rel or './'}">{SITE_NAME}<small>{TAGLINE}</small></a>
-<nav class="g"><a href="{rel}#list">物件</a><a href="{rel}#area">都道府県</a><a href="{rel}guide/">古民家の見方</a><a href="{rel}about/">このサイトについて</a></nav>{LANG_NAV}</div></header>
+<nav class="g"><a href="{rel}#list">物件</a><a href="{rel}#area">都道府県</a><a href="{rel}guide/">古民家の見方</a><a href="{rel}about/">このサイトについて</a><a href="{rel}saved/">♡ 保存リスト</a></nav>{LANG_NAV}</div></header>
 <main class="wrap">{body}</main>
 <footer><div class="wrap">
 <p>{SITE_NAME}は、全国の自治体が公開している空き家バンク等の情報から古民家だけを選び、改修する人の目で整理したサイトです。自治体が運営するものではありません。物件の申込・内覧・契約は、各物件ページにある窓口（県・市町村）へ。このサイトでは物件のお問い合わせを受け付けていません。</p>
 <p>掲載情報は確認日時点のものです。契約済み・掲載終了になっている場合や、内容が変わっている場合があります。必ず元の窓口で最新の情報を確かめてください。</p>
 <p>運営：未来エージェンシー株式会社・一級建築士事務所 有限会社ATA企画　｜　<a href="{rel}about/">このサイトについて</a>　｜　<a href="{rel}partners/">空き家バンクご担当の方へ</a>　｜　<a href="{rel}policy/">プライバシーと広告</a>　｜　地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">国土地理院</a></p>
-</div></footer>{scripts}</body></html>"""
+</div></footer>{scripts}<script src="{rel}static/fav.js" defer></script></body></html>"""
     out = OUT / path
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(doc, encoding="utf-8")
@@ -654,7 +654,14 @@ def build_pref(pref):
     page(f"{c['slug']}/index.html", f"{pref}の古民家", body, c["desc"], 1, head, map_script(rel, items, c["center"], c["zoom"], "region"))
 
 
+def build_saved_page():
+    """いいね・保存した家の一覧。中身は static/fav.js がこの端末のブラウザの記録から描く"""
+    body = '<div class="crumb" style="margin-top:24px"><a href="../">トップ</a> › いいね・保存した家</div><h1 style="font-size:30px">いいね・保存した家</h1><p style="color:var(--ink2);margin:0">気になる家は ♡ いいね、本気で考える家は しおり で保存。ログインはいりません。</p><div id="saved"><p class="fempty">読み込み中…</p></div>'
+    page("saved/index.html", "いいね・保存した家", body, "古民家帖でいいね・保存した家の一覧。この端末のブラウザにだけ記録されます。", 1, '<meta name="robots" content="noindex">')
+
+
 def build_static_pages():
+    build_saved_page()
     guide = f'''<div class="prose"><div class="crumb" style="margin-top:24px"><a href="../">トップ</a> › 古民家の見方</div>
 <h1 style="font-size:32px">古民家の見方 ― 改修する側から</h1>
 <p>写真で惚れて、現地で迷う。古民家探しはだいたいそうなる。古い家を直して住んでいる側から、最初に見ておけばよかったと思うことを書いておく。</p>

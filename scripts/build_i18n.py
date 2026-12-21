@@ -55,9 +55,9 @@ def page(lang, path, title, body, desc, path_for, extra_head="", scripts="", ima
     doc = f"""<!doctype html><html lang="{L["html_lang"]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(full)}</title><meta name="description" content="{e(desc)}">{"" if B.PUBLIC else '<meta name="robots" content="noindex,nofollow">'}<link rel="canonical" href="{url}">{og}
 {hreflang_tags(path_for)}{B.FONTS}<style>{B.CSS}{CSS2}</style>{extra_head}</head><body>
-<header class="top"><div class="wrap"><a class="logo" href="/{lang}/">{e(u["site"])}<small>{e(u["tagline"])}</small></a><nav class="g"><a href="/{lang}/">{e(u["nav_houses"])}</a><a href="/{lang}/services/">{e(u["nav_services"])}</a><a href="/{lang}/contact/">{e(u["nav_contact"])}</a></nav>{switcher(lang, path_for)}</div></header>
+<header class="top"><div class="wrap"><a class="logo" href="/{lang}/">{e(u["site"])}<small>{e(u["tagline"])}</small></a><nav class="g"><a href="/{lang}/">{e(u["nav_houses"])}</a><a href="/{lang}/services/">{e(u["nav_services"])}</a><a href="/{lang}/contact/">{e(u["nav_contact"])}</a><a href="/{lang}/saved/">♡ {e(u["nav_saved"])}</a></nav>{switcher(lang, path_for)}</div></header>
 <main class="wrap">{body}<p class="sample">{e(u["sample"].format(n=len([i for i in L["props"] if i in B.ids]), total=len(B.props)))}</p></main>
-<footer><div class="wrap"><p>{e(u["not_official"])}</p><p>{e(u["footer"])}</p></div></footer>{scripts}</body></html>"""
+<footer><div class="wrap"><p>{e(u["not_official"])}</p><p>{e(u["footer"])}</p></div></footer>{scripts}<script src="/static/fav.js" defer></script></body></html>"""
     out = B.OUT / lang / path
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(doc, encoding="utf-8")
@@ -234,3 +234,5 @@ def support_pages(lang):
     body = f'''<div class="prose"><h1 style="margin-top:28px">{e(u["svc_title"])}</h1><p>{e(u["svc_lead"])}</p></div><div class="svc">{svc}</div>
 <div class="prose"><p class="err" style="background:#fff7e0;border-color:#e8d49a">{e(u["svc_price_note"])}</p><div class="btns"><a class="btn pri" href="/{lang}/contact/?type=visit">{e(u["btn_visit"])}</a><a class="btn" href="/{lang}/contact/?type=online">{e(u["types"]["online"])}</a></div></div>'''
     page(lang, "services/index.html", u["svc_title"], body, u["svc_lead"][:150], pf("services/"))
+    body = f'<div class="prose"><h1 style="margin-top:28px">{e(u["saved_title"])}</h1><p>{e(u["saved_lead"])}</p></div><div id="saved"><p class="fempty">…</p></div>'
+    page(lang, "saved/index.html", u["saved_title"], body, u["saved_lead"], pf("saved/"), extra_head='<meta name="robots" content="noindex">')

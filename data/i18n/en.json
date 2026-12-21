@@ -140,7 +140,10 @@
     "A video call with our architect to go through a house, renovation ideas, rough costs and the buying process."
    ]
   ],
-  "svc_price_note": "Prices for paid services are being finalized. Send us a request and we will quote before any work starts. No payment is taken without your agreement."
+  "svc_price_note": "Prices for paid services are being finalized. Send us a request and we will quote before any work starts. No payment is taken without your agreement.",
+  "nav_saved": "Saved",
+  "saved_title": "Liked & saved houses",
+  "saved_lead": "Tap ♡ for houses that catch your eye, and the bookmark for the ones you are seriously considering. No sign-in needed."
  },
  "names": {
   "愛知県": "Aichi",
