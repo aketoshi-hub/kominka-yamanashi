@@ -5,9 +5,11 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from collect_seeds import page  # noqa: E402
 
-name, tpl, a, b = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4])
+name, tpl = sys.argv[1], sys.argv[2]
+# 開始にカンマ区切りの番号を渡すと、その番号だけたどる（終了は無視）
+IDS = sys.argv[3].split(",") if "," in sys.argv[3] else range(int(sys.argv[3]), int(sys.argv[4]) + 1)
 dets = []
-for i in range(a, b + 1):
+for i in IDS:
     u = tpl.replace("{}", str(i))
     try:
         rec, links = page(u)
