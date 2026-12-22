@@ -1,0 +1,114 @@
+NG https://owasegurashi.xsrv.jp/wp-content/uploads/2026/06/未定.jpg 'ascii' codec can't encode characters in position 32-33: ordinal not in range(128)
+NG https://owasegurashi.xsrv.jp/wp-content/uploads/2026/09/2026年9月12日-虎の尾×須賀利×釣り-1200-x-600-px-800x400.png 'ascii' codec can't encode character '\u5e74' in position 36: ordinal not in range(128)
+NG https://owasegurashi.xsrv.jp/wp-content/uploads/2026/01/2.14活動報告会-360x450.jpg 'ascii' codec can't encode characters in position 36-40: ordinal not in range(128)
+NG https://owasegurashi.xsrv.jp/wp-content/uploads/2026/06/【最新】登録情報カード-フォーマット-1.pdf 'ascii' codec can't encode characters in position 32-42: ordinal not in range(128)
+21362 0 (292, 68) https://owasegurashi.xsrv.jp/wp-content/themes/owasesaposen/img/toplog1.png
+21362 1 (800, 600) https://owasegurashi.xsrv.jp/wp-content/uploads/2026/06/bno623-1.jpg
+21362 2 (800, 600) https://owasegurashi.xsrv.jp/wp-content/uploads/2026/06/bno623-10.jpg
+21362 3 (800, 600) https://owasegurashi.xsrv.jp/wp-content/uploads/2026/06/bno623-2.jpg
+21362 4 (800, 600) https://owasegurashi.xsrv.jp/wp-content/uploads/2026/06/bno623-3.jpg
+21362 5 (800, 600) https://owasegurashi.xsrv.jp/wp-content/uploads/2026/06/bno623-4.jpg
+21362 6 (800, 600) https://owasegurashi.xsrv.jp/wp-content/uploads/2026/06/bno623-5.jpg
+21362 7 (800, 600) https://owasegurashi.xsrv.jp/wp-content/uploads/2026/06/bno623-6.jpg
+21362 8 (800, 600) https://owasegurashi.xsrv.jp/wp-content/uploads/2026/06/bno623-7.jpg
+21362 9 (800, 600) https://owasegurashi.xsrv.jp/wp-content/uploads/2026/06/bno623-8.jpg
+21362 10 (800, 600) https://owasegurashi.xsrv.jp/wp-content/uploads/2026/06/bno623-9.jpg
+21362 11 (318, 450) https://owasegurashi.xsrv.jp/wp-content/uploads/2026/03/1-318x450.jpg
+21362 12 (126, 125) https://owasegurashi.xsrv.jp/wp-content/themes/owasesaposen/img/Facebook.png
+21362 13 (100, 100) https://owasegurashi.xsrv.jp/wp-content/themes/owasesaposen/img/Instagram3.png
+21362 14 (83, 66) https://owasegurashi.xsrv.jp/wp-content/themes/owasesaposen/img/mail3.png
+21362 15 (160, 160) https://owasegurashi.xsrv.jp/wp-content/themes/owasesaposen/img/owasecity.png
+21362 16 (160, 160) https://owasegurashi.xsrv.jp/wp-content/themes/owasesaposen/img/lnklog.png
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 0 (107, 107) https://image.jimcdn.com/app/cms/image/transf/dimension=107x10000:format=jpg/path/sbc75284053c6e1dc/image/i50e4ce9091623eea/version/1771465656/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 1 (597, 448) https://image.jimcdn.com/app/cms/image/transf/dimension=597x10000:format=jpg/path/sbc75284053c6e1dc/image/if9dafb155bdcbe68/version/1750725333/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 2 (975, 595) https://image.jimcdn.com/app/cms/image/transf/none/path/sbc75284053c6e1dc/image/ia42609d02b3b67a1/version/1750727100/image.png
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 3 (300, 400) https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/idb43234f5856e1f3/version/1768357405/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 4 (300, 400) https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i87a6b3fe2b838915/version/1768357407/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 5 (300, 400) https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i97fbfb9740339877/version/1768357409/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 6 (300, 400) https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/iceaccea46c2dace3/version/1768357410/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 7 (533, 400) https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/sbc75284053c6e1dc/image/ief1888b9209da434/version/1768357457/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 8 (300, 400) https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/ie2cf10494b0dfaa1/version/1768357457/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 9 (300, 400) https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i77f6c4593e09ddd6/version/1768357457/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 10 (300, 400) https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i68f79184cc62389b/version/1768357457/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 11 (300, 400) https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/id4dee1daa32751f8/version/1768357457/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 12 (300, 400) https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i3dc835dd3697ecbe/version/1768357457/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 13 (300, 400) https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/ia4a47b7909e72b04/version/1768357457/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 14 (300, 400) https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i20ff7696b3516597/version/1768357457/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 15 (300, 400) https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/ide0b7ff211889b08/version/1768357457/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 16 (300, 400) https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i3ef79f0afde5401e/version/1768357477/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 17 (300, 400) https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i12c3e28ceb5cd3b7/version/1768357477/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 18 (300, 400) https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/ia2982c1299dfaadc/version/1768357477/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 19 (300, 400) https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i3738636dc44985c7/version/1768357477/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 20 (533, 400) https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/sbc75284053c6e1dc/image/i97ceef25055d8ebb/version/1768357477/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 21 (533, 400) https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/sbc75284053c6e1dc/image/id3a8d1d220475bab/version/1768357477/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 22 (533, 400) https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/sbc75284053c6e1dc/image/i5738a3eb2ab40bb1/version/1768357477/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 23 (533, 400) https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/sbc75284053c6e1dc/image/i64a5a5082e73bd39/version/1768357477/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 24 (533, 400) https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/sbc75284053c6e1dc/image/ibabb68aa53cdc70f/version/1768357477/image.jpg
+_E3_81_8B_E3_81_AA_E3_82_84_E3_81_BE_ 25 (533, 400) https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/sbc75284053c6e1dc/image/id8401e875da5c61d/version/1768357477/image.jpg
+_E3_81_82_E3_81_9F_E3_81_97_E3_81_8B_ 0 (107, 107) https://image.jimcdn.com/app/cms/image/transf/dimension=107x10000:format=jpg/path/sbc75284053c6e1dc/image/i50e4ce9091623eea/version/1771465656/image.jpg
+_E3_81_82_E3_81_9F_E3_81_97_E3_81_8B_ 1 (488, 366) https://image.jimcdn.com/app/cms/image/transf/dimension=488x10000:format=jpg/path/sbc75284053c6e1dc/image/i2649a2be58eb2195/version/1741567469/image.jpg
+_E3_81_82_E3_81_9F_E3_81_97_E3_81_8B_ 2 (565, 573) https://image.jimcdn.com/app/cms/image/transf/none/path/sbc75284053c6e1dc/image/i15eb5591c32707fe/version/1741568513/image.png
+No261hp_pdf 0 (496, 702) https://www.town.mie-kihoku.lg.jp/wp-content/uploads/2025/06/No261hp.pdf#p
+No261hp_pdf 1 (496, 702) https://www.town.mie-kihoku.lg.jp/wp-content/uploads/2025/06/No261hp.pdf#p
+NG https://kiho-town.com/wp-content/uploads/2024/02/タイトルロゴ黒.png?1797915013 'ascii' codec can't encode characters in position 32-38: ordinal not in range(128)
+NG https://kiho-town.com/wp-content/uploads/2026/09/167サムネ-300x300.png 'ascii' codec can't encode characters in position 35-37: ordinal not in range(128)
+NG https://kiho-town.com/wp-content/uploads/2026/10/166サムネ-300x300.png 'ascii' codec can't encode characters in position 35-37: ordinal not in range(128)
+NG https://kiho-town.com/wp-content/uploads/2026/09/165サムネ-300x300.png 'ascii' codec can't encode characters in position 35-37: ordinal not in range(128)
+NG https://kiho-town.com/wp-content/uploads/2026/08/164サムネ-300x300.png 'ascii' codec can't encode characters in position 35-37: ordinal not in range(128)
+NG https://kiho-town.com/wp-content/uploads/2024/04/アカメレンジャー.jpg 'ascii' codec can't encode characters in position 32-39: ordinal not in range(128)
+003udono_ 0 (640, 480) https://kiho-town.com/wp-content/uploads/2024/05/003_01.jpg
+003udono_ 1 (1080, 1080) https://kiho-town.com/wp-content/uploads/2024/05/0031F.jpg
+003udono_ 2 (1080, 1080) https://kiho-town.com/wp-content/uploads/2024/05/0032F.jpg
+003udono_ 3 (640, 480) https://kiho-town.com/wp-content/uploads/2024/05/003_03.jpg
+003udono_ 4 (640, 480) https://kiho-town.com/wp-content/uploads/2024/05/003_04.jpg
+003udono_ 5 (640, 480) https://kiho-town.com/wp-content/uploads/2024/05/003_07.jpg
+003udono_ 6 (640, 480) https://kiho-town.com/wp-content/uploads/2024/05/003_10.jpg
+003udono_ 7 (640, 480) https://kiho-town.com/wp-content/uploads/2024/05/003_11.jpg
+003udono_ 8 (640, 480) https://kiho-town.com/wp-content/uploads/2024/05/003_12.jpg
+003udono_ 9 (640, 480) https://kiho-town.com/wp-content/uploads/2024/05/003_06.jpg
+003udono_ 10 (640, 480) https://kiho-town.com/wp-content/uploads/2024/05/003_02.jpg
+003udono_ 11 (640, 480) https://kiho-town.com/wp-content/uploads/2024/05/003_14.jpg
+003udono_ 12 (496, 702) https://kiho-town.com/wp-content/uploads/2024/06/tourokucard003.pdf#p
+003udono_ 13 (496, 702) https://kiho-town.com/wp-content/uploads/2024/06/tourokucard003.pdf#p
+003udono_ 14 (496, 702) https://kiho-town.com/wp-content/uploads/2024/06/tourokucard003.pdf#p
+NG https://www.info.city.tsu.mie.jp/_template_/_site_/_default_/_res/iju/images/page/mark_pagetop.svg cannot identify image file <_io.BytesIO object at 0x7f145184c040>
+1011591_html 0 (980, 735) https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/298gaikan.jpg
+1011591_html 1 (782, 805) https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/298madorizu.jpg
+1011591_html 2 (980, 735) https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/298dainingheimen.jpg
+1011591_html 3 (980, 735) https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/298ribingheimen.jpg
+1011591_html 4 (980, 735) https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/298kitchen.jpg
+1011591_html 5 (980, 735) https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/298guestkitchen.jpg
+1011591_html 6 (980, 735) https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/kura1kai.jpg
+1011591_html 7 (12, 12) https://www.info.city.tsu.mie.jp/_template_/_site_/_default_/_res/images/parts/newwin1.gif
+1011591_html 8 (980, 490) https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/298daining.jpg
+1011591_html 9 (980, 490) https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/298genkan.jpg
+1011591_html 10 (980, 490) https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/298living.jpg
+1011591_html 11 (980, 490) https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/298showerroom.jpg
+1011591_html 12 (980, 490) https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/298wasitu360.jpg
+1011591_html 13 (980, 490) https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/298kura360.jpg
+1011591_html 14 (496, 702) https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/b298madorizu.pdf#p
+1011591_html 15 (496, 702) https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/b298madorizu.pdf#p
+NG https://owasegurashi.xsrv.jp/wp-content/uploads/2026/09/2026年9月12日-虎の尾×須賀利×釣り-1200-x-600-px-800x400.png 'ascii' codec can't encode character '\u5e74' in position 36: ordinal not in range(128)
+NG https://owasegurashi.xsrv.jp/wp-content/uploads/2026/01/2.14活動報告会-360x450.jpg 'ascii' codec can't encode characters in position 36-40: ordinal not in range(128)
+NG https://owasegurashi.xsrv.jp/wp-content/uploads/2026/05/【最新】登録情報カード-フォーマット601.pdf 'ascii' codec can't encode characters in position 32-42: ordinal not in range(128)
+20846 0 (292, 68) https://owasegurashi.xsrv.jp/wp-content/themes/owasesaposen/img/toplog1.png
+20846 1 (800, 600) https://owasegurashi.xsrv.jp/wp-content/uploads/2026/05/bno601-1.jpg
+20846 2 (800, 600) https://owasegurashi.xsrv.jp/wp-content/uploads/2026/05/bno601-10.jpeg
+20846 3 (800, 600) https://owasegurashi.xsrv.jp/wp-content/uploads/2026/05/bno601-2.jpeg
+20846 4 (800, 600) https://owasegurashi.xsrv.jp/wp-content/uploads/2026/05/bno601-3.jpeg
+20846 5 (800, 600) https://owasegurashi.xsrv.jp/wp-content/uploads/2026/05/bno601-4.jpeg
+20846 6 (800, 600) https://owasegurashi.xsrv.jp/wp-content/uploads/2026/05/bno601-5.jpeg
+20846 7 (800, 600) https://owasegurashi.xsrv.jp/wp-content/uploads/2026/05/bno601-6.jpeg
+20846 8 (800, 600) https://owasegurashi.xsrv.jp/wp-content/uploads/2026/05/bno601-7.jpeg
+20846 9 (800, 600) https://owasegurashi.xsrv.jp/wp-content/uploads/2026/05/bno601-8.jpeg
+20846 10 (800, 600) https://owasegurashi.xsrv.jp/wp-content/uploads/2026/05/bno601-9.jpeg
+20846 11 (1543, 950) https://owasegurashi.xsrv.jp/wp-content/uploads/2026/05/madori.jpg
+20846 12 (318, 450) https://owasegurashi.xsrv.jp/wp-content/uploads/2026/03/1-318x450.jpg
+20846 13 (126, 125) https://owasegurashi.xsrv.jp/wp-content/themes/owasesaposen/img/Facebook.png
+20846 14 (100, 100) https://owasegurashi.xsrv.jp/wp-content/themes/owasesaposen/img/Instagram3.png
+20846 15 (83, 66) https://owasegurashi.xsrv.jp/wp-content/themes/owasesaposen/img/mail3.png
+20846 16 (160, 160) https://owasegurashi.xsrv.jp/wp-content/themes/owasesaposen/img/owasecity.png
+20846 17 (160, 160) https://owasegurashi.xsrv.jp/wp-content/themes/owasesaposen/img/lnklog.png
+_E3_81_84_E3_81_8F_E3_81_9B_E3_81_84_ 0 (107, 107) https://image.jimcdn.com/app/cms/image/transf/dimension=107x10000:format=jpg/path/sbc75284053c6e1dc/image/i50e4ce9091623eea/version/1771465656/image.jpg
+_E3_81_84_E3_81_8F_E3_81_9B_E3_81_84_ 1 (597, 448) https://image.jimcdn.com/app/cms/image/transf/dimension=597x10000:format=jpg/path/sbc75284053c6e1dc/image/icdd4e5bdd678e200/version/1742953039/image.jpg
+_E3_81_84_E3_81_8F_E3_81_9B_E3_81_84_ 2 (422, 524) https://image.jimcdn.com/app/cms/image/transf/none/path/sbc75284053c6e1dc/image/i4d7b311f5656a61f/version/1742953451/image.png
