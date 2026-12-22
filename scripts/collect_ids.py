@@ -10,7 +10,7 @@ name, tpl = sys.argv[1], sys.argv[2]
 IDS = sys.argv[3].split(",") if "," in sys.argv[3] else range(int(sys.argv[3]), int(sys.argv[4]) + 1)
 dets = []
 for i in IDS:
-    u = tpl.replace("{}", str(i))
+    u = i if tpl == "-" else tpl.replace("{}", str(i))  # 型に - を渡すと、番号の代わりにURLの並び
     try:
         rec, links = page(u)
         if rec.get("ct") == "html":
