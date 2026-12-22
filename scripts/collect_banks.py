@@ -132,7 +132,7 @@ SITES = {
 
 
 # 一覧だけ取る県で、詳細ページのURLを一覧に残す
-KEEP_LINKS = {"mie_list": r"/bank/\d+/?$", "wk_list": r"/house/search/\d+$"}
+KEEP_LINKS = {"mie_list": r"/bank/\d+/?$", "wk_list": r"/house/search/\d+$", "wk_open": r"/house/search/\d+$"}
 
 
 def run(name, cap_list=60, cap_detail=260):
