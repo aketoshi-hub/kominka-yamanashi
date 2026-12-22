@@ -117,6 +117,9 @@ SITES = {
     "gf_sekigahara": (["https://www.town.sekigahara.gifu.jp/4566.htm"], r"^$", r"/secure/5855/h\d+\.pdf$"),
     "gf_kawabe": (["https://www.kawabe-gifu.jp/?page_id=16351"], r"^$", r"\?akiya="),
     "gf_minokamo": (["http://minokamojikan.jp/live/", "https://minokamojikan.jp/live/"], r"/live/(page/\d+/)?$", r"/akiya_info/"),
+    # 三重・和歌山（県の移住サイトの一覧だけ。一覧に築年・こだわり条件が出る）
+    "mie_list": ([f"https://www.ijyu.pref.mie.lg.jp/bank/page/{i}/" for i in range(1, 43)], r"^$", r"^$"),
+    "wk_list": ([f"https://www.wakayamagurashi.jp/house/search/pages/{i}" for i in range(1, 32)], r"^$", r"^$"),
     "gf_mino": (["https://npomino.jp/property"], r"/property(/page/\d+)?/?$", r"/property/\d+/?$"),
     "gf_shirakawa": (["https://shirakawa-ijuu.com/akiya-bank"], r"/akiya-bank(/page/\d+)?/?$", r"/akiya-bank/[^/?#]+/?$|/akiya/[^/?#]+/?$"),
     "gf_yaotsu": (["https://akiya-yaotsu.jp/akiyabank"], r"/akiyabank(/page/\d+)?/?$|/akiyabank\?", r"/akiyabank/[^/?#]+/?$"),
