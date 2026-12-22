@@ -130,6 +130,10 @@ SITES = {
 }
 
 
+# 一覧だけ取る県で、詳細ページのURLを一覧に残す
+KEEP_LINKS = {"mie_list": r"/bank/\d+/?$", "wk_list": r"/house/search/\d+$"}
+
+
 def run(name, cap_list=60, cap_detail=260):
     starts, lpat, dpat = SITES[name]
     hosts = {urllib.parse.urlparse(s).netloc for s in starts}
@@ -144,6 +148,8 @@ def run(name, cap_list=60, cap_detail=260):
         finally:
             time.sleep(0.6)
         lists.append({"url": rec["url"], "body": rec.get("body", "")[:40000]})
+        if name in KEEP_LINKS:
+            lists[-1]["links"] = [[t, h] for t, h in links if re.search(KEEP_LINKS[name], h)]
         print("list", len(lists), u[:100], flush=True)
         for t, h in links:
             if h in seen or not h.startswith("http"):
