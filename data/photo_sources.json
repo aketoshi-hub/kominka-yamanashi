@@ -14494,6 +14494,567 @@
    "credit": "写真：わかやま住まいポータルサイト（和歌山県）の物件ページ",
    "credit_url": "https://www.wakayamagurashi.jp/house/search/1608",
    "geo_q": "和歌山県日高川町船津"
+  },
+  "mie-owase-601": {
+   "images": [
+    {
+     "url": "https://owasegurashi.xsrv.jp/wp-content/uploads/2026/05/bno601-1.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://owasegurashi.xsrv.jp/wp-content/uploads/2026/05/bno601-10.jpeg",
+     "caption": ""
+    },
+    {
+     "url": "https://owasegurashi.xsrv.jp/wp-content/uploads/2026/05/bno601-2.jpeg",
+     "caption": ""
+    },
+    {
+     "url": "https://owasegurashi.xsrv.jp/wp-content/uploads/2026/05/bno601-3.jpeg",
+     "caption": ""
+    },
+    {
+     "url": "https://owasegurashi.xsrv.jp/wp-content/uploads/2026/05/bno601-4.jpeg",
+     "caption": ""
+    },
+    {
+     "url": "https://owasegurashi.xsrv.jp/wp-content/uploads/2026/05/bno601-5.jpeg",
+     "caption": ""
+    },
+    {
+     "url": "https://owasegurashi.xsrv.jp/wp-content/uploads/2026/05/bno601-6.jpeg",
+     "caption": ""
+    },
+    {
+     "url": "https://owasegurashi.xsrv.jp/wp-content/uploads/2026/05/bno601-7.jpeg",
+     "caption": ""
+    },
+    {
+     "url": "https://owasegurashi.xsrv.jp/wp-content/uploads/2026/05/bno601-8.jpeg",
+     "caption": ""
+    },
+    {
+     "url": "https://owasegurashi.xsrv.jp/wp-content/uploads/2026/05/bno601-9.jpeg",
+     "caption": ""
+    },
+    {
+     "url": "https://owasegurashi.xsrv.jp/wp-content/uploads/2026/05/madori.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：尾鷲市空き家バンク（おわせ暮らしサポートセンター）の物件ページ",
+   "credit_url": "https://owasegurashi.xsrv.jp/akiya/20846/",
+   "geo_q": "三重県尾鷲市三木里町"
+  },
+  "mie-kumano-225": {
+   "images": [
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=597x10000:format=jpg/path/sbc75284053c6e1dc/image/if9dafb155bdcbe68/version/1750725333/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/idb43234f5856e1f3/version/1768357405/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i87a6b3fe2b838915/version/1768357407/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i97fbfb9740339877/version/1768357409/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/iceaccea46c2dace3/version/1768357410/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/sbc75284053c6e1dc/image/ief1888b9209da434/version/1768357457/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/ie2cf10494b0dfaa1/version/1768357457/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i77f6c4593e09ddd6/version/1768357457/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i68f79184cc62389b/version/1768357457/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/id4dee1daa32751f8/version/1768357457/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i3dc835dd3697ecbe/version/1768357457/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/ia4a47b7909e72b04/version/1768357457/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i20ff7696b3516597/version/1768357457/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/ide0b7ff211889b08/version/1768357457/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i3ef79f0afde5401e/version/1768357477/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i12c3e28ceb5cd3b7/version/1768357477/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/ia2982c1299dfaadc/version/1768357477/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=400x1920:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i3738636dc44985c7/version/1768357477/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/sbc75284053c6e1dc/image/i97ceef25055d8ebb/version/1768357477/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/sbc75284053c6e1dc/image/id3a8d1d220475bab/version/1768357477/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/sbc75284053c6e1dc/image/i5738a3eb2ab40bb1/version/1768357477/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/sbc75284053c6e1dc/image/i64a5a5082e73bd39/version/1768357477/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/sbc75284053c6e1dc/image/ibabb68aa53cdc70f/version/1768357477/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/sbc75284053c6e1dc/image/id8401e875da5c61d/version/1768357477/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/none/path/sbc75284053c6e1dc/image/ia42609d02b3b67a1/version/1750727100/image.png",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：熊野市空き家バンク（くまの移住ネット）の物件ページ",
+   "credit_url": "https://kumanoijunet.jimdofree.com/2026/02/09/%E7%A9%BA%E3%81%8D%E5%AE%B6%E3%83%90%E3%83%B3%E3%82%AF225-%E9%87%91%E5%B1%B1%E7%94%BA-%E3%81%8B%E3%81%AA%E3%82%84%E3%81%BE/",
+   "geo_q": "三重県熊野市金山町"
+  },
+  "mie-kumano-212": {
+   "images": [
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=488x10000:format=jpg/path/sbc75284053c6e1dc/image/i2649a2be58eb2195/version/1741567469/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg/path/sbc75284053c6e1dc/image/i0b6e77c223394ca6/version/1768366778/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg/path/sbc75284053c6e1dc/image/i0b1fc8602214d291/version/1768366779/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i3f4a8d669051f421/version/1768366782/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i39f19ade2562ddec/version/1768366786/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i44e67d081bcaafc8/version/1768366792/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i1bb9909a55ec403b/version/1768366794/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/idfaf3737aec85ade/version/1768366797/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/ia8e1182589538bee/version/1768366812/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i47589d0ae1d40f08/version/1768366817/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i1b5af7ac2cb31335/version/1768366817/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg/path/sbc75284053c6e1dc/image/iac0d63ef419fcd5f/version/1768366822/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg/path/sbc75284053c6e1dc/image/iee07164aeaa1866d/version/1768366822/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg/path/sbc75284053c6e1dc/image/icf9713ecb619210e/version/1768366817/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/iff60443700baa6a3/version/1768366778/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i2e02e8bf62b74e70/version/1768366778/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/ie8a60b0467107cd4/version/1768366851/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/if838d97cc43f72f5/version/1768366854/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i0374af2b866bd626/version/1768366858/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i179d65dc65120be4/version/1768366858/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/ia432b4b27fcc68e6/version/1768366858/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i9c35e10085f5f644/version/1768366858/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i50e8070c34b21731/version/1768366858/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/ibea67ca72e42f96a/version/1768366858/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/id277f228006621bf/version/1768366858/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i0a23154155092983/version/1768366854/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/idc8a688d53fa96d0/version/1768366851/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i0e656d7734f9f250/version/1768366851/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/id53369ef36464414/version/1768366851/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/ia8ebf643a259aa08/version/1768366851/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i7f46a5b7f3ea5c42/version/1768366851/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i31e6634beca2ef92/version/1768366851/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i6c0fa016f5fb110b/version/1768366779/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/if53dd54bc5c84ac7/version/1768366779/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/none/path/sbc75284053c6e1dc/image/i15eb5591c32707fe/version/1741568513/image.png",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：熊野市空き家バンク（くまの移住ネット）の物件ページ",
+   "credit_url": "https://kumanoijunet.jimdofree.com/2026/02/09/%E7%A9%BA%E3%81%8D%E5%AE%B6%E3%83%90%E3%83%B3%E3%82%AF212-%E6%96%B0%E9%B9%BF%E7%94%BA-%E3%81%82%E3%81%9F%E3%81%97%E3%81%8B/",
+   "geo_q": "三重県熊野市新鹿町"
+  },
+  "mie-kumano-218": {
+   "images": [
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=597x10000:format=jpg/path/sbc75284053c6e1dc/image/icdd4e5bdd678e200/version/1742953039/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg/path/sbc75284053c6e1dc/image/icf95897bce9db47a/version/1767585887/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i48f02e1d82d398a6/version/1767585887/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg/path/sbc75284053c6e1dc/image/ie6b64a10a893af6f/version/1767585887/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg/path/sbc75284053c6e1dc/image/i2fbc8ea26ba7e487/version/1767585887/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg/path/sbc75284053c6e1dc/image/ib17a311dcd94740e/version/1767585887/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i55031b7afaa3821c/version/1767585887/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i09aa2d7a419256a6/version/1767585887/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/iea511d3da26a55c0/version/1767585887/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg/path/sbc75284053c6e1dc/image/i438f8e1d1fea4371/version/1767585887/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg/path/sbc75284053c6e1dc/image/ibd3fad6407309c64/version/1767585887/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg/path/sbc75284053c6e1dc/image/id1ebc6d93d6f441e/version/1767585887/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i76165e2d8e9fb486/version/1767585887/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i6ad9d3429dfec627/version/1767585887/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/idea39fe1d3cd4f27/version/1767585887/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/ia95b744c79db658d/version/1767585887/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/if16d68baed3f9ace/version/1767585887/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/ibbafd9dfdeccfd3d/version/1767585887/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/idea68a42688f320f/version/1767585887/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i453595da1add276d/version/1767585887/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i0659853a16ad9b75/version/1767585887/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i76650d6f8106ab7f/version/1767585887/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i4faff791e86665d8/version/1767585887/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i7066600d84560a16/version/1774499298/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/ib671069b78af7535/version/1774499298/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/i8b8f824f3fa15888/version/1774499298/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/ifda7089617393534/version/1774499298/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/ic2006495da0e524b/version/1774499298/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/ief0437fc1ac48130/version/1774499298/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=1200x1200:format=jpg:rotate=90/path/sbc75284053c6e1dc/image/ib8d6fefe4a377aa7/version/1774499298/image.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://image.jimcdn.com/app/cms/image/transf/none/path/sbc75284053c6e1dc/image/i4d7b311f5656a61f/version/1742953451/image.png",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：熊野市空き家バンク（くまの移住ネット）の物件ページ",
+   "credit_url": "https://kumanoijunet.jimdofree.com/2026/02/09/%E7%A9%BA%E3%81%8D%E5%AE%B6%E3%83%90%E3%83%B3%E3%82%AF218-%E8%82%B2%E7%94%9F%E7%94%BA-%E3%81%84%E3%81%8F%E3%81%9B%E3%81%84/",
+   "geo_q": "三重県熊野市育生町"
+  },
+  "mie-kihoku-261": {
+   "pdf": "https://www.town.mie-kihoku.lg.jp/wp-content/uploads/2025/06/No261hp.pdf",
+   "plan_pages": [
+    "https://www.town.mie-kihoku.lg.jp/wp-content/uploads/2025/06/No261hp.pdf"
+   ],
+   "plan_page_nums": [
+    0
+   ],
+   "credit": "写真：紀北町空き家バンクの物件ページ",
+   "credit_url": "https://www.town.mie-kihoku.lg.jp/wp-content/uploads/2025/06/No261hp.pdf",
+   "geo_q": "三重県紀北町船津"
+  },
+  "mie-kiho-3": {
+   "images": [
+    {
+     "url": "https://kiho-town.com/wp-content/uploads/2024/05/003_01.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://kiho-town.com/wp-content/uploads/2024/05/003_03.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://kiho-town.com/wp-content/uploads/2024/05/003_04.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://kiho-town.com/wp-content/uploads/2024/05/003_07.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://kiho-town.com/wp-content/uploads/2024/05/003_10.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://kiho-town.com/wp-content/uploads/2024/05/003_11.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://kiho-town.com/wp-content/uploads/2024/05/003_12.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://kiho-town.com/wp-content/uploads/2024/05/003_06.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://kiho-town.com/wp-content/uploads/2024/05/003_02.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://kiho-town.com/wp-content/uploads/2024/05/003_14.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://kiho-town.com/wp-content/uploads/2024/05/0031F.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    },
+    {
+     "url": "https://kiho-town.com/wp-content/uploads/2024/05/0032F.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：紀宝町空き家バンク（きほうぐらし）の物件ページ",
+   "credit_url": "https://kiho-town.com/project/003udono/",
+   "geo_q": "三重県紀宝町鵜殿"
+  },
+  "mie-tsu-b298": {
+   "images": [
+    {
+     "url": "https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/298gaikan.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/298dainingheimen.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/298ribingheimen.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/298kitchen.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/298guestkitchen.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/kura1kai.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/298daining.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/298genkan.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/298living.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/298showerroom.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/011/591/298madorizu.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：津市空き家情報バンクの物件ページ",
+   "credit_url": "https://www.info.city.tsu.mie.jp/ijuuouen/kurasu/1007946/1009757/1011591.html",
+   "geo_q": "三重県津市美杉町下之川"
   }
  }
 }

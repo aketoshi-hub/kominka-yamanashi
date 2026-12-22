@@ -1,0 +1,125 @@
+{
+ "pref": "三重県",
+ "slug": "mie",
+ "center": [
+  34.2,
+  136.3
+ ],
+ "zoom": 8,
+ "lead": "三重の古民家は、熊野灘に面した東紀州に多い。熊野の新鹿で所有者の山の木で建てた大正15年の家が650万円、紀北町の船津に大正12年の平屋が100万円、紀宝町の鵜殿には大正元年の家が200万円で出ている。津の山奥、美杉には古民家と蔵を改修した家もある。",
+ "muni_intro": "いま古民家・戦前の家が出ている市町だけを並べた。物件は各市町の空き家バンクの登録物件で、県の移住ポータル「美し国みえ」の空き家バンク一覧にもまとめて載っている。問い合わせは物件ごとに書かれた市町の窓口へ。",
+ "extra_note": "三重県の空き家バンクは市町ごとに運営されていて、県の移住ポータルが全県の物件を一覧にしている。多くの市町で、内覧や住所の確認の前に空き家バンクへの利用登録が要る。",
+ "nobank": "{name}の空き家は、県の移住ポータル「美し国みえ」の空き家バンク一覧で探してください。",
+ "nobank_url": "https://www.ijyu.pref.mie.lg.jp/bank/",
+ "nobank_label": "美し国みえ 空き家バンク（三重県）",
+ "desc": "三重県で買える・借りられる古民家を市町別に。尾鷲・熊野・紀北・紀宝・津の空き家バンクから、大正の家と古民家を整理。",
+ "refs": [],
+ "regions": [
+  {
+   "name": "東紀州",
+   "desc": "尾鷲市・熊野市・紀北町・紀宝町。熊野灘の漁村と熊野古道の里",
+   "munis": [
+    "尾鷲市",
+    "熊野市",
+    "紀北町",
+    "紀宝町"
+   ]
+  },
+  {
+   "name": "中勢",
+   "desc": "津市。山あいの美杉地域",
+   "munis": [
+    "津市"
+   ]
+  }
+ ],
+ "munis": {
+  "尾鷲市": {
+   "slug": "owase",
+   "bank": "尾鷲市空き家バンク（おわせ暮らしサポートセンター）",
+   "office": "おわせ暮らしサポートセンター",
+   "tel": "",
+   "url": "https://owasegurashi.xsrv.jp/akiya/",
+   "url_label": "尾鷲市空き家バンク（おわせ暮らしサポートセンター）",
+   "note": ""
+  },
+  "熊野市": {
+   "slug": "kumano",
+   "bank": "熊野市空き家バンク（くまの移住ネット）",
+   "office": "熊野市役所 市長公室 企画調整係",
+   "tel": "",
+   "url": "https://kumanoijunet.jimdofree.com/",
+   "url_label": "熊野市空き家バンク（くまの移住ネット）",
+   "note": ""
+  },
+  "紀北町": {
+   "slug": "kihoku",
+   "bank": "紀北町空き家バンク",
+   "office": "紀北町役場 企画課",
+   "tel": "",
+   "url": "https://www.ijyu.pref.mie.lg.jp/bank?municipality%5B0%5D=municipality-kihoku&sort_order=default#search-result",
+   "url_label": "紀北町空き家バンク",
+   "note": ""
+  },
+  "紀宝町": {
+   "slug": "kiho",
+   "bank": "紀宝町空き家バンク（きほうぐらし）",
+   "office": "紀宝町役場 企画調整課",
+   "tel": "0735-33-0334",
+   "url": "https://kiho-town.com/",
+   "url_label": "紀宝町空き家バンク（きほうぐらし）",
+   "note": ""
+  },
+  "津市": {
+   "slug": "tsu",
+   "bank": "津市空き家情報バンク",
+   "office": "津市 政策財務部 政策課",
+   "tel": "059-229-3101",
+   "url": "https://www.info.city.tsu.mie.jp/ijuuouen/kurasu/1007946/1009757/",
+   "url_label": "津市空き家情報バンク",
+   "note": ""
+  }
+ },
+ "sources": {
+  "mie_owase": {
+   "name": "尾鷲市空き家バンク（おわせ暮らしサポートセンター）",
+   "url": "https://owasegurashi.xsrv.jp/akiya/",
+   "office": "おわせ暮らしサポートセンター",
+   "tel": "",
+   "how": "物件ページの窓口に、物件番号を伝えて問い合わせる。内覧には空き家バンクの利用登録が要ることが多い",
+   "checked": "2026-12-22"
+  },
+  "mie_kumano": {
+   "name": "熊野市空き家バンク（くまの移住ネット）",
+   "url": "https://kumanoijunet.jimdofree.com/",
+   "office": "熊野市役所 市長公室 企画調整係",
+   "tel": "",
+   "how": "物件ページの窓口に、物件番号を伝えて問い合わせる。内覧には空き家バンクの利用登録が要ることが多い",
+   "checked": "2026-12-22"
+  },
+  "mie_kihoku": {
+   "name": "紀北町空き家バンク",
+   "url": "https://www.ijyu.pref.mie.lg.jp/bank?municipality%5B0%5D=municipality-kihoku&sort_order=default#search-result",
+   "office": "紀北町役場 企画課",
+   "tel": "",
+   "how": "物件ページの窓口に、物件番号を伝えて問い合わせる。内覧には空き家バンクの利用登録が要ることが多い",
+   "checked": "2026-12-22"
+  },
+  "mie_kiho": {
+   "name": "紀宝町空き家バンク（きほうぐらし）",
+   "url": "https://kiho-town.com/",
+   "office": "紀宝町役場 企画調整課",
+   "tel": "0735-33-0334",
+   "how": "物件ページの窓口に、物件番号を伝えて問い合わせる。内覧には空き家バンクの利用登録が要ることが多い",
+   "checked": "2026-12-22"
+  },
+  "mie_tsu": {
+   "name": "津市空き家情報バンク",
+   "url": "https://www.info.city.tsu.mie.jp/ijuuouen/kurasu/1007946/1009757/",
+   "office": "津市 政策財務部 政策課",
+   "tel": "059-229-3101",
+   "how": "物件ページの窓口に、物件番号を伝えて問い合わせる。内覧には空き家バンクの利用登録が要ることが多い",
+   "checked": "2026-12-22"
+  }
+ }
+}
