@@ -4313,5 +4313,279 @@
    "place": true
   },
   "status": "ok"
+ },
+ "wakayama-2097": {
+  "url": "https://www.wakayamagurashi.jp/house/search/2097",
+  "checked": "2026-12-22 14:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "wakayama-2092": {
+  "url": "https://www.wakayamagurashi.jp/house/search/2092",
+  "checked": "2026-12-22 14:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "wakayama-2042": {
+  "url": "https://www.wakayamagurashi.jp/house/search/2042",
+  "checked": "2026-12-22 14:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "wakayama-2022": {
+  "url": "https://www.wakayamagurashi.jp/house/search/2022",
+  "checked": "2026-12-22 14:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "wakayama-1996": {
+  "url": "https://www.wakayamagurashi.jp/house/search/1996",
+  "checked": "2026-12-22 14:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "wakayama-1974": {
+  "url": "https://www.wakayamagurashi.jp/house/search/1974",
+  "checked": "2026-12-22 14:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "wakayama-1961": {
+  "url": "https://www.wakayamagurashi.jp/house/search/1961",
+  "checked": "2026-12-22 14:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "wakayama-1941": {
+  "url": "https://www.wakayamagurashi.jp/house/search/1941",
+  "checked": "2026-12-22 14:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "wakayama-1922": {
+  "url": "https://www.wakayamagurashi.jp/house/search/1922",
+  "checked": "2026-12-22 14:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "wakayama-1863": {
+  "url": "https://www.wakayamagurashi.jp/house/search/1863",
+  "checked": "2026-12-22 14:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "wakayama-1759": {
+  "url": "https://www.wakayamagurashi.jp/house/search/1759",
+  "checked": "2026-12-22 14:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "wakayama-1687": {
+  "url": "https://www.wakayamagurashi.jp/house/search/1687",
+  "checked": "2026-12-22 14:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "wakayama-1680": {
+  "url": "https://www.wakayamagurashi.jp/house/search/1680",
+  "checked": "2026-12-22 14:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "wakayama-1669": {
+  "url": "https://www.wakayamagurashi.jp/house/search/1669",
+  "checked": "2026-12-22 14:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "wakayama-1608": {
+  "url": "https://www.wakayamagurashi.jp/house/search/1608",
+  "checked": "2026-12-22 14:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "mie-owase-601": {
+  "url": "https://owasegurashi.xsrv.jp/akiya/20846/",
+  "checked": "2026-12-22 14:08",
+  "checks": {
+   "price": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "mie-kumano-225": {
+  "url": "https://kumanoijunet.jimdofree.com/2026/02/09/%E7%A9%BA%E3%81%8D%E5%AE%B6%E3%83%90%E3%83%B3%E3%82%AF225-%E9%87%91%E5%B1%B1%E7%94%BA-%E3%81%8B%E3%81%AA%E3%82%84%E3%81%BE/",
+  "checked": "2026-12-22 14:08",
+  "checks": {
+   "price": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "mie-kumano-212": {
+  "url": "https://kumanoijunet.jimdofree.com/2026/02/09/%E7%A9%BA%E3%81%8D%E5%AE%B6%E3%83%90%E3%83%B3%E3%82%AF212-%E6%96%B0%E9%B9%BF%E7%94%BA-%E3%81%82%E3%81%9F%E3%81%97%E3%81%8B/",
+  "checked": "2026-12-22 14:08",
+  "checks": {
+   "price": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "mie-kumano-218": {
+  "url": "https://kumanoijunet.jimdofree.com/2026/02/09/%E7%A9%BA%E3%81%8D%E5%AE%B6%E3%83%90%E3%83%B3%E3%82%AF218-%E8%82%B2%E7%94%9F%E7%94%BA-%E3%81%84%E3%81%8F%E3%81%9B%E3%81%84/",
+  "checked": "2026-12-22 14:08",
+  "checks": {
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "mie-kihoku-261": {
+  "url": "https://www.town.mie-kihoku.lg.jp/wp-content/uploads/2025/06/No261hp.pdf",
+  "checked": "2026-12-22 14:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "mie-kiho-3": {
+  "url": "https://kiho-town.com/project/003udono/",
+  "checked": "2026-12-22 14:08",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "mie-tsu-b298": {
+  "url": "https://www.info.city.tsu.mie.jp/ijuuouen/kurasu/1007946/1009757/1011591.html",
+  "checked": "2026-12-22 14:08",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
  }
 }
