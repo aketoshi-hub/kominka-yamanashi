@@ -18,7 +18,7 @@ Z = lambda s: unicodedata.normalize("NFKC", s)
 MIE = "三重県"
 OW = dict(muni="尾鷲市", src="mie_owase", office="おわせ暮らしサポートセンター（尾鷲市空き家バンク）", tel="")
 KM = dict(muni="熊野市", src="mie_kumano", office="熊野市役所 市長公室 企画調整係 空き家バンク担当", tel="")
-KH = dict(muni="紀北町", src="mie_kihoku", office="紀北町役場 企画課（空き家バンク）", tel="")
+KH = dict(muni="紀北町", src="mie_kihoku", office="紀北町 空き家バンク担当", tel="")
 KB = dict(muni="紀宝町", src="mie_kiho", office="紀宝町役場 企画調整課／紀宝町移住定住サポートデスク", tel="0735-33-0334")
 TSU = dict(muni="津市", src="mie_tsu", office="津市 美杉総合支所 地域振興課", tel="059-272-8082")
 JIM = "i50e4ce9091623eea"  # 熊野市サイトのロゴ

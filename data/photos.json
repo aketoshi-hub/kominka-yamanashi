@@ -26800,13 +26800,6 @@
      "h": 448
     },
     {
-     "file": "photos/mie-kumano-218/02.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 1200,
-     "h": 900
-    },
-    {
      "file": "photos/mie-kumano-218/03.jpg",
      "caption": "",
      "plan": false,
@@ -27024,8 +27017,8 @@
     },
     {
      "file": "photos/mie-kihoku-261/02.jpg",
-     "caption": "",
-     "plan": false,
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
      "w": 594,
      "h": 820
     },
@@ -27056,13 +27049,6 @@
      "plan": false,
      "w": 764,
      "h": 573
-    },
-    {
-     "file": "photos/mie-kihoku-261/51.jpg",
-     "caption": "間取り図（元の掲載のPDF）",
-     "plan": true,
-     "w": 1240,
-     "h": 1755
     }
    ]
   },

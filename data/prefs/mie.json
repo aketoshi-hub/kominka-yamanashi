@@ -55,7 +55,7 @@
   "紀北町": {
    "slug": "kihoku",
    "bank": "紀北町空き家バンク",
-   "office": "紀北町役場 企画課",
+   "office": "紀北町 空き家バンク担当",
    "tel": "",
    "url": "https://www.ijyu.pref.mie.lg.jp/bank?municipality%5B0%5D=municipality-kihoku&sort_order=default#search-result",
    "url_label": "紀北町空き家バンク",
@@ -100,7 +100,7 @@
   "mie_kihoku": {
    "name": "紀北町空き家バンク",
    "url": "https://www.ijyu.pref.mie.lg.jp/bank?municipality%5B0%5D=municipality-kihoku&sort_order=default#search-result",
-   "office": "紀北町役場 企画課",
+   "office": "紀北町 空き家バンク担当",
    "tel": "",
    "how": "物件ページの窓口に、物件番号を伝えて問い合わせる。内覧には空き家バンクの利用登録が要ることが多い",
    "checked": "2026-12-22"
