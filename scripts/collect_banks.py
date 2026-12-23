@@ -118,6 +118,13 @@ SITES = {
     "gf_kawabe": (["https://www.kawabe-gifu.jp/?page_id=16351"], r"^$", r"\?akiya="),
     "gf_minokamo": (["http://minokamojikan.jp/live/", "https://minokamojikan.jp/live/"], r"/live/(page/\d+/)?$", r"/akiya_info/"),
     # 三重・和歌山（県の移住サイトの一覧だけ。一覧に築年・こだわり条件が出る）
+    "yg_abu": ([f"https://www.town.abu.lg.jp/akiyabank/page/{i}/" for i in range(1, 6)], r"^$", r"abu\.lg\.jp/house/\d+/?$"),
+    "yg_oshima": (["https://teiju-suo-oshima.com/akiya"] + [f"https://teiju-suo-oshima.com/akiya/page/{i}" for i in range(2, 8)], r"^$", r"teiju-suo-oshima\.com/akiya/(?!page)[^/]+/?$"),
+    "yg_iwakuni": (["https://iwakuni-iju.jp/akiyajoho"], r"akiyajoho/page/\d+/?$", r"iwakuni-iju\.jp/fudo/"),
+    "yg_mine": (["https://sundemine.jp/akiya/"], r"sundemine\.jp/akiya/page/\d+/?$", r"sundemine\.jp/akiya/\d+/?$"),
+    "yg_yamaguchi": (["https://www.sumusumuyamaguchi.jp/bukkentypes/salehouse/", "https://www.sumusumuyamaguchi.jp/bukkentypes/renthouse/"], r"bukkentypes/\w+/page/\d+/?$", r"sumusumuyamaguchi\.jp/akiyasbank/[^/]+/?$"),
+    "yg_shimo": (["https://akiya.shimonoseki-life.jp/"], r"shimonoseki-life\.jp/page/\d+/?$", r"shimonoseki-life\.jp/\d+/?$"),
+    "yg_ube": (["https://ube-iju.jp/house_list/"], r"house_list/page/\d+/?$", r"ube-iju\.jp/house/\d+/?$"),
     "mie_list": ([f"https://www.ijyu.pref.mie.lg.jp/bank/page/{i}/" for i in range(1, 43)], r"^$", r"^$"),
     "wk_list": ([f"https://www.wakayamagurashi.jp/house/search/pages/{i}" for i in range(1, 32)], r"^$", r"^$"),
     "wk_open": ([f"https://www.wakayamagurashi.jp/house/search/pages/{i}?%E5%85%AC%E9%96%8B%E4%B8%AD=on" for i in range(1, 30)], r"^$", r"^$"),
