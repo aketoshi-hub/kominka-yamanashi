@@ -1,0 +1,114 @@
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/２.jpg 'ascii' codec can't encode character '\uff12' in position 36: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/３.jpg 'ascii' codec can't encode character '\uff13' in position 36: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/１.jpg 'ascii' codec can't encode character '\uff11' in position 36: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/５.jpg 'ascii' codec can't encode character '\uff15' in position 36: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/間取り：（漆谷邸）.jpg 'ascii' codec can't encode characters in position 36-44: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/８.jpg 'ascii' codec can't encode character '\uff18' in position 36: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/７.jpg 'ascii' codec can't encode character '\uff17' in position 36: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/６.jpg 'ascii' codec can't encode character '\uff16' in position 36: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/２F-23.jpg 'ascii' codec can't encode character '\uff12' in position 36: ordinal not in range(128)
+properties_post_2106 0 (4032, 3024) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/4.jpg
+properties_post_2106 1 (4032, 3024) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/15.jpg
+properties_post_2106 2 (4032, 3024) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/16.jpg
+properties_post_2106 3 (4032, 3024) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/11.jpg
+properties_post_2106 4 (4032, 3024) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/13.jpg
+properties_post_2106 5 (4032, 3024) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/10.jpg
+properties_post_2106 6 (4032, 3024) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/21.jpg
+properties_post_2106 7 (3024, 4032) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/IMG_5797.jpg
+properties_post_2106 8 (4032, 3024) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/20.jpg
+properties_post_2106 9 (3024, 4032) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/19.jpg
+properties_post_2106 10 (3024, 4032) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/22.jpg
+properties_post_2106 11 (4032, 3024) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/17.jpg
+properties_post_2106 12 (4032, 3024) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/14.jpg
+properties_post_2106 13 (4032, 3024) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/12.jpg
+properties_post_2106 14 (3024, 4032) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/IMG_5792.jpg
+properties_post_2106 15 (3024, 4032) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/10/2F-24.jpg
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/06/実験①.jpg 'ascii' codec can't encode characters in position 36-38: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/06/置名②.jpg 'ascii' codec can't encode characters in position 36-38: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/06/置名A.jpg 'ascii' codec can't encode characters in position 36-37: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/06/置名C.jpg 'ascii' codec can't encode characters in position 36-37: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/06/置名D.jpg 'ascii' codec can't encode characters in position 36-37: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/07/IMG_5429　20.jpeg 'ascii' codec can't encode character '\u3000' in position 44: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/06/置名B.jpg 'ascii' codec can't encode characters in position 36-37: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/06/置名④.jpg 'ascii' codec can't encode characters in position 36-38: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/06/置名③.jpg 'ascii' codec can't encode characters in position 36-38: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/07/IMG_5390⑦.jpeg 'ascii' codec can't encode character '\u2466' in position 44: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/06/置名⑤.jpg 'ascii' codec can't encode characters in position 36-38: ordinal not in range(128)
+properties_post_1692 0 (600, 400) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/07/resized_1-1.png
+properties_post_1692 1 (600, 400) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/07/resized_1-3.png
+properties_post_1692 2 (3024, 4032) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/07/Z5.jpg
+properties_post_1692 3 (3024, 4032) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/07/S7.jpg
+properties_post_1692 4 (3024, 4032) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/07/S5.jpg
+properties_post_1692 5 (3024, 4032) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/07/Z2.jpg
+properties_post_1692 6 (3024, 4032) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/07/Z3.jpg
+properties_post_1692 7 (3024, 4032) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/07/p1.jpg
+properties_post_1692 8 (3024, 4032) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/07/S1.jpg
+properties_post_1692 9 (3024, 4032) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/07/S3.jpg
+properties_post_1692 10 (3024, 4032) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/07/S4.jpg
+properties_post_1692 11 (3024, 4032) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/07/S11.jpg
+properties_post_1692 12 (3024, 4032) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/07/S9.jpg
+properties_post_1692 13 (3024, 4032) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/07/S10.jpg
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/間取（齋藤邸）-1024x697.jpg 'ascii' codec can't encode characters in position 36-42: ordinal not in range(128)
+properties_post_712 0 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4588.jpg
+properties_post_712 1 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4593.jpg
+properties_post_712 2 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4594.jpg
+properties_post_712 3 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4564.jpg
+properties_post_712 4 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4565.jpg
+properties_post_712 5 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4566.jpg
+properties_post_712 6 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4567.jpg
+properties_post_712 7 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4568.jpg
+properties_post_712 8 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4569.jpg
+properties_post_712 9 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4572.jpg
+properties_post_712 10 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4573.jpg
+properties_post_712 11 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4574.jpg
+properties_post_712 12 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4575.jpg
+properties_post_712 13 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4576.jpg
+properties_post_712 14 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4577.jpg
+properties_post_712 15 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4579.jpg
+properties_post_712 16 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4580.jpg
+properties_post_712 17 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4578.jpg
+properties_post_712 18 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4581.jpg
+properties_post_712 19 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4583.jpg
+properties_post_712 20 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4584.jpg
+properties_post_712 21 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4596.jpg
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/中田邸_page-0001-1024x635.jpg 'ascii' codec can't encode characters in position 36-38: ordinal not in range(128)
+properties_post_880 0 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4481.jpg
+properties_post_880 1 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4483.jpg
+properties_post_880 2 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4485.jpg
+properties_post_880 3 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4484.jpg
+properties_post_880 4 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4488.jpg
+properties_post_880 5 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4492.jpg
+properties_post_880 6 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4486.jpg
+properties_post_880 7 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4495.jpg
+properties_post_880 8 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4504.jpg
+properties_post_880 9 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4511.jpg
+properties_post_880 10 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4514.jpg
+properties_post_880 11 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4512.jpg
+properties_post_880 12 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4490.jpg
+properties_post_880 13 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4498.jpg
+properties_post_880 14 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4499.jpg
+properties_post_880 15 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4501.jpg
+properties_post_880 16 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4500.jpg
+properties_post_880 17 (640, 478) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_3774.jpg
+properties_post_880 18 (640, 480) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_4507.jpg
+properties_post_880 19 (640, 478) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_3783.jpg
+properties_post_880 20 (640, 478) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_3796.jpg
+properties_post_880 21 (640, 478) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_3801.jpg
+properties_post_880 22 (640, 478) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/IMG_3809.jpg
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/外観-1024x768.jpg 'ascii' codec can't encode characters in position 36-37: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/加藤邸間取り図-1024x803.jpg 'ascii' codec can't encode characters in position 36-42: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/１階６畳２間-768x1024.jpg 'ascii' codec can't encode characters in position 36-41: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/１階６畳２間②-768x1024.jpg 'ascii' codec can't encode characters in position 36-42: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/１階トイレ-768x1024.jpg 'ascii' codec can't encode characters in position 36-40: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/04/１階台所.jpg 'ascii' codec can't encode characters in position 36-39: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/１階台所から4.5畳-768x1024.jpg 'ascii' codec can't encode characters in position 36-41: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/１階脱衣所-768x1024.jpg 'ascii' codec can't encode characters in position 36-40: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/１階東側６畳-768x1024.jpg 'ascii' codec can't encode characters in position 36-41: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/１階風呂-768x1024.jpg 'ascii' codec can't encode characters in position 36-39: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/玄関-768x1024.jpg 'ascii' codec can't encode characters in position 36-37: ordinal not in range(128)
+NG https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/02/前庭-768x1024.jpg 'ascii' codec can't encode characters in position 36-37: ordinal not in range(128)
+properties_post_684 0 (4032, 3024) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/04/IMG_7442.jpg
+properties_post_684 1 (3024, 4032) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/04/IMG_7445.jpg
+properties_post_684 2 (3024, 4032) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/04/IMG_7444.jpg
+properties_post_684 3 (3024, 4032) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/04/IMG_7449.jpg
+properties_post_684 4 (3024, 4032) https://iju.town.shimane-misato.lg.jp/iju/wp-content/uploads/2025/04/IMG_7443.jpg
