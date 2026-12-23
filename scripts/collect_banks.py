@@ -125,6 +125,7 @@ SITES = {
     "yg_yamaguchi": (["https://www.sumusumuyamaguchi.jp/bukkentypes/salehouse/", "https://www.sumusumuyamaguchi.jp/bukkentypes/renthouse/"], r"bukkentypes/\w+/page/\d+/?$", r"sumusumuyamaguchi\.jp/akiyasbank/[^/]+/?$"),
     "yg_shimo": (["https://akiya.shimonoseki-life.jp/"], r"shimonoseki-life\.jp/page/\d+/?$", r"shimonoseki-life\.jp/\d+/?$"),
     "yg_ube": (["https://ube-iju.jp/house_list/"], r"house_list/page/\d+/?$", r"ube-iju\.jp/house/\d+/?$"),
+    "yg_nagato": (["https://www.nagatoteiju.com/akiya?sort=YEAR_ASC&exclude_deals"], r"nagatoteiju\.com/akiya/page/2\?sort=YEAR_ASC", r"nagatoteiju\.com/akiya/\d+(%e3%80%80)?/?$"),
     "mie_list": ([f"https://www.ijyu.pref.mie.lg.jp/bank/page/{i}/" for i in range(1, 43)], r"^$", r"^$"),
     "wk_list": ([f"https://www.wakayamagurashi.jp/house/search/pages/{i}" for i in range(1, 32)], r"^$", r"^$"),
     "wk_open": ([f"https://www.wakayamagurashi.jp/house/search/pages/{i}?%E5%85%AC%E9%96%8B%E4%B8%AD=on" for i in range(1, 30)], r"^$", r"^$"),
