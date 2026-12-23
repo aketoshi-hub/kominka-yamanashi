@@ -4587,5 +4587,255 @@
    "place": true
   },
   "status": "ok"
+ },
+ "shimane-misato-163": {
+  "url": "https://iju.town.shimane-misato.lg.jp/iju/properties_post/properties_post-712/",
+  "checked": "2026-12-23 13:56",
+  "checks": {
+   "price": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shimane-misato-159": {
+  "url": "https://iju.town.shimane-misato.lg.jp/iju/properties_post/properties_post-880/",
+  "checked": "2026-12-23 13:56",
+  "checks": {
+   "price": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shimane-kawamoto-r7-8": {
+  "url": "https://www.kawamotogurashi.jp/akiya/599",
+  "checked": "2026-12-23 13:56",
+  "checks": {
+   "price": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shimane-kawamoto-r6-8": {
+  "url": "https://www.kawamotogurashi.jp/akiya/592",
+  "checked": "2026-12-23 13:56",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shimane-kawamoto-r8-3": {
+  "url": "https://www.kawamotogurashi.jp/akiya/616",
+  "checked": "2026-12-23 13:56",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shimane-kawamoto-r5-9": {
+  "url": "https://www.kawamotogurashi.jp/akiya/582",
+  "checked": "2026-12-23 13:56",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shimane-okuizumo-273": {
+  "url": "https://okumemo.jp/bank/19603",
+  "checked": "2026-12-23 13:56",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shimane-okuizumo-206": {
+  "url": "https://okumemo.jp/bank/19447",
+  "checked": "2026-12-23 13:56",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shimane-okuizumo-261": {
+  "url": "https://okumemo.jp/bank/18582",
+  "checked": "2026-12-23 13:56",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shimane-okuizumo-237": {
+  "url": "https://okumemo.jp/bank/16879",
+  "checked": "2026-12-23 13:56",
+  "checks": {
+   "price": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "shimane-okuizumo-219": {
+  "url": "https://okumemo.jp/bank/14604",
+  "checked": "2026-12-23 13:56",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "yamaguchi-nagato-519": {
+  "url": "https://www.nagatoteiju.com/akiya/519",
+  "checked": "2026-12-23 13:56",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "yamaguchi-nagato-304": {
+  "url": "https://www.nagatoteiju.com/akiya/304",
+  "checked": "2026-12-23 13:56",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "yamaguchi-nagato-502": {
+  "url": "https://www.nagatoteiju.com/akiya/502",
+  "checked": "2026-12-23 13:56",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "yamaguchi-nagato-459": {
+  "url": "https://www.nagatoteiju.com/akiya/459",
+  "checked": "2026-12-23 13:56",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "yamaguchi-nagato-461": {
+  "url": "https://www.nagatoteiju.com/akiya/461",
+  "checked": "2026-12-23 13:56",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "yamaguchi-nagato-513": {
+  "url": "https://www.nagatoteiju.com/akiya/513",
+  "checked": "2026-12-23 13:56",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "yamaguchi-nagato-488": {
+  "url": "https://www.nagatoteiju.com/akiya/488",
+  "checked": "2026-12-23 13:56",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "yamaguchi-shimonoseki-153": {
+  "url": "https://akiya.shimonoseki-life.jp/257/",
+  "checked": "2026-12-23 13:56",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "yamaguchi-shimonoseki-232": {
+  "url": "https://akiya.shimonoseki-life.jp/1635/",
+  "checked": "2026-12-23 13:56",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
  }
 }
