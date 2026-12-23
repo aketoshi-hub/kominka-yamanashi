@@ -16460,8 +16460,8 @@
   "land_note": "土砂災害特別警戒区域に家屋の一部がかかる（掲載による）。面積は掲載なし",
   "law": "",
   "checked": "2026-12-23",
-  "lat": null,
-  "lng": null
+  "lat": 34.982048,
+  "lng": 132.596207
  },
  {
   "id": "shimane-misato-159",
@@ -16505,8 +16505,8 @@
   "land_note": "土砂災害特別警戒区域の区域内（掲載による）。離れ・洋室・台所は改築済み",
   "law": "",
   "checked": "2026-12-23",
-  "lat": null,
-  "lng": null
+  "lat": 35.070374,
+  "lng": 132.553635
  },
  {
   "id": "shimane-kawamoto-r7-8",
@@ -16550,8 +16550,8 @@
   "land_note": "土地459.91㎡、延床85.95㎡（掲載の数値）。家財が残っている",
   "law": "",
   "checked": "2026-12-23",
-  "lat": null,
-  "lng": null
+  "lat": 34.95821,
+  "lng": 132.47905
  },
  {
   "id": "shimane-kawamoto-r6-8",
@@ -16595,8 +16595,8 @@
   "land_note": "土地210.22㎡（掲載の数値）。延床は1階49.33㎡・2階33.05㎡",
   "law": "",
   "checked": "2026-12-23",
-  "lat": null,
-  "lng": null
+  "lat": 34.978981,
+  "lng": 132.525162
  },
  {
   "id": "shimane-kawamoto-r8-3",
@@ -16640,8 +16640,8 @@
   "land_note": "宅地354.18㎡（掲載の数値）と畑213㎡",
   "law": "",
   "checked": "2026-12-23",
-  "lat": null,
-  "lng": null
+  "lat": 34.985367,
+  "lng": 132.424393
  },
  {
   "id": "shimane-kawamoto-r5-9",
@@ -16685,8 +16685,8 @@
   "land_note": "宅地585.61㎡。田畑と山林もまとめて譲り受ける形",
   "law": "",
   "checked": "2026-12-23",
-  "lat": null,
-  "lng": null
+  "lat": 35.017612,
+  "lng": 132.465088
  },
  {
   "id": "shimane-okuizumo-273",
@@ -16730,8 +16730,8 @@
   "land_note": "見学は日程調整が要る",
   "law": "",
   "checked": "2026-12-23",
-  "lat": null,
-  "lng": null
+  "lat": 35.233788,
+  "lng": 133.049789
  },
  {
   "id": "shimane-okuizumo-206",
@@ -16775,8 +16775,8 @@
   "land_note": "すぐに見学できる",
   "law": "",
   "checked": "2026-12-23",
-  "lat": null,
-  "lng": null
+  "lat": 35.118008,
+  "lng": 132.926514
  },
  {
   "id": "shimane-okuizumo-261",
@@ -16820,8 +16820,8 @@
   "land_note": "1998年に増築",
   "law": "",
   "checked": "2026-12-23",
-  "lat": null,
-  "lng": null
+  "lat": 35.187092,
+  "lng": 133.067383
  },
  {
   "id": "shimane-okuizumo-237",
@@ -16865,8 +16865,8 @@
   "land_note": "面積は掲載に「154.44㎡」とだけある",
   "law": "",
   "checked": "2026-12-23",
-  "lat": null,
-  "lng": null
+  "lat": 35.176281,
+  "lng": 133.130295
  },
  {
   "id": "shimane-okuizumo-219",
@@ -16910,7 +16910,7 @@
   "land_note": "すぐに見学できる",
   "law": "",
   "checked": "2026-12-23",
-  "lat": null,
-  "lng": null
+  "lat": 35.116013,
+  "lng": 133.111282
  }
 ]
