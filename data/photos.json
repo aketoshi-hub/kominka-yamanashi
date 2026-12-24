@@ -28891,6 +28891,390 @@
      "h": 190
     }
    ]
+  },
+  "tokushima-mima-043": {
+   "credit": "写真：美馬市空き家バンクの物件ページ",
+   "credit_url": "https://mima-akiyabank.com/bank/043/",
+   "images": [
+    {
+     "file": "photos/tokushima-mima-043/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-043/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-043/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-043/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-043/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-043/06.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 987,
+     "h": 362
+    }
+   ]
+  },
+  "tokushima-mima-162": {
+   "credit": "写真：美馬市空き家バンクの物件ページ",
+   "credit_url": "https://mima-akiyabank.com/bank/162/",
+   "images": [
+    {
+     "file": "photos/tokushima-mima-162/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-162/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-162/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-162/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-162/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-162/06.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 660,
+     "h": 682
+    }
+   ]
+  },
+  "tokushima-mima-154": {
+   "credit": "写真：美馬市空き家バンクの物件ページ",
+   "credit_url": "https://mima-akiyabank.com/bank/154/",
+   "images": [
+    {
+     "file": "photos/tokushima-mima-154/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-154/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-154/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-154/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-154/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-154/06.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 1139,
+     "h": 683
+    }
+   ]
+  },
+  "tokushima-mima-159": {
+   "credit": "写真：美馬市空き家バンクの物件ページ",
+   "credit_url": "https://mima-akiyabank.com/bank/159/",
+   "images": [
+    {
+     "file": "photos/tokushima-mima-159/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-159/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-159/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-159/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-159/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-159/06.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 1274,
+     "h": 796
+    }
+   ]
+  },
+  "tokushima-mima-172": {
+   "credit": "写真：美馬市空き家バンクの物件ページ",
+   "credit_url": "https://mima-akiyabank.com/bank/172/",
+   "images": [
+    {
+     "file": "photos/tokushima-mima-172/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-172/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-172/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-172/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-172/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-172/06.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 751,
+     "h": 819
+    }
+   ]
+  },
+  "tokushima-mima-182": {
+   "credit": "写真：美馬市空き家バンクの物件ページ",
+   "credit_url": "https://mima-akiyabank.com/bank/182/",
+   "images": [
+    {
+     "file": "photos/tokushima-mima-182/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-182/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-182/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-182/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-182/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-182/06.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 854,
+     "h": 666
+    }
+   ]
+  },
+  "tokushima-mima-174": {
+   "credit": "写真：美馬市空き家バンクの物件ページ",
+   "credit_url": "https://mima-akiyabank.com/bank/174/",
+   "images": [
+    {
+     "file": "photos/tokushima-mima-174/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-174/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-174/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-174/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-174/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-174/06.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 956,
+     "h": 659
+    }
+   ]
+  },
+  "tokushima-mima-144": {
+   "credit": "写真：美馬市空き家バンクの物件ページ",
+   "credit_url": "https://mima-akiyabank.com/bank/144/",
+   "images": [
+    {
+     "file": "photos/tokushima-mima-144/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-144/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-144/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-144/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-144/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tokushima-mima-144/06.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 888,
+     "h": 427
+    }
+   ]
   }
  }
 }
