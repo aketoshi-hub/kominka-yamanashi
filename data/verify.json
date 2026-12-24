@@ -4837,5 +4837,239 @@
    "place": true
   },
   "status": "ok"
+ },
+ "tokushima-mima-043": {
+  "url": "https://mima-akiyabank.com/bank/043/",
+  "checked": "2026-12-24 13:57",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": false
+  },
+  "status": "gone",
+  "gone_word": "募集終了",
+  "gone_ctx": "市(みまし)オンライン移住相談会を開催!! 2026/09/29 令和8年度 美馬市DIY体験イベント11月分について<募集終了> 2026/09/08 【参加費無料】空き家に関する個別相談会(美馬町"
+ },
+ "tokushima-mima-162": {
+  "url": "https://mima-akiyabank.com/bank/162/",
+  "checked": "2026-12-24 13:57",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok",
+  "gone_word": "募集終了",
+  "gone_ctx": "市(みまし)オンライン移住相談会を開催!! 2026/09/29 令和8年度 美馬市DIY体験イベント11月分について<募集終了> 2026/09/08 【参加費無料】空き家に関する個別相談会(美馬町"
+ },
+ "tokushima-mima-154": {
+  "url": "https://mima-akiyabank.com/bank/154/",
+  "checked": "2026-12-24 13:57",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": false
+  },
+  "status": "gone",
+  "gone_word": "募集終了",
+  "gone_ctx": "市(みまし)オンライン移住相談会を開催!! 2026/09/29 令和8年度 美馬市DIY体験イベント11月分について<募集終了> 2026/09/08 【参加費無料】空き家に関する個別相談会(美馬町"
+ },
+ "tokushima-mima-159": {
+  "url": "https://mima-akiyabank.com/bank/159/",
+  "checked": "2026-12-24 13:57",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": false
+  },
+  "status": "gone",
+  "gone_word": "募集終了",
+  "gone_ctx": "市(みまし)オンライン移住相談会を開催!! 2026/09/29 令和8年度 美馬市DIY体験イベント11月分について<募集終了> 2026/09/08 【参加費無料】空き家に関する個別相談会(美馬町"
+ },
+ "tokushima-mima-172": {
+  "url": "https://mima-akiyabank.com/bank/172/",
+  "checked": "2026-12-24 13:57",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": false
+  },
+  "status": "gone",
+  "gone_word": "募集終了",
+  "gone_ctx": "市(みまし)オンライン移住相談会を開催!! 2026/09/29 令和8年度 美馬市DIY体験イベント11月分について<募集終了> 2026/09/08 【参加費無料】空き家に関する個別相談会(美馬町"
+ },
+ "tokushima-mima-182": {
+  "url": "https://mima-akiyabank.com/bank/182/",
+  "checked": "2026-12-24 13:57",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": false
+  },
+  "status": "gone",
+  "gone_word": "募集終了",
+  "gone_ctx": "市(みまし)オンライン移住相談会を開催!! 2026/09/29 令和8年度 美馬市DIY体験イベント11月分について<募集終了> 2026/09/08 【参加費無料】空き家に関する個別相談会(美馬町"
+ },
+ "tokushima-mima-174": {
+  "url": "https://mima-akiyabank.com/bank/174/",
+  "checked": "2026-12-24 13:57",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": false
+  },
+  "status": "gone",
+  "gone_word": "募集終了",
+  "gone_ctx": "市(みまし)オンライン移住相談会を開催!! 2026/09/29 令和8年度 美馬市DIY体験イベント11月分について<募集終了> 2026/09/08 【参加費無料】空き家に関する個別相談会(美馬町"
+ },
+ "tokushima-mima-144": {
+  "url": "https://mima-akiyabank.com/bank/144/",
+  "checked": "2026-12-24 13:57",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": false
+  },
+  "status": "gone",
+  "gone_word": "募集終了",
+  "gone_ctx": "市(みまし)オンライン移住相談会を開催!! 2026/09/29 令和8年度 美馬市DIY体験イベント11月分について<募集終了> 2026/09/08 【参加費無料】空き家に関する個別相談会(美馬町"
+ },
+ "kagawa-shodoshima-405": {
+  "url": "https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/detail/264?ck=1",
+  "checked": "2026-12-24 13:57",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kagawa-shodoshima-408": {
+  "url": "https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/detail/246?ck=1",
+  "checked": "2026-12-24 13:57",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kagawa-shodoshima-547": {
+  "url": "https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/detail/229?ck=1",
+  "checked": "2026-12-24 13:57",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kagawa-shodoshima-563": {
+  "url": "https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/detail/251?ck=1",
+  "checked": "2026-12-24 13:57",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kagawa-shodoshima-560": {
+  "url": "https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/detail/248?ck=1",
+  "checked": "2026-12-24 13:57",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kagawa-shodoshima-228": {
+  "url": "https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/detail/221?ck=1",
+  "checked": "2026-12-24 13:57",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kagawa-shodoshima-518": {
+  "url": "https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/detail/184?ck=1",
+  "checked": "2026-12-24 13:57",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kagawa-shodoshima-510": {
+  "url": "https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/detail/172?ck=1",
+  "checked": "2026-12-24 13:57",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kagawa-shodoshima-163": {
+  "url": "https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/detail/82?ck=1",
+  "checked": "2026-12-24 13:57",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
  }
 }
