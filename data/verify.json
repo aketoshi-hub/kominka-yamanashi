@@ -5071,5 +5071,155 @@
    "place": true
   },
   "status": "ok"
+ },
+ "ehime-kumakogen-256": {
+  "url": "https://www.kumakogen.jp/site/iju/25868.html",
+  "checked": "2026-12-25 13:55",
+  "checks": {
+   "price": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "ehime-matsuno-42": {
+  "url": "https://www.town.matsuno.ehime.jp/site/akiya/17998.html",
+  "checked": "2026-12-25 13:55",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "ehime-matsuno-12": {
+  "url": "https://www.town.matsuno.ehime.jp/site/akiya/7920.html",
+  "checked": "2026-12-25 13:55",
+  "checks": {
+   "price": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "ehime-matsuno-14": {
+  "url": "https://www.town.matsuno.ehime.jp/site/akiya/7985.html",
+  "checked": "2026-12-25 13:55",
+  "checks": {
+   "price": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "ehime-matsuno-27": {
+  "url": "https://www.town.matsuno.ehime.jp/site/akiya/9959.html",
+  "checked": "2026-12-25 13:55",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kochi-sakawa-49": {
+  "url": "https://www.town.sakawa.lg.jp/file/?t=LD&id=1336&fid=16355",
+  "checked": "2026-12-25 13:55",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kochi-sakawa-76": {
+  "url": "https://www.town.sakawa.lg.jp/file/?t=LD&id=1336&fid=16369",
+  "checked": "2026-12-25 13:55",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kochi-sakawa-87": {
+  "url": "https://www.town.sakawa.lg.jp/file/?t=LD&id=1336&fid=17604",
+  "checked": "2026-12-25 13:55",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kochi-kami-177": {
+  "url": "https://www.city.kami.lg.jp/uploaded/attachment/49642.pdf",
+  "checked": "2026-12-25 13:55",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kochi-kami-186": {
+  "url": "https://www.city.kami.lg.jp/uploaded/attachment/51317.pdf",
+  "checked": "2026-12-25 13:55",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kochi-kami-163": {
+  "url": "https://www.city.kami.lg.jp/uploaded/attachment/51871.pdf",
+  "checked": "2026-12-25 13:55",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kochi-konan-33": {
+  "url": "https://www.city.kochi-konan.lg.jp/sumuzu/live/akiyabank/4354.html",
+  "checked": "2026-12-25 13:55",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
  }
 }
