@@ -1,0 +1,12 @@
+51317 0 (496, 702) https://www.city.kami.lg.jp/uploaded/attachment/51317.pdf#p
+51317 1 (496, 702) https://www.city.kami.lg.jp/uploaded/attachment/51317.pdf#p
+51317 2 (496, 702) https://www.city.kami.lg.jp/uploaded/attachment/51317.pdf#p
+51317 3 (496, 702) https://www.city.kami.lg.jp/uploaded/attachment/51317.pdf#p
+49642 0 (496, 702) https://www.city.kami.lg.jp/uploaded/attachment/49642.pdf#p
+49642 1 (702, 496) https://www.city.kami.lg.jp/uploaded/attachment/49642.pdf#p
+49642 2 (496, 702) https://www.city.kami.lg.jp/uploaded/attachment/49642.pdf#p
+49642 3 (496, 702) https://www.city.kami.lg.jp/uploaded/attachment/49642.pdf#p
+51871 0 (496, 702) https://www.city.kami.lg.jp/uploaded/attachment/51871.pdf#p
+51871 1 (496, 702) https://www.city.kami.lg.jp/uploaded/attachment/51871.pdf#p
+51871 2 (496, 702) https://www.city.kami.lg.jp/uploaded/attachment/51871.pdf#p
+51871 3 (496, 702) https://www.city.kami.lg.jp/uploaded/attachment/51871.pdf#p
