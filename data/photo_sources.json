@@ -17205,6 +17205,265 @@
    "credit": "写真：小豆島町空き家バンクの物件ページ",
    "credit_url": "https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/detail/82?ck=1",
    "geo_q": "香川県小豆郡小豆島町福田"
+  },
+  "ehime-kumakogen-256": {
+   "images": [
+    {
+     "url": "https://www.kumakogen.jp/uploaded/image/9046.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://www.kumakogen.jp/uploaded/image/9047.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://www.kumakogen.jp/uploaded/image/9050.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://www.kumakogen.jp/uploaded/image/9049.JPG",
+     "caption": ""
+    }
+   ],
+   "plan_pages": [
+    "https://www.kumakogen.jp/uploaded/attachment/14598.pdf"
+   ],
+   "plan_page_nums": [
+    0
+   ],
+   "credit": "写真：久万高原町空き家バンクの掲載",
+   "credit_url": "https://www.kumakogen.jp/site/iju/25868.html",
+   "geo_q": "愛媛県上浮穴郡久万高原町直瀬"
+  },
+  "ehime-matsuno-42": {
+   "images": [
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/10857.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/10858.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/10859.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/10860.JPG",
+     "caption": ""
+    }
+   ],
+   "plan_pages": [
+    "https://www.town.matsuno.ehime.jp/uploaded/attachment/7307.pdf"
+   ],
+   "plan_page_nums": [
+    0
+   ],
+   "credit": "写真：松野町空き家バンクの掲載",
+   "credit_url": "https://www.town.matsuno.ehime.jp/site/akiya/17998.html",
+   "geo_q": "愛媛県北宇和郡松野町目黒"
+  },
+  "ehime-matsuno-12": {
+   "images": [
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/3137.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/3139.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/3141.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/3142.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/3143.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/3144.jpg",
+     "caption": ""
+    }
+   ],
+   "plan_pages": [
+    "https://www.town.matsuno.ehime.jp/uploaded/attachment/5788.pdf"
+   ],
+   "plan_page_nums": [
+    0
+   ],
+   "credit": "写真：松野町空き家バンクの掲載",
+   "credit_url": "https://www.town.matsuno.ehime.jp/site/akiya/7920.html",
+   "geo_q": "愛媛県北宇和郡松野町吉野"
+  },
+  "ehime-matsuno-14": {
+   "images": [
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/3123.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/3124.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/3125.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/3126.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/3127.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/3128.jpg",
+     "caption": ""
+    }
+   ],
+   "plan_pages": [
+    "https://www.town.matsuno.ehime.jp/uploaded/attachment/3600.pdf"
+   ],
+   "plan_page_nums": [
+    0
+   ],
+   "credit": "写真：松野町空き家バンクの掲載",
+   "credit_url": "https://www.town.matsuno.ehime.jp/site/akiya/7985.html",
+   "geo_q": "愛媛県北宇和郡松野町松丸"
+  },
+  "ehime-matsuno-27": {
+   "images": [
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/4897.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/4898.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/4899.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/4902.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/4903.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/4904.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/4906.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/4907.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.town.matsuno.ehime.jp/uploaded/image/4909.jpg",
+     "caption": ""
+    }
+   ],
+   "credit": "写真：松野町空き家バンクの掲載",
+   "credit_url": "https://www.town.matsuno.ehime.jp/site/akiya/9959.html",
+   "geo_q": "愛媛県北宇和郡松野町吉野"
+  },
+  "kochi-sakawa-49": {
+   "pdf": "https://www.town.sakawa.lg.jp/file/?t=LD&id=1336&fid=16355",
+   "plan_pages": [
+    "https://www.town.sakawa.lg.jp/file/?t=LD&id=1336&fid=16355"
+   ],
+   "plan_page_nums": [
+    0
+   ],
+   "credit": "写真：佐川町空き家バンクの掲載",
+   "credit_url": "https://www.town.sakawa.lg.jp/file/?t=LD&id=1336&fid=16355",
+   "geo_q": "高知県高岡郡佐川町黒原"
+  },
+  "kochi-sakawa-76": {
+   "pdf": "https://www.town.sakawa.lg.jp/file/?t=LD&id=1336&fid=16369",
+   "plan_pages": [
+    "https://www.town.sakawa.lg.jp/file/?t=LD&id=1336&fid=16369"
+   ],
+   "plan_page_nums": [
+    0
+   ],
+   "credit": "写真：佐川町空き家バンクの掲載",
+   "credit_url": "https://www.town.sakawa.lg.jp/file/?t=LD&id=1336&fid=16369",
+   "geo_q": "高知県高岡郡佐川町黒原"
+  },
+  "kochi-sakawa-87": {
+   "pdf": "https://www.town.sakawa.lg.jp/file/?t=LD&id=1336&fid=17604",
+   "plan_pages": [
+    "https://www.town.sakawa.lg.jp/file/?t=LD&id=1336&fid=17604"
+   ],
+   "plan_page_nums": [
+    0
+   ],
+   "credit": "写真：佐川町空き家バンクの掲載",
+   "credit_url": "https://www.town.sakawa.lg.jp/file/?t=LD&id=1336&fid=17604",
+   "geo_q": "高知県高岡郡佐川町甲"
+  },
+  "kochi-kami-177": {
+   "pdf": "https://www.city.kami.lg.jp/uploaded/attachment/49642.pdf",
+   "plan_pages": [
+    "https://www.city.kami.lg.jp/uploaded/attachment/49642.pdf"
+   ],
+   "plan_page_nums": [
+    1
+   ],
+   "credit": "写真：香美市空き家情報の掲載",
+   "credit_url": "https://www.city.kami.lg.jp/uploaded/attachment/49642.pdf",
+   "geo_q": "高知県香美市香北町韮生野"
+  },
+  "kochi-kami-186": {
+   "pdf": "https://www.city.kami.lg.jp/uploaded/attachment/51317.pdf",
+   "plan_pages": [
+    "https://www.city.kami.lg.jp/uploaded/attachment/51317.pdf"
+   ],
+   "plan_page_nums": [
+    1
+   ],
+   "credit": "写真：香美市空き家情報の掲載",
+   "credit_url": "https://www.city.kami.lg.jp/uploaded/attachment/51317.pdf",
+   "geo_q": "高知県香美市香北町白石"
+  },
+  "kochi-kami-163": {
+   "pdf": "https://www.city.kami.lg.jp/uploaded/attachment/51871.pdf",
+   "plan_pages": [
+    "https://www.city.kami.lg.jp/uploaded/attachment/51871.pdf"
+   ],
+   "plan_page_nums": [
+    1
+   ],
+   "credit": "写真：香美市空き家情報の掲載",
+   "credit_url": "https://www.city.kami.lg.jp/uploaded/attachment/51871.pdf",
+   "geo_q": "高知県香美市香北町岩改"
+  },
+  "kochi-konan-33": {
+   "pdf": "https://www.city.kochi-konan.lg.jp/material/files/group/17/2544_2.pdf",
+   "plan_pages": [
+    "https://www.city.kochi-konan.lg.jp/material/files/group/17/2544_1.pdf"
+   ],
+   "plan_page_nums": [
+    0
+   ],
+   "credit": "写真：香南市空き家バンクの掲載",
+   "credit_url": "https://www.city.kochi-konan.lg.jp/sumuzu/live/akiyabank/4354.html",
+   "geo_q": "高知県香南市夜須町"
   }
  }
 }
