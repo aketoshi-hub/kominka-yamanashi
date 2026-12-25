@@ -128,6 +128,7 @@ SITES = {
     "yg_nagato": (["https://www.nagatoteiju.com/akiya?sort=YEAR_ASC&exclude_deals"], r"nagatoteiju\.com/akiya/page/2\?sort=YEAR_ASC", r"nagatoteiju\.com/akiya/\d+(%e3%80%80)?/?$"),
     "tk_mima": (["https://mima-akiyabank.com/bank/"], r"mima-akiyabank\.com/bank/page/\d+/?$", r"mima-akiyabank\.com/bank/\d+/?$"),
     "tk_kaiyo": (["https://www.town.kaiyo.lg.jp/docs/2016040400050/"], r"^$", r"kaiyo\.lg\.jp/docs/20(1[6-9]|2\d)\d{9}/$"),
+    "kc_iju": (["https://kochi-iju.jp/house/"] + [f"https://kochi-iju.jp/house/?mylist={i}" for i in range(9, 700, 8)], r"^$", r"kochi-iju\.jp/house/details_\d+\.html$"),
     "kg_shodo": (["https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/list"] + [f"https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/list?page={i}" for i in range(2, 6)], r"^$", r"shodoshima\.lg\.jp/cgi-bin/recruit\.php/2/detail/\d+"),
     "kg_tonosho": (["https://www.town.tonosho.kagawa.jp/gyosei/iju/akiyabanku2/1510.html"], r"^$", r"(tonosho\.kagawa\.jp/gyosei/iju/akiyabanku2/(1510/)?\d+\.html$|\.pdf$)"),
     "kg_zentsuji": (["https://www.city.zentsuji.kagawa.jp/site/ijyu/akiya.html"], r"^$", r"(zentsuji\.kagawa\.jp/site/ijyu/\d+\.html$|\.pdf$)"),
@@ -192,7 +193,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for n in sys.argv[1].split(","):
         try:
-            res = run(n)
+            res = run(n, 100, int(sys.argv[2])) if len(sys.argv) > 2 else run(n)
         except Exception as ex:
             res = {"error": str(ex)}
         (OUT / f"{n}.json").write_text(json.dumps(res, ensure_ascii=False, indent=0), encoding="utf-8")
