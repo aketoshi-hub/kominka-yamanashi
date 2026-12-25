@@ -18125,8 +18125,8 @@
   "land_note": "家屋は未登記。登記費用は買う人の負担。家財はそのまま引き渡し。田畑を買うには農地法の手続きが要る",
   "law": "",
   "checked": "2026-12-25",
-  "lat": null,
-  "lng": null
+  "lat": 33.70372,
+  "lng": 132.961304
  },
  {
   "id": "ehime-matsuno-42",
@@ -18170,8 +18170,8 @@
   "land_note": "農地の売買には農業委員会への届出が要る（掲載による）",
   "law": "",
   "checked": "2026-12-25",
-  "lat": null,
-  "lng": null
+  "lat": 33.179279,
+  "lng": 132.672684
  },
  {
   "id": "ehime-matsuno-12",
@@ -18215,8 +18215,8 @@
   "land_note": "山林とのセット売りで、土地と家だけは買えない。登記・契約費用は買う人の負担（掲載による）",
   "law": "",
   "checked": "2026-12-25",
-  "lat": null,
-  "lng": null
+  "lat": 33.213497,
+  "lng": 132.727127
  },
  {
   "id": "ehime-matsuno-14",
@@ -18260,8 +18260,8 @@
   "land_note": "価格は買う人の希望に沿って決める（掲載による）",
   "law": "",
   "checked": "2026-12-25",
-  "lat": null,
-  "lng": null
+  "lat": 33.226795,
+  "lng": 132.711411
  },
  {
   "id": "ehime-matsuno-27",
@@ -18305,8 +18305,8 @@
   "land_note": "修繕費の負担は相談",
   "law": "",
   "checked": "2026-12-25",
-  "lat": null,
-  "lng": null
+  "lat": 33.213497,
+  "lng": 132.727127
  },
  {
   "id": "kochi-sakawa-49",
@@ -18351,8 +18351,8 @@
   "law": "",
   "checked": "2026-12-25",
   "pdf": "https://www.town.sakawa.lg.jp/file/?t=LD&id=1336&fid=16355",
-  "lat": null,
-  "lng": null
+  "lat": 33.545685,
+  "lng": 133.285873
  },
  {
   "id": "kochi-sakawa-76",
@@ -18397,8 +18397,8 @@
   "law": "",
   "checked": "2026-12-25",
   "pdf": "https://www.town.sakawa.lg.jp/file/?t=LD&id=1336&fid=16369",
-  "lat": null,
-  "lng": null
+  "lat": 33.545685,
+  "lng": 133.285873
  },
  {
   "id": "kochi-sakawa-87",
@@ -18443,8 +18443,8 @@
   "law": "",
   "checked": "2026-12-25",
   "pdf": "https://www.town.sakawa.lg.jp/file/?t=LD&id=1336&fid=17604",
-  "lat": null,
-  "lng": null
+  "lat": 33.500736,
+  "lng": 133.297577
  },
  {
   "id": "kochi-kami-177",
@@ -18489,8 +18489,8 @@
   "law": "",
   "checked": "2026-12-25",
   "pdf": "https://www.city.kami.lg.jp/uploaded/attachment/49642.pdf",
-  "lat": null,
-  "lng": null
+  "lat": 33.643959,
+  "lng": 133.791351
  },
  {
   "id": "kochi-kami-186",
@@ -18535,8 +18535,8 @@
   "law": "",
   "checked": "2026-12-25",
   "pdf": "https://www.city.kami.lg.jp/uploaded/attachment/51317.pdf",
-  "lat": null,
-  "lng": null
+  "lat": 33.677361,
+  "lng": 133.839447
  },
  {
   "id": "kochi-kami-163",
@@ -18581,8 +18581,8 @@
   "law": "",
   "checked": "2026-12-25",
   "pdf": "https://www.city.kami.lg.jp/uploaded/attachment/51871.pdf",
-  "lat": null,
-  "lng": null
+  "lat": 33.62133,
+  "lng": 133.766495
  },
  {
   "id": "kochi-konan-33",
@@ -18626,7 +18626,7 @@
   "land_note": "利用登録には移住相談が要る（掲載による）",
   "law": "",
   "checked": "2026-12-25",
-  "lat": null,
-  "lng": null
+  "lat": 33.543789,
+  "lng": 133.772171
  }
 ]

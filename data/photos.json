@@ -29959,6 +29959,1009 @@
      "h": 500
     }
    ]
+  },
+  "ehime-kumakogen-256": {
+   "credit": "写真：久万高原町空き家バンクの掲載",
+   "credit_url": "https://www.kumakogen.jp/site/iju/25868.html",
+   "images": [
+    {
+     "file": "photos/ehime-kumakogen-256/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/ehime-kumakogen-256/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/ehime-kumakogen-256/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/ehime-kumakogen-256/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/ehime-kumakogen-256/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1240,
+     "h": 1754
+    }
+   ]
+  },
+  "ehime-matsuno-42": {
+   "credit": "写真：松野町空き家バンクの掲載",
+   "credit_url": "https://www.town.matsuno.ehime.jp/site/akiya/17998.html",
+   "images": [
+    {
+     "file": "photos/ehime-matsuno-42/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 200
+    },
+    {
+     "file": "photos/ehime-matsuno-42/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 200
+    },
+    {
+     "file": "photos/ehime-matsuno-42/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 200
+    },
+    {
+     "file": "photos/ehime-matsuno-42/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 200
+    },
+    {
+     "file": "photos/ehime-matsuno-42/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1400,
+     "h": 991
+    }
+   ]
+  },
+  "ehime-matsuno-12": {
+   "credit": "写真：松野町空き家バンクの掲載",
+   "credit_url": "https://www.town.matsuno.ehime.jp/site/akiya/7920.html",
+   "images": [
+    {
+     "file": "photos/ehime-matsuno-12/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 200
+    },
+    {
+     "file": "photos/ehime-matsuno-12/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 650,
+     "h": 433
+    },
+    {
+     "file": "photos/ehime-matsuno-12/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 650,
+     "h": 433
+    },
+    {
+     "file": "photos/ehime-matsuno-12/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 200
+    },
+    {
+     "file": "photos/ehime-matsuno-12/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1241,
+     "h": 1754
+    }
+   ]
+  },
+  "ehime-matsuno-14": {
+   "credit": "写真：松野町空き家バンクの掲載",
+   "credit_url": "https://www.town.matsuno.ehime.jp/site/akiya/7985.html",
+   "images": [
+    {
+     "file": "photos/ehime-matsuno-14/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 650,
+     "h": 433
+    },
+    {
+     "file": "photos/ehime-matsuno-14/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 650,
+     "h": 433
+    },
+    {
+     "file": "photos/ehime-matsuno-14/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 650,
+     "h": 433
+    },
+    {
+     "file": "photos/ehime-matsuno-14/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 650,
+     "h": 433
+    },
+    {
+     "file": "photos/ehime-matsuno-14/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 650,
+     "h": 433
+    },
+    {
+     "file": "photos/ehime-matsuno-14/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 650,
+     "h": 487
+    },
+    {
+     "file": "photos/ehime-matsuno-14/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1240,
+     "h": 1754
+    }
+   ]
+  },
+  "ehime-matsuno-27": {
+   "credit": "写真：松野町空き家バンクの掲載",
+   "credit_url": "https://www.town.matsuno.ehime.jp/site/akiya/9959.html",
+   "images": [
+    {
+     "file": "photos/ehime-matsuno-27/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/ehime-matsuno-27/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/ehime-matsuno-27/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/ehime-matsuno-27/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/ehime-matsuno-27/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/ehime-matsuno-27/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/ehime-matsuno-27/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/ehime-matsuno-27/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/ehime-matsuno-27/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    }
+   ]
+  },
+  "kochi-sakawa-49": {
+   "credit": "写真：佐川町空き家バンクの掲載",
+   "credit_url": "https://www.town.sakawa.lg.jp/file/?t=LD&id=1336&fid=16355",
+   "images": [
+    {
+     "file": "photos/kochi-sakawa-49/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1322,
+     "h": 426
+    },
+    {
+     "file": "photos/kochi-sakawa-49/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1322,
+     "h": 425
+    },
+    {
+     "file": "photos/kochi-sakawa-49/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 546,
+     "h": 385
+    },
+    {
+     "file": "photos/kochi-sakawa-49/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 556,
+     "h": 369
+    },
+    {
+     "file": "photos/kochi-sakawa-49/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1269,
+     "h": 810
+    },
+    {
+     "file": "photos/kochi-sakawa-49/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 552,
+     "h": 367
+    },
+    {
+     "file": "photos/kochi-sakawa-49/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 556,
+     "h": 369
+    },
+    {
+     "file": "photos/kochi-sakawa-49/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 563,
+     "h": 373
+    },
+    {
+     "file": "photos/kochi-sakawa-49/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 560,
+     "h": 371
+    },
+    {
+     "file": "photos/kochi-sakawa-49/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 563,
+     "h": 373
+    },
+    {
+     "file": "photos/kochi-sakawa-49/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 563,
+     "h": 373
+    },
+    {
+     "file": "photos/kochi-sakawa-49/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 563,
+     "h": 373
+    },
+    {
+     "file": "photos/kochi-sakawa-49/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1241,
+     "h": 1754
+    }
+   ]
+  },
+  "kochi-sakawa-76": {
+   "credit": "写真：佐川町空き家バンクの掲載",
+   "credit_url": "https://www.town.sakawa.lg.jp/file/?t=LD&id=1336&fid=16369",
+   "images": [
+    {
+     "file": "photos/kochi-sakawa-76/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 517,
+     "h": 387
+    },
+    {
+     "file": "photos/kochi-sakawa-76/02.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 527,
+     "h": 392
+    },
+    {
+     "file": "photos/kochi-sakawa-76/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 615,
+     "h": 465
+    },
+    {
+     "file": "photos/kochi-sakawa-76/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 615,
+     "h": 465
+    },
+    {
+     "file": "photos/kochi-sakawa-76/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 615,
+     "h": 465
+    },
+    {
+     "file": "photos/kochi-sakawa-76/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 615,
+     "h": 465
+    },
+    {
+     "file": "photos/kochi-sakawa-76/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 615,
+     "h": 465
+    },
+    {
+     "file": "photos/kochi-sakawa-76/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 615,
+     "h": 465
+    },
+    {
+     "file": "photos/kochi-sakawa-76/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 615,
+     "h": 465
+    },
+    {
+     "file": "photos/kochi-sakawa-76/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 615,
+     "h": 465
+    },
+    {
+     "file": "photos/kochi-sakawa-76/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 615,
+     "h": 465
+    },
+    {
+     "file": "photos/kochi-sakawa-76/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 615,
+     "h": 465
+    },
+    {
+     "file": "photos/kochi-sakawa-76/13.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 615,
+     "h": 465
+    },
+    {
+     "file": "photos/kochi-sakawa-76/14.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 615,
+     "h": 465
+    },
+    {
+     "file": "photos/kochi-sakawa-76/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1241,
+     "h": 1754
+    }
+   ]
+  },
+  "kochi-sakawa-87": {
+   "credit": "写真：佐川町空き家バンクの掲載",
+   "credit_url": "https://www.town.sakawa.lg.jp/file/?t=LD&id=1336&fid=17604",
+   "images": [
+    {
+     "file": "photos/kochi-sakawa-87/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1178,
+     "h": 852
+    },
+    {
+     "file": "photos/kochi-sakawa-87/02.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 640,
+     "h": 512
+    },
+    {
+     "file": "photos/kochi-sakawa-87/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1395,
+     "h": 504
+    },
+    {
+     "file": "photos/kochi-sakawa-87/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1395,
+     "h": 504
+    },
+    {
+     "file": "photos/kochi-sakawa-87/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1395,
+     "h": 504
+    },
+    {
+     "file": "photos/kochi-sakawa-87/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1395,
+     "h": 504
+    },
+    {
+     "file": "photos/kochi-sakawa-87/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1395,
+     "h": 504
+    },
+    {
+     "file": "photos/kochi-sakawa-87/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1395,
+     "h": 504
+    },
+    {
+     "file": "photos/kochi-sakawa-87/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1395,
+     "h": 504
+    },
+    {
+     "file": "photos/kochi-sakawa-87/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1395,
+     "h": 504
+    },
+    {
+     "file": "photos/kochi-sakawa-87/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1395,
+     "h": 504
+    },
+    {
+     "file": "photos/kochi-sakawa-87/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1395,
+     "h": 504
+    },
+    {
+     "file": "photos/kochi-sakawa-87/13.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1399,
+     "h": 508
+    },
+    {
+     "file": "photos/kochi-sakawa-87/14.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1395,
+     "h": 504
+    },
+    {
+     "file": "photos/kochi-sakawa-87/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1241,
+     "h": 1754
+    }
+   ]
+  },
+  "kochi-kami-177": {
+   "credit": "写真：香美市空き家情報の掲載",
+   "credit_url": "https://www.city.kami.lg.jp/uploaded/attachment/49642.pdf",
+   "images": [
+    {
+     "file": "photos/kochi-kami-177/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1155,
+     "h": 781
+    },
+    {
+     "file": "photos/kochi-kami-177/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 839
+    },
+    {
+     "file": "photos/kochi-kami-177/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 853,
+     "h": 568
+    },
+    {
+     "file": "photos/kochi-kami-177/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 854,
+     "h": 568
+    },
+    {
+     "file": "photos/kochi-kami-177/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 853,
+     "h": 568
+    },
+    {
+     "file": "photos/kochi-kami-177/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 854,
+     "h": 568
+    },
+    {
+     "file": "photos/kochi-kami-177/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 853,
+     "h": 568
+    },
+    {
+     "file": "photos/kochi-kami-177/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 854,
+     "h": 567
+    },
+    {
+     "file": "photos/kochi-kami-177/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 864,
+     "h": 574
+    },
+    {
+     "file": "photos/kochi-kami-177/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 865,
+     "h": 574
+    },
+    {
+     "file": "photos/kochi-kami-177/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 864,
+     "h": 574
+    },
+    {
+     "file": "photos/kochi-kami-177/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 865,
+     "h": 574
+    },
+    {
+     "file": "photos/kochi-kami-177/13.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 542,
+     "h": 400
+    },
+    {
+     "file": "photos/kochi-kami-177/14.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/kochi-kami-177/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1400,
+     "h": 990
+    }
+   ]
+  },
+  "kochi-kami-186": {
+   "credit": "写真：香美市空き家情報の掲載",
+   "credit_url": "https://www.city.kami.lg.jp/uploaded/attachment/51317.pdf",
+   "images": [
+    {
+     "file": "photos/kochi-kami-186/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1034,
+     "h": 762
+    },
+    {
+     "file": "photos/kochi-kami-186/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1107,
+     "h": 1225
+    },
+    {
+     "file": "photos/kochi-kami-186/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 863,
+     "h": 574
+    },
+    {
+     "file": "photos/kochi-kami-186/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 865,
+     "h": 574
+    },
+    {
+     "file": "photos/kochi-kami-186/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 863,
+     "h": 574
+    },
+    {
+     "file": "photos/kochi-kami-186/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 865,
+     "h": 574
+    },
+    {
+     "file": "photos/kochi-kami-186/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 863,
+     "h": 575
+    },
+    {
+     "file": "photos/kochi-kami-186/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 865,
+     "h": 574
+    },
+    {
+     "file": "photos/kochi-kami-186/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 863,
+     "h": 574
+    },
+    {
+     "file": "photos/kochi-kami-186/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 865,
+     "h": 574
+    },
+    {
+     "file": "photos/kochi-kami-186/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 863,
+     "h": 574
+    },
+    {
+     "file": "photos/kochi-kami-186/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 863,
+     "h": 574
+    },
+    {
+     "file": "photos/kochi-kami-186/13.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 622,
+     "h": 457
+    },
+    {
+     "file": "photos/kochi-kami-186/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1240,
+     "h": 1754
+    }
+   ]
+  },
+  "kochi-kami-163": {
+   "credit": "写真：香美市空き家情報の掲載",
+   "credit_url": "https://www.city.kami.lg.jp/uploaded/attachment/51871.pdf",
+   "images": [
+    {
+     "file": "photos/kochi-kami-163/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1165,
+     "h": 771
+    },
+    {
+     "file": "photos/kochi-kami-163/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1046,
+     "h": 1238
+    },
+    {
+     "file": "photos/kochi-kami-163/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 699,
+     "h": 458
+    },
+    {
+     "file": "photos/kochi-kami-163/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 699,
+     "h": 458
+    },
+    {
+     "file": "photos/kochi-kami-163/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 699,
+     "h": 458
+    },
+    {
+     "file": "photos/kochi-kami-163/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 699,
+     "h": 458
+    },
+    {
+     "file": "photos/kochi-kami-163/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 699,
+     "h": 458
+    },
+    {
+     "file": "photos/kochi-kami-163/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 699,
+     "h": 458
+    },
+    {
+     "file": "photos/kochi-kami-163/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 699,
+     "h": 458
+    },
+    {
+     "file": "photos/kochi-kami-163/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 699,
+     "h": 458
+    },
+    {
+     "file": "photos/kochi-kami-163/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 699,
+     "h": 458
+    },
+    {
+     "file": "photos/kochi-kami-163/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 699,
+     "h": 458
+    },
+    {
+     "file": "photos/kochi-kami-163/13.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 699,
+     "h": 458
+    },
+    {
+     "file": "photos/kochi-kami-163/14.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 699,
+     "h": 458
+    },
+    {
+     "file": "photos/kochi-kami-163/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1240,
+     "h": 1754
+    }
+   ]
+  },
+  "kochi-konan-33": {
+   "credit": "写真：香南市空き家バンクの掲載",
+   "credit_url": "https://www.city.kochi-konan.lg.jp/sumuzu/live/akiyabank/4354.html",
+   "images": [
+    {
+     "file": "photos/kochi-konan-33/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/kochi-konan-33/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/kochi-konan-33/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/kochi-konan-33/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/kochi-konan-33/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/kochi-konan-33/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/kochi-konan-33/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/kochi-konan-33/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/kochi-konan-33/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/kochi-konan-33/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/kochi-konan-33/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/kochi-konan-33/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/kochi-konan-33/13.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/kochi-konan-33/14.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/kochi-konan-33/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1241,
+     "h": 1754
+    }
+   ]
   }
  }
 }
