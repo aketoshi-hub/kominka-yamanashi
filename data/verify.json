@@ -5221,5 +5221,145 @@
    "place": true
   },
   "status": "ok"
+ },
+ "fukuoka-yame-247": {
+  "url": "https://yame.travel/ijyu/vacants/1030",
+  "checked": "2026-12-26 14:21",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "fukuoka-yame-223": {
+  "url": "https://yame.travel/ijyu/vacants/1012",
+  "checked": "2026-12-26 14:21",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "fukuoka-yame-163": {
+  "url": "https://yame.travel/ijyu/vacants/1003",
+  "checked": "2026-12-26 14:22",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "fukuoka-yame-215": {
+  "url": "https://yame.travel/ijyu/vacants/1009",
+  "checked": "2026-12-26 14:22",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "fukuoka-yame-246": {
+  "url": "https://yame.travel/ijyu/vacants/1029",
+  "checked": "2026-12-26 14:22",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "fukuoka-yame-220": {
+  "url": "https://yame.travel/ijyu/vacants/1010",
+  "checked": "2026-12-26 14:22",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "saga-taku-368": {
+  "url": "https://yururitaku.jp/property/368/",
+  "checked": "2026-12-26 14:22",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "saga-taku-339": {
+  "url": "https://yururitaku.jp/property/340/",
+  "checked": "2026-12-26 14:22",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "saga-taku-34": {
+  "url": "https://yururitaku.jp/property/34/",
+  "checked": "2026-12-26 14:22",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "saga-ureshino-168": {
+  "url": "https://www.city.ureshino.lg.jp/kurashi/teiju/akiya/_20368/_24746/_32966.html",
+  "checked": "2026-12-26 14:22",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "saga-tara-115": {
+  "url": "https://www.town.tara.lg.jp/var/rev0/0024/4776/125311111654.pdf",
+  "checked": "2026-12-26 14:22",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
  }
 }
