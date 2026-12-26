@@ -17464,6 +17464,546 @@
    "credit": "写真：香南市空き家バンクの掲載",
    "credit_url": "https://www.city.kochi-konan.lg.jp/sumuzu/live/akiyabank/4354.html",
    "geo_q": "高知県香南市夜須町"
+  },
+  "fukuoka-yame-247": {
+   "images": [
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1030/responsive_images/d8Jdr7ABblh8UiSJuwEcq6fDsWyh3J2xaMQ54Ojr__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1030/responsive_images/5FGHq4Pux43XgRiAc5s6SrCaMB8m4lbwUvynkiws__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1030/responsive_images/fgCowuYji4lD6VxPi3hENicGgdaDQiBCvKDwophA__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1030/responsive_images/GDeSuC7MSkjDiSuIYKuq3ReXs2PVqjYxtNAoKj7z__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1030/responsive_images/r4hFCigetEqYZ0BxpOqEhEWsl5dVyXi6HyXp6mMD__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1030/responsive_images/pW1hmng0zIaiprGrnVy3bVRsqN8EJWKMjy1DkZti__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1030/responsive_images/CqVH0GnQTAFnbATT3Xb6nvio9LD1GDBbDSmwKJ2t__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1030/responsive_images/RQN2rNpKtCjMX1jJfbwKjdMxbpfyeubq2t1BpunC__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1030/responsive_images/yy1jto8gdm9BlnQ4eTEuNGaLQ3hnNxqjBpMD6YG8__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1030/responsive_images/fypV7HqfjCQeWgPQMJx0CM11Th7m5jzZlDPADD99__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1030/responsive_images/FUQQpWQCWyhLKERQbjtcKWd4zqHWp8RqHlQgoHzV__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1030/responsive_images/wtfnGAGtAXJVZFwFjmIvc1EeSt2eOE3UQpt94uUg__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1030/responsive_images/RddMTh5yunPoOEEiDXFFhaxBnR4LUVzBtzYxPsnI__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1030/responsive_images/M6EyDOw8g4fgz2RP6gS747tBFGSDXFU2yUfRICNH__1609_2141.webp",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：八女市空き家バンク（八女移住計画）の掲載",
+   "credit_url": "https://yame.travel/ijyu/vacants/1030",
+   "geo_q": "福岡県八女市津江"
+  },
+  "fukuoka-yame-223": {
+   "images": [
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1012/responsive_images/rYxO1g3jZnnPTtRW8cJ7mRsprcILt7QudEApweox__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1012/responsive_images/h5E9oE5puNnwuPcSqEk2mtevuvXiol5P1fKsoGd3__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1012/responsive_images/OGeDFcjONBDCYfHFYqGTsxJmMUgOFW9y48VAo4gU__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1012/responsive_images/7xrtoSU9mmtHzDL7WbsBIFoH37mdEyHfGqY7NKhJ__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1012/responsive_images/UddMpERtf4rY7H3szn3I5zKtgcCXbeGiZ9Tl0mJL__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1012/responsive_images/Xa7wfVSgn5ttK9dosqhxQ4KauBbkRY3e1bCt025d__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1012/responsive_images/ytDC7tdrmmIuuswr5pFUZlBd96rfBIKzt0l2PywT__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1012/responsive_images/WlPINvc5ivVKlVURih7g6lvQ096zof6Igo1XUeX5__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1012/responsive_images/z6QrrA468v3N6ggcNrcpZH0xL4PPbKNJcxe0BlO4__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1012/responsive_images/lXvurJMOHAmooIoZH7SPtXiLZs8QDxr6ZexEbsgf__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1012/responsive_images/89iccCipeYshhBFwCMNmkA8gS1TrBfgYerDKH8K3__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1012/responsive_images/LdbssQS3Rt7JG6MEJepcWy7OeZ7zuWFgZCFJKhKU__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1012/responsive_images/mG2lP2nFDLgnW2TrFtxSMUdS5f6CvIEwqyjcKzEx__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1012/responsive_images/BC1Ri8sUBGWOuvuzph4TOhwU9g0QIL1FcuuSDoDV__1516_2142.webp",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：八女市空き家バンク（八女移住計画）の掲載",
+   "credit_url": "https://yame.travel/ijyu/vacants/1012",
+   "geo_q": "福岡県八女市長野"
+  },
+  "fukuoka-yame-163": {
+   "images": [
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1003/responsive_images/8DcUeG8QGIphG8nSvFx7ToeotV701NEwu1w8tDZa__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1003/responsive_images/n4AsttNWABq8jSTdKpozyGhT5xcG6BuBNRdfjdNv__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1003/responsive_images/bKL82ntriL2fpTorKXFdyCRos2NRaPPur9Nzyuia__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1003/responsive_images/idDlbTjGGkUFuaLwnk2zt3xrGv7tF2VWHmsUhpXq__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1003/responsive_images/vioW4IshsqLwo4oSwMox7QbQdquwVdyQOYmMnrxL__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1003/responsive_images/wMcAJjkZbM9uqYrtGsiSIDkWZ6YZ7iYfZKSe1ycx__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1003/responsive_images/6LhfSbPtJohmKPkyhsgC1sghgsF7Zg7x0DF8MllE__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1003/responsive_images/60lF150fO30oWDl8K13PjHv8Wl3WxsVGieSroFKP__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1003/responsive_images/QUH6BtvG51O5CyExZ7E4SmjSGdt7iGFuwYmHzwP8__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1003/responsive_images/FvpQEr9zBAvV2aXVF85lnETsFTXX132nXqybdeUP__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1003/responsive_images/ODcNycUcbITBv7V0vI8GYWsgpiSs4gMbt8W9dLPl__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1003/responsive_images/gImMAG94gkBPiuQ3gltSGxztvci0YuG8xT6CbkhW__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1003/responsive_images/99xcMXWop1AI4jqkNYU0OlFsz52Qyng82tg1fi7u__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1003/responsive_images/n4ttAyBfl3WKlf9mtosjjfk013KR1Usd7XYr9Ok7__1673_1935.webp",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：八女市空き家バンク（八女移住計画）の掲載",
+   "credit_url": "https://yame.travel/ijyu/vacants/1003",
+   "geo_q": "福岡県八女市黒木町本分"
+  },
+  "fukuoka-yame-215": {
+   "images": [
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1009/responsive_images/wpBUeCJzRUU9FQomxvzjvdhvDFVcVJh60qL3d05B__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1009/responsive_images/CES7b1MHxWU6evJJamaQTeMAzwFppyLFXexGfZBB__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1009/responsive_images/FpNR5HBH0tpchDUqLarjlsy0CEJE37emRexnkLu2__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1009/responsive_images/Gg2RAjAF1VWnnyF6BE8dOKF0HJxaHFd6LBCmbalq__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1009/responsive_images/W3zUFUpu9Dp0xt4C6NWsyvX5gHLa9Lgbhobz3X3M__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1009/responsive_images/blUbn9xZR6TgUShAwE29pJw5oEabRx2re1KBD43N__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1009/responsive_images/0KDRBWSOejL3yb691alsSZ1hw9KLjZlCYmnVONLI__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1009/responsive_images/UDj3hMEgTsqUlUt5bKWOIa5D2VCg1yI0afEhdMPC__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1009/responsive_images/6MnTMGhHChwDN71fxWIA8UZt1QcgLw9MRbechCHB__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1009/responsive_images/Ajvm5I9sDhH91gCvSg5rtyudNU9kFx9Jx7ooJ6qa__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1009/responsive_images/tiDvh4XNk9UIqVR8YRCHIxBSjmLWyTgQhLrPyRcL__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1009/responsive_images/WxJPsgQc7hps67QdNTui5UcAhVQbdAUXAeksjXJQ__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1009/responsive_images/80z7qI9d5YMgacomFWFiaSxerQ8U3azrcqTVosbW__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1009/responsive_images/IIrnOeSlMU4tLNyUsdGSC2zHn0bObBdmDbpcbIWl__1377_2560.webp",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：八女市空き家バンク（八女移住計画）の掲載",
+   "credit_url": "https://yame.travel/ijyu/vacants/1009",
+   "geo_q": "福岡県八女市上陽町下横山"
+  },
+  "fukuoka-yame-246": {
+   "images": [
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1029/responsive_images/oWJC2egvcaNorx1VCTL6v61REb17uUen7LznvfKA__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1029/responsive_images/jOtpS4fVRFxmFmLxfHoqya5qpBdXfVpi0L3YiH80__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1029/responsive_images/Ha8STjxrLSSPx9uQTC4mB2QEx8TQleFMJxgBMHLk__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1029/responsive_images/IUxLCcK8bhIIurMQgKxli3TldcQzuJvEBvAnAfDn__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1029/responsive_images/BYwlWvViLXeDyLEIJ7SwORVvHUiGhrg5YPghXzmW__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1029/responsive_images/EgytnlgkuKXKSEDhYRGUg6Dz62eSqPmzmYpn4PHO__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1029/responsive_images/JqifSemdZfsH9r5d8Ns2AH36CRz4AWkZftNV9qLq__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1029/responsive_images/YoTkzIy6wwqoczIduUqqkHhYHDoKD71ffTRxBOyq__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1029/responsive_images/VeCTud3jBy27PJeIKA4m4V9LZqJBIQyLmzsrRGxD__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1029/responsive_images/qGCwwDMq9ip34odjoARWLeti0nx4GXBcg0uuqfSN__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1029/responsive_images/UYYMaRJPSEBga3RxHF0hjGHD6xUmifZRnakL8i7z__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1029/responsive_images/0Za4MgWLZrlV8ilVJDwuyhYfqnolqXkMickcYnx8__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1029/responsive_images/GRVSkTEWKKibYujrx30tVwnu9n80REf42PtNdM0N__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1029/responsive_images/VcQA7iM6vJXAdhLhvnJ6lRo57GuEkDcrmPPVGjVP__1673_724.webp",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：八女市空き家バンク（八女移住計画）の掲載",
+   "credit_url": "https://yame.travel/ijyu/vacants/1029",
+   "geo_q": "福岡県八女市立花町北山"
+  },
+  "fukuoka-yame-220": {
+   "images": [
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1010/responsive_images/m1s0wOsbvI838Zd3oj43jhG5xJLkqu69LfeXnUBZ__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1010/responsive_images/EGbyrbbVXHniEcfisirJDLWnmTdTrmeqxKXXZBVY__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1010/responsive_images/SfRCO2jHVn6VK75aUFpn6tV6rEM6Qo40QGwoAE6T__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1010/responsive_images/T4mhZmdBQAhGcbzpXxSqm6LOpVZZb6of4HrbnAR9__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1010/responsive_images/3roOTEwd0NLfm380sb1I8U6jYhSjNIqw9hTN3a2C__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1010/responsive_images/dj1ilYhp2rPDbHbSU6TkgS0WVPvRp8ZmF63e6oQi__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1010/responsive_images/8qyUXECiKKd9h8ZzZkI6tfvBCSwi1v3mYIJbLMl3__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1010/responsive_images/8eoNgjRJZniSICSYuEXKY7QI3cMGTiz98HQ9FZ30__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1010/responsive_images/HBT2fhnmHfFJ5Yruw65nYioP6YFR7Np3FMca4g5V__1792_1344.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1010/responsive_images/U7NOahs9etLUyqZn6h7sbJY8dPGMZkZBLs5tuPE2__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1010/responsive_images/V2okKsvLiPWGyfKmh7vG2B68Euyyl8jHPZtRyyAG__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1010/responsive_images/PylTrE8s23kaf7wZe6zfhEk4nWNZ61GSVRxqWPkm__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1010/responsive_images/sZwWssSR0RgdcxDen2fWjb4k3SjBcNucSFkCb4mx__1791_1343.webp",
+     "caption": ""
+    },
+    {
+     "url": "https://yame.travel/storage/tourism_attractions/1010/responsive_images/W2EDEQms2vOTpVlUSnMLQMDJSgH2MU4u6GrbCrIv__1514_2141.webp",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：八女市空き家バンク（八女移住計画）の掲載",
+   "credit_url": "https://yame.travel/ijyu/vacants/1010",
+   "geo_q": "福岡県八女市本"
+  },
+  "saga-taku-368": {
+   "images": [
+    {
+     "url": "https://yururitaku.jp/cms/wp-content/uploads/2026/09/368外観.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://yururitaku.jp/cms/wp-content/uploads/2026/09/368キッチン.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://yururitaku.jp/cms/wp-content/uploads/2026/09/368風呂.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://yururitaku.jp/cms/wp-content/uploads/2026/09/368内装-2.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://yururitaku.jp/cms/wp-content/uploads/2026/09/368トイレ.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://yururitaku.jp/cms/wp-content/uploads/2026/09/368洗面.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://yururitaku.jp/cms/wp-content/uploads/2026/09/368洋室.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://yururitaku.jp/cms/wp-content/uploads/2026/09/368和室.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://yururitaku.jp/cms/wp-content/uploads/2026/09/368内装-1.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://yururitaku.jp/cms/wp-content/uploads/2026/09/368洋室-2.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://yururitaku.jp/cms/wp-content/uploads/2026/09/368間取り.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：多久市空き家バンク（ゆるり多久）の掲載",
+   "credit_url": "https://yururitaku.jp/property/368/",
+   "geo_q": "佐賀県多久市多久町"
+  },
+  "saga-taku-339": {
+   "images": [
+    {
+     "url": "https://yururitaku.jp/cms/wp-content/uploads/2025/10/①外観.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://yururitaku.jp/cms/wp-content/uploads/2025/10/④キッチン-.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://yururitaku.jp/cms/wp-content/uploads/2025/10/⑥風呂.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://yururitaku.jp/cms/wp-content/uploads/2025/10/⑧洋室.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://yururitaku.jp/cms/wp-content/uploads/2025/10/間取り-4.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：多久市空き家バンク（ゆるり多久）の掲載",
+   "credit_url": "https://yururitaku.jp/property/340/",
+   "geo_q": "佐賀県多久市多久町"
+  },
+  "saga-taku-34": {
+   "images": [
+    {
+     "url": "https://yururitaku.jp/cms/wp-content/uploads/2025/02/34-1-1.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://yururitaku.jp/cms/wp-content/uploads/2025/02/34-2-1.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://yururitaku.jp/cms/wp-content/uploads/2025/02/34-3-1.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://yururitaku.jp/cms/wp-content/uploads/2025/02/34-4-1.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://yururitaku.jp/cms/wp-content/uploads/2025/02/34-zu-1.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：多久市空き家バンク（ゆるり多久）の掲載",
+   "credit_url": "https://yururitaku.jp/property/34/",
+   "geo_q": "佐賀県多久市東多久町大字別府"
+  },
+  "saga-ureshino-168": {
+   "images": [
+    {
+     "url": "https://www.city.ureshino.lg.jp/var/rev0/0054/7789/01-2.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.ureshino.lg.jp/var/rev0/0054/7792/03.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.ureshino.lg.jp/var/rev0/0054/7795/04.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.ureshino.lg.jp/var/rev0/0054/7796/33.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.ureshino.lg.jp/var/rev0/0054/7791/34.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.ureshino.lg.jp/var/rev0/0054/7794/35.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.ureshino.lg.jp/var/rev0/0054/7793/126619141951.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：嬉野市空き家・空き地バンクの掲載",
+   "credit_url": "https://www.city.ureshino.lg.jp/kurashi/teiju/akiya/_20368/_24746/_32966.html",
+   "geo_q": "佐賀県嬉野市塩田町大字馬場下甲"
+  },
+  "saga-tara-115": {
+   "pdf": "https://www.town.tara.lg.jp/var/rev0/0024/4776/125311111654.pdf",
+   "plan_pages": [
+    "https://www.town.tara.lg.jp/var/rev0/0024/4776/125311111654.pdf"
+   ],
+   "plan_page_nums": [
+    0
+   ],
+   "credit": "写真：太良町空き家情報バンクの掲載",
+   "credit_url": "https://www.town.tara.lg.jp/var/rev0/0024/4776/125311111654.pdf",
+   "geo_q": "佐賀県藤津郡太良町大字多良"
   }
  }
 }
