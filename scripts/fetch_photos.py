@@ -55,7 +55,7 @@ def fetch_list(key, images):
     return out
 
 
-def fetch_pdf(key, url, limit=14):
+def fetch_pdf(key, url, limit=14, mn=(400, 280)):
     import fitz
     doc = fitz.open(stream=get(url), filetype="pdf")
     out, seen, n = [], set(), 0
@@ -69,7 +69,7 @@ def fetch_pdf(key, url, limit=14):
                 pix = fitz.Pixmap(doc, xref)
                 if pix.n - pix.alpha >= 4:
                     pix = fitz.Pixmap(fitz.csRGB, pix)
-                if pix.width < 400 or pix.height < 280:
+                if pix.width < mn[0] or pix.height < mn[1]:  # 太良町のPDFは写真が小さいので pdf_min で下げる
                     continue
                 n += 1
                 size = save(pix.tobytes("png"), OUT / key / f"{n:02d}.jpg")
@@ -109,7 +109,7 @@ def main():
             res["props"][key] = old
             continue
         try:
-            imgs = fetch_pdf(key, s["pdf"]) if s.get("pdf") else fetch_list(key, s["images"])
+            imgs = fetch_pdf(key, s["pdf"], mn=tuple(s.get("pdf_min", (400, 280)))) if s.get("pdf") else fetch_list(key, s["images"])
             if s.get("plan_pages"):
                 imgs += fetch_plan_pages(key, s["plan_pages"], 50, s.get("plan_page_nums"))
         except Exception as ex:

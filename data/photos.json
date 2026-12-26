@@ -31806,19 +31806,6 @@
      "h": 900
     }
    ]
-  },
-  "saga-tara-115": {
-   "credit": "写真：太良町空き家情報バンクの掲載",
-   "credit_url": "https://www.town.tara.lg.jp/var/rev0/0024/4776/125311111654.pdf",
-   "images": [
-    {
-     "file": "photos/saga-tara-115/51.jpg",
-     "caption": "間取り図（元の掲載のPDF）",
-     "plan": true,
-     "w": 1240,
-     "h": 1754
-    }
-   ]
   }
  }
 }
