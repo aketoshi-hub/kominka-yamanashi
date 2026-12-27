@@ -146,6 +146,8 @@ SITES = {
     "sg_ureshino": (["https://www.city.ureshino.lg.jp/kurashi/teiju/akiya/_20368.html"], r"ureshino\.lg\.jp/kurashi/teiju/akiya/_20368/_\d+\.html$", r"ureshino\.lg\.jp/kurashi/teiju/akiya/_20368/_\d+/_\d+\.html$"),
     "sg_tara": (["https://www.town.tara.lg.jp/kurashi/_3629/_1661/_1987.html"], r"^$", r"tara\.lg\.jp/kurashi/_3629/_1661/_1987/_\d+\.html$|tara\.lg\.jp/.*\.pdf$"),
     "sg_ogi": (["https://www.city.ogi.lg.jp/main/20852.html"], r"^$", r"ogi\.lg\.jp/main/\d+\.html$|ogi\.lg\.jp/.*\.pdf$"),
+    "ng_goto": (["https://goto.nagasaki-tabinet.com/iju/vacant-house/index.html", "https://goto.nagasaki-tabinet.com/iju/vacant-house/index_2_4___0_.html"], r"^$", r"goto\.nagasaki-tabinet\.com/iju/vacant-house/detail_\d+\.html$"),
+    "ng_iki": (["https://ikishimagurashi.jp/step/houselist"], r"houselist(/page/\d+|\?.*page=\d+)/?$", r"ikishimagurashi\.jp/(step/)?house(list)?/[\w-]+/?$"),
     "km360": (["https://kumamoto-akiya360.jp/list/"] + [f"https://kumamoto-akiya360.jp/list/page/{i}/" for i in range(2, 32)], r"^$", r"kumamoto-akiya360\.jp/property/p\d+/?$"),
     "sg_taku": (["https://yururitaku.jp/property/"] + [f"https://yururitaku.jp/property/page/{i}/" for i in range(2, 8)], r"^$", r"yururitaku\.jp/property/\d+/?$"),
     "kg_shodo": (["https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/list"] + [f"https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/list?page={i}" for i in range(2, 6)], r"^$", r"shodoshima\.lg\.jp/cgi-bin/recruit\.php/2/detail/\d+"),
