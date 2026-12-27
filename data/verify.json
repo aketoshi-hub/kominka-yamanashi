@@ -5361,5 +5361,236 @@
    "place": true
   },
   "status": "ok"
+ },
+ "kumamoto-nagomi-947": {
+  "url": "https://kumamoto-akiya360.jp/property/p1000000947/",
+  "checked": "2026-12-27 14:16",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kumamoto-nagomi-871": {
+  "url": "https://kumamoto-akiya360.jp/property/p1000000871/",
+  "checked": "2026-12-27 14:16",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kumamoto-nagomi-1197": {
+  "url": "https://kumamoto-akiya360.jp/property/p1000001197/",
+  "checked": "2026-12-27 14:16",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kumamoto-nagomi-323": {
+  "url": "https://kumamoto-akiya360.jp/property/p1000000323/",
+  "checked": "2026-12-27 14:16",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kumamoto-nagomi-984": {
+  "url": "https://kumamoto-akiya360.jp/property/p1000000984/",
+  "checked": "2026-12-27 14:16",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kumamoto-tamana-1167": {
+  "url": "https://kumamoto-akiya360.jp/property/p1000001167/",
+  "checked": "2026-12-27 14:16",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kumamoto-yatsushiro-160": {
+  "url": "https://kumamoto-akiya360.jp/property/p1000000160/",
+  "checked": "2026-12-27 14:16",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kumamoto-nagomi-902": {
+  "url": "https://kumamoto-akiya360.jp/property/p1000000902/",
+  "checked": "2026-12-27 14:16",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kumamoto-yamaga-1083": {
+  "url": "https://kumamoto-akiya360.jp/property/p1000001083/",
+  "checked": "2026-12-27 14:17",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kumamoto-misato-586": {
+  "url": "https://kumamoto-akiya360.jp/property/p1000000586/",
+  "checked": "2026-12-27 14:17",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kumamoto-nankan-25": {
+  "url": "https://kumamoto-akiya360.jp/property/p1000000025/",
+  "checked": "2026-12-27 14:17",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kumamoto-nankan-1047": {
+  "url": "https://kumamoto-akiya360.jp/property/p1000001047/",
+  "checked": "2026-12-27 14:17",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kumamoto-nankan-868": {
+  "url": "https://kumamoto-akiya360.jp/property/p1000000868/",
+  "checked": "2026-12-27 14:17",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagasaki-goto-790": {
+  "url": "https://goto.nagasaki-tabinet.com/iju/vacant-house/detail_10233.html",
+  "checked": "2026-12-27 14:17",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagasaki-goto-744": {
+  "url": "https://goto.nagasaki-tabinet.com/iju/vacant-house/detail_10184.html",
+  "checked": "2026-12-27 14:17",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagasaki-goto-698": {
+  "url": "https://goto.nagasaki-tabinet.com/iju/vacant-house/detail_10126.html",
+  "checked": "2026-12-27 14:17",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagasaki-goto-424": {
+  "url": "https://goto.nagasaki-tabinet.com/iju/vacant-house/detail_10013.html",
+  "checked": "2026-12-27 14:17",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "nagasaki-iki-177": {
+  "url": "https://ikishimagurashi.jp/house/13045",
+  "checked": "2026-12-27 14:17",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
  }
 }
