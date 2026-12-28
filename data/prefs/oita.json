@@ -1,0 +1,65 @@
+{
+ "pref": "大分県",
+ "slug": "oita",
+ "center": [
+  33.45,
+  131.6
+ ],
+ "zoom": 10,
+ "lead": "大分の古民家は、国東半島の付け根の杵築市にまとまって出ている。大田の山あいには築約160年の平屋が200万円、築約150年の家は買っても借りてもいい。山香町には日本庭園つきの築100年の家が月2万9千円。国東の高台には50万円の2階建てがある。",
+ "muni_intro": "いま古民家が出ている市だけを並べた。物件は市の空き家バンクの登録物件で、交渉中・成約のものは載せていない。問い合わせは物件ごとに書かれた窓口へ。",
+ "extra_note": "大分県の空き家バンクは市町村ごとに運営されている。国東市は利用登録をしてから内覧の申し込みをする仕組みで、登録の完了まで1か月ほどかかる。杵築市は内見に大家が立ち会うため、数日前までに予約が要る物件が多い。",
+ "nobank": "{name}の空き家は、市町村の空き家バンクで探してください。",
+ "nobank_url": "https://www.city.kitsuki.lg.jp/cgi-bin/recruit.php/1/list",
+ "nobank_label": "杵築市空き家バンク",
+ "desc": "大分県で買える・借りられる古民家を市別に。杵築市・国東市の空き家バンクから、築100年を超える家を整理。",
+ "refs": [],
+ "regions": [
+  {
+   "name": "国東半島",
+   "desc": "杵築市・国東市。山あいの農村と高台の集落",
+   "munis": [
+    "杵築市",
+    "国東市"
+   ]
+  }
+ ],
+ "munis": {
+  "杵築市": {
+   "slug": "kitsuki",
+   "bank": "杵築市空き家バンク",
+   "office": "杵築市",
+   "tel": "0978-62-3131",
+   "url": "https://www.city.kitsuki.lg.jp/cgi-bin/recruit.php/1/list",
+   "url_label": "杵築市空き家バンク",
+   "note": "内見は大家立ち会い。数日前までに予約"
+  },
+  "国東市": {
+   "slug": "kunisaki",
+   "bank": "国東市空き家バンク",
+   "office": "国東市まちづくり推進課",
+   "tel": "0978-72-5186",
+   "url": "https://www.city.kunisaki.oita.jp/site/akiyabank/list152-442.html",
+   "url_label": "国東市空き家バンク",
+   "note": "利用登録（1か月ほど）のあと内覧申込み"
+  }
+ },
+ "sources": {
+  "oi_kitsuki": {
+   "name": "杵築市空き家バンク",
+   "url": "https://www.city.kitsuki.lg.jp/cgi-bin/recruit.php/1/list",
+   "office": "杵築市",
+   "tel": "0978-62-3131",
+   "how": "物件ページの番号を伝えて市に問い合わせる",
+   "checked": "2026-12-28"
+  },
+  "oi_kunisaki": {
+   "name": "国東市空き家バンク",
+   "url": "https://www.city.kunisaki.oita.jp/site/akiyabank/list152-442.html",
+   "office": "国東市まちづくり推進課",
+   "tel": "0978-72-5186",
+   "how": "利用登録をしてから、内覧申請フォームで申し込む",
+   "checked": "2026-12-28"
+  }
+ }
+}

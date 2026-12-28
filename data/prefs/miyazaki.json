@@ -1,0 +1,65 @@
+{
+ "pref": "宮崎県",
+ "slug": "miyazaki",
+ "center": [
+  32.1,
+  131.4
+ ],
+ "zoom": 10,
+ "lead": "宮崎の古民家は、宮崎市の西どなりの国富町と、日向灘に近い川南町に出ている。国富の八代北俣には明治42年ごろの平屋が300万円。",
+ "muni_intro": "いま古民家・戦前の家が出ている町だけを並べた。物件は町の空き家バンクの登録物件で、交渉中のものは載せていない。問い合わせは物件ごとに書かれた窓口へ。",
+ "extra_note": "宮崎県の空き家バンクは市町村ごとに運営されている。国富町には大正・明治の家がほかにも登録されているが、間取りの掲載がないのでここには載せていない。気になる人は町のページで見てほしい。",
+ "nobank": "{name}の空き家は、市町村の空き家バンクで探してください。",
+ "nobank_url": "http://sousei.town.kunitomi.miyazaki.jp/houselist/",
+ "nobank_label": "国富町空き家バンク（えがおくにとみ）",
+ "desc": "宮崎県で買える・借りられる古民家を町別に。国富町・川南町の空き家バンクから、明治・昭和初期の家を整理。",
+ "refs": [],
+ "regions": [
+  {
+   "name": "県央",
+   "desc": "国富町・川南町。宮崎平野の農村",
+   "munis": [
+    "国富町",
+    "川南町"
+   ]
+  }
+ ],
+ "munis": {
+  "国富町": {
+   "slug": "kunitomi",
+   "bank": "国富町空き家バンク",
+   "office": "国富町企画政策課",
+   "tel": "0985-75-3126",
+   "url": "http://sousei.town.kunitomi.miyazaki.jp/houselist/",
+   "url_label": "国富町空き家バンク（えがおくにとみ）",
+   "note": ""
+  },
+  "川南町": {
+   "slug": "kawaminami",
+   "bank": "川南町空き家バンク",
+   "office": "川南町まちづくり課",
+   "tel": "0983-27-8002",
+   "url": "https://life-kawaminami.jp/house/",
+   "url_label": "川南町空き家バンク（川南合衆国）",
+   "note": ""
+  }
+ },
+ "sources": {
+  "mz_kunitomi": {
+   "name": "国富町空き家バンク（えがおくにとみ）",
+   "url": "http://sousei.town.kunitomi.miyazaki.jp/houselist/",
+   "office": "国富町企画政策課",
+   "tel": "0985-75-3126",
+   "how": "登録番号を伝えて町に問い合わせる",
+   "checked": "2026-12-28"
+  },
+  "mz_kawaminami": {
+   "name": "川南町空き家バンク（川南合衆国）",
+   "url": "https://life-kawaminami.jp/house/",
+   "office": "物件ごとの取扱事業者",
+   "tel": "",
+   "how": "物件ページの取扱事業者か、町のまちづくり課に問い合わせる",
+   "checked": "2026-12-28"
+  }
+ }
+}
