@@ -334,7 +334,13 @@
   "美里町": "Misato Town",
   "南関町": "Nankan Town",
   "五島市": "Goto City",
-  "壱岐市": "Iki City"
+  "壱岐市": "Iki City",
+  "大分県": "Oita",
+  "宮崎県": "Miyazaki",
+  "杵築市": "Kitsuki City",
+  "国東市": "Kunisaki City",
+  "国富町": "Kunitomi Town",
+  "川南町": "Kawaminami Town"
  },
  "props": {
   "hokuto-sudama-anadaira": {
@@ -8178,6 +8184,150 @@
    "hazard": "Not stated in the document. Check the hazard map.",
    "office": "Listing office (Japanese only)",
    "access": "1 km to the Hirakawabashi bus stop; 1 km to Kasui primary school"
+  },
+  "oita-kitsuki-507": {
+   "place": "Ota-Hatakata",
+   "title": "A single-storey house of about 150 years, to buy or to rent",
+   "price": "¥3,000,000 (negotiable), or ¥25,000 a month to rent",
+   "built": "Around 1876",
+   "eye": "A single-storey house of about 150 years. The kitchen has been redone and you can move straight in. Buy it for 3 million yen, or rent it for 25,000 yen a month. Whether the rice fields and the large forest come with it is open to discussion.",
+   "features": [
+    "Single-storey house, about 150 years old",
+    "Buy or rent",
+    "Fields and forest negotiable"
+   ],
+   "setting_note": "Ota, Kitsuki, a farming village in the hills",
+   "cond_note": "Ready to live in. The kitchen has been renovated (per the listing).",
+   "utilities": "Well (bored), pit toilet, solar water heater and kerosene boiler",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "2.7 km to Ota Elementary School, 11.6 km to Naka-Yamaga Station"
+  },
+  "oita-kitsuki-506": {
+   "place": "Ota-Nagamatsu",
+   "title": "A single-storey house of about 100 years for 20,000 yen a month",
+   "price": "¥20,000 a month (rent, negotiable)",
+   "built": "Around 1926",
+   "eye": "A single-storey house of about 100 years, for rent at 20,000 yen a month. The view is open and you can watch the sunrise. The toilet is flush. Repairs are at the tenant's cost, so it suits someone who wants to fix it up while living there.",
+   "features": [
+    "Single-storey house, about 100 years old",
+    "20,000 yen a month",
+    "Flush toilet"
+   ],
+   "setting_note": "Ota, Kitsuki, on high ground facing the sunrise",
+   "cond_note": "Some renovation needed. Repairs and clearing out belongings are at the tenant's cost (per the listing).",
+   "utilities": "Town water, sewer with flush toilet, gas water heater",
+   "hazard": "Landslide warning zone (per the listing)",
+   "office": "Listing office (Japanese only)",
+   "access": "4.6 km to Ota Elementary School, 14.0 km to Naka-Yamaga Station"
+  },
+  "oita-kitsuki-315": {
+   "place": "Ota-Hatakata",
+   "title": "A 160-year-old house with a big earthen floor for 2 million yen",
+   "price": "¥2,000,000",
+   "built": "Around 1866",
+   "eye": "A single-storey house of about 160 years, from the end of the Edo period, for 2 million yen. A large earthen-floored doma takes up nearly half the house. Some floors have been pulled up, so be ready to start from the frame. In return you can draw the layout freely.",
+   "features": [
+    "Single-storey house, about 160 years old",
+    "Large earthen floor (doma)",
+    "2 million yen"
+   ],
+   "setting_note": "Ota, Kitsuki, a sunny hill area",
+   "cond_note": "Major renovation needed. Some rooms have the floor removed (per the listing and photos).",
+   "utilities": "Well, pit toilet (simple flush), kerosene bath",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "3.4 km to Ota Elementary School, 3.3 km to the Ota branch office"
+  },
+  "oita-kitsuki-449": {
+   "place": "Yamaga-machi Nohara",
+   "title": "A 100-year-old house with a Japanese garden for 29,000 yen a month",
+   "price": "¥29,000 / month (rent)",
+   "built": "Around 1926",
+   "eye": "A 100-year-old house with a well-kept Japanese garden, for 29,000 yen a month. The station is 2.8 km away, and it would suit someone who wants to start a kominka cafe or guesthouse. Bamboo shoots and chestnuts grow on the hill behind.",
+   "features": [
+    "100-year-old kominka",
+    "Large Japanese garden",
+    "Good for a cafe or guesthouse"
+   ],
+   "setting_note": "Yamaga, Kitsuki, on a prefectural road near the station and hospital",
+   "cond_note": "Occasional roof leaks and worn floors. The kitchen and corridor floors and the changing-room ceiling need work, at the tenant's cost (per the listing).",
+   "utilities": "Town water, septic tank with flush toilet, gas in the kitchen, electric water heater for the bath (may not work)",
+   "hazard": "Landslide warning zone (per the listing)",
+   "office": "Listing office (Japanese only)",
+   "access": "2.8 km to Naka-Yamaga Station, 2.1 km to Yamaga Hospital"
+  },
+  "oita-kitsuki-424": {
+   "place": "Mukaino",
+   "title": "A 100-year-old house with a former shop on Route 10 for 8 million yen",
+   "price": "¥8,000,000 (negotiable)",
+   "built": "Around 1926",
+   "eye": "A house of about 100 years with a former shop, on National Route 10. Keep the shop space on the ground floor and you can run a business and live under one roof. 1 km to the station, with rice fields and forest included. 8 million yen.",
+   "features": [
+    "House of about 100 years with a former shop",
+    "1 km to the station",
+    "Fields and forest included"
+   ],
+   "setting_note": "Mukaino, Yamaga, Kitsuki, on Route 10",
+   "cond_note": "Some renovation needed (per the listing).",
+   "utilities": "Well, septic tank with flush toilet, gas water heater, kerosene boiler for the bath",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "1.0 km to Nishiyashiki Station, on National Route 10"
+  },
+  "oita-kunisaki-414": {
+   "place": "Kunisaki-machi Obaru",
+   "title": "A two-storey house of about 100 years on high ground for 500,000 yen",
+   "price": "¥500,000",
+   "built": "Unknown",
+   "eye": "A two-storey house of about 100 years for 500,000 yen. It sits on high ground with a wide view. Belongings have been cleared, so you can start repairs right away. The way up is a steep lane barely wide enough for a light truck.",
+   "features": [
+    "Two-storey house, about 100 years old",
+    "500,000 yen",
+    "Belongings already cleared"
+   ],
+   "setting_note": "Obaru, Kunisaki, on high ground with a view",
+   "cond_note": "Walls, floorboards and posts need repair. Belongings have been cleared (per the listing).",
+   "utilities": "Community water supply, pit toilet, propane gas (gas heater and kerosene boiler not checked)",
+   "hazard": "Outside the hazard map zones (per the listing)",
+   "office": "Listing office (Japanese only)",
+   "access": "100 m to the Nanamaki Shrine bus stop, 11.8 km to Oita Airport"
+  },
+  "miyazaki-kunitomi-017": {
+   "place": "Yatsushiro-kitamata",
+   "title": "A single-storey house from around 1909 for 3 million yen",
+   "price": "¥3,000,000",
+   "built": "Around 1909",
+   "eye": "A single-storey house from around 1909, with tatami rooms laid out in a grid around the earthen floor. The glass doors running round the veranda are still there. 3 million yen.",
+   "features": [
+    "Single-storey house from around 1909",
+    "Six rooms around the doma",
+    "3 million yen"
+   ],
+   "setting_note": "Wakamiya, Yatsushiro-kitamata, Kunitomi",
+   "cond_note": "Repairs needed (per the listing).",
+   "utilities": "Town water",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Yatsushiro Elementary School district"
+  },
+  "miyazaki-kawaminami-040": {
+   "place": "Hirata",
+   "title": "A 1946 single-storey house with 1,963 m² of forest for 3.2 million yen",
+   "price": "¥3,200,000 (forest included, negotiable)",
+   "built": "1946",
+   "eye": "A 1946 single-storey house with four tatami rooms in a grid, plus a living room and a Western-style room. The toilet is flush. 1,963 m² of forest comes with it, all for 3.2 million yen.",
+   "features": [
+    "Single-storey house from 1946",
+    "1,963 m² of forest",
+    "Flush toilet"
+   ],
+   "setting_note": "Hirata, Kawaminami, a farming village on the plateau",
+   "cond_note": "No repairs mentioned in the listing. Check at the viewing.",
+   "utilities": "Town water, flush toilet (Western), gas bath",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "1.1 km to Toriyama Elementary School, 2.9 km to Kokkobaru Junior High School"
   }
  }
 }

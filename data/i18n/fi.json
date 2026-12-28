@@ -334,7 +334,13 @@
   "美里町": "Misato",
   "南関町": "Nankan",
   "五島市": "Goto",
-  "壱岐市": "Iki"
+  "壱岐市": "Iki",
+  "大分県": "Oita",
+  "宮崎県": "Miyazaki",
+  "杵築市": "Kitsuki",
+  "国東市": "Kunisaki",
+  "国富町": "Kunitomi",
+  "川南町": "Kawaminami"
  },
  "props": {
   "hokuto-sudama-anadaira": {
@@ -8178,6 +8184,150 @@
    "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
    "office": "Ilmoituksen yhteystaho (vain japaniksi)",
    "access": "1 km Hirakawabashin bussipysäkille; 1 km Kasuin alakouluun"
+  },
+  "oita-kitsuki-507": {
+   "place": "Ota-Hatakata",
+   "title": "Noin 150 vuotta vanha yksikerroksinen talo, ostettavaksi tai vuokralle",
+   "price": "3 000 000 jeniä (neuvoteltavissa), vuokralla 25 000 jeniä / kk",
+   "built": "Noin 1876",
+   "eye": "Noin 150 vuotta vanha yksikerroksinen talo. Keittiö on uusittu, ja taloon voi muuttaa heti. Sen voi ostaa 3 000 000 jenillä tai vuokrata 25 000 jenillä kuukaudessa. Riisipellot ja laaja metsä voivat tulla mukaan sopimuksen mukaan.",
+   "features": [
+    "Noin 150 vuotta vanha yksikerroksinen talo",
+    "Osto tai vuokra",
+    "Pellot ja metsä neuvoteltavissa"
+   ],
+   "setting_note": "Ota, Kitsuki, maatalouskylä kukkuloilla",
+   "cond_note": "Asuttavassa kunnossa. Keittiö on remontoitu (ilmoituksen mukaan).",
+   "utilities": "Porakaivo, kuivakäymälä, aurinkolämmitin ja kerosiinikattila",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "2,7 km Otan ala-asteelle, 11,6 km Naka-Yamagan asemalle"
+  },
+  "oita-kitsuki-506": {
+   "place": "Ota-Nagamatsu",
+   "title": "Noin 100 vuotta vanha yksikerroksinen talo 20 000 jenillä kuussa",
+   "price": "20 000 jeniä / kk (vuokra, neuvoteltavissa)",
+   "built": "Noin 1926",
+   "eye": "Noin 100 vuotta vanha yksikerroksinen talo vuokrattavana 20 000 jenillä kuukaudessa. Näkymä on avara, ja auringonnousun näkee. WC on vesikäymälä. Korjaukset ovat vuokralaisen kustannuksella, joten talo sopii sille, joka haluaa kunnostaa asuessaan.",
+   "features": [
+    "Noin 100 vuotta vanha yksikerroksinen talo",
+    "20 000 jeniä kuussa",
+    "Vesikäymälä"
+   ],
+   "setting_note": "Ota, Kitsuki, korkealla paikalla auringonnousua kohti",
+   "cond_note": "Jonkin verran remonttia tarvitaan. Korjaukset ja tavaroiden poisto vuokralaisen kustannuksella (ilmoituksen mukaan).",
+   "utilities": "Kunnan vesi, viemäri ja vesikäymälä, kaasuvedenlämmitin",
+   "hazard": "Maanvyöryn varoitusalue (ilmoituksen mukaan)",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "4,6 km Otan ala-asteelle, 14,0 km Naka-Yamagan asemalle"
+  },
+  "oita-kitsuki-315": {
+   "place": "Ota-Hatakata",
+   "title": "Noin 160 vuotta vanha talo suurella savilattialla 2 000 000 jenillä",
+   "price": "2 000 000 jeniä",
+   "built": "Noin 1866",
+   "eye": "Noin 160 vuotta vanha yksikerroksinen talo Edo-kauden lopulta, hinta 2 000 000 jeniä. Suuri savilattiainen doma vie lähes puolet talosta. Osa lattioista on purettu, joten varaudu aloittamaan rungosta. Vastineeksi pohjan voi suunnitella vapaasti.",
+   "features": [
+    "Noin 160 vuotta vanha yksikerroksinen talo",
+    "Suuri savilattia (doma)",
+    "2 000 000 jeniä"
+   ],
+   "setting_note": "Ota, Kitsuki, aurinkoinen vuoristoalue",
+   "cond_note": "Laaja remontti tarvitaan. Joistakin huoneista lattia on purettu (ilmoituksen ja kuvien mukaan).",
+   "utilities": "Kaivo, kuivakäymälä (yksinkertainen huuhtelu), kerosiinikylpy",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "3,4 km Otan ala-asteelle, 3,3 km Otan virastolle"
+  },
+  "oita-kitsuki-449": {
+   "place": "Yamaga-machi Nohara",
+   "title": "100 vuotta vanha talo japanilaisella puutarhalla 29 000 jenillä kuussa",
+   "price": "29 000 jeniä / kk (vuokra)",
+   "built": "Noin 1926",
+   "eye": "100 vuotta vanha kominka, jossa on hyvin hoidettu japanilainen puutarha, vuokra 29 000 jeniä kuukaudessa. Asemalle on 2,8 km, ja talo sopii kahvilan tai majatalon perustajalle. Takana olevalta rinteeltä saa keväällä bambunversoja ja syksyllä kastanjoita.",
+   "features": [
+    "100 vuotta vanha kominka",
+    "Laaja japanilainen puutarha",
+    "Sopii kahvilaksi tai majataloksi"
+   ],
+   "setting_note": "Yamaga, Kitsuki, maantien varrella lähellä asemaa ja sairaalaa",
+   "cond_note": "Katto vuotaa toisinaan ja lattiat ovat kuluneet. Keittiön ja käytävän lattiat sekä pukuhuoneen katto vaativat korjausta vuokralaisen kustannuksella (ilmoituksen mukaan).",
+   "utilities": "Kunnan vesi, saostussäiliö ja vesikäymälä, kaasu keittiössä, sähkövedenlämmitin kylpyyn (toimivuus epävarma)",
+   "hazard": "Maanvyöryn varoitusalue (ilmoituksen mukaan)",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "2,8 km Naka-Yamagan asemalle, 2,1 km Yamagan sairaalaan"
+  },
+  "oita-kitsuki-424": {
+   "place": "Mukaino",
+   "title": "Noin 100 vuotta vanha talo entisellä liiketilalla tien 10 varrella 8 000 000 jenillä",
+   "price": "8 000 000 jeniä (neuvoteltavissa)",
+   "built": "Noin 1926",
+   "eye": "Noin 100 vuotta vanha talo, jossa on entinen kauppa, valtatie 10:n varrella. Kun alakerran liiketilan pitää, voi tehdä työtä ja asua saman katon alla. Asemalle 1 km, ja mukana tulevat pellot ja metsä. 8 000 000 jeniä.",
+   "features": [
+    "Noin 100 vuotta vanha talo liiketilalla",
+    "1 km asemalle",
+    "Pellot ja metsä mukana"
+   ],
+   "setting_note": "Mukaino, Yamaga, Kitsuki, valtatie 10:n varrella",
+   "cond_note": "Jonkin verran remonttia tarvitaan (ilmoituksen mukaan).",
+   "utilities": "Kaivo, saostussäiliö ja vesikäymälä, kaasuvedenlämmitin, kerosiinikattila kylpyyn",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "1,0 km Nishiyashikin asemalle, valtatie 10:n varrella"
+  },
+  "oita-kunisaki-414": {
+   "place": "Kunisaki-machi Obaru",
+   "title": "Noin 100 vuotta vanha kaksikerroksinen talo kukkulalla 500 000 jenillä",
+   "price": "500 000 jeniä",
+   "built": "Ei tiedossa",
+   "eye": "Noin 100 vuotta vanha kaksikerroksinen talo 500 000 jenillä. Se on korkealla paikalla, ja näkymä on avara. Tavarat on jo tyhjennetty, joten korjaukset voi aloittaa heti. Talolle johtaa jyrkkä kuja, joka on juuri ja juuri pakettiauton levyinen.",
+   "features": [
+    "Noin 100 vuotta vanha kaksikerroksinen talo",
+    "500 000 jeniä",
+    "Tavarat jo tyhjennetty"
+   ],
+   "setting_note": "Obaru, Kunisaki, korkealla näköalapaikalla",
+   "cond_note": "Seinät, lattialaudat ja pilarit vaativat korjausta. Tavarat on tyhjennetty (ilmoituksen mukaan).",
+   "utilities": "Kyläyhteisön vesi, kuivakäymälä, nestekaasu (kaasulämmitintä ja kerosiinikattilaa ei ole tarkistettu)",
+   "hazard": "Vaarakartan alueiden ulkopuolella (ilmoituksen mukaan)",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "100 m Nanamakin pyhäkön bussipysäkille, 11,8 km Oitan lentokentälle"
+  },
+  "miyazaki-kunitomi-017": {
+   "place": "Yatsushiro-kitamata",
+   "title": "Noin vuodelta 1909 oleva yksikerroksinen talo 3 000 000 jenillä",
+   "price": "3 000 000 jeniä",
+   "built": "Noin 1909",
+   "eye": "Noin vuodelta 1909 oleva yksikerroksinen talo, jossa tatamihuoneet on ryhmitelty ruudukoksi savilattian ympärille. Verannan ympäri kiertävät lasiovet ovat yhä paikallaan. 3 000 000 jeniä.",
+   "features": [
+    "Yksikerroksinen talo noin vuodelta 1909",
+    "Kuusi huonetta doman ympärillä",
+    "3 000 000 jeniä"
+   ],
+   "setting_note": "Wakamiya, Yatsushiro-kitamata, Kunitomi",
+   "cond_note": "Korjauksia tarvitaan (ilmoituksen mukaan).",
+   "utilities": "Kunnan vesi",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "Yatsushiron ala-asteen oppilaaksiottoalue"
+  },
+  "miyazaki-kawaminami-040": {
+   "place": "Hirata",
+   "title": "Vuoden 1946 yksikerroksinen talo ja 1 963 m² metsää 3 200 000 jenillä",
+   "price": "3 200 000 jeniä (sis. metsän, neuvoteltavissa)",
+   "built": "1946",
+   "eye": "Vuoden 1946 yksikerroksinen talo, jossa neljä tatamihuonetta ruudukkona sekä olohuone ja länsimainen huone. WC on vesikäymälä. Mukana tulee 1 963 m² metsää, kaikki yhteensä 3 200 000 jeniä.",
+   "features": [
+    "Yksikerroksinen talo vuodelta 1946",
+    "1 963 m² metsää",
+    "Vesikäymälä"
+   ],
+   "setting_note": "Hirata, Kawaminami, maatalouskylä ylängöllä",
+   "cond_note": "Ilmoituksessa ei mainita korjauksia. Tarkista näytössä.",
+   "utilities": "Kunnan vesi, vesikäymälä (länsimainen), kaasukylpy",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "1,1 km Toriyaman ala-asteelle, 2,9 km Kokkobarun yläasteelle"
   }
  }
 }
