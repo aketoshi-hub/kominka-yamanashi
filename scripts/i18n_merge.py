@@ -57,6 +57,17 @@ def is_rent(p):
     return "賃" in p.get("deal", "") and "売" not in p.get("deal", "")
 
 
+_TW = str.maketrans("県区沢広浜栄竜渓辺関豊塩条桜駅黒帰発歳鉄図様戸徳恵来万与両仏円国実宝単営学将当応楽気浅滝灯炉狭畳礼稲穂糸経緑縄継舗芸薬蔵処覚読譲軽郷鉱録隠険隣頼顕駆験黄斎乗亀弁号台団壱売姫寿対専岳峡巣庁廃弾悪拝挙数断旧曽横歩毎浄渋温湾満焼猟総縁聴荘蛍装触説遅遥鋳雑霊静鶏麦絵剣権観観鳥島齢",
+                     "縣區澤廣濱榮龍溪邊關豐鹽條櫻驛黑歸發歲鐵圖樣戶德惠來萬與兩佛圓國實寶單營學將當應樂氣淺瀧燈爐狹疊禮稻穗絲經綠繩繼舖藝藥藏處覺讀讓輕鄉鑛錄隱險鄰賴顯驅驗黃齋乘龜辨號臺團壹賣姬壽對專嶽峽巢廳廢彈惡拜舉數斷舊曾橫步每淨澀溫灣滿燒獵總緣聽莊螢裝觸說遲遙鑄雜靈靜雞麥繪劍權觀観鳥島齡")
+
+
+def tw(s):
+    return (s or "").translate(_TW)
+
+
+HAZ_NONE = {"en": "Not stated in the document. Check the hazard map.", "zh-hant": "資料未記載，請查看災害潛勢地圖。", "fi": "Ei mainita aineistossa. Tarkista vaarakartta."}
+
+
 def auto_price(p, lang):
     jt = p.get("price_text", "")
     am = ja_amounts(jt)
@@ -109,6 +120,10 @@ def main(lang, batch_file):
                 bad.append(f"{pid}: write price by hand ({p.get('price_text')})"); continue
         if not t.get("built"):
             t["built"] = auto_built(p, lang) or {"en": "Unknown", "zh-hant": "不詳", "fi": "Ei tiedossa"}[lang]
+        if lang == "zh-hant" and not t.get("place"):
+            t["place"] = tw(p.get("place"))
+        if not t.get("hazard") and (p.get("hazard") or "").startswith("資料に記載なし"):
+            t["hazard"] = HAZ_NONE[lang]
         if not t.get("office"):
             t["office"] = {"en": "Listing office (Japanese only)", "zh-hant": "刊登窗口（僅日文）", "fi": "Ilmoituksen yhteystaho (vain japaniksi)"}[lang]
         for x in check(pid, t, lang):
