@@ -312,6 +312,11 @@ def page(path, title, body, desc, depth, extra_head="", scripts="", image=None):
     sub = path.replace("index.html", "")
     m = re.match(r"p/([^/]+)/$", sub)
     alts = [(hl, f"{SITE_URL}/{k}/" + (f"p/{m.group(1)}/" if m else "")) for k, (hl, ids) in I18N_IDS.items() if sub == "" or (m and m.group(1) in ids)]
+    mp_ = re.match(r"([a-z-]+)/$", sub)
+    if mp_ and not alts:
+        pf_ = next((pf for pf, c in PREFS.items() if c["slug"] == mp_.group(1)), None)
+        if pf_:
+            alts = [(hl, f"{SITE_URL}/{k}/prefecture/{mp_.group(1)}/") for k, (hl, ids) in I18N_IDS.items() if any(p["pref"] == pf_ and p["id"] in ids for p in props)]
     if alts:
         extra_head = f'<link rel="alternate" hreflang="ja" href="{canon}">' + "".join(f'<link rel="alternate" hreflang="{hl}" href="{u}">' for hl, u in alts) + f'<link rel="alternate" hreflang="x-default" href="{alts[0][1] if alts[0][0] == "en" else dict(alts).get("en", canon)}">' + extra_head
     doc = f"""<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -816,6 +821,7 @@ def main():
     urls = [""] + ["guide/", "about/", "partners/", "policy/"] + [c["slug"] + "/" for c in PREFS.values()] + [muni_path(pf, n) for pf, c in PREFS.items() for n in c["munis"]] + [f"p/{p['id']}/" for p in props]
     pids = {p["id"] for p in props}
     urls += [u for k, (_, ids) in I18N_IDS.items() for u in [f"{k}/", f"{k}/services/", f"{k}/contact/"] + [f"{k}/p/{i}/" for i in sorted(ids) if i in pids]]
+    urls += [f"{k}/prefecture/{PREF_SLUG[pf]}/" for k, (_, ids) in I18N_IDS.items() for pf in PREFS if any(p["pref"] == pf and p["id"] in ids for p in props)]
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{SITE_URL}/{u}</loc><lastmod>{TODAY}</lastmod></url>" for u in urls) + "</urlset>\n", encoding="utf-8")
     (OUT / "robots.txt").write_text(("User-agent: *\nAllow: /\n" if PUBLIC else "User-agent: *\nDisallow: /\n") + f"Sitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
     for f in [*(ROOT / "site").glob("google*.html"), *(ROOT / "site").glob("[0-9a-f]"*32 + ".txt")]:

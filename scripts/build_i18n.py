@@ -46,7 +46,7 @@ def ld_tag(obj):
 def page(lang, path, title, body, desc, path_for, extra_head="", scripts="", image=None, ld=None, og_type="website"):
     L = LANGS[lang]
     u = L["ui"]
-    full = f'{title} | {u["site"]}' if title != u["site"] else f'{u["site"]} | {u["tagline"]}'
+    full = f'{title} | {u["site"]}' if title != u["site"] else (f'{u["home_title"]} | {u["site"]}' if u.get("home_title") else f'{u["site"]} | {u["tagline"]}')
     url = f'{B.SITE_URL}/{lang}/{path.replace("index.html", "")}'
     if len(desc) > 155:
         desc = (desc[:155] if lang == "zh-hant" else desc[:155].rsplit(" ", 1)[0]) + "…"
@@ -63,6 +63,25 @@ def page(lang, path, title, body, desc, path_for, extra_head="", scripts="", ima
     out = B.OUT / lang / path
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(doc, encoding="utf-8")
+
+
+def is_rent(p):
+    return "賃" in p.get("deal", "") and "売" not in p.get("deal", "")
+
+
+def pref_path(lang, pref):
+    return f"/{lang}/prefecture/{B.PREF_SLUG[pref]}/"
+
+
+def pref_nav(lang, items, cur=None):
+    """訳のある物件がある県へのリンク（件数つき）。"""
+    L = LANGS[lang]
+    cnt = {}
+    for p, _ in items:
+        cnt[p["pref"]] = cnt.get(p["pref"], 0) + 1
+    order = [pf for pf in B.PREFS if pf in cnt]
+    return '<div class="chips" style="margin:6px 0 18px">' + "".join(
+        f'<a class="chip" style="text-decoration:none;{"background:var(--ink);color:#fff" if pf == cur else ""}" href="{pref_path(lang, pf)}">{e(name(L, pf))} ({cnt[pf]})</a>' for pf in order) + "</div>"
 
 
 def name(L, s):
@@ -147,7 +166,7 @@ def prop_page(lang, p, t):
     link = p.get("pdf") or p.get("url")
     tel = p.get("tel") or src["tel"]
     gmap = f"https://www.google.com/maps/search/?api=1&query={p['lat']},{p['lng']}"
-    body = f'''<div class="crumb" style="margin-top:14px"><a href="/{lang}/">{e(u["nav_top"])}</a> › {e(name(L, p["pref"]))} › {e(name(L, p["muni"]))}</div>
+    body = f'''<div class="crumb" style="margin-top:14px"><a href="/{lang}/">{e(u["nav_top"])}</a> › <a href="{pref_path(lang, p["pref"])}">{e(name(L, p["pref"]))}</a> › {e(name(L, p["muni"]))}</div>
 <section class="pg-hero"><div><div class="crumb">{e(name(L, p["pref"]))} · {e(name(L, p["muni"]))} · {e(t["place"])} · No. {e(re.sub(r"^(物件登録番号|物件番号|登録番号|No\.)\s*", "", p.get("src_no", "")))}</div>
 <h1 style="font-size:28px">{e(t["title"])}</h1><div class="chips"><span class="chip c" style="background:{cc}">{e(u["cond_" + str(p["cond"])])}</span><span class="chip">{e(u["set_" + p["setting"]])}</span></div></div>
 <div class="pic">{pic}</div></section>
@@ -173,7 +192,8 @@ def prop_page(lang, p, t):
         ld["image"] = f'{B.SITE_URL}/static/{mp0["file"]}'
     if p.get("price"):
         ld["offers"] = {"@type": "Offer", "price": p["price"], "priceCurrency": "JPY"}
-    page(lang, f'p/{p["id"]}/index.html', t["title"], body, t["eye"], pf, image=mp0["file"] if mp0 else None, ld=ld, og_type="article")
+    ptitle = u["prop_rent" if is_rent(p) else "prop_sale"].format(title=t["title"], muni=name(L, p["muni"]), pref=name(L, p["pref"])) if u.get("prop_sale") else t["title"]
+    page(lang, f'p/{p["id"]}/index.html', ptitle, body, t["eye"], pf, image=mp0["file"] if mp0 else None, ld=ld, og_type="article")
 
 
 def build_all():
@@ -195,12 +215,33 @@ def build_all():
         else:
             cover, strip = f'<section class="hero"><h1>{e(u["hero_title"])}</h1></section>', ""
         body = f'''{cover}<section style="margin:26px 0 10px"><p style="max-width:720px">{e(u["hero_lead"])}</p></section>{strip}
-<h2>{e(u["list_title"])}</h2><div class="grid">{"".join(card(lang, p, t) for p, t in items)}</div>'''
+<h2>{e(u.get("by_pref", ""))}</h2>{pref_nav(lang, items)}<h2>{e(u["list_title"])}</h2><div class="grid">{"".join(card(lang, p, t) for p, t in items)}</div>'''
         ld = {"@context": "https://schema.org", "@type": "WebSite", "name": u["site"], "url": f"{B.SITE_URL}/{lang}/", "inLanguage": L["html_lang"], "description": u["hero_lead"][:300],
               "publisher": {"@type": "Organization", "name": "MIRAI AGENCY INC.", "url": "https://www.mirai-agency.com/"}}
-        page(lang, "index.html", u["site"], body, u["hero_lead"], pf, image=(sp["images"][0]["file"] if sp else None), ld=ld)
+        page(lang, "index.html", u["site"], body, u.get("home_desc") or u["hero_lead"], pf, image=(sp["images"][0]["file"] if sp else None), ld=ld)
         support_pages(lang)
+        pref_pages(lang, items)
     return len(LANGS)
+
+
+def pref_pages(lang, items):
+    """県ごとの一覧 /{lang}/prefecture/{slug}/。検索で「akiya ＋県名」に引っかかる受け皿。"""
+    L = LANGS[lang]
+    u = L["ui"]
+    if not u.get("pref_title"):
+        return
+    for pf in {p["pref"] for p, _ in items}:
+        its = [(p, t) for p, t in items if p["pref"] == pf]
+        nm = name(L, pf)
+        slug = B.PREF_SLUG[pf]
+        path_for = lambda k, slug=slug: f"/{slug}/" if k == "ja" else (f"/{k}/prefecture/{slug}/" if any(LANGS[k]["props"].get(p["id"]) for p, _ in its) else f"/{k}/")
+        body = f'''<div class="crumb" style="margin-top:14px"><a href="/{lang}/">{e(u["nav_top"])}</a> › {e(nm)}</div>
+<h1 style="font-size:28px;margin:10px 0">{e(u["pref_h1"].format(pref=nm))}</h1><p style="max-width:720px">{e(u["pref_lead"].format(pref=nm, n=len(its)))}</p>
+<div class="grid">{"".join(card(lang, p, t) for p, t in its)}</div><h2>{e(u["by_pref"])}</h2>{pref_nav(lang, items, pf)}'''
+        ld = {"@context": "https://schema.org", "@type": "ItemList", "name": u["pref_title"].format(pref=nm), "inLanguage": L["html_lang"],
+              "itemListElement": [{"@type": "ListItem", "position": i, "url": f'{B.SITE_URL}/{lang}/p/{p["id"]}/', "name": t["title"]} for i, (p, t) in enumerate(its, 1)]}
+        mp = next((B.main_photo(p) for p, _ in its if B.main_photo(p)), None)
+        page(lang, f"prefecture/{slug}/index.html", u["pref_title"].format(pref=nm), body, u["pref_desc"].format(pref=nm, n=len(its)), path_for, image=mp["file"] if mp else None, ld=ld)
 
 
 CONTACT = json.loads((B.ROOT / "data" / "contact.json").read_text(encoding="utf-8")) if (B.ROOT / "data" / "contact.json").exists() else {"email": "support@kominkacho.com", "turnstile_sitekey": ""}
