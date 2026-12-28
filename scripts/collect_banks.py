@@ -148,6 +148,11 @@ SITES = {
     "sg_ogi": (["https://www.city.ogi.lg.jp/main/20852.html"], r"^$", r"ogi\.lg\.jp/main/\d+\.html$|ogi\.lg\.jp/.*\.pdf$"),
     "ng_goto": (["https://goto.nagasaki-tabinet.com/iju/vacant-house/index.html", "https://goto.nagasaki-tabinet.com/iju/vacant-house/index_2_4___0_.html"], r"^$", r"goto\.nagasaki-tabinet\.com/iju/vacant-house/detail_\d+\.html$"),
     "ng_iki": (["https://ikishimagurashi.jp/step/houselist"], r"houselist(/page/\d+|\?.*page=\d+)/?$", r"ikishimagurashi\.jp/(step/)?house(list)?/[\w-]+/?$"),
+    # 大分・宮崎（12/28）
+    "oi_kunisaki": (["https://www.city.kunisaki.oita.jp/site/akiyabank/list152-444.html", "https://www.city.kunisaki.oita.jp/site/akiyabank/"], r"kunisaki\.oita\.jp/site/akiyabank/list[\d-]+\.html$", r"kunisaki\.oita\.jp/site/akiyabank/\d+\.html$"),
+    "oi_kitsuki": (["https://www.city.kitsuki.lg.jp/cgi-bin/recruit.php/1/list"], r"recruit\.php/\d+/list", r"recruit\.php/\d+/detail/\d+"),
+    "oi_takada": (["https://bungotakada-iju.jp/akiya_bank/"] + [f"https://bungotakada-iju.jp/webroot/public/akiya_bank/lists/page:{i}" for i in range(1, 12)], r"^$", r"bungotakada-iju\.jp/(webroot/public/)?akiya_bank/detail/\d+$"),
+    "mz_pref": (["https://iju.pref.miyazaki.lg.jp/housebank/"], r"iju\.pref\.miyazaki\.lg\.jp/housebank/(page/\d+/?|\?.*page.*)$", r"iju\.pref\.miyazaki\.lg\.jp/housebank/(?!page|housebank-form)[^?#]+/?$"),
     "km360": (["https://kumamoto-akiya360.jp/list/"] + [f"https://kumamoto-akiya360.jp/list/page/{i}/" for i in range(2, 32)], r"^$", r"kumamoto-akiya360\.jp/property/p\d+/?$"),
     "sg_taku": (["https://yururitaku.jp/property/"] + [f"https://yururitaku.jp/property/page/{i}/" for i in range(2, 8)], r"^$", r"yururitaku\.jp/property/\d+/?$"),
     "kg_shodo": (["https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/list"] + [f"https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/list?page={i}" for i in range(2, 6)], r"^$", r"shodoshima\.lg\.jp/cgi-bin/recruit\.php/2/detail/\d+"),
