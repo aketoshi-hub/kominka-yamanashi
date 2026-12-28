@@ -149,10 +149,9 @@ SITES = {
     "ng_goto": (["https://goto.nagasaki-tabinet.com/iju/vacant-house/index.html", "https://goto.nagasaki-tabinet.com/iju/vacant-house/index_2_4___0_.html"], r"^$", r"goto\.nagasaki-tabinet\.com/iju/vacant-house/detail_\d+\.html$"),
     "ng_iki": (["https://ikishimagurashi.jp/step/houselist"], r"houselist(/page/\d+|\?.*page=\d+)/?$", r"ikishimagurashi\.jp/(step/)?house(list)?/[\w-]+/?$"),
     # 大分・宮崎（12/28）
-    "oi_kunisaki": (["https://www.city.kunisaki.oita.jp/site/akiyabank/list152-444.html", "https://www.city.kunisaki.oita.jp/site/akiyabank/"], r"kunisaki\.oita\.jp/site/akiyabank/list[\d-]+\.html$", r"kunisaki\.oita\.jp/site/akiyabank/\d+\.html$"),
-    "oi_kitsuki": (["https://www.city.kitsuki.lg.jp/cgi-bin/recruit.php/1/list"], r"recruit\.php/\d+/list", r"recruit\.php/\d+/detail/\d+"),
-    "oi_takada": (["https://bungotakada-iju.jp/akiya_bank/"] + [f"https://bungotakada-iju.jp/webroot/public/akiya_bank/lists/page:{i}" for i in range(1, 12)], r"^$", r"bungotakada-iju\.jp/(webroot/public/)?akiya_bank/detail/\d+$"),
-    "mz_pref": (["https://iju.pref.miyazaki.lg.jp/housebank/"], r"iju\.pref\.miyazaki\.lg\.jp/housebank/(page/\d+/?|\?.*page.*)$", r"iju\.pref\.miyazaki\.lg\.jp/housebank/(?!page|housebank-form)[^?#]+/?$"),
+    "oi_kunisaki": ([f"https://www.city.kunisaki.oita.jp/site/akiyabank/list152-{i}.html" for i in (442, 443, 444, 445)], r"^$", r"kunisaki\.oita\.jp/akiyabank/akiyabank/\d+\.html$"),
+    "oi_kitsuki": (["https://www.city.kitsuki.lg.jp/cgi-bin/recruit.php/1/list"] + [f"https://www.city.kitsuki.lg.jp/cgi-bin/recruit.php/1/list{x}" for x in ("?page_no=2", "?page_no=3", "?page_no=4", "?page=2", "?page=3", "?page=4", "?p=2", "?p=3", "?p=4")], r"^$", r"recruit\.php/\d+/detail/\d+"),
+    "oi_usuki": (["https://www.city.usuki.oita.jp/docs/2020030500033/"], r"^$", r"usuki\.oita\.jp/docs/2020030500033/file_contents/[^/]+\.pdf$"),
     "km360": (["https://kumamoto-akiya360.jp/list/"] + [f"https://kumamoto-akiya360.jp/list/page/{i}/" for i in range(2, 32)], r"^$", r"kumamoto-akiya360\.jp/property/p\d+/?$"),
     "sg_taku": (["https://yururitaku.jp/property/"] + [f"https://yururitaku.jp/property/page/{i}/" for i in range(2, 8)], r"^$", r"yururitaku\.jp/property/\d+/?$"),
     "kg_shodo": (["https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/list"] + [f"https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/list?page={i}" for i in range(2, 6)], r"^$", r"shodoshima\.lg\.jp/cgi-bin/recruit\.php/2/detail/\d+"),
