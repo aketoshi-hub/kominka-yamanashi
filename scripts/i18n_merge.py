@@ -12,11 +12,24 @@ P = {p["id"]: p for p in json.load(open(ROOT / "data/properties.json", encoding=
 NUM = {"en": "{:,}", "fi": "{:,}", "zh-hant": "{:,}"}
 
 
+class _Shift:
+    """2つ目以降の候補のグループ番号を2つずらして読む。"""
+    def __init__(self, m):
+        self.m = m
+
+    def group(self, i):
+        return self.m.group(i + 2)
+
+
 def ja_amounts(s):
     """日本語の金額表記から円の値を全部取り出す（3,000万円 / 月3万2千円 / 73,000円 / 2.5万円）。"""
     s = s.replace(",", "").replace("，", "")
     out = []
-    for m in re.finditer(r"(\d+(?:\.\d+)?)万(?:(\d)千)?(?:円)?|(\d+)千円|(\d{4,})円", s):
+    for m in re.finditer(r"(\d+)万(\d{1,4})円|(\d+(?:\.\d+)?)万(?:(\d)千)?(?:円)?|(\d+)千円|(\d{4,})円", s):
+        if m.group(2):
+            out.append(int(m.group(1)) * 10000 + int(m.group(2)))
+            continue
+        m = _Shift(m)
         if m.group(1):
             out.append(round(float(m.group(1)) * 10000 + (int(m.group(2)) * 1000 if m.group(2) else 0)))
         elif m.group(3):
