@@ -1,0 +1,53 @@
+{
+"list": [
+{
+"url": "https://bungotakada-iju.jp/akiya_bank/",
+"error": "HTTP Error 403: Forbidden"
+},
+{
+"url": "https://bungotakada-iju.jp/webroot/public/akiya_bank/lists/page:1",
+"error": "HTTP Error 403: Forbidden"
+},
+{
+"url": "https://bungotakada-iju.jp/webroot/public/akiya_bank/lists/page:2",
+"error": "HTTP Error 403: Forbidden"
+},
+{
+"url": "https://bungotakada-iju.jp/webroot/public/akiya_bank/lists/page:3",
+"error": "HTTP Error 403: Forbidden"
+},
+{
+"url": "https://bungotakada-iju.jp/webroot/public/akiya_bank/lists/page:4",
+"error": "HTTP Error 403: Forbidden"
+},
+{
+"url": "https://bungotakada-iju.jp/webroot/public/akiya_bank/lists/page:5",
+"error": "HTTP Error 403: Forbidden"
+},
+{
+"url": "https://bungotakada-iju.jp/webroot/public/akiya_bank/lists/page:6",
+"error": "HTTP Error 403: Forbidden"
+},
+{
+"url": "https://bungotakada-iju.jp/webroot/public/akiya_bank/lists/page:7",
+"error": "HTTP Error 403: Forbidden"
+},
+{
+"url": "https://bungotakada-iju.jp/webroot/public/akiya_bank/lists/page:8",
+"error": "HTTP Error 403: Forbidden"
+},
+{
+"url": "https://bungotakada-iju.jp/webroot/public/akiya_bank/lists/page:9",
+"error": "HTTP Error 403: Forbidden"
+},
+{
+"url": "https://bungotakada-iju.jp/webroot/public/akiya_bank/lists/page:10",
+"error": "HTTP Error 403: Forbidden"
+},
+{
+"url": "https://bungotakada-iju.jp/webroot/public/akiya_bank/lists/page:11",
+"error": "HTTP Error 403: Forbidden"
+}
+],
+"details": []
+}
