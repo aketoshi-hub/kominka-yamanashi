@@ -54,7 +54,7 @@ def page(lang, path, title, body, desc, path_for, extra_head="", scripts="", ima
           + "".join(f'<meta property="og:locale:alternate" content="{v}">' for k, v in [("ja", "ja_JP"), *OG_LOCALE.items()] if k != lang)
           + (f'<meta property="og:image" content="{B.SITE_URL}/static/{image}"><meta name="twitter:card" content="summary_large_image">' if image else '<meta name="twitter:card" content="summary">')
           + (ld_tag(ld) if ld else ""))
-    doc = f"""<!doctype html><html lang="{L["html_lang"]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    doc = f"""<!doctype html><html lang="{L["html_lang"]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="p:domain_verify" content="46cc219b3c2d1e72a305c3f43a1577e7"/>
 <title>{e(full)}</title><meta name="description" content="{e(desc)}">{"" if B.PUBLIC else '<meta name="robots" content="noindex,nofollow">'}<link rel="canonical" href="{url}">{og}
 {hreflang_tags(path_for)}{B.FONTS}<style>{B.CSS}{CSS2}</style>{extra_head}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="/{lang}/">{e(u["site"])}<small>{e(u["tagline"])}</small></a><nav class="g"><a href="/{lang}/">{e(u["nav_houses"])}</a><a href="/{lang}/services/">{e(u["nav_services"])}</a><a href="/{lang}/contact/">{e(u["nav_contact"])}</a><a href="/{lang}/saved/">♡ {e(u["nav_saved"])}</a></nav>{switcher(lang, path_for)}</div></header>
