@@ -2844,6 +2844,1771 @@
    "hazard": "See the source document",
    "office": "Listing office (Japanese only)",
    "access": "Kotachi Station (JR Geibi Line) 12.9 km; Miyoshi IC 22.4 km"
+  },
+  "hiroshima-kitahiroshima-568": {
+   "place": "Ushiro-Arita",
+   "title": "A long 'eel's bed' townhouse with courtyard, corridor and clay storehouse",
+   "price": "¥12,000,000",
+   "built": "1913",
+   "eye": "A deep, narrow 'eel's bed' townhouse built from around 1913 into early Showa: main house, courtyard, a long connecting corridor and a clay storehouse in a row. Water and sewer are connected and the wet areas have been redone. 12 million yen is not cheap, but as an inn or shop the depth of the townhouse becomes its selling point. It lies within flood and landslide forecast zones.",
+   "features": [
+    "Eel's-bed townhouse with courtyard and long corridor",
+    "Clay storehouse and field",
+    "390 m², 12 rooms + dining-kitchen"
+   ],
+   "setting_note": "A townhouse in central Ushiro-Arita, Kitahiroshima",
+   "cond_note": "Water and sewer connected, wet areas renovated (per the register)",
+   "utilities": "See the source document",
+   "hazard": "Landslide warning zone (per the register)",
+   "office": "Listing office (Japanese only)",
+   "access": "Chiyoda IC"
+  },
+  "hiroshima-mihara-335": {
+   "place": "Suba",
+   "title": "An 1897 two-storey house in a Seto Inland Sea town",
+   "price": "¥2,200,000 (negotiable)",
+   "built": "1897",
+   "eye": "A two-storey house from 1897 in a seaside town on the Seto Inland Sea. The register says major repairs are needed, and it lies in a landslide warning zone. A house for someone who wants to restore an old home by the sea and is ready to settle in for the long job.",
+   "features": [
+    "Built 1897, two storeys, 8 rooms + kitchen",
+    "Barn",
+    "2.2 million yen (negotiable)"
+   ],
+   "setting_note": "Suba, Mihara, on the Seto Inland Sea coast",
+   "cond_note": "Major repairs needed (per the register)",
+   "utilities": "See the source document",
+   "hazard": "Landslide warning zone (per the register)",
+   "office": "Listing office (Japanese only)",
+   "access": "Suba Station 0.2 km"
+  },
+  "hiroshima-higashihiroshima-b26-017": {
+   "place": "Zoka, Takaya-cho",
+   "title": "A 1933 tiled one-storey house sold with its paddies and forest",
+   "price": "¥5,000,000",
+   "built": "1933",
+   "eye": "A tile-roofed one-storey house from 1933. The condition is that you buy the house, farmland and forest together. It is in an urbanisation-control area, so rebuilding or changing use is restricted. Plan on repairing and keeping the existing house.",
+   "features": [
+    "Tile-roofed one-storey house from 1933",
+    "Warehouse, shed, paddies, fields and forest",
+    "5 million yen"
+   ],
+   "setting_note": "Zoka in Takaya, Higashihiroshima: farmland in an urbanisation-control area",
+   "cond_note": "No damage noted in the register",
+   "utilities": "See the source document",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Gokurakuji bus stop (Geiyo Bus) 800 m"
+  },
+  "hiroshima-mihara-315": {
+   "place": "Wazo, Kui-cho",
+   "title": "A one-storey house from 1868, nearly 160 years old",
+   "price": "¥1,500,000",
+   "built": "1868",
+   "eye": "The registered build year is 1868, the first year of Meiji. A one-storey house nearly 160 years old for 1.5 million yen, listed as needing major repairs. With a house this old, have the posts and beams assessed before anything else.",
+   "features": [
+    "One-storey house from 1868",
+    "Barn, farmland and forest",
+    "1.5 million yen"
+   ],
+   "setting_note": "Wazo in Kui, Mihara",
+   "cond_note": "Major repairs needed (per the register)",
+   "utilities": "See the source document",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Mihara Station 21.1 km"
+  },
+  "hiroshima-kitahiroshima-559": {
+   "place": "Shijihara",
+   "title": "A 1912 main house with a tea-house-style annex",
+   "price": "¥7,500,000",
+   "built": "1911",
+   "eye": "A main house from 1912 with an annex like a tea house. The earthen entrance and old doors remain. But the water came from a mountain source that can no longer be used, so a well must be dug. Weigh the 7.5 million yen with that cost included.",
+   "features": [
+    "1912 main house and tea-room annex",
+    "Earthen floor and old doors survive",
+    "7.5 million yen"
+   ],
+   "setting_note": "Shijihara, Kitahiroshima",
+   "cond_note": "Main house from 1912. The mountain water supply is unusable; a well must be dug (per the register).",
+   "utilities": "See the source document",
+   "hazard": "Outside the landslide warning zone (per the register)",
+   "office": "Listing office (Japanese only)",
+   "access": "Oasa IC"
+  },
+  "hiroshima-kitahiroshima-541": {
+   "place": "Takano",
+   "title": "A 1935 one-storey house with renovated interior on the Geihoku plateau",
+   "price": "¥4,800,000",
+   "built": "1935",
+   "eye": "A one-storey house from 1935, only recently vacated, with little damage to the structure according to the register. The interior has been redone. Snow is deep on the Geihoku plateau. Water is a mix of mains and mountain water. For someone who wants to move into a kominka soon, one with little work.",
+   "features": [
+    "Built 1935, interior renovated",
+    "Storehouse, warehouse, paddies and fields",
+    "Garage available separately for 2.5 million yen"
+   ],
+   "setting_note": "Takano, Kitahiroshima: the snowy Geihoku plateau",
+   "cond_note": "Interior renovated, little deterioration (per the register)",
+   "utilities": "See the source document",
+   "hazard": "Landslide warning zone (per the register)",
+   "office": "Listing office (Japanese only)",
+   "access": "Togouchi IC about 32 km"
+  },
+  "hiroshima-kitahiroshima-558": {
+   "place": "Kawahigashi",
+   "title": "A 1926 farmhouse facing 5,000 m² of rice paddies, for 2 million yen",
+   "price": "¥2,000,000",
+   "built": "1926",
+   "eye": "Over 5,000 m² of rice paddies spread out in front of a 1926 kominka. The toilet has been redone and water and sewer are connected. 2 million yen with a storehouse and forest. If you are serious about growing rice, there is no better way in.",
+   "features": [
+    "1926 main house and storehouse",
+    "5,383 m² of paddies and forest",
+    "2 million yen"
+   ],
+   "setting_note": "Kawahigashi, Kitahiroshima, with paddies in front of the house",
+   "cond_note": "Toilet renovated, water and sewer connected (per the register)",
+   "utilities": "See the source document",
+   "hazard": "Outside the landslide warning zone (per the register)",
+   "office": "Listing office (Japanese only)",
+   "access": "Chiyoda IC"
+  },
+  "hiroshima-miyoshi-168": {
+   "place": "Kamida-cho",
+   "title": "A large 1902 estate with kura, barn, warehouse and garage",
+   "price": "¥13,000,000",
+   "built": "1902",
+   "eye": "A big estate: a one-storey house from 1902, 236 m², with storehouse, barn, warehouse and garage. 13 million yen is a lot, but it makes sense as the price of a complete estate including outbuildings and land.",
+   "features": [
+    "One-storey 1902 house, 236 m²",
+    "Storehouse, barn, warehouse, garage, paddies, fields and forest",
+    "13 million yen"
+   ],
+   "setting_note": "Kamida-cho, Miyoshi",
+   "cond_note": "No damage noted in the register",
+   "utilities": "See the source document",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Shiomachi Station (JR Geibi Line) 13.6 km; Mirasaka IC 9.3 km"
+  },
+  "hiroshima-kitahiroshima-516": {
+   "place": "Imayoshida",
+   "title": "A grand 1924 house with storehouse and barn joined as one",
+   "price": "¥1,070,000",
+   "built": "1923",
+   "eye": "A dignified 1924 main house with a raised false second storey, the clay storehouse and barn built into one. But it has been empty for over ten years and leaks in several places. Fix the roof soon and the frame can be saved. Think of the 1.07 million yen as seed money for that work.",
+   "features": [
+    "1924 main house with a raised roof storey",
+    "Storehouse and barn built as one",
+    "1.07 million yen"
+   ],
+   "setting_note": "Imayoshida, Kitahiroshima, in a sunny spot",
+   "cond_note": "Empty for over 10 years, leaks in several places (per the register)",
+   "utilities": "See the source document",
+   "hazard": "Outside the landslide warning zone (per the register)",
+   "office": "Listing office (Japanese only)"
+  },
+  "hiroshima-miyoshi-276": {
+   "place": "Higashi-Irigimi, Kimita-cho",
+   "title": "Buy for 25 million or rent for ¥5,000 a month",
+   "price": "¥25,000,000 (negotiable), or rent ¥5,000 a month",
+   "built": "1869",
+   "eye": "A property with a huge spread: 25 million yen to buy, ¥5,000 a month to rent. The main house has no bath; it is in the outbuilding. You can rent for ¥5,000 a month first and find out whether mountain life suits you. No pets when renting.",
+   "features": [
+    "For sale at 25 million yen, or rent at ¥5,000 a month",
+    "Bath in the outbuilding",
+    "Two storeys, 11 rooms + kitchen"
+   ],
+   "setting_note": "Higashi-Irigimi in Kimita, Miyoshi, 500 m to Kimita primary school",
+   "cond_note": "No damage noted in the register. No bath in the main house.",
+   "utilities": "See the source document",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Miyoshi Station (JR Geibi Line) 10.8 km; Kuchiwa IC 6.0 km"
+  },
+  "hiroshima-miyoshi-240": {
+   "place": "Nishikochi-cho",
+   "title": "An 1880 house looking out on a garden and pond",
+   "price": "¥6,000,000",
+   "built": "1880",
+   "eye": "A house from 1880 whose veranda looks out on a wide garden and pond. With storehouse, hut, paddies, fields and forest. If the garden and pond are cared for, that alone makes it a place to receive guests.",
+   "features": [
+    "1880 house; garden and pond from the veranda",
+    "Storehouse, hut, paddies, fields and forest",
+    "6 million yen"
+   ],
+   "setting_note": "Nishikochi-cho, Miyoshi",
+   "cond_note": "No damage noted in the register",
+   "utilities": "See the source document",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Miyoshi Station (JR Geibi Line) 6.1 km; Miyoshi IC 8.1 km"
+  },
+  "hiroshima-miyoshi-190": {
+   "place": "Kami-Yasuda, Kisa-machi",
+   "title": "A 1930 house of 311 m² with an irori hearth",
+   "price": "¥3,000,000",
+   "built": "1930",
+   "eye": "A 1930 house that still has its irori hearth. Spacious at 311 m², with storehouse, barn, warehouse and, by negotiation, paddies, fields and forest. Make the irori room the centre and turn it into a house where people gather.",
+   "features": [
+    "Built 1930, with an irori hearth",
+    "311 m², 8 rooms + LDK",
+    "Storehouse, barn, warehouse, paddies, fields and forest"
+   ],
+   "setting_note": "Kami-Yasuda in Kisa, Miyoshi",
+   "cond_note": "No damage noted in the register",
+   "utilities": "See the source document",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Bingo-Yasuda Station (JR Fukuen Line) 2.2 km; Kisa IC 9.0 km"
+  },
+  "hiroshima-miyoshi-215": {
+   "place": "Hichi, Konu-cho",
+   "title": "An 1897 one-storey house with high ceilings",
+   "price": "¥1,500,000 (negotiable)",
+   "built": "1897",
+   "eye": "A one-storey house from 1897 with high ceilings. High ceilings in an old single-storey house shine brightest in a renovation that exposes the beams. Storehouse, barn, paddies and fields included, for 1.5 million yen.",
+   "features": [
+    "Built 1897, one storey with high ceilings",
+    "Storehouse, barn, warehouse, paddies, fields and forest",
+    "1.5 million yen (negotiable)"
+   ],
+   "setting_note": "Hichi in Konu, Miyoshi",
+   "cond_note": "No damage noted in the register",
+   "utilities": "See the source document",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Konu Station (JR Fukuen Line) 3.9 km; Konu IC 5.2 km"
+  },
+  "hiroshima-sera-6-12": {
+   "place": "Tobari",
+   "title": "A 1924 tiled two-storey farmhouse surrounded by fields",
+   "price": "¥1,700,000",
+   "built": "1924",
+   "eye": "A tile-roofed two-storey house from 1924 among paddies and fields, with a barn and storehouse. Viewing and the exact address need registration with Sera town. If you buy the farmland too, farmland procedures apply.",
+   "features": [
+    "Tile-roofed two-storey house from 1924",
+    "Barn, storehouse, paddies, fields and forest",
+    "1.7 million yen"
+   ],
+   "setting_note": "Tobari, Sera: hills surrounded by fields",
+   "cond_note": "No damage noted in the register",
+   "utilities": "See the source document",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "About 16 km (16 min by car) to Sera IC"
+  },
+  "hiroshima-kitahiroshima-527": {
+   "place": "Oasa",
+   "title": "A 1929 one-storey house with new wet areas, nearly cleared",
+   "price": "¥3,400,000",
+   "built": "1929",
+   "eye": "A one-storey house from 1929 with renovated wet areas, and the household goods almost all cleared. Winter snow is heavy. Even assuming more work, a kominka with this tidy a starting point is easy to get moving on.",
+   "features": [
+    "One-storey house from 1929",
+    "Wet areas renovated",
+    "3.4 million yen"
+   ],
+   "setting_note": "Oasa, Kitahiroshima, where the old rural landscape survives",
+   "cond_note": "Wet areas renovated, belongings mostly removed (per the register)",
+   "utilities": "See the source document",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)"
+  },
+  "hiroshima-kitahiroshima-496": {
+   "place": "Nakahara",
+   "title": "A compact 1941 house with Showa fittings, overlooking farmland",
+   "price": "¥3,500,000",
+   "built": "1941",
+   "eye": "A compact one-storey house from 1941, with fittings that keep an early-Showa feel, looking out over farmland. Being small, even a bold renovation has a predictable total. Just the right size for a first kominka repair.",
+   "features": [
+    "Built 1941, one storey with original fittings",
+    "A 138 m² field comes free",
+    "3.5 million yen"
+   ],
+   "setting_note": "Nakahara, Kitahiroshima, on a rise overlooking farmland",
+   "cond_note": "Fittings keep an early-Showa feel (per the register)",
+   "utilities": "See the source document",
+   "hazard": "Outside the landslide warning zone (per the register)",
+   "office": "Listing office (Japanese only)",
+   "access": "Hiroshima-Kita IC 18.3 km"
+  },
+  "hiroshima-akitakata-116": {
+   "place": "Yoshida, Yoshida-cho",
+   "title": "A 1914 tiled one-storey house in the middle of Yoshida town",
+   "price": "¥3,300,000",
+   "built": "1914",
+   "eye": "A tile-roofed one-storey house from 1914 in the middle of Yoshida town. A manageable 90 m², with a barn and a separate bath house. For someone who wants to restore an old house while living in town.",
+   "features": [
+    "Tile-roofed one-storey house from 1914",
+    "Barn and bath house",
+    "3.3 million yen"
+   ],
+   "setting_note": "Central Yoshida, Akitakata",
+   "cond_note": "No damage noted in the register",
+   "utilities": "See the source document",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "About 1 hr 30 min by car to Hiroshima city"
+  },
+  "hiroshima-takehara-131": {
+   "place": "Honmachi",
+   "title": "A Meiji row house in Takehara's preserved townscape district",
+   "price": "¥5,000,000",
+   "built": "Meiji era (renovated after the war, per the register)",
+   "eye": "A row house in Takehara's preserved historic district, built in Meiji and renovated after the war. Small at 40 m², but in the streets known as 'Little Kyoto of Aki' it can be the start of a shop or a small inn. Changing the exterior needs preservation-district procedures.",
+   "features": [
+    "Row house in Takehara's preserved townscape district",
+    "Built in Meiji, renovated after the war",
+    "5 million yen"
+   ],
+   "setting_note": "Honmachi, Takehara, inside the preservation district",
+   "cond_note": "Built in Meiji, renovated after the war (per the register)",
+   "utilities": "See the source document",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Takehara Station (Kure Line) 20 min on foot"
+  },
+  "hiroshima-akiota-334": {
+   "place": "Kake",
+   "title": "An 1893 tiled one-storey house with a view, fields and forest",
+   "price": "¥3,400,000",
+   "built": "1893",
+   "eye": "A tile-roofed one-storey house from 1893, listed as having a good view. The owner will clear the belongings once a buyer is found. Paddies, fields, forest, barn and garage are all included.",
+   "features": [
+    "Tile-roofed one-storey house from 1893",
+    "Paddies, fields, forest, barn and garage",
+    "3.4 million yen"
+   ],
+   "setting_note": "Kake, Akiota, with a good view",
+   "cond_note": "No damage noted in the register",
+   "utilities": "See the source document",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "About 10 min by car to Kake Smart IC"
+  },
+  "hiroshima-takehara-169": {
+   "place": "Tadanoumi-Higashimachi",
+   "title": "A cleared 1926 house up a footpath lane, for 1 million yen",
+   "price": "¥1,000,000",
+   "built": "1926",
+   "eye": "A 1926 house, belongings cleared and part of the floor already repaired, for 1 million yen. But it sits at the end of a lane reachable only on foot or by bicycle. Building materials will have to be carried in by hand, so add that to the construction cost.",
+   "features": [
+    "Two-storey house from 1926",
+    "Belongings cleared",
+    "1 million yen"
+   ],
+   "setting_note": "Tadanoumi-Higashimachi, Takehara, in the hillside lanes",
+   "cond_note": "Belongings removed, floor partly repaired (per the register)",
+   "utilities": "See the source document",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Tadanoumi Station (Kure Line) 6 min on foot; Tadanoumi branch office 4 min on foot"
+  },
+  "hokkaido-mashike-110": {
+   "place": "Inaba-cho",
+   "title": "A rare pre-war 1934 house in Mashike, the old herring port",
+   "price": "¥58,000 / month (rent)",
+   "built": "1934",
+   "eye": "A two-storey wooden house from 1934. Of 594 houses in Hokkaido's vacant-house bank, only two, this one included, were built before the war. Mashike grew rich on herring fishing, and Meiji and Taisho merchant houses still stand in town. It is a rental, so agree with the owner on what you may change and who pays before doing any work. Pit toilet.",
+   "features": [
+    "Two-storey wooden house from 1934",
+    "95.85 m² floor area",
+    "To rent (¥58,000 a month)"
+   ],
+   "setting_note": "Central Mashike, a port that prospered on herring fishing",
+   "cond_note": "No damage noted in the register",
+   "utilities": "Pit toilet (Western-style). Other details in the source document.",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)"
+  },
+  "hokkaido-otofuke-3059": {
+   "place": "Kino-Nishidori",
+   "title": "A 1945 two-storey wooden house near Obihiro for 600,000 yen",
+   "price": "¥600,000",
+   "built": "1945",
+   "eye": "A two-storey wooden house built in 1945, the year the war ended, for 600,000 yen. It is in a residential area close to central Obihiro, with water and sewer. Photos alone cannot show whether heavy beams survive, so look into the roof space when you visit. Old houses in cold regions have almost no insulation; make windows and wall insulation the core of the renovation.",
+   "features": [
+    "Two-storey wooden house from 1945",
+    "Mains water and sewer",
+    "600,000 yen"
+   ],
+   "setting_note": "Kino, Otofuke, a residential area just north of Obihiro",
+   "cond_note": "No damage noted in the register. Handover date negotiable.",
+   "utilities": "Mains water and sewer",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)"
+  },
+  "okayama-takahashi-267": {
+   "place": "Ishibiya-cho",
+   "title": "A renovated house to rent in Takahashi's samurai-residence district",
+   "price": "¥70,000 / month (rent)",
+   "built": "Around 1929",
+   "eye": "A one-storey house from around 1929, extensively renovated, for ¥70,000 a month. It is in Ishibiya-cho, the samurai-house street of the Takahashi castle town, with almost nothing left inside. A first step for someone who wants to try life in an old town without the work of repairs. Looking after the garden and joining neighbourhood activities are conditions.",
+   "features": [
+    "One-storey house from around 1929, extensively renovated",
+    "Rent ¥70,000 a month",
+    "About 1 km to primary and junior high schools"
+   ],
+   "setting_note": "Ishibiya-cho, known for its samurai houses, 16 min on foot from the station",
+   "cond_note": "Extensively renovated, no repairs needed (per the register)",
+   "utilities": "Public water, flush toilet on the sewer, propane gas",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Bitchu-Takahashi Station (JR Hakubi Line) about 16 min on foot (1,100 m)"
+  },
+  "okayama-takahashi-733": {
+   "place": "Takayama, Kawakami-cho",
+   "title": "An early-Meiji house with earthen floor, fields and paddy",
+   "price": "¥1,000,000 (rent negotiable)",
+   "built": "Around 1868",
+   "eye": "A one-storey house built around the first year of Meiji, with its earthen floor intact. 1 million yen, but major repairs are listed and you must take all the attached fields and paddy. A house for someone who will work the soil and restore the house over time.",
+   "features": [
+    "One-storey house from around 1868, earthen floor survives",
+    "2,800 m² of fields and 600 m² of paddy",
+    "1 million yen"
+   ],
+   "setting_note": "Takayama in Kawakami, a farming village of fields and paddies",
+   "cond_note": "Major repairs needed (per the register)",
+   "utilities": "Public water, simple flush toilet (pit), kerosene boiler bath, propane gas",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Bitchu-Takahashi Station about 37 min by car (23.9 km)"
+  },
+  "okayama-takahashi-488": {
+   "place": "Okumanda-cho",
+   "title": "A 100-year-old house with a sawmill hut and parking for ten",
+   "price": "¥5,300,000",
+   "built": "Over 100 years old (per the register)",
+   "eye": "A one-storey house over 100 years old, 4 minutes by car from the station. The main house is small at 78 m², but it comes with land for over ten cars and a timber-cutting workshop. For anyone planning a life combined with a workshop or shop, what this land can do is the interesting part. You must take all the owner's land.",
+   "features": [
+    "One-storey house over 100 years old",
+    "Land that parks 10+ cars",
+    "Sawmill work hut and well"
+   ],
+   "setting_note": "Okumanda-cho, 4 min by car from Bitchu-Takahashi Station",
+   "cond_note": "Water heater and water pipes need repair (per the register)",
+   "utilities": "Public water, flush toilet on the sewer, electric bath (broken), propane gas",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Bitchu-Takahashi Station (JR Hakubi Line) about 4 min by car (1,200 m)"
+  },
+  "okayama-takahashi-720": {
+   "place": "Shimohara, Nariwa-cho",
+   "title": "A 1937 house with a former restaurant and car-repair garage",
+   "price": "¥7,000,000 (negotiable)",
+   "built": "Around 1937",
+   "eye": "A house from around 1937 with a shop that was once a restaurant and a warehouse that was once a car-repair workshop. For someone who wants home and workplace on one plot. Major repairs are listed, so check the main house with an architect before negotiating the price.",
+   "features": [
+    "House from around 1937",
+    "Former restaurant and former car-repair workshop",
+    "7 million yen (negotiable)"
+   ],
+   "setting_note": "Shimohara in Nariwa, right by a primary school and convenience store",
+   "cond_note": "Major repairs needed (per the register)",
+   "utilities": "Public water, non-flush pit toilet, kerosene boiler bath (broken), propane gas",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Bitchu-Takahashi Station (JR Hakubi Line) about 14 min by car (8.4 km)"
+  },
+  "okayama-takahashi-736": {
+   "place": "Hama-machi",
+   "title": "A 100-year-old house on 852 m², three minutes from the station",
+   "price": "¥32,000,000",
+   "built": "Over 100 years old (per the register)",
+   "eye": "A house over 100 years old on an 852 m² plot, three minutes' walk from the station, with a storehouse, warehouse and an annex that used to be apartments. 32 million yen is high for a kominka, but this much land by a station rarely comes up in one piece. Think of it as something to reshape into an inn or a shared house.",
+   "features": [
+    "Two-storey house over 100 years old",
+    "3 min on foot from the station, 852 m² plot",
+    "Storehouse, warehouse and annex (former apartments)"
+   ],
+   "setting_note": "Hama-machi, 3 min on foot from Bitchu-Takahashi Station",
+   "cond_note": "No repairs needed; regularly maintained since it became vacant (per the register)",
+   "utilities": "Public water, flush toilet on the sewer, propane gas",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Bitchu-Takahashi Station (JR Hakubi Line) about 3 min on foot (200 m)"
+  },
+  "okayama-takahashi-687": {
+   "place": "Hongo, Uji-cho",
+   "title": "A 1932 house with a kura and annex for 800,000 yen",
+   "price": "¥800,000",
+   "built": "Around 1932",
+   "eye": "A two-storey house from around 1932 with a storehouse and annex, for 800,000 yen. The toilet is flush on a septic tank, and only part of the floorboards need fixing. A mountain village 30 minutes by car from central Takahashi. The scope of work is easy to read.",
+   "features": [
+    "Two-storey house from around 1932",
+    "Storehouse and annex",
+    "800,000 yen"
+   ],
+   "setting_note": "Hongo in Uji, a mountain village 30 min by car from central Takahashi",
+   "cond_note": "Part of the floorboards need repair (per the register)",
+   "utilities": "City water, flush toilet (septic tank), gas water heater, propane gas",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "About 30 min by car from JR Bitchu-Takahashi Station"
+  },
+  "okayama-takahashi-510": {
+   "place": "Imazu, Tsugawa-cho",
+   "title": "A century-old house with annex, kura and 50,000 m² of forest",
+   "price": "¥1,000,000 (negotiable)",
+   "built": "Over 100 years old (per the register)",
+   "eye": "A one-storey main house over 100 years old, with an annex that has its own kitchen and bath, plus warehouse, barn and storehouse. Belongings are cleared. A large area of floor needs replacing. You must take all 50,000 m² of forest and the fields, so this is for someone who can make woodland care part of daily life.",
+   "features": [
+    "One storey, over 100 years old; main house 8 rooms + dining-kitchen and annex",
+    "Warehouse, barn, storehouse and 50,000 m² of forest",
+    "1 million yen (negotiable)"
+   ],
+   "setting_note": "Imazu in Tsugawa, 4 min by car from Kinoyama Station",
+   "cond_note": "Floorboards (large area) and the water-heater boiler need repair. Belongings removed (per the register).",
+   "utilities": "City water, flush toilet (septic tank), kerosene water heater (needs checking), propane gas",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Bitchu-Takahashi Station about 10 min by car; Kinoyama Station about 4 min; Kaya IC about 12 min"
+  },
+  "okayama-takahashi-484": {
+   "place": "Nagaya, Bitchu-cho",
+   "title": "A 1948 house with renovated bath, opposite the primary school",
+   "price": "¥950,000",
+   "built": "1948",
+   "eye": "A two-storey house from 1948 with the bath and toilet redone, a big annex and a warehouse, and the primary school right in front. 950,000 yen. Clearing the belongings is up to the buyer. It is in the hills of Bitchu-cho, nearly 30 minutes by car from the town centre.",
+   "features": [
+    "Two-storey 1948 house, 6 rooms + dining-kitchen",
+    "Large annex and warehouse",
+    "950,000 yen"
+   ],
+   "setting_note": "Nagaya in Bitchu-cho, 200 m to the primary school",
+   "cond_note": "Bath and toilet renovated (per the register)",
+   "utilities": "City water and well, simple flush toilet (pit), electric water heater, propane gas",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Bitchu-Takahashi Station about 27 min by car (18.4 km)"
+  },
+  "okayama-takahashi-678": {
+   "place": "Ryoke, Kawakami-cho",
+   "title": "A century-old house with an earthen floor and 190,000 m² of forest",
+   "price": "¥3,000,000",
+   "built": "Over 100 years old (per the register)",
+   "eye": "A one-storey house over 100 years old that keeps its traditional earthen floor. The annex doubles as a two-storey warehouse. What stands out is the 190,000 m² of forest that comes with it. A large area of floor needs replacing, but a plan with a doma and linked rooms only gets better the more you work on it.",
+   "features": [
+    "One storey, over 100 years old, traditional earthen floor",
+    "Two-storey annex and warehouse",
+    "1,000 m² of fields and 190,000 m² of forest"
+   ],
+   "setting_note": "Ryoke in Kawakami, 25 min by car from central Takahashi",
+   "cond_note": "Floorboards (large area) need repair (per the register)",
+   "utilities": "City water, pit toilet (simple flush), kerosene water heater, propane gas",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "About 25 min by car from JR Bitchu-Takahashi Station"
+  },
+  "okayama-takahashi-662": {
+   "place": "Shimohina, Nariwa-cho",
+   "title": "A 1907 house with a view, annex, kura, paddies and fields",
+   "price": "¥4,000,000 (negotiable)",
+   "built": "1907",
+   "eye": "A one-storey house from 1907 with a good view. You must take all the land: annex, storehouse, paddy, fields and forest. The register warns that the inheritance registration may take time, so confirm the handover date early.",
+   "features": [
+    "One-storey house from 1907",
+    "Annex (two-storey wooden) and storehouse",
+    "2,700 m² of paddy and 3,000 m² of fields"
+   ],
+   "setting_note": "Shimohina in Nariwa, on a rise with a view",
+   "cond_note": "Water heater and pipes need checking (per the register)",
+   "utilities": "City water, flush toilet (septic tank), kerosene water heater, propane gas",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "About 15 min by car from JR Bitchu-Takahashi Station"
+  },
+  "okayama-takahashi-594": {
+   "place": "Minami-machi",
+   "title": "A 1948 town house in central Takahashi with sewer and parking",
+   "price": "¥4,800,000",
+   "built": "1948",
+   "eye": "A house from 1948, partly remodelled in 1991. It is in central Takahashi, on the sewer, with parking for two, and belongings already cleared. For someone who wants to live in an old house in town while keeping renovation costs down.",
+   "features": [
+    "Two-storey house from 1948",
+    "Sewer and flush toilet",
+    "Parking for 2 cars"
+   ],
+   "setting_note": "Minami-machi, in town, 3 min by car from Bitchu-Takahashi Station",
+   "cond_note": "Partly remodelled in 1991. Water heater needs checking (per the register).",
+   "utilities": "City water, flush toilet (sewer), electric water heater",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "About 3 min by car from JR Bitchu-Takahashi Station"
+  },
+  "okayama-takahashi-565": {
+   "place": "Shimo-Otake, Kawakami-cho",
+   "title": "A 1915 house with a row building and field, for 500,000 yen",
+   "price": "¥500,000",
+   "built": "1915",
+   "eye": "A 1915 house with a row building, for 500,000 yen. The register lists only checks of the water heater and pipes. There is a field too. Central Takahashi is over 30 minutes by car, so this is for someone settling into a mountain farming village.",
+   "features": [
+    "Two-storey house from 1915",
+    "Row building and 1,215 m² field",
+    "500,000 yen"
+   ],
+   "setting_note": "Shimo-Otake in Kawakami, an active farming area",
+   "cond_note": "Water heater and pipes need checking (per the register)",
+   "utilities": "Public water, pit toilet (simple flush), electric water heater",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Bitchu-Takahashi Station about 34 min by car (20.4 km)"
+  },
+  "okayama-takahashi-627": {
+   "place": "Nariwa, Nariwa-cho",
+   "title": "A late-Meiji house in Nariwa town with a 900 m² field",
+   "price": "¥4,000,000",
+   "built": "Around 1907",
+   "eye": "Built around 1907 and later extended. The house plot is compact, with a garage, a machinery shed and a 900 m² field. For someone in Nariwa town who wants both an old house and a kitchen garden.",
+   "features": [
+    "Two-storey house from around 1907, 6 rooms + dining-kitchen",
+    "Garage and farm-machinery shed",
+    "900 m² field"
+   ],
+   "setting_note": "In Nariwa town",
+   "cond_note": "Built around 1907, later extended and remodelled (per the register)",
+   "utilities": "City water, simple flush toilet (pit), electric water heater, propane gas",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "About 15 min by car from JR Bitchu-Takahashi Station"
+  },
+  "okayama-misaki-my049": {
+   "place": "Iioka",
+   "title": "A large 1949 house of 304 m² with four tatami rooms in a row",
+   "price": "¥5,800,000",
+   "built": "1949",
+   "eye": "A big two-storey house from 1949, 304 m², with four tatami rooms in a row downstairs and a 10-mat Western room upstairs. Sorting the belongings is up to the buyer. The listing says you take over only the management of the paddy. With so many rooms, it suits a big family or having guests to stay.",
+   "features": [
+    "Two-storey 1949 house, 304 m²",
+    "1,385 m² paddy (management only)",
+    "5.8 million yen"
+   ],
+   "setting_note": "Iioka in Misaki, in the hills of Yanahara",
+   "cond_note": "Some repairs needed. Sorting belongings is at the user's cost (per the register).",
+   "utilities": "Town water, private flush toilet (Western), sewer available, no gas",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Kame-no-Ko Station (JR Tsuyama Line) 27 min by car (21.1 km)"
+  },
+  "okayama-misaki-my042": {
+   "place": "Iioka",
+   "title": "A small 1945 one-storey house of 71 m² for 900,000 yen",
+   "price": "¥900,000",
+   "built": "Around 1945",
+   "eye": "A one-storey house from around 1945, 71 m². Being small, both repairs and daily upkeep stay light. Electricity, gas and water are suspended, so start with reconnection. 900,000 yen.",
+   "features": [
+    "One-storey house from around 1945, 71 m²",
+    "Flush toilet",
+    "900,000 yen"
+   ],
+   "setting_note": "Iioka in Misaki, in the hills of Yanahara",
+   "cond_note": "Some repairs needed. Electricity, gas and water suspended (per the register).",
+   "utilities": "Town water (suspended), flush toilet (Western), bath being checked, propane gas (suspended)",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Kame-no-Ko Station (JR Tsuyama Line) 27 min by car (21 km)"
+  },
+  "okayama-misaki-ma013": {
+   "place": "Eyomi",
+   "title": "A 1948 house with barn and warehouse for 1 million yen",
+   "price": "¥1,000,000",
+   "built": "Around 1948",
+   "eye": "A two-storey house from around 1948 with a barn and warehouse for 1 million yen. Repairs are listed, and who pays for them is negotiable. In the hills of the Asahi area, about 10 minutes by car to school.",
+   "features": [
+    "Two-storey house from around 1948",
+    "Barn and warehouse",
+    "1 million yen"
+   ],
+   "setting_note": "Eyomi in Misaki, the Asahi area along the Asahi River",
+   "cond_note": "Needs repair (per the register)",
+   "utilities": "Town water (with a water-god pond), private flush toilet (Western), kerosene bath (tank removed), propane gas",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Kame-no-Ko Station (JR Tsuyama Line) 22.9 km (about 32 min by car)"
+  },
+  "okayama-misaki-my041": {
+   "place": "Tsukazumi",
+   "title": "A 1946 house with a wood-fired bath, annex and forest",
+   "price": "¥2,600,000 (negotiable)",
+   "built": "1946",
+   "eye": "A one-storey house from 1946 with an annex and row building. The bath is wood-fired and the solar water heater is broken. The listing is honest that the floorboards have problems. The owner says to use any furniture you want. For someone who enjoys a hands-on life, forest included.",
+   "features": [
+    "One-storey 1946 house, 6 rooms + dining-kitchen",
+    "Annex, row building and 7,640 m² of forest",
+    "2.6 million yen (negotiable)"
+   ],
+   "setting_note": "Tsukazumi in Misaki, a farming village in Yanahara",
+   "cond_note": "Floorboard problems. The solar water heater for the bath is broken (per the register).",
+   "utilities": "Town water, simple flush / pit toilet, wood-fired bath, propane gas (suspended)",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Kame-no-Ko Station (JR Tsuyama Line) 17 min by car (12 km)"
+  },
+  "okayama-misaki-mc041": {
+   "place": "Tanno-ri",
+   "title": "An eleven-room 1926 farmstead with over 150,000 m² of land",
+   "price": "¥6,000,000",
+   "built": "Around 1926",
+   "eye": "A two-storey house from around 1926 with eleven rooms, annex, row building and warehouse, plus paddies, fields and forest totalling over 150,000 m². A great many belongings remain, so clearing them is the first big job. For someone taking over the whole estate, farming included.",
+   "features": [
+    "Two-storey house from around 1926, 289 m²",
+    "Annex, row building and warehouse",
+    "8,333 m² paddy, 5,003 m² fields, 130,000 m² forest"
+   ],
+   "setting_note": "Tanno-ri in Misaki, 7 min by car to the town office",
+   "cond_note": "Some repairs needed. Many belongings left (per the register).",
+   "utilities": "Town water, three private Western toilets, propane gas (suspended)",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Kame-no-Ko Station (JR Tsuyama Line) 9 min by car (5.5 km)"
+  },
+  "nara-uda-ud82": {
+   "place": "Iritani, Utano",
+   "title": "A kominka empty for 20 years, with fields, paddy and forest",
+   "price": "¥2,500,000",
+   "built": "Unknown (listed as a kominka)",
+   "eye": "A two-storey house empty for about 20 years. Water is from a well; the pump and water heater need replacing and the roof leaks. The build date is unknown, but it is listed as a kominka. Fields, paddy and forest included. Fix the roof first to protect the house, then work through it step by step.",
+   "features": [
+    "Build date unknown, listed as a kominka",
+    "Two storeys, 8 rooms + dining-kitchen, warehouse",
+    "Fields, paddy and forest; 2.5 million yen"
+   ],
+   "setting_note": "Iritani in Utano, Uda: a quiet hamlet ringed by mountains",
+   "cond_note": "Well pump and water heater need replacing; roof leaks need repair (per the register)",
+   "utilities": "Electricity connected, propane gas, well water, kerosene boiler bath, Western pit toilet",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Haibara Station (Kintetsu Osaka Line) 20 min by car (11.2 km); Hari IC (Meihan road) 34 min (21.2 km)"
+  },
+  "nara-uda-ud50": {
+   "place": "Muro",
+   "title": "A one-storey kominka with a goemon iron bath, for 500,000 yen",
+   "price": "¥500,000",
+   "built": "Unknown (listed as a kominka)",
+   "eye": "A one-storey kominka that keeps its goemon-buro, a cast-iron bath heated from below, for 500,000 yen. The build date is unknown. The access road crosses someone else's land, so you cannot park in front of the house. To modernise the bath, start with the gas piping. Disposing of belongings is up to the buyer.",
+   "features": [
+    "One-storey kominka with a goemon iron bath",
+    "92 m² floor area",
+    "500,000 yen"
+   ],
+   "setting_note": "Muro, Uda, 12 min by car from Murouguchi-Ono Station",
+   "cond_note": "Needs repair. The goemon bath and kitchen water heater need replacing (per the register).",
+   "utilities": "Electricity connected, propane gas, public water, goemon bath, pit toilet",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Murouguchi-Ono Station (Kintetsu) 12 min by car (7.1 km); Hari IC (Nishi-Meihan) 27 min (16.3 km)"
+  },
+  "nara-shimoichi-si60": {
+   "place": "Shimoichi",
+   "title": "A two-storey kominka in Shimoichi town, three minutes from school",
+   "price": "¥800,000",
+   "built": "Unknown (listed as a kominka)",
+   "eye": "A two-storey kominka in Shimoichi town, three minutes' walk from school, for 800,000 yen. The roof leaks and cars cannot reach the house. An old town at the gateway to Yoshino; it looks suited to a small shop combined with a home.",
+   "features": [
+    "Two-storey kominka",
+    "240 m to the school (Shimoichi Akitsu Gakuen)",
+    "800,000 yen"
+   ],
+   "setting_note": "Central Shimoichi, 3 min on foot to the school",
+   "cond_note": "Roof leaks; equipment not checked (per the register)",
+   "utilities": "Electricity connected, propane gas, public water, Western non-flush pit toilet, gas bath",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Shimoichiguchi Station (Kintetsu Yoshino Line) 23 min on foot (1.8 km)"
+  },
+  "nara-shimoichi-si72": {
+   "place": "Tochihara",
+   "title": "A kominka among persimmon orchards, to rent for ¥30,000",
+   "price": "¥30,000 / month (rent)",
+   "built": "Unknown (listed as a kominka)",
+   "eye": "A kominka with a view, surrounded by persimmon orchards, for ¥30,000 a month. But it needs major renovation, the bath is unusable and water comes from a stream. It is a two-year fixed-term lease sublet by an NPO, so settle how much you may change before signing. The road is narrow and hard for a standard car.",
+   "features": [
+    "A kominka surrounded by persimmon orchards",
+    "Rent ¥30,000 a month (2-year fixed-term lease)",
+    "Renting a persimmon orchard can be discussed"
+   ],
+   "setting_note": "Tochihara in Shimoichi, on a rise among persimmon orchards",
+   "cond_note": "Major renovation needed, bath unusable, stream water (per the register)",
+   "utilities": "Electricity connected, propane gas, stream water, Western pit / simple flush toilet",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Shimoichiguchi Station (Kintetsu Yoshino Line) 11 min by car (5.9 km)"
+  },
+  "nara-shimoichi-si57": {
+   "place": "Zenjo",
+   "title": "One unit of a 1945 row house to rent for ¥15,000",
+   "price": "¥15,000 / month (rent)",
+   "built": "1945",
+   "eye": "One unit of a row house built in 1945, for ¥15,000 a month. Two storeys, five rooms plus dining-kitchen. The listing says the equipment has not been checked. The contract is directly with the owner. There is no cheaper way to try living in an old row house.",
+   "features": [
+    "One unit of a 1945 row house, 5 rooms + dining-kitchen",
+    "Rent ¥15,000 a month",
+    "Contract directly with the owner"
+   ],
+   "setting_note": "Zenjo in Shimoichi, a row house in a back lane",
+   "cond_note": "Needs repair; equipment not checked (per the register)",
+   "utilities": "Electricity connected, propane gas, public water, Western non-flush pit toilet, gas bath",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Shimoichiguchi Station (Kintetsu Yoshino Line) 7 min by car (3.1 km)"
+  },
+  "nara-tenkawa-t35": {
+   "place": "Hirose",
+   "title": "A renovated kominka deep in the Omine mountains of Tenkawa",
+   "price": "¥4,000,000",
+   "built": "Unknown (listed as a kominka)",
+   "eye": "A renovated kominka deep in the Omine mountains, in Tenkawa village. Build date unknown. Bath and toilet are in an annex. It is nearly an hour by car to a supermarket, but this is the village of Dorogawa Onsen and the Tenkawa shrine, a base from which to step into mountain life.",
+   "features": [
+    "A renovated kominka deep in the mountains",
+    "5 rooms + LDK; bath and toilet in the annex",
+    "4 million yen"
+   ],
+   "setting_note": "Hirose, Tenkawa, deep in the Omine mountains",
+   "cond_note": "Renovated (per the listing)",
+   "utilities": "Electricity, propane gas, public water, Western pit toilet, kerosene boiler bath",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Shimoichiguchi Station (Kintetsu) 50 min by car (33.8 km), or bus about 1 hr 25 min plus 14 min by car"
+  },
+  "nara-yamazoe-ya59": {
+   "place": "Sugo",
+   "title": "A kominka in tea-growing Yamazoe, five minutes from the Meihan road",
+   "price": "¥3,000,000",
+   "built": "Unknown (listed as a kominka)",
+   "eye": "A kominka in Yamazoe, a village of tea fields. Build date unknown. Major repairs are needed, at the occupant's cost. It is five minutes from an interchange on the Meihan road, so trips to Osaka or Nagoya are easy. A kei car is recommended.",
+   "features": [
+    "Mountain-village kominka, 6 rooms + dining-kitchen",
+    "Bath and toilet in the annex",
+    "3 million yen"
+   ],
+   "setting_note": "Sugo, Yamazoe, 5 min by car from Yamazoe IC",
+   "cond_note": "Major repairs needed (occupant's cost, per the register)",
+   "utilities": "Electricity connected, propane gas, public water, septic tank with flush toilet, gas bath",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Kikyogaoka Station (Kintetsu Osaka Line) 23 min by car (13.7 km); Yamazoe IC 5 min (3.6 km)"
+  },
+  "nara-gojo-gj51": {
+   "place": "Kamakubo-cho",
+   "title": "A kominka on 1,218 m², two minutes from Gojo IC",
+   "price": "¥6,000,000",
+   "built": "Unknown (listed as a kominka)",
+   "eye": "A kominka on a plot of over 1,200 m². Build date unknown; part has collapsed and there is no water supply or bath. This is less repair than resurrection. Still, two minutes from Gojo IC and three from city hall, land of this size has many uses.",
+   "features": [
+    "Kominka on a 1,218 m² plot",
+    "Parking for 10",
+    "6 million yen"
+   ],
+   "setting_note": "Kamakubo-cho, Gojo, 2 min by car from Gojo IC",
+   "cond_note": "Partly collapsed; water connection and wet areas need work (per the register)",
+   "utilities": "Electricity connected, propane gas, no water supply, no bath, Japanese-style non-flush pit toilet",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Gojo Station (JR Wakayama Line) 4 min by car (1.3 km); Gojo IC 2 min (700 m)"
+  },
+  "nara-yamatokoriyama-yk21": {
+   "place": "Choanji-cho",
+   "title": "A kominka four minutes' walk from Hirahata Station",
+   "price": "¥2,000,000",
+   "built": "Unknown (listed as a kominka)",
+   "eye": "A kominka four minutes' walk from Kintetsu Hirahata Station and 260 m from a primary school, for 2 million yen. Build date unknown. Bath and toilet are in an annex. The road is narrow and a kei car is recommended. For someone who wants an old house while commuting to Nara or Osaka, the location shines.",
+   "features": [
+    "A kominka 4 min on foot from the station",
+    "Bath and toilet in the annex",
+    "A 331 m² field negotiable; 2 million yen"
+   ],
+   "setting_note": "Choanji-cho, Yamatokoriyama, 4 min on foot from Hirahata Station",
+   "cond_note": "Needs repair (per the register)",
+   "utilities": "Electricity connected, propane gas, public water, gas bath, flush toilet on the sewer",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)",
+   "access": "Hirahata Station (Kintetsu Kashihara Line) 4 min on foot (290 m); Koriyama IC 3 min by car (1.6 km)"
+  },
+  "okayama-kumenan-185": {
+   "place": "Shimo-Yuge",
+   "title": "A 1940 wooden house near the centre of Kumenan town",
+   "price": "¥4,300,000",
+   "built": "1940",
+   "eye": "A wooden house from 1940 near the centre of Shimo-Yuge, where the town office is. Of Kumenan's old houses, it has the most convenient location. The register says nothing about equipment or damage, so look at the wet areas and roof first when you visit.",
+   "features": [
+    "Wooden house from 1940, 136 m²",
+    "355 m² plot, parking for 1",
+    "4.3 million yen"
+   ],
+   "setting_note": "Shimo-Yuge, near the town centre and town office",
+   "cond_note": "No damage noted in the register. Check when viewing.",
+   "utilities": "See the source document",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)"
+  },
+  "okayama-kumenan-176": {
+   "place": "Shimo-Momi",
+   "title": "A 1940 wooden house on 748 m² for 1.8 million yen",
+   "price": "¥1,800,000",
+   "built": "1940",
+   "eye": "A wooden house from 1940 for 1.8 million yen, in the hills of Shimo-Momi on a roomy 748 m² plot. Its condition is not described, so before jumping at the low price, look under the floor and at the roof.",
+   "features": [
+    "Wooden house from 1940, 120 m²",
+    "748 m² plot",
+    "1.8 million yen"
+   ],
+   "setting_note": "Shimo-Momi, a hill hamlet",
+   "cond_note": "No damage noted in the register. Check when viewing.",
+   "utilities": "See the source document",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)"
+  },
+  "okayama-kumenan-015": {
+   "place": "Shimo-Momi",
+   "title": "A 1940 wooden house with farmland and forest",
+   "price": "¥3,200,000",
+   "built": "1940",
+   "eye": "A wooden house from 1940 with farmland and forest, and room to spare at 169 m². For someone who wants woodland work and a field in their daily life. Check with the office first exactly which land comes with it.",
+   "features": [
+    "Wooden house from 1940, 169 m²",
+    "Farmland and forest, 819 m² plot",
+    "3.2 million yen"
+   ],
+   "setting_note": "Shimo-Momi, a hill hamlet",
+   "cond_note": "No damage noted in the register. Check when viewing.",
+   "utilities": "See the source document",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)"
+  },
+  "okayama-kumenan-174": {
+   "place": "Kitasho",
+   "title": "A six-room 1950 wooden house in the hills of Kitasho",
+   "price": "¥2,500,000",
+   "built": "1950",
+   "eye": "A 1950 wooden house with six rooms plus dining-kitchen, for 2.5 million yen, in the hills of Kitasho. With this many rooms, the renovation splits on one choice: keep the linked rooms or knock through the walls.",
+   "features": [
+    "Wooden house from 1950, 6 rooms + dining-kitchen",
+    "133 m², 606 m² plot",
+    "2.5 million yen"
+   ],
+   "setting_note": "Kitasho, a hill hamlet",
+   "cond_note": "No damage noted in the register. Check when viewing.",
+   "utilities": "Mains water",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)"
+  },
+  "okayama-kumenan-145": {
+   "place": "Minamisho",
+   "title": "A fully renovated ten-room kominka with farmland",
+   "price": "¥2,500,000",
+   "built": "Around 1950",
+   "eye": "A kominka from around 1950 that has already had a major renovation. Ten rooms, a flush toilet, farmland and a shed, for 2.5 million yen. The first one to see for anyone who wants to start a farming life without the work of repairs.",
+   "features": [
+    "Kominka from around 1950, 10 rooms + dining-kitchen",
+    "Major renovation done, flush toilet",
+    "Farmland and shed; 2.5 million yen"
+   ],
+   "setting_note": "Minamisho, a hamlet among farmland",
+   "cond_note": "Major renovation done (per the register)",
+   "utilities": "Mains water, flush toilet",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)"
+  },
+  "okayama-kumenan-169": {
+   "place": "Shionouchi",
+   "title": "A 1950 six-room house near Kumenan town centre",
+   "price": "¥4,000,000",
+   "built": "1950",
+   "eye": "A 1950 wooden house with six rooms plus kitchen, in Shionouchi near the town centre. The 584 m² plot leaves space for a garden or a field.",
+   "features": [
+    "Wooden house from 1950, 6 rooms + kitchen",
+    "114 m², 584 m² plot",
+    "4 million yen"
+   ],
+   "setting_note": "Shionouchi, near the town centre",
+   "cond_note": "No damage noted in the register. Check when viewing.",
+   "utilities": "See the source document",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)"
+  },
+  "okayama-kumenan-166": {
+   "place": "Minamisho",
+   "title": "A roomy 183 m² house from 1950 near the national road",
+   "price": "¥3,000,000",
+   "built": "1950",
+   "eye": "A 1950 wooden house, large at 183 m², near the national road and easy to reach by car. Seven rooms come into their own with a family, or with part turned into a workspace.",
+   "features": [
+    "Wooden house from 1950, 7 rooms + dining-kitchen",
+    "183 m², 536 m² plot",
+    "3 million yen"
+   ],
+   "setting_note": "Minamisho, near the national road",
+   "cond_note": "No damage noted in the register. Check when viewing.",
+   "utilities": "Mains water",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)"
+  },
+  "okayama-kumenan-162": {
+   "place": "Minamihata",
+   "title": "A compact 1950 house on a 786 m² hill plot",
+   "price": "¥2,500,000",
+   "built": "1950",
+   "eye": "A 1950 wooden house of 80 m², small for a kominka, which makes the work easier to gauge. The plot is 786 m², room to extend a field in the hills of Minamihata.",
+   "features": [
+    "Wooden house from 1950, 5 rooms + storeroom + kitchen",
+    "80 m², 786 m² plot",
+    "2.5 million yen"
+   ],
+   "setting_note": "Minamihata, a hill hamlet",
+   "cond_note": "No damage noted in the register. Check when viewing.",
+   "utilities": "Mains water",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)"
+  },
+  "okayama-ibara-b0317": {
+   "place": "Higashi-Mihara, Yoshii-cho",
+   "title": "A 96-year-old two-storey house needing only small repairs",
+   "price": "¥1,980,000",
+   "built": "1930",
+   "eye": "A two-storey house 96 years old, for 1.98 million yen, listed as needing only small repairs. In the hills of Yoshii, about 20 minutes by car to the branch office. A low-budget start for someone who wants to decide for themselves how to work on it.",
+   "features": [
+    "Two-storey wooden house, 96 years old",
+    "Shed",
+    "1.98 million yen"
+   ],
+   "setting_note": "Higashi-Mihara in Yoshii, 1 km to the post office",
+   "cond_note": "Small repairs needed (per the register)",
+   "utilities": "Mains water, electricity, propane gas, pit toilet, bath",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)"
+  },
+  "okayama-ibara-b0226": {
+   "place": "Yoshii, Yoshii-cho",
+   "title": "A 1933 two-storey house with field and two warehouses",
+   "price": "¥1,800,000",
+   "built": "1933",
+   "eye": "A two-storey house from 1933 for 1.8 million yen, listed as needing major repairs. It can be connected to the sewer, which makes replacing the wet areas easier. Two warehouses and a field behind come with it.",
+   "features": [
+    "Two-storey wooden house from 1933",
+    "500 m² field, two warehouses, plus farmland and forest",
+    "1.8 million yen"
+   ],
+   "setting_note": "Yoshii in Yoshii-cho, 1 km to a nursery",
+   "cond_note": "Major repairs needed (per the register)",
+   "utilities": "Water, electricity, gas, pit toilet (sewer connection possible), electric water-heater bath",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)"
+  },
+  "okayama-ibara-b0313": {
+   "place": "Nishi-Ebara-cho",
+   "title": "A 1945 house with a two-storey annex, close to shops and school",
+   "price": "¥5,900,000",
+   "built": "1945",
+   "eye": "A one-storey house from 1945, extended in 1979, with a two-storey annex and shed. A supermarket and junior high are within 1 km. How to treat the seam between the old part and the extension is the first renovation decision.",
+   "features": [
+    "One-storey wooden house from 1945 (extended 1979)",
+    "Two-storey annex and one-storey shed",
+    "5.9 million yen"
+   ],
+   "setting_note": "Nishi-Ebara-cho, within 1 km of a junior high and supermarket",
+   "cond_note": "Small repairs needed. Annex and shed unregistered (per the register).",
+   "utilities": "Mains water, electricity, propane gas, pit toilet, bath",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)"
+  },
+  "okayama-ibara-b0312": {
+   "place": "Higashi-Ebara-cho",
+   "title": "A 1949 tiled two-storey house near the station",
+   "price": "Price negotiable",
+   "built": "1949",
+   "eye": "A tile-roofed two-storey house from 1949. Major repairs are needed and the building is unregistered. Within 1 km of the station, so daily life is easy. Start by discussing price with the office, including how registration will be handled.",
+   "features": [
+    "Tile-roofed two-storey wooden house from 1949",
+    "Within 1 km of station and post office",
+    "Price negotiable"
+   ],
+   "setting_note": "Higashi-Ebara-cho, within 1 km of the station",
+   "cond_note": "Major repairs needed. Building unregistered (per the register).",
+   "utilities": "Mains water, electricity, gas, pit toilet, bath",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)"
+  },
+  "okayama-ibara-b0309": {
+   "place": "Higashi-Ebara-cho",
+   "title": "A 120-year-old house with a mezzanine, barn and well",
+   "price": "¥7,000,000",
+   "built": "About 120 years old (per the register; exact year unknown)",
+   "eye": "A one-storey house of about 120 years with a mezzanine, and a barn and well that survive. The listing says only the water heater needs fixing. The owner would like to sell the surrounding fields and wild land together.",
+   "features": [
+    "One-storey wooden house, about 120 years old, with mezzanine",
+    "Barn and well",
+    "7 million yen"
+   ],
+   "setting_note": "Higashi-Ebara-cho, within 1 km of a primary school",
+   "cond_note": "Small repair to the water heater needed (per the register)",
+   "utilities": "Mains water, electricity, propane gas, pit toilet, bath",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)"
+  },
+  "okayama-ibara-b0186": {
+   "place": "Higashi-Ebara-cho",
+   "title": "A 1947 house with warehouse near nursery and school",
+   "price": "¥2,000,000",
+   "built": "1947",
+   "eye": "A two-storey house from 1947 with a warehouse, for 2 million yen, listed as needing major repairs. Nursery and junior high are close: a place for a family fixing it up while raising children.",
+   "features": [
+    "Two-storey wooden house from 1947",
+    "Warehouse",
+    "2 million yen"
+   ],
+   "setting_note": "Higashi-Ebara-cho, 1 km to a nursery",
+   "cond_note": "Major repairs needed (per the register)",
+   "utilities": "Water, electricity, gas, pit toilet, bath",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)"
+  },
+  "okayama-ibara-b0239": {
+   "place": "Ibara-cho",
+   "title": "A 1931 town house to rent in central Ibara, no repairs needed",
+   "price": "¥50,000 / month (rent)",
+   "built": "1931",
+   "eye": "A two-storey house from 1931 for ¥50,000 a month. No repairs needed, with a flush toilet on the sewer. It is in the city centre, with primary school and hospital in walking distance. There is no parking, and part of the ground floor is not included, so check the layout when viewing.",
+   "features": [
+    "Two-storey wooden house from 1931",
+    "Rent ¥50,000 a month, sewer and flush toilet",
+    "No parking; part of the ground floor excluded"
+   ],
+   "setting_note": "Ibara-cho, city centre, hospital and primary school close by",
+   "cond_note": "No repairs needed. Sewer and flush toilet (per the register).",
+   "utilities": "Mains water, electricity, gas, flush toilet (sewer), bath (gas water heater)",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)"
+  },
+  "okayama-ibara-b0263": {
+   "place": "Meiji, Bisei-cho",
+   "title": "A 1919 house with paddies on the starry Bisei plateau",
+   "price": "¥2,500,000 (sold together with the farmland)",
+   "built": "1919",
+   "eye": "A two-storey house from 1919 with a two-storey warehouse, paddy and fields, on the Bisei plateau known for its starry skies. Major repairs are needed, and it is sold together with the farmland. For someone ready to take on house and fields for the long haul.",
+   "features": [
+    "Two-storey wooden house from 1919",
+    "Two-storey warehouse, 1,400 m² paddy, 200 m² field",
+    "2.5 million yen (with the farmland)"
+   ],
+   "setting_note": "Meiji in Bisei, a plateau known for its night sky",
+   "cond_note": "Major repairs needed (per the register)",
+   "utilities": "Water, electricity, gas, flush toilet (septic tank), kerosene water-heater bath",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)"
+  },
+  "okayama-ibara-b0259": {
+   "place": "Nishi-Ebara-cho",
+   "title": "A 1935 house with annex and parking for four, no repairs needed",
+   "price": "¥2,500,000",
+   "built": "1935",
+   "eye": "A two-storey house from 1935 with an annex and parking for four. Listed as needing no repairs, with a supermarket 700 m away. There is a disclosure note, so ask the office first what it is.",
+   "features": [
+    "Two-storey wooden house from 1935",
+    "Annex, parking for 4",
+    "2.5 million yen"
+   ],
+   "setting_note": "Nishi-Ebara-cho, 700 m to a supermarket",
+   "cond_note": "No repairs needed. Has a disclosure note (per the register).",
+   "utilities": "Water, electricity, gas, pit toilet, kerosene water-heater bath",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)"
+  },
+  "chiba-kamogawa-32313": {
+   "place": "Ohata",
+   "title": "A big farmer's house near the Oyama Senmaida terraced paddies",
+   "price": "¥27,800,000",
+   "built": "1951",
+   "eye": "A classic large farmer's house built in 1951. A 228 m² main house with a 214 m² warehouse and workshop, farmland and forest, about 2 km from Oyama Senmaida, one of Japan's top 100 terraced paddies. 27.8 million yen is a lot; see it as a base that includes farming and even a processing workshop. Belongings have not been cleared yet.",
+   "features": [
+    "Classic large farmhouse, 7 rooms + LDK",
+    "Large warehouse, workshop, farmland and forest",
+    "About 2 km to Oyama Senmaida"
+   ],
+   "setting_note": "Ohata in the hills of Kamogawa, near Oyama Senmaida",
+   "cond_note": "Belongings not yet cleared (per the register)",
+   "utilities": "Public water, propane gas, simple flush toilet (pit)",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)"
+  },
+  "chiba-minamiboso-152": {
+   "place": "Takiguchi, Shirahama-cho",
+   "title": "A small 1946 tiled house in Shirahama at the tip of the Boso Peninsula",
+   "price": "¥5,000,000",
+   "built": "1946",
+   "eye": "A tile-roofed one-storey house from 1946 in Shirahama, at the southern tip of the Boso Peninsula. Small at 72 m², with a big warehouse. Water from a well. Some repairs needed, at the buyer's cost. For someone who wants to restore a small old house by the sea.",
+   "features": [
+    "Tile-roofed one-storey house from 1946",
+    "Large warehouse",
+    "Shirahama, a seaside town at the tip of Boso"
+   ],
+   "setting_note": "Shirahama, Minamiboso, a seaside town at the tip of the Boso Peninsula",
+   "cond_note": "Some repairs needed (buyer's cost, per the register)",
+   "utilities": "Well, propane gas, septic tank, flush toilet (Western)",
+   "hazard": "See the source document",
+   "office": "Listing office (Japanese only)"
+  },
+  "chiba-chonan-80": {
+   "place": "Mizunuma",
+   "title": "A one-storey kominka with annex and fruit trees on 1,050 m²",
+   "price": "¥3,000,000",
+   "built": "Unknown (listed as a kominka)",
+   "eye": "A one-storey kominka with a two-storey annex and warehouse. The garden on the 1,000-plus m² plot has fruit trees. 3 million yen in a deal that includes farmland. The buildings are in a flood-forecast zone, so check the flood history with the town office.",
+   "features": [
+    "One-storey kominka and two-storey annex",
+    "1,050 m² plot, garden with fruit trees",
+    "Sold with farmland; 3 million yen"
+   ],
+   "setting_note": "Mizunuma, Chonan, 15 min by car from Kazusa-Tsurumai Station",
+   "cond_note": "No damage noted in the register",
+   "utilities": "Public water, town gas, pit toilet",
+   "hazard": "Part of the plot and all of the building are in a flood-forecast zone (per the register)",
+   "office": "Listing office (Japanese only)"
+  },
+  "chiba-chonan-82": {
+   "place": "Iwakawa",
+   "title": "A remodelled kominka on 2,000 m², seven minutes from the Ken-O Expressway",
+   "price": "¥8,000,000",
+   "built": "Unknown (listed as a kominka)",
+   "eye": "A kominka that has been extensively extended and remodelled, on a plot of over 2,000 m². The warehouse-cum-annex has high ceilings and is described as easy to use. Seven minutes from a Ken-O Expressway interchange, so Tokyo is within easy reach. Sold with the surrounding farmland. Partly in a flood-forecast zone.",
+   "features": [
+    "Extensively extended and remodelled kominka",
+    "High-ceilinged annex and warehouse",
+    "7 min by car from Mobara-Chonan IC (Ken-O Expressway)"
+   ],
+   "setting_note": "Iwakawa, Chonan, 15 min by car from Mobara Station",
+   "cond_note": "Major extension and remodelling done (per the register)",
+   "utilities": "Public water, town gas, septic tank",
+   "hazard": "Part of the land and building in a flood-forecast zone (under 3.0 m, per the register)",
+   "office": "Listing office (Japanese only)"
+  },
+  "gunma-nanmoku-096": {
+   "place": "Nakaniwa, Hoshio",
+   "title": "A three-storey silk-and-konnyaku farmhouse of 313 m²",
+   "price": "Not published (ask the village office)",
+   "built": "Unknown (listed as a kominka)",
+   "eye": "A three-storey wooden house extended over the years by a family that raised silkworms and grew konnyaku. Over 300 m² of floor. There are many belongings, but once cleared, all three floors are big enough for studios or workshops. However, there is nowhere to park and the land belongs to someone else. Whether buying or renting, settle the land and parking through the village office first.",
+   "features": [
+    "Three-storey wooden farmhouse once used for silk and konnyaku",
+    "312.95 m², annex on the second floor",
+    "Building only (land has another owner)"
+   ],
+   "setting_note": "Nakaniwa in Hoshio, a hamlet of stone walls and silk farmhouses near Sengataki falls and wind caves",
+   "cond_note": "Listed as needing some renovation. Very many belongings left; the second-floor beams are starting to deteriorate.",
+   "utilities": "Electricity connected, propane, kerosene bath, small-scale water supply, septic tank, flush toilet (Western)",
+   "hazard": "Almost all of Nanmoku is a landslide warning zone (village notice). Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "No parking (land rented nearby before is no longer available)"
+  },
+  "gunma-nanmoku-089": {
+   "place": "Hinata-Amezawa, Ohinata",
+   "title": "A silk farmhouse with an irori trace, ready to move into",
+   "price": "Rent not published (ask the village office)",
+   "built": "Unknown (listed as a kominka)",
+   "eye": "A farmhouse empty for only about a year; the second floor was a workspace for silkworms and konnyaku. The trace of an irori hearth remains, and a flush toilet and septic tank are already in. You can rent and move in right away, so live here first, feel Nanmoku's winters and steep slopes for yourself, then decide what comes next.",
+   "features": [
+    "Two-storey farmhouse once used for silk and konnyaku",
+    "Trace of an irori hearth",
+    "Rental, ready to move in; parking for 2 to 3"
+   ],
+   "setting_note": "Ohinata hamlet, where the village office is; neighbours still live nearby",
+   "cond_note": "Listed as ready to move in. In heavy rain, water can blow in at the upstairs stairs.",
+   "utilities": "Electricity connected, propane, kerosene bath, small-scale water supply, septic tank, Western toilet (pit toilet outside)",
+   "hazard": "Almost all of Nanmoku is a landslide warning zone (village notice). Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Parking for 2 to 3 cars on the plot"
+  },
+  "gunma-nanmoku-087": {
+   "place": "Kami-Sokose, Muguruma",
+   "title": "A cosy house with an irori and former konnyaku workroom, to rent",
+   "price": "Rent not published (ask the village office)",
+   "built": "Unknown (listed as a kominka)",
+   "eye": "Small for Nanmoku at 109 m². The irori remains and the second floor was once a konnyaku workroom. It is airy, but stone walls and the hillside to the south keep the sun out, and some upstairs windows are a single layer of shoji. If you rent, insulate the windows and floor before the first winter. The listing says you may renovate freely at your own cost.",
+   "features": [
+    "Compact two-storey house with an irori",
+    "Second floor was a konnyaku workroom",
+    "Free to renovate (at your own cost)"
+   ],
+   "setting_note": "Kami-Sokose in Muguruma, a hamlet ringed by hills where neighbours tend their fields",
+   "cond_note": "Listed as needing some renovation. Used until two years ago; wet areas in order. Very cold in winter.",
+   "utilities": "Electricity connected, propane, gas bath, small-scale water supply, pit toilet (Western)",
+   "hazard": "Almost all of Nanmoku is a landslide warning zone (village notice). Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "No parking (park where the road widens beside the house)"
+  },
+  "gunma-nanmoku-084": {
+   "place": "Umasaka, Hanezawa",
+   "title": "A long-time holiday kominka with a garden down to the river",
+   "price": "Not published (ask the village office)",
+   "built": "Unknown (listed as a kominka)",
+   "eye": "A kominka in Umasaka near the Nagano border, used for years as a holiday home. The wet areas are clean, and upstairs the rooms are ringed by exposed beams. Steps lead down from the garden to the river. Mobile signal is almost nil, so count cable internet installation (about 40,000 yen) as your first expense. There is a grave on the plot, and it is handed over as is, belongings included.",
+   "features": [
+    "A 2.5-storey kominka long used as a holiday home",
+    "Garden and grounds running down to the river",
+    "Water supplied by Saku City, Nagano"
+   ],
+   "setting_note": "Umasaka, the innermost part of the village near the Nagano border, down to the river",
+   "cond_note": "Listed as ready to move in. Long used as a holiday home, wet areas clean. Third floor partly repaired.",
+   "utilities": "Electricity connected, propane, gas bath, water (Usuda branch of Saku City, Nagano), pit toilet (Western). Almost no mobile signal.",
+   "hazard": "Almost all of Nanmoku is a landslide warning zone (village notice). Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Parking for 1 car"
+  },
+  "gunma-nanmoku-081": {
+   "place": "Hoshio",
+   "title": "A silk farmhouse with a garden-style bathroom, to rent",
+   "price": "Rent not published (ask the village office)",
+   "built": "Unknown (listed as a kominka)",
+   "eye": "A house where traces of silkworm and konnyaku work remain at the back of the second floor. A previous owner fitted out the bathroom like a garden, with water flowing along one side like a stream. You park by the road two minutes' walk below, and the toilet is a pit. For a flush toilet you need a septic tank, but if you move your residence to the village, the village pays for the tank itself.",
+   "features": [
+    "Traces of silk and konnyaku work upstairs",
+    "Garden-style bathroom",
+    "Suits weekend two-base living"
+   ],
+   "setting_note": "Hoshio, a close-packed hamlet where many houses are still lived in",
+   "cond_note": "Listed as needing some repairs. Bath boiler not checked.",
+   "utilities": "Electricity connected, kerosene-fired bath (not checked), small-scale water supply, pit toilet (Japanese-style)",
+   "hazard": "Almost all of Nanmoku is a landslide warning zone (village notice). Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "No parking (park by the road about 2 min on foot below)"
+  },
+  "gunma-nanmoku-026": {
+   "place": "Koshiozawa, Oshiozawa",
+   "title": "The red-roofed kominka of Koshiozawa, to rent",
+   "price": "Rent not published (ask the village office)",
+   "built": "Unknown (listed as a kominka)",
+   "eye": "Listed as 'the red kominka of Koshiozawa'. The survey was done in 2014, over ten years ago, and the village itself says the damage has progressed beyond the photos. Only the ground floor is usable, and the bath is wood-fired. Do not decide from photos: go and see the damage on the left of the building and the roof before you think further.",
+   "features": [
+    "Two storeys with a red roof",
+    "Wood-fired bath",
+    "Surveyed in 2014; damage has progressed"
+   ],
+   "setting_note": "Koshiozawa area of Oshiozawa",
+   "cond_note": "The left side of the building is damaged (doors off). Over ten years since listing; worse than the photos (per the listing).",
+   "utilities": "Electricity connected, propane, wood-fired bath, small-scale water supply, pit toilet (Japanese-style)",
+   "hazard": "Almost all of Nanmoku is a landslide warning zone (village notice). Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Parking available (arrange with neighbours)"
+  },
+  "gunma-nanmoku-041": {
+   "place": "Okubo, Oshiozawa",
+   "title": "A sturdy kominka with a spring-fed well inside the house",
+   "price": "Not published (ask the village office)",
+   "built": "Unknown (listed as a kominka)",
+   "eye": "A two-storey house introduced as structurally sound. All the tatami have been taken up, leaving bare subfloor that has given way in places. An old well survives in the south-west corner room and still fills with spring water. You start by relaying the floors and re-doing the wet areas, which also means you get to decide the layout.",
+   "features": [
+    "A kominka described as solidly built",
+    "A well inside the house that still springs",
+    "Farmland can also be rented"
+   ],
+   "setting_note": "Okubo in Oshiozawa",
+   "cond_note": "Listed as needing major repairs. All tatami removed; the bare subfloor has broken through in places. About ten years since listing; damage has progressed.",
+   "utilities": "Electricity connected, propane, kerosene bath (may not work), pit toilet (Japanese-style). Spring-fed well in the south-west corner room.",
+   "hazard": "Almost all of Nanmoku is a landslide warning zone (village notice). Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Parking for 2 cars"
+  },
+  "gunma-midori-8-7": {
+   "place": "Nishi-Shikada, Kasakake-cho",
+   "title": "A 1922 tiled one-storey house on 828 m² with a field and garage",
+   "price": "¥7,000,000",
+   "built": "1922",
+   "eye": "A tile-roofed one-storey house from 1922, over 100 years old. The 828 m² plot comes with a shed, garage and field. A one-storey five-room house is easy to open into one big space, and suits a renovation that removes the ceiling to show the roof frame. The document says nothing about equipment, so check the wet areas and roof when viewing.",
+   "features": [
+    "Tile-roofed one-storey house from 1922",
+    "828 m² plot, 1,664 m² field, shed and garage",
+    "7 million yen"
+   ],
+   "setting_note": "Kasakake, Midori, on the flatland west of Kiryu",
+   "cond_note": "See the source document (photos show overgrown exterior and garden)",
+   "utilities": "See the source document",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Shinkawa Station (Jomo Electric Railway) about 2.4 km; Iwajuku Station (JR Ryomo Line) about 4 km. Parking available."
+  },
+  "gunma-maebashi-r8-4": {
+   "place": "Iwagami-machi 3-chome",
+   "title": "A 1933 one-storey house on 124 tsubo in central Maebashi",
+   "price": "¥18,000,000",
+   "built": "1933",
+   "eye": "A wooden one-storey house from 1933 with 124 tsubo of land in central Maebashi. City gas, water and sewer are all connected, so the basics of daily life are in place for a kominka. At 82 m² on one floor, even doing seismic reinforcement and insulation together is not a big job. Most of the price is probably the land, so decide whether the building is worth keeping.",
+   "features": [
+    "Wooden one-storey house from 1933",
+    "409.56 m² of land, parking for 2",
+    "City gas, water and sewer in town"
+   ],
+   "setting_note": "Iwagami-machi in central Maebashi, near the Tone River",
+   "cond_note": "See the source document (no building confirmation; seismic category not filled in)",
+   "utilities": "Electricity connected, city gas, gas bath, mains water and sewer, flush toilets (Japanese and Western)",
+   "hazard": "Not stated in the document. Near the Tone River, so check flooding on the map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Chuo-Maebashi Station (Jomo Electric Railway) about 38 min on foot (about 3.0 km)"
+  },
+  "gunma-nakanojo-563": {
+   "place": "Nakanojo-machi",
+   "title": "A 1948 house in Nakanojo town with garden, kura, well and greenhouse",
+   "price": "¥15,000,000",
+   "built": "1948",
+   "eye": "A 1948 one-storey house in town with a large garden, and a storehouse, well and even a greenhouse. The owner apparently says moon-viewing from the veranda is lovely, so how you keep the garden and veranda is the heart of this renovation. Walkable to the station, with water and sewer. Leftover belongings can be discussed along with the move-in date.",
+   "features": [
+    "One-storey kominka from 1948",
+    "Storehouse, garage, greenhouse and well",
+    "13 min on foot from Nakanojo Station"
+   ],
+   "setting_note": "In Nakanojo town, about 200 m to a supermarket",
+   "cond_note": "Belongings left inside; handed over as is (per the document)",
+   "utilities": "Electricity connected, propane, kerosene bath, mains water, public sewer, flush toilet (Western)",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Nakanojo Station (JR Agatsuma Line) about 850 m (13 min on foot)"
+  },
+  "gunma-ota-r7-35": {
+   "place": "Ichiba-cho",
+   "title": "A 1946 tiled one-storey house on 267 tsubo for 3 million yen",
+   "price": "¥3,000,000",
+   "built": "1946",
+   "eye": "A tile-roofed one-storey house built in 1946, the year after the war, with 267 tsubo of land for 3 million yen. The toilet is a pit, so the first job is to check whether sewer is available and convert to flush. With this much land you can add a field or an annex as you build your life.",
+   "features": [
+    "Tile-roofed one-storey house from 1946",
+    "884.80 m² of land (267 tsubo)",
+    "3 million yen"
+   ],
+   "setting_note": "Ichiba-cho in northern Ota, the farmland of Morita",
+   "cond_note": "See the source document",
+   "utilities": "Electricity connected, mains water, propane, pit toilet",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Yashu-Yamabe Station (Tobu Kiryu Line) 2.3 km"
+  },
+  "gifu-hida-413": {
+   "place": "Motoda, Kawai-cho",
+   "title": "An 1885 kominka with 28,000 tsubo of forest for 2.9 million yen",
+   "price": "¥2,900,000",
+   "built": "1885",
+   "eye": "A kominka built in 1885 with eight forest parcels, about 28,000 tsubo, for 2.9 million yen. The agent itself writes that floors, outer walls and window frames are badly damaged and need renovating. There is a flush toilet and septic tank. For someone who can repair the house and fold forest care into daily life.",
+   "features": [
+    "Kominka from 1885",
+    "Eight forest parcels (about 28,000 tsubo)",
+    "2.9 million yen"
+   ],
+   "setting_note": "Motoda hamlet in the hills of Kawai, about 100 m to a bus stop",
+   "cond_note": "Listed as needing major repairs",
+   "utilities": "Electricity connected, propane gas, kerosene bath, mains water, septic tank, flush toilet (Western)",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Bus stop about 0.1 km; Tsunokawa Station (JR Takayama Line) about 8.3 km"
+  },
+  "gifu-hida-414": {
+   "place": "Azebata, Furukawa-cho",
+   "title": "A 1923 Hida kominka with clay and timber storehouses and a kamado",
+   "price": "¥2,700,000",
+   "built": "1923",
+   "eye": "A kominka from 1923 with a clay storehouse, a timber storehouse and an outdoor toilet. A kamado stove remains in the kitchen and there are traces of silkworm raising upstairs. There is no mains water connection and no sewer, so first decide how you will get water: well or stream. Eight forest parcels and one parcel of wild land come with it.",
+   "features": [
+    "Kominka from 1923",
+    "Clay storehouse, timber storehouse, kamado and silk-raising traces",
+    "Eight forest parcels and wild land"
+   ],
+   "setting_note": "Azebata, in the hills about 15 min by car from Furukawa town",
+   "cond_note": "Listed as needing major repairs",
+   "utilities": "Electricity connected, propane gas, gas bath, no mains water, no sewer, pit toilet (Japanese-style)",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Bus stop about 0.4 km; Hida-Furukawa Station (JR Takayama Line) about 7.2 km"
+  },
+  "gifu-hida-411": {
+   "place": "Arie, Kawai-cho",
+   "title": "A large 1923 house of 376 m² with a wood-fired bath and field",
+   "price": "¥1,500,000",
+   "built": "1923",
+   "eye": "A large 1923 house with 376 m² of floor space, a 604 m² field on the plot and a wood-fired bath. Repairs are listed as minor, with flush toilet and septic tank. You cannot heat all of this, so pick the rooms you live in and insulate them, and treat the rest as workshop or rooms to let.",
+   "features": [
+    "A large 1923 house, 376 m²",
+    "604 m² field",
+    "1.5 million yen"
+   ],
+   "setting_note": "Arie in Kawai, about 1.2 km to a clinic and hot spring",
+   "cond_note": "Listed as needing some repairs",
+   "utilities": "Electricity connected, propane gas, wood-fired bath, mains water, septic tank, flush toilet (Western)",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Tsunokawa Station (JR Takayama Line) about 2.8 km"
+  },
+  "gifu-hida-340": {
+   "place": "Sugihara, Miyagawa-cho",
+   "title": "An 1895 house five minutes' walk from Sugihara Station",
+   "price": "¥2,500,000",
+   "built": "1895",
+   "eye": "An 1895 house about five minutes' walk from Sugihara Station on the JR Takayama Line. Minor repairs, with flush toilet, septic tank and mains water. Snow is deep up the Miyagawa valley, so ask on your visit how roof snow is handled.",
+   "features": [
+    "House from 1895",
+    "About 400 m to Sugihara Station",
+    "Flush toilet and septic tank"
+   ],
+   "setting_note": "About 400 m from Sugihara Station; the Onri-yu hot spring is close",
+   "cond_note": "Listed as needing some repairs",
+   "utilities": "Electricity connected, propane gas, kerosene bath, mains water, septic tank, flush toilet",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Sugihara Station (JR Takayama Line) about 0.4 km"
+  },
+  "gifu-hida-334": {
+   "place": "Utsubo, Miyagawa-cho",
+   "title": "A 1932 house by Utsubo Station with a field, for 500,000 yen",
+   "price": "¥500,000",
+   "built": "1932",
+   "eye": "A 1932 house for 500,000 yen, five minutes' walk from Utsubo Station, with a 547 m² field nearby. Pit toilet. In the Miyagawa hills there are winter days when snow cuts you off, so choose it ready to get through one winter first.",
+   "features": [
+    "House from 1932",
+    "5 min on foot to Utsubo Station",
+    "547 m² field nearby; 500,000 yen"
+   ],
+   "setting_note": "About 200 m from Utsubo Station (JR Takayama Line)",
+   "cond_note": "Listed as needing some repairs",
+   "utilities": "Electricity connected, propane gas, kerosene bath, mains water, pit toilet",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Utsubo Station (JR Takayama Line) about 0.2 km"
+  },
+  "gifu-hida-394": {
+   "place": "Funatsu, Kamioka-cho",
+   "title": "A 1932 main house wrapped around an 1887 clay storehouse",
+   "price": "¥1,900,000",
+   "built": "1932",
+   "eye": "An 1887 clay storehouse stands at the centre of a 1932 main house. The tatami rooms are spacious and the agent even recommends it for private lodging. The upstairs tatami room at the back is damaged by leaks, so fix the roof first. Parking for five, opposite and a minute's walk away.",
+   "features": [
+    "1932 main house and 1887 clay storehouse",
+    "277.99 m², parking for 5",
+    "1.9 million yen"
+   ],
+   "setting_note": "A residential street in central Kamioka, about 700 m to the branch office",
+   "cond_note": "Listed as needing major repairs",
+   "utilities": "Electricity connected, propane gas, kerosene bath, mains water and sewer, flush toilet (Western)",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Kamioka bus stop about 0.13 km; Sugisaki Station about 18.9 km"
+  },
+  "gifu-hida-429": {
+   "place": "Funatsu, Kamioka-cho",
+   "title": "A 1930 house with a kura on Kamioka's Honmachi shopping street",
+   "price": "¥2,500,000",
+   "built": "1930",
+   "eye": "A 1930 house facing Kamioka's Honmachi shopping street, with a storehouse and parking space. Minor repairs, with flush toilet and septic tank. Being on the shopping street, you could open the street side of the ground floor as a shop or gallery.",
+   "features": [
+    "House from 1930",
+    "Storehouse and parking",
+    "2.5 million yen"
+   ],
+   "setting_note": "On Kamioka's Honmachi shopping street, near banks and a convenience store",
+   "cond_note": "Listed as needing some repairs",
+   "utilities": "Electricity connected, propane gas, kerosene bath, mains water, septic tank, flush toilets (Japanese and Western)",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Nishizato-bashi bus stop about 0.065 km; Sugisaki Station (JR Takayama Line) about 19.7 km"
+  },
+  "gifu-hida-426": {
+   "place": "Funatsu, Kamioka-cho",
+   "title": "A 1932 six-room house with courtyard, to rent",
+   "price": "¥73,000 / month (rent)",
+   "built": "1932",
+   "eye": "A 1932 house with six rooms plus dining-kitchen for ¥73,000 a month. Listed as needing no repairs, with two air conditioners, covered parking for two and a courtyard. Mountain water from the Oboradani supply is also connected. For someone who wants to rent and try life in an old house before buying.",
+   "features": [
+    "1932 house, 6 rooms + dining-kitchen",
+    "Covered parking for 2, courtyard",
+    "Rent ¥73,000 a month"
+   ],
+   "setting_note": "A residential area 200 m south of Kamioka fire station",
+   "cond_note": "Listed as needing no repairs",
+   "utilities": "Electricity connected, propane gas, gas bath, mains water (plus Oboradani mountain water), sewer, flush toilet (Western)",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Nishizato-machi bus stop about 0.3 km; Sugisaki Station about 17.7 km"
+  },
+  "gifu-hida-281": {
+   "place": "Funatsu, Kamioka-cho",
+   "title": "A quiet 1932 house one street back in Kamioka town",
+   "price": "¥1,800,000",
+   "built": "1932",
+   "eye": "A 1932 house in central Kamioka but off the main road, so it is quiet. Water, sewer and flush toilet are in, but major repairs are listed. Small at 85 m², which makes the scope of work easy to narrow down.",
+   "features": [
+    "House from 1932",
+    "Garage for 1 car",
+    "1.8 million yen"
+   ],
+   "setting_note": "Central Kamioka, a quiet spot one street off the main road",
+   "cond_note": "Listed as needing major repairs",
+   "utilities": "Electricity connected, propane gas, electric bath, mains water and sewer, flush toilet",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Nohi Bus Kamioka office about 0.3 km"
+  },
+  "gifu-hida-385": {
+   "place": "Higashi-machi, Kamioka-cho",
+   "title": "A 1943 town house in central Kamioka for 500,000 yen, no bath",
+   "price": "¥500,000",
+   "built": "1943",
+   "eye": "A 1943 house for 500,000 yen. No bath, a pit toilet and major repairs needed. In return it is in central Kamioka, with a supermarket and hospital a short walk away. It is listed as touching a yellow landslide zone, so check the extent on the map.",
+   "features": [
+    "House from 1943",
+    "Supermarket and hospital a short walk away",
+    "500,000 yen, no bath"
+   ],
+   "setting_note": "Central Kamioka, a short walk to a supermarket and hospital",
+   "cond_note": "Listed as needing major repairs",
+   "utilities": "Electricity connected, propane gas, mains water, pit toilet (Japanese-style)",
+   "hazard": "Listed as in a yellow zone (landslide warning zone)",
+   "office": "Listing office (Japanese only)",
+   "access": "Higashi-machi bus stop about 0.16 km; Sugisaki Station about 19.1 km"
+  },
+  "gifu-hida-369": {
+   "place": "Funatsu, Kamioka-cho",
+   "title": "A 1925 house for 50,000 yen, with a repair subsidy from the seller",
+   "price": "¥50,000",
+   "built": "1925",
+   "eye": "A 1925 house for 50,000 yen. It does not touch a legal road, so it cannot be rebuilt, but renovation within the rules is allowed. The listing says the seller will help with repair costs. Part is in a yellow landslide zone. A house you must repair and keep, not tear down.",
+   "features": [
+    "House from 1925",
+    "Seller contributes to repair costs",
+    "50,000 yen (cannot be rebuilt)"
+   ],
+   "setting_note": "A spot with a view near central Kamioka",
+   "cond_note": "Listed as needing major repairs",
+   "utilities": "Electricity connected, propane gas, kerosene bath, mains water, pit toilet (Japanese-style)",
+   "hazard": "Listed as in a yellow zone (landslide warning zone)",
+   "office": "Listing office (Japanese only)",
+   "access": "Chitose-bashi bus stop (Nohi Bus) about 0.11 km; Sugisaki Station about 18.6 km"
+  },
+  "gifu-yaotsu-283": {
+   "place": "Kutami",
+   "title": "A 1902 house on 2,111 m² of land for 500,000 yen",
+   "price": "¥500,000",
+   "built": "1902",
+   "eye": "Built in 1902 according to the papers. The earthen floor still runs from the entrance through to the kitchen at the back. The town officer writes plainly that the kitchen ceiling has collapsed leaving a big hole, and the tatami in the north room have fallen in. It is connected to the sewer. Inheritance registration is not yet finished, so handover may take time. For someone with the skills to fix it, this is 2,000 m² for 500,000 yen.",
+   "features": [
+    "House from 1902",
+    "2,111 m² plot (with paddies, fields and forest)",
+    "500,000 yen"
+   ],
+   "setting_note": "Kutami hamlet on the plateau north of Yaotsu",
+   "cond_note": "Hole in the ceiling; a room where the tatami have fallen in",
+   "utilities": "Connected to the sewer (per the listing)",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)"
+  },
+  "gifu-yaotsu-274": {
+   "place": "Yaotsu",
+   "title": "A 1914 kominka with exposed beams and earth walls, walkable to town",
+   "price": "¥2,000,000",
+   "built": "1914",
+   "eye": "A 1914 house with an earthen entrance and the ceiling beams and earth walls exposed as they are. The bath is in a separate building, reached along a corridor from the veranda. From the veranda you look out on camellia and magnolia in the garden. Ten minutes' walk to the primary school and town office, and the sewer charge is already paid. A house that keeps the feel of a kominka with the conveniences of town.",
+   "features": [
+    "Kominka from 1914",
+    "Visible earthen floor, beams and earth walls",
+    "Veranda and garden, parking in front"
+   ],
+   "setting_note": "In Yaotsu town, 10 min on foot to the primary school and town office",
+   "cond_note": "No major damage noted. Check when viewing.",
+   "utilities": "Sewer charge already paid; bath in a separate building",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)"
+  },
+  "gifu-yaotsu-265": {
+   "place": "Yaotsu",
+   "title": "A seven-room 1931 house on a slope with a glimpse of the Kiso River",
+   "price": "¥2,000,000",
+   "built": "1931",
+   "eye": "A 1931 house with seven rooms plus dining-kitchen. Built partway up a slope, it is open in front; every upstairs room faces south, with a glimpse of the Kiso River. The town notes there is no parking and the pit toilet needs connecting to the sewer. The plot is 538 m², so make a parking space and fix the wet areas your first two jobs.",
+   "features": [
+    "Spacious 1931 house, 7 rooms + dining-kitchen",
+    "538 m² plot with a hut",
+    "2 million yen"
+   ],
+   "setting_note": "Yaotsu town, partway up a slope; the Kiso River glimpsed from upstairs",
+   "cond_note": "No parking, pit toilet",
+   "utilities": "Pit toilet (sewer connection work needed; charge already paid)",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)"
+  },
+  "gifu-yaotsu-266": {
+   "place": "Yaotsu",
+   "title": "A 1928 house with two entrances, warehouse, hut and forest",
+   "price": "¥2,000,000",
+   "built": "1928",
+   "eye": "A 1928 house with two entrances. 221 m² of floor on a 790 m² plot with warehouse, hut and forest, plus a one-car garage. Both toilets are pits. The separate entrances make it easy to house two generations, or to split home and workplace.",
+   "features": [
+    "Built 1928, 221 m²",
+    "Two entrances; warehouse, hut and forest",
+    "2 million yen"
+   ],
+   "setting_note": "Yaotsu town, at the top of a small slope",
+   "cond_note": "Both toilets are pits",
+   "utilities": "Two pit toilets",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)"
+  },
+  "gifu-yaotsu-243": {
+   "place": "Yaotsu",
+   "title": "A 1929 former clothing shop with fine earth walls and a kura",
+   "price": "¥5,990,000",
+   "built": "1929",
+   "eye": "A 1929 former clothing shop. Step up from the shop's raised platform into the living quarters and there are linked 8-mat rooms with grey earth walls, transoms and fine ceilings. Beyond the north veranda is a small garden and a storehouse, with land across the road to park several cars. In September 2026 the price dropped from 6.99 to 5.99 million yen. The shop layout survives intact: a house to see if you are opening a cafe or an inn.",
+   "features": [
+    "1929 former kimono and clothing shop",
+    "304 m² with a storehouse",
+    "5.99 million yen (reduced from 6.99 million)"
+   ],
+   "setting_note": "Central Yaotsu, a former clothing shop facing the road",
+   "cond_note": "No major damage noted. Check when viewing.",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)"
+  },
+  "gifu-yaotsu-55": {
+   "place": "Yaotsu",
+   "title": "A 1913 shop-house with separate shop and office entrances on 941 m²",
+   "price": "¥4,000,000",
+   "built": "1913",
+   "eye": "A 1913 shop and home: a large shop, office and living space downstairs, three rooms upstairs. The shop and office have separate entrances, so two businesses can run side by side. There is a warehouse beside the shop; the annex at the back is described as in poor condition. A large plot of 941 m².",
+   "features": [
+    "Shop and home from 1913",
+    "Separate entrances for shop and office",
+    "941 m² plot, warehouse and annex"
+   ],
+   "setting_note": "Yaotsu's old shopping street",
+   "cond_note": "The rear annex is listed as in poor condition",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)"
+  },
+  "gifu-yaotsu-272": {
+   "place": "Kutami",
+   "title": "A 1945 house with an open southern view, for 400,000 yen",
+   "price": "¥400,000",
+   "built": "1945",
+   "eye": "A 1945 house for 400,000 yen, and the town states clearly why it is cheap: the ridge tiles have slipped and the whole roof must be re-laid; drainage is not connected so a septic tank is a must; and with no road frontage it cannot be rebuilt. Passage is by permission of the neighbouring landowner. Even so, the open view to the south is something money cannot buy.",
+   "features": [
+    "House from 1945",
+    "Peaceful open view to the south",
+    "400,000 yen (cannot be rebuilt)"
+   ],
+   "setting_note": "In the hills of Kutami, a plot sloping gently south",
+   "cond_note": "Full roof re-laying and a septic tank required; cannot be rebuilt",
+   "utilities": "Mains water; drainage not connected, septic tank needed",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)"
+  },
+  "gifu-yaotsu-62": {
+   "place": "Kutami",
+   "title": "A kominka with a kamado and wide earthen floor, now 1.5 million yen",
+   "price": "¥1,500,000",
+   "built": "Unknown (listed as a kominka)",
+   "eye": "A kominka that keeps its kamado in the kitchen and a wide earthen floor. The north tatami room's floor has rotted through, there are leak stains in several places and the toilet is a pit; the town says major renovation is needed. Floor area is still being surveyed. The price dropped to 1.5 million yen in July 2026. Solar panels stand right in front, so check the view on your visit.",
+   "features": [
+    "Kominka with a kamado",
+    "Wide earthen floor, 9 rooms + dining-kitchen",
+    "1.5 million yen (379 m² residential plus 776 m² field)"
+   ],
+   "setting_note": "Deep in Kutami, a quiet spot with few passers-by",
+   "cond_note": "North tatami room floor has given way, leak stains, pit toilet",
+   "utilities": "Pit toilet, kamado in the kitchen",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)"
   }
  }
 }
