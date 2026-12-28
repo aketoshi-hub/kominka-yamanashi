@@ -5567,5 +5567,106 @@
    "place": true
   },
   "status": "ok"
+ },
+ "oita-kitsuki-507": {
+  "url": "https://www.city.kitsuki.lg.jp/cgi-bin/recruit.php/1/detail/373?ck=1",
+  "checked": "2026-12-28 14:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "oita-kitsuki-506": {
+  "url": "https://www.city.kitsuki.lg.jp/cgi-bin/recruit.php/1/detail/372?ck=1",
+  "checked": "2026-12-28 14:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "oita-kitsuki-315": {
+  "url": "https://www.city.kitsuki.lg.jp/cgi-bin/recruit.php/1/detail/192?ck=1",
+  "checked": "2026-12-28 14:06",
+  "checks": {
+   "price": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "oita-kitsuki-449": {
+  "url": "https://www.city.kitsuki.lg.jp/cgi-bin/recruit.php/1/detail/316?ck=1",
+  "checked": "2026-12-28 14:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "oita-kitsuki-424": {
+  "url": "https://www.city.kitsuki.lg.jp/cgi-bin/recruit.php/1/detail/293?ck=1",
+  "checked": "2026-12-28 14:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "oita-kunisaki-414": {
+  "url": "https://www.city.kunisaki.oita.jp/akiyabank/akiyabank/414.html",
+  "checked": "2026-12-28 14:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "miyazaki-kunitomi-017": {
+  "url": "http://sousei.town.kunitomi.miyazaki.jp/houselist/2023/06/08/house_001724.html",
+  "checked": "2026-12-28 14:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "miyazaki-kawaminami-040": {
+  "url": "https://life-kawaminami.jp/house/%e3%80%90%e7%a9%ba%e3%81%8d%e4%bd%8f%e5%ae%85%e6%83%85%e5%a0%b1%e3%83%90%e3%83%b3%e3%82%af%e3%80%80040%e3%80%91/",
+  "checked": "2026-12-28 14:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
  }
 }
