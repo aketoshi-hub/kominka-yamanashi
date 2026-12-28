@@ -105,6 +105,9 @@ def check(pid, t, lang):
     return errs
 
 
+EN_PLACE = {k: v.get("place", "") for k, v in json.load(open(ROOT / "data/i18n/en.json", encoding="utf-8"))["props"].items()}
+
+
 def main(lang, batch_file):
     f = ROOT / "data/i18n" / f"{lang}.json"
     d = json.load(open(f, encoding="utf-8"))
@@ -122,6 +125,8 @@ def main(lang, batch_file):
             t["built"] = auto_built(p, lang) or {"en": "Unknown", "zh-hant": "不詳", "fi": "Ei tiedossa"}[lang]
         if lang == "zh-hant" and not t.get("place"):
             t["place"] = tw(p.get("place"))
+        if lang == "fi" and not t.get("place"):
+            t["place"] = EN_PLACE.get(pid, "")
         if not t.get("hazard") and (p.get("hazard") or "").startswith("資料に記載なし"):
             t["hazard"] = HAZ_NONE[lang]
         if not t.get("office"):
