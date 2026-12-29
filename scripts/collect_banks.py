@@ -158,6 +158,13 @@ SITES = {
     "mz_kawaminami": (["https://life-kawaminami.jp/house_category/buy/", "https://life-kawaminami.jp/house_category/lease/"], r"house_category/(buy|lease)/page/\d+/?$", r"life-kawaminami\.jp/house/%[^/#?]+/?$"),
     "mz_kobayashi": (["https://tenandoproject.com/akiyabank_list"], r"akiyabank_list/page/\d+/?$", r"tenandoproject\.com/akiya_bank/[^/#?]+/?$"),
     "mz_gokase": (["https://www.town.gokase.miyazaki.jp/promo/sumu/sumainojouhou/akiyajouhoubank/tourokubukken/index.html"], r"tourokubukken/index_?\d*\.html$", r"tourokubukken/(?!index)[\w-]+\.html$|\.pdf$"),
+    # 鹿児島・栃木（12/29）
+    "kg_izumi": (["https://www.city.kagoshima-izumi.lg.jp/page/page_00815.html"], r"^$", r"kagoshima-izumi\.lg\.jp/page/page_0(12699|11105|11104|7209|12304)\.html$"),
+    "kg_mosumi": (["https://www.town.minamiosumi.lg.jp/kikaku/kurashi/sumai/akiya/akiya.html"], r"^$", r"minamiosumi\.lg\.jp/kikaku/kurashi/sumai/akiya/documents/akiya(281|277|260|235|212|207|187|165|160|135)\.pdf$"),
+    "tg_nakagawa": (["https://shigen.town.tochigi-nakagawa.lg.jp/archives/property"], r"archives/property/page/\d+/?$", r"tochigi-nakagawa\.lg\.jp/archives/property/\d+/?$"),
+    "tg_sano": (["https://www.city.sano.lg.jp/cgi-bin/recruit.php/2/list"], r"recruit\.php/2/list\?page_no=\d+$", r"recruit\.php/2/detail/\d+"),
+    "tg_nikko": (["https://www.city.nikko.lg.jp/cgi-bin/recruit.php/3/list"], r"recruit\.php/3/list\?page_no=\d+$", r"recruit\.php/3/detail/\d+"),
+    "tg_karasuyama": (["https://www.city.nasukarasuyama.lg.jp/teiju/akiya.php"], r"^$", r"nasukarasuyama\.lg\.jp/teiju/akiya\.php\?mode=detail&code=\d+$"),
     "km360": (["https://kumamoto-akiya360.jp/list/"] + [f"https://kumamoto-akiya360.jp/list/page/{i}/" for i in range(2, 32)], r"^$", r"kumamoto-akiya360\.jp/property/p\d+/?$"),
     "sg_taku": (["https://yururitaku.jp/property/"] + [f"https://yururitaku.jp/property/page/{i}/" for i in range(2, 8)], r"^$", r"yururitaku\.jp/property/\d+/?$"),
     "kg_shodo": (["https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/list"] + [f"https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/list?page={i}" for i in range(2, 6)], r"^$", r"shodoshima\.lg\.jp/cgi-bin/recruit\.php/2/detail/\d+"),
