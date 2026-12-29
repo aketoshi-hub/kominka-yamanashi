@@ -1,0 +1,16 @@
+page_012699_html 0 (960, 720) https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/166/SpcDocumentDetail_166137_image_L.jpg
+page_012699_html 1 (960, 720) https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/166/SpcDocumentDetail_166138_image_L.jpg
+page_012699_html 2 (960, 720) https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/166/SpcDocumentDetail_166139_image_L.jpg
+page_012699_html 3 (960, 720) https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/166/SpcDocumentDetail_166140_image_L.jpg
+page_012699_html 4 (497, 702) https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/166/SpcDocumentDetail_166141_file.pdf#p
+page_012699_html 5 (497, 702) https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/166/SpcDocumentDetail_166141_file.pdf#p
+page_011105_html 0 (904, 1280) https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/144/SpcDocumentDetail_144491_image_L.jpg
+page_011105_html 1 (904, 1280) https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/144/SpcDocumentDetail_144492_image_L.jpg
+page_011105_html 2 (671, 949) https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/144/SpcDocumentDetail_144493_file.pdf#p
+page_011105_html 3 (671, 949) https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/144/SpcDocumentDetail_144493_file.pdf#p
+page_011104_html 0 (720, 960) https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/144/SpcDocumentDetail_144481_image_L.jpg
+page_011104_html 1 (720, 960) https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/144/SpcDocumentDetail_144482_image_L.jpg
+page_011104_html 2 (497, 702) https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/144/SpcDocumentDetail_144483_file.pdf#p
+page_011104_html 3 (497, 702) https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/144/SpcDocumentDetail_144483_file.pdf#p
+page_07209_html 0 (720, 960) https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/102/SpcDocumentDetail_102951_image_L.jpg
+page_07209_html 1 (497, 702) https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/102/SpcDocumentDetail_102952_file.pdf#p
