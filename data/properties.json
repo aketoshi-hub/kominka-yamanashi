@@ -20338,8 +20338,8 @@
   "law": "",
   "checked": "2026-12-29",
   "pdf": "https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/166/SpcDocumentDetail_166141_file.pdf",
-  "lat": null,
-  "lng": null
+  "lat": 32.023293,
+  "lng": 130.279373
  },
  {
   "id": "kagoshima-izumi-124",
@@ -20384,8 +20384,8 @@
   "law": "",
   "checked": "2026-12-29",
   "pdf": "https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/144/SpcDocumentDetail_144493_file.pdf",
-  "lat": null,
-  "lng": null
+  "lat": 32.102287,
+  "lng": 130.329132
  },
  {
   "id": "kagoshima-izumi-123",
@@ -20430,8 +20430,8 @@
   "law": "",
   "checked": "2026-12-29",
   "pdf": "https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/144/SpcDocumentDetail_144483_file.pdf",
-  "lat": null,
-  "lng": null
+  "lat": 32.090771,
+  "lng": 130.38179
  },
  {
   "id": "kagoshima-izumi-092",
@@ -20476,8 +20476,8 @@
   "law": "",
   "checked": "2026-12-29",
   "pdf": "https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/102/SpcDocumentDetail_102952_file.pdf",
-  "lat": null,
-  "lng": null
+  "lat": 32.023293,
+  "lng": 130.279373
  },
  {
   "id": "kagoshima-minamiosumi-277",
@@ -20521,8 +20521,8 @@
   "land_note": "ペットは室内なら可（掲載による）。条件の交渉・契約は当事者どうしで行う",
   "law": "",
   "checked": "2026-12-29",
-  "lat": null,
-  "lng": null
+  "lat": 31.095337,
+  "lng": 130.691177
  },
  {
   "id": "tochigi-kanuma-092053028",
@@ -20566,8 +20566,8 @@
   "land_note": "市街化調整区域（掲載による）",
   "law": "",
   "checked": "2026-12-29",
-  "lat": null,
-  "lng": null
+  "lat": 36.537022,
+  "lng": 139.818817
  },
  {
   "id": "tochigi-yaita-0921180004",
@@ -20611,8 +20611,8 @@
   "land_note": "非線引き区域（掲載による）",
   "law": "",
   "checked": "2026-12-29",
-  "lat": null,
-  "lng": null
+  "lat": 36.837349,
+  "lng": 139.920593
  },
  {
   "id": "tochigi-kanuma-092053148",
@@ -20656,8 +20656,8 @@
   "land_note": "市街化区域・第二種中高層住居専用地域（掲載による）",
   "law": "",
   "checked": "2026-12-29",
-  "lat": null,
-  "lng": null
+  "lat": 36.560547,
+  "lng": 139.742493
  },
  {
   "id": "tochigi-kanuma-092053084",
@@ -20701,8 +20701,8 @@
   "land_note": "市街化区域・近隣商業地域（掲載による）",
   "law": "",
   "checked": "2026-12-29",
-  "lat": null,
-  "lng": null
+  "lat": 36.569984,
+  "lng": 139.755859
  },
  {
   "id": "tochigi-nikko-174",
@@ -20746,8 +20746,8 @@
   "land_note": "定期的に管理されている（掲載による）",
   "law": "",
   "checked": "2026-12-29",
-  "lat": null,
-  "lng": null
+  "lat": 36.70871,
+  "lng": 139.584396
  },
  {
   "id": "tochigi-nikko-123",
@@ -20791,7 +20791,7 @@
   "land_note": "敷金・礼金各1か月、別途仲介手数料。民泊には使えない（掲載による）",
   "law": "",
   "checked": "2026-12-29",
-  "lat": null,
-  "lng": null
+  "lat": 36.681149,
+  "lng": 139.671646
  }
 ]

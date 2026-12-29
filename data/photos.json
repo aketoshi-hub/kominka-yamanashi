@@ -34397,6 +34397,653 @@
      "h": 403
     }
    ]
+  },
+  "kagoshima-izumi-126": {
+   "credit": "写真：出水市空き家バンクの掲載",
+   "credit_url": "https://www.city.kagoshima-izumi.lg.jp/page/page_012699.html",
+   "images": [
+    {
+     "file": "photos/kagoshima-izumi-126/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 682,
+     "h": 447
+    },
+    {
+     "file": "photos/kagoshima-izumi-126/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 682,
+     "h": 450
+    },
+    {
+     "file": "photos/kagoshima-izumi-126/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 682,
+     "h": 450
+    },
+    {
+     "file": "photos/kagoshima-izumi-126/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 682,
+     "h": 448
+    },
+    {
+     "file": "photos/kagoshima-izumi-126/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 682,
+     "h": 449
+    },
+    {
+     "file": "photos/kagoshima-izumi-126/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 902,
+     "h": 579
+    },
+    {
+     "file": "photos/kagoshima-izumi-126/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 675,
+     "h": 447
+    },
+    {
+     "file": "photos/kagoshima-izumi-126/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 681,
+     "h": 447
+    },
+    {
+     "file": "photos/kagoshima-izumi-126/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 675,
+     "h": 450
+    },
+    {
+     "file": "photos/kagoshima-izumi-126/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 681,
+     "h": 446
+    },
+    {
+     "file": "photos/kagoshima-izumi-126/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 675,
+     "h": 446
+    },
+    {
+     "file": "photos/kagoshima-izumi-126/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 680,
+     "h": 450
+    },
+    {
+     "file": "photos/kagoshima-izumi-126/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1241,
+     "h": 1755
+    }
+   ]
+  },
+  "kagoshima-izumi-124": {
+   "credit": "写真：出水市空き家バンクの掲載",
+   "credit_url": "https://www.city.kagoshima-izumi.lg.jp/page/page_011105.html",
+   "images": [
+    {
+     "file": "photos/kagoshima-izumi-124/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 384,
+     "h": 289
+    },
+    {
+     "file": "photos/kagoshima-izumi-124/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "file": "photos/kagoshima-izumi-124/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "file": "photos/kagoshima-izumi-124/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "file": "photos/kagoshima-izumi-124/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "file": "photos/kagoshima-izumi-124/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "file": "photos/kagoshima-izumi-124/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "file": "photos/kagoshima-izumi-124/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "file": "photos/kagoshima-izumi-124/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1400,
+     "h": 1979
+    }
+   ]
+  },
+  "kagoshima-izumi-123": {
+   "credit": "写真：出水市空き家バンクの掲載",
+   "credit_url": "https://www.city.kagoshima-izumi.lg.jp/page/page_011104.html",
+   "images": [
+    {
+     "file": "photos/kagoshima-izumi-123/01.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 663,
+     "h": 467
+    },
+    {
+     "file": "photos/kagoshima-izumi-123/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/kagoshima-izumi-123/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/kagoshima-izumi-123/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/kagoshima-izumi-123/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 591,
+     "h": 425
+    },
+    {
+     "file": "photos/kagoshima-izumi-123/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 652,
+     "h": 427
+    },
+    {
+     "file": "photos/kagoshima-izumi-123/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 612,
+     "h": 443
+    },
+    {
+     "file": "photos/kagoshima-izumi-123/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 620,
+     "h": 449
+    },
+    {
+     "file": "photos/kagoshima-izumi-123/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 679,
+     "h": 449
+    },
+    {
+     "file": "photos/kagoshima-izumi-123/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 620,
+     "h": 449
+    },
+    {
+     "file": "photos/kagoshima-izumi-123/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1241,
+     "h": 1755
+    }
+   ]
+  },
+  "kagoshima-izumi-092": {
+   "credit": "写真：出水市空き家バンクの掲載",
+   "credit_url": "https://www.city.kagoshima-izumi.lg.jp/page/page_07209.html",
+   "images": [
+    {
+     "file": "photos/kagoshima-izumi-092/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 868,
+     "h": 649
+    },
+    {
+     "file": "photos/kagoshima-izumi-092/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 859,
+     "h": 642
+    },
+    {
+     "file": "photos/kagoshima-izumi-092/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 867,
+     "h": 648
+    },
+    {
+     "file": "photos/kagoshima-izumi-092/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 875,
+     "h": 654
+    },
+    {
+     "file": "photos/kagoshima-izumi-092/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 869,
+     "h": 650
+    },
+    {
+     "file": "photos/kagoshima-izumi-092/06.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 883,
+     "h": 565
+    },
+    {
+     "file": "photos/kagoshima-izumi-092/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1241,
+     "h": 1755
+    }
+   ]
+  },
+  "kagoshima-minamiosumi-277": {
+   "credit": "写真：南大隅町空き家バンクの掲載",
+   "credit_url": "https://www.town.minamiosumi.lg.jp/kikaku/kurashi/sumai/akiya/documents/akiya277.pdf",
+   "images": [
+    {
+     "file": "photos/kagoshima-minamiosumi-277/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 949,
+     "h": 549
+    },
+    {
+     "file": "photos/kagoshima-minamiosumi-277/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 844,
+     "h": 674
+    },
+    {
+     "file": "photos/kagoshima-minamiosumi-277/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 841,
+     "h": 677
+    },
+    {
+     "file": "photos/kagoshima-minamiosumi-277/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 878,
+     "h": 714
+    },
+    {
+     "file": "photos/kagoshima-minamiosumi-277/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 852,
+     "h": 623
+    },
+    {
+     "file": "photos/kagoshima-minamiosumi-277/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 884,
+     "h": 720
+    },
+    {
+     "file": "photos/kagoshima-minamiosumi-277/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 883,
+     "h": 717
+    },
+    {
+     "file": "photos/kagoshima-minamiosumi-277/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 403,
+     "h": 627
+    },
+    {
+     "file": "photos/kagoshima-minamiosumi-277/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 403,
+     "h": 618
+    },
+    {
+     "file": "photos/kagoshima-minamiosumi-277/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 912,
+     "h": 720
+    },
+    {
+     "file": "photos/kagoshima-minamiosumi-277/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 726,
+     "h": 576
+    },
+    {
+     "file": "photos/kagoshima-minamiosumi-277/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 899,
+     "h": 720
+    },
+    {
+     "file": "photos/kagoshima-minamiosumi-277/13.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 912,
+     "h": 720
+    },
+    {
+     "file": "photos/kagoshima-minamiosumi-277/14.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 911,
+     "h": 720
+    },
+    {
+     "file": "photos/kagoshima-minamiosumi-277/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1241,
+     "h": 1754
+    }
+   ]
+  },
+  "tochigi-kanuma-092053028": {
+   "credit": "写真：とちぎ空き家サイト（栃木県空き家バンク）の掲載",
+   "credit_url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/detail/7ece78c9-6e67-41a0-afd1-39fb0e5d8b5e",
+   "images": [
+    {
+     "file": "photos/tochigi-kanuma-092053028/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "file": "photos/tochigi-kanuma-092053028/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "file": "photos/tochigi-kanuma-092053028/03.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 1280,
+     "h": 760
+    }
+   ]
+  },
+  "tochigi-yaita-0921180004": {
+   "credit": "写真：とちぎ空き家サイト（栃木県空き家バンク）の掲載",
+   "credit_url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/detail/323a4d52-7aea-4d6e-ad36-a2d90aaeddfb",
+   "images": [
+    {
+     "file": "photos/tochigi-yaita-0921180004/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tochigi-yaita-0921180004/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tochigi-yaita-0921180004/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tochigi-yaita-0921180004/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tochigi-yaita-0921180004/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tochigi-yaita-0921180004/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tochigi-yaita-0921180004/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/tochigi-yaita-0921180004/08.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 1280,
+     "h": 784
+    }
+   ]
+  },
+  "tochigi-kanuma-092053148": {
+   "credit": "写真：とちぎ空き家サイト（栃木県空き家バンク）の掲載",
+   "credit_url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/detail/0b34f2f2-80f3-402c-9192-3787526d8539",
+   "images": [
+    {
+     "file": "photos/tochigi-kanuma-092053148/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1000,
+     "h": 750
+    },
+    {
+     "file": "photos/tochigi-kanuma-092053148/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 800,
+     "h": 600
+    },
+    {
+     "file": "photos/tochigi-kanuma-092053148/03.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 596,
+     "h": 960
+    }
+   ]
+  },
+  "tochigi-kanuma-092053084": {
+   "credit": "写真：とちぎ空き家サイト（栃木県空き家バンク）の掲載",
+   "credit_url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/detail/c3b1df50-304c-4697-ba38-5cc260ef12c4",
+   "images": [
+    {
+     "file": "photos/tochigi-kanuma-092053084/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1280,
+     "h": 908
+    },
+    {
+     "file": "photos/tochigi-kanuma-092053084/02.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 1280,
+     "h": 708
+    }
+   ]
+  },
+  "tochigi-nikko-174": {
+   "credit": "写真：日光市空き家バンクの掲載",
+   "credit_url": "https://www.city.nikko.lg.jp/cgi-bin/recruit.php/3/detail/646?ck=1",
+   "images": [
+    {
+     "file": "photos/tochigi-nikko-174/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 750,
+     "h": 394
+    },
+    {
+     "file": "photos/tochigi-nikko-174/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 750,
+     "h": 500
+    },
+    {
+     "file": "photos/tochigi-nikko-174/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 750,
+     "h": 500
+    },
+    {
+     "file": "photos/tochigi-nikko-174/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 750,
+     "h": 500
+    },
+    {
+     "file": "photos/tochigi-nikko-174/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 750,
+     "h": 500
+    },
+    {
+     "file": "photos/tochigi-nikko-174/06.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 653,
+     "h": 500
+    }
+   ]
+  },
+  "tochigi-nikko-123": {
+   "credit": "写真：日光市空き家バンクの掲載",
+   "credit_url": "https://www.city.nikko.lg.jp/cgi-bin/recruit.php/3/detail/581?ck=1",
+   "images": [
+    {
+     "file": "photos/tochigi-nikko-123/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 667,
+     "h": 500
+    },
+    {
+     "file": "photos/tochigi-nikko-123/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 667,
+     "h": 500
+    },
+    {
+     "file": "photos/tochigi-nikko-123/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 667,
+     "h": 500
+    },
+    {
+     "file": "photos/tochigi-nikko-123/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 667,
+     "h": 500
+    },
+    {
+     "file": "photos/tochigi-nikko-123/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 667,
+     "h": 500
+    },
+    {
+     "file": "photos/tochigi-nikko-123/06.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 667,
+     "h": 500
+    }
+   ]
   }
  }
 }
