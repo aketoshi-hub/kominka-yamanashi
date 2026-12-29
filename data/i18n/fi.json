@@ -1422,7 +1422,30 @@
    "utilities": "Vesivessa ja kuivakäymälä",
    "hazard": "Maanvyöryjen ehkäisyalue",
    "office": "Ilmoituksen yhteystaho (vain japaniksi)",
-   "access": "Iiyaman asema (shinkansen) 12,6 km, noin 20 min. Kita-Iiyaman asema 10,7 km, noin 15 min."
+   "access": "Iiyaman asema (shinkansen) 12,6 km, noin 20 min. Kita-Iiyaman asema 10,7 km, noin 15 min.",
+   "reno": {
+    "title": "Lumiseudun katto säilyy, valkoiset seinät ja puu maalataan uudelleen",
+    "sub": "Ulkoasun remonttiehdotus, joka kunnostaa Tomikuran vuoristotalon muotoa muuttamatta",
+    "intro": "Suuri katto, josta lumi valuu itsestään, ja pylväiden rivi säilyvät ennallaan. Valkoinen kalkkirappaus ja puuosat maalataan uudelleen, ja alumiini-ikkunat vaihdetaan puisiin. Nurmikkoiseen etupihaan tulee kivipolku ja istutuksia.",
+    "use": "Suunniteltu käyttö: perheen koti, koko talon vuokramajoitus vuoristoelämään, viikonlopputukikohta",
+    "points": [
+     {
+      "title": "Katon muoto säilyy",
+      "text": "Kaareva katto, josta lumi liukuu pois, on muoto pitkään elämiseen tällä seudulla. Muoto säilyy uusittaessakin, joten lunta tarvitsee luoda vähän."
+     },
+     {
+      "title": "Valkoinen rappaus ja tumma puu",
+      "text": "Seinien valkoiset osat rapataan uudelleen kalkilla, ja pylväät ja alalaudat petsataan syvän ruskeiksi. Pelkkä väri palauttaa vanhan talon ilmeen."
+     },
+     {
+      "title": "Puiset ovet ja ikkunat sekä kivipolku",
+      "text": "Verannan ikkunat vaihdetaan puukehyksisiin lasioviin, jolloin sisävalo näkyy ulos. Etupihalle tulee kivipolku, matala kivimuuri ja vuoren puita."
+     }
+    ],
+    "caps": {
+     "reno-1-exterior.jpg": "Eteläpuoli. Katon muoto ja pylväiden paikat ennallaan; rappaus ja puu maalattu uudelleen, puiset ovet ja ikkunat"
+    }
+   }
   },
   "nagano-458076": {
    "place": "Sakaguchi",

@@ -1422,7 +1422,30 @@
    "utilities": "Flush toilet and pit toilet",
    "hazard": "Landslide-prevention area",
    "office": "Listing office (Japanese only)",
-   "access": "Iiyama Station (Shinkansen) 12.6 km, about 20 min. Kita-Iiyama Station 10.7 km, about 15 min."
+   "access": "Iiyama Station (Shinkansen) 12.6 km, about 20 min. Kita-Iiyama Station 10.7 km, about 15 min.",
+   "reno": {
+    "title": "Keep the snow-country roof, repaint the white walls and timber",
+    "sub": "An exterior renovation proposal that restores the Tomikura mountain house without changing its shape",
+    "intro": "The big roof that sheds snow on its own and the line of pillars stay as they are. The white lime plaster and the timber are repainted, and the aluminium windows are replaced with wooden fittings. A stone path and planting go into the grassy front yard.",
+    "use": "Intended uses: a family home, a whole-house rental for mountain life, a weekend base",
+    "points": [
+     {
+      "title": "The roof keeps its shape",
+      "text": "The curved roof that lets snow slide off is the shape for living here a long time. Even when re-roofed, the form stays, so the house still needs little snow clearing."
+     },
+     {
+      "title": "White plaster and dark timber",
+      "text": "The white wall panels are re-plastered with lime, and the pillars and lower boards are stained a deep brown. Colour alone brings back the face of the old house."
+     },
+     {
+      "title": "Wooden fittings and a stone path",
+      "text": "The veranda windows become wood-framed glass doors, so the light inside shows from outside. The front yard gets a stone path, a low stone wall and mountain trees."
+     }
+    ],
+    "caps": {
+     "reno-1-exterior.jpg": "South side. Roof shape and pillar positions unchanged; plaster and timber repainted, with wooden fittings"
+    }
+   }
   },
   "nagano-458076": {
    "place": "Sakaguchi",
