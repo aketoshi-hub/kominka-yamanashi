@@ -19547,6 +19547,246 @@
    "credit": "写真：川南町空き家バンク（川南合衆国）の掲載",
    "credit_url": "https://life-kawaminami.jp/house/%e3%80%90%e7%a9%ba%e3%81%8d%e4%bd%8f%e5%ae%85%e6%83%85%e5%a0%b1%e3%83%90%e3%83%b3%e3%82%af%e3%80%80040%e3%80%91/",
    "geo_q": "宮崎県児湯郡川南町平田"
+  },
+  "kagoshima-izumi-126": {
+   "pdf": "https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/166/SpcDocumentDetail_166141_file.pdf",
+   "pdf_min": [
+    200,
+    150
+   ],
+   "plan_pages": [
+    "https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/166/SpcDocumentDetail_166141_file.pdf"
+   ],
+   "plan_page_nums": [
+    0
+   ],
+   "credit": "写真：出水市空き家バンクの掲載",
+   "credit_url": "https://www.city.kagoshima-izumi.lg.jp/page/page_012699.html",
+   "geo_q": "鹿児島県出水市野田町上名"
+  },
+  "kagoshima-izumi-124": {
+   "pdf": "https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/144/SpcDocumentDetail_144493_file.pdf",
+   "pdf_min": [
+    200,
+    150
+   ],
+   "plan_pages": [
+    "https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/144/SpcDocumentDetail_144493_file.pdf"
+   ],
+   "plan_page_nums": [
+    0
+   ],
+   "credit": "写真：出水市空き家バンクの掲載",
+   "credit_url": "https://www.city.kagoshima-izumi.lg.jp/page/page_011105.html",
+   "geo_q": "鹿児島県出水市下知識町"
+  },
+  "kagoshima-izumi-123": {
+   "pdf": "https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/144/SpcDocumentDetail_144483_file.pdf",
+   "pdf_min": [
+    200,
+    150
+   ],
+   "plan_pages": [
+    "https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/144/SpcDocumentDetail_144483_file.pdf"
+   ],
+   "plan_page_nums": [
+    0
+   ],
+   "credit": "写真：出水市空き家バンクの掲載",
+   "credit_url": "https://www.city.kagoshima-izumi.lg.jp/page/page_011104.html",
+   "geo_q": "鹿児島県出水市上鯖渕"
+  },
+  "kagoshima-izumi-092": {
+   "pdf": "https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/102/SpcDocumentDetail_102952_file.pdf",
+   "pdf_min": [
+    200,
+    150
+   ],
+   "plan_pages": [
+    "https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/102/SpcDocumentDetail_102952_file.pdf"
+   ],
+   "plan_page_nums": [
+    0
+   ],
+   "credit": "写真：出水市空き家バンクの掲載",
+   "credit_url": "https://www.city.kagoshima-izumi.lg.jp/page/page_07209.html",
+   "geo_q": "鹿児島県出水市野田町上名"
+  },
+  "kagoshima-minamiosumi-277": {
+   "pdf": "https://www.town.minamiosumi.lg.jp/kikaku/kurashi/sumai/akiya/documents/akiya277.pdf",
+   "pdf_min": [
+    200,
+    150
+   ],
+   "plan_pages": [
+    "https://www.town.minamiosumi.lg.jp/kikaku/kurashi/sumai/akiya/documents/akiya277.pdf"
+   ],
+   "plan_page_nums": [
+    1
+   ],
+   "credit": "写真：南大隅町空き家バンクの掲載",
+   "credit_url": "https://www.town.minamiosumi.lg.jp/kikaku/kurashi/sumai/akiya/documents/akiya277.pdf",
+   "geo_q": "鹿児島県肝属郡南大隅町佐多伊座敷"
+  },
+  "tochigi-kanuma-092053028": {
+   "images": [
+    {
+     "url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/open-img-viewer/7ece78c9-6e67-41a0-afd1-39fb0e5d8b5e/092053028_01.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/open-img-viewer/7ece78c9-6e67-41a0-afd1-39fb0e5d8b5e/092053028_03.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/open-img-viewer/7ece78c9-6e67-41a0-afd1-39fb0e5d8b5e/092053028_02.png",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：とちぎ空き家サイト（栃木県空き家バンク）の掲載",
+   "credit_url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/detail/7ece78c9-6e67-41a0-afd1-39fb0e5d8b5e",
+   "geo_q": "栃木県鹿沼市深津"
+  },
+  "tochigi-yaita-0921180004": {
+   "images": [
+    {
+     "url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/open-img-viewer/323a4d52-7aea-4d6e-ad36-a2d90aaeddfb/0921180004_01.jpeg.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/open-img-viewer/323a4d52-7aea-4d6e-ad36-a2d90aaeddfb/0921180004_03.jpeg.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/open-img-viewer/323a4d52-7aea-4d6e-ad36-a2d90aaeddfb/0921180004_04.jpeg.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/open-img-viewer/323a4d52-7aea-4d6e-ad36-a2d90aaeddfb/0921180004_05.jpeg.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/open-img-viewer/323a4d52-7aea-4d6e-ad36-a2d90aaeddfb/0921180004_06.jpeg.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/open-img-viewer/323a4d52-7aea-4d6e-ad36-a2d90aaeddfb/0921180004_07.jpeg.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/open-img-viewer/323a4d52-7aea-4d6e-ad36-a2d90aaeddfb/0921180004_08.jpeg.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/open-img-viewer/323a4d52-7aea-4d6e-ad36-a2d90aaeddfb/0921180004_02.jpeg.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：とちぎ空き家サイト（栃木県空き家バンク）の掲載",
+   "credit_url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/detail/323a4d52-7aea-4d6e-ad36-a2d90aaeddfb",
+   "geo_q": "栃木県矢板市東泉"
+  },
+  "tochigi-kanuma-092053148": {
+   "images": [
+    {
+     "url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/open-img-viewer/0b34f2f2-80f3-402c-9192-3787526d8539/092053148_01.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/open-img-viewer/0b34f2f2-80f3-402c-9192-3787526d8539/092053148_03.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/open-img-viewer/0b34f2f2-80f3-402c-9192-3787526d8539/092053148_02.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：とちぎ空き家サイト（栃木県空き家バンク）の掲載",
+   "credit_url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/detail/0b34f2f2-80f3-402c-9192-3787526d8539",
+   "geo_q": "栃木県鹿沼市三幸町"
+  },
+  "tochigi-kanuma-092053084": {
+   "images": [
+    {
+     "url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/open-img-viewer/c3b1df50-304c-4697-ba38-5cc260ef12c4/092053084_01.jpg",
+     "caption": ""
+    },
+    {
+     "url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/open-img-viewer/c3b1df50-304c-4697-ba38-5cc260ef12c4/092053084_02.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：とちぎ空き家サイト（栃木県空き家バンク）の掲載",
+   "credit_url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/detail/c3b1df50-304c-4697-ba38-5cc260ef12c4",
+   "geo_q": "栃木県鹿沼市府所本町"
+  },
+  "tochigi-nikko-174": {
+   "images": [
+    {
+     "url": "https://www.city.nikko.lg.jp/material/recruit/3/646/20261125121436082.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.nikko.lg.jp/material/recruit/3/646/20261125122006382.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.nikko.lg.jp/material/recruit/3/646/20261125122526823.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.nikko.lg.jp/material/recruit/3/646/20261125122933841.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.nikko.lg.jp/material/recruit/3/646/20261125122616944.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.nikko.lg.jp/material/recruit/3/646/20261125121712649.jpeg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：日光市空き家バンクの掲載",
+   "credit_url": "https://www.city.nikko.lg.jp/cgi-bin/recruit.php/3/detail/646?ck=1",
+   "geo_q": "栃木県日光市滝ヶ原"
+  },
+  "tochigi-nikko-123": {
+   "images": [
+    {
+     "url": "https://www.city.nikko.lg.jp/material/recruit/3/581/20240523134315877.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.nikko.lg.jp/material/recruit/3/581/20240523140931780.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.nikko.lg.jp/material/recruit/3/581/20240523141245240.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.nikko.lg.jp/material/recruit/3/581/20240523141344533.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.nikko.lg.jp/material/recruit/3/581/20240523141704948.JPG",
+     "caption": ""
+    },
+    {
+     "url": "https://www.city.nikko.lg.jp/material/recruit/3/581/20240523134327608.JPG",
+     "caption": "間取り図（元の掲載）",
+     "plan": true
+    }
+   ],
+   "credit": "写真：日光市空き家バンクの掲載",
+   "credit_url": "https://www.city.nikko.lg.jp/cgi-bin/recruit.php/3/detail/581?ck=1",
+   "geo_q": "栃木県日光市長畑"
   }
  }
 }

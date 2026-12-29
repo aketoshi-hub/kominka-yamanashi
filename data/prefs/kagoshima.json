@@ -1,0 +1,71 @@
+{
+ "pref": "鹿児島県",
+ "slug": "kagoshima",
+ "center": [
+  31.6,
+  130.4
+ ],
+ "zoom": 9,
+ "lead": "鹿児島の古民家は、熊本との県境に近い出水市と、本土最南端の南大隅町に出ている。出水の野田町には昭和5年の平屋が農地込みで180万円。",
+ "muni_intro": "いま古民家・戦前の家が出ている市町だけを並べた。物件は市町の空き家バンクの登録物件で、交渉中のものは載せていない。問い合わせは物件ごとに書かれた窓口へ。",
+ "extra_note": "鹿児島県の空き家バンクは市町村ごとに運営されている。南大隅町にはほかにも古い家が登録されているが、間取りの掲載がないのでここには載せていない。気になる人は町のページで見てほしい。",
+ "nobank": "{name}の空き家は、市町村の空き家バンクで探してください。",
+ "nobank_url": "https://www.city.kagoshima-izumi.lg.jp/page/page_00815.html",
+ "nobank_label": "出水市空き家バンク",
+ "desc": "鹿児島県で買える・借りられる古民家を市町別に。出水市・南大隅町の空き家バンクから、昭和初期の家を整理。",
+ "refs": [],
+ "regions": [
+  {
+   "name": "北薩",
+   "desc": "出水市。鶴の来る出水平野",
+   "munis": [
+    "出水市"
+   ]
+  },
+  {
+   "name": "大隅",
+   "desc": "南大隅町。本土最南端の佐多",
+   "munis": [
+    "南大隅町"
+   ]
+  }
+ ],
+ "munis": {
+  "出水市": {
+   "slug": "izumi",
+   "bank": "出水市空き家バンク",
+   "office": "出水市建築住宅課",
+   "tel": "0996-63-4066",
+   "url": "https://www.city.kagoshima-izumi.lg.jp/page/page_00815.html",
+   "url_label": "出水市空き家バンク",
+   "note": ""
+  },
+  "南大隅町": {
+   "slug": "minamiosumi",
+   "bank": "南大隅町空き家バンク",
+   "office": "南大隅町企画観光課ふるさと創生係",
+   "tel": "0994-24-3113",
+   "url": "https://www.town.minamiosumi.lg.jp/kikaku/kurashi/sumai/akiya/akiya.html",
+   "url_label": "南大隅町空き家バンク",
+   "note": ""
+  }
+ },
+ "sources": {
+  "kg_izumi": {
+   "name": "出水市空き家バンク",
+   "url": "https://www.city.kagoshima-izumi.lg.jp/page/page_00815.html",
+   "office": "出水市建築住宅課",
+   "tel": "0996-63-4066",
+   "how": "物件番号を伝えて市に問い合わせる",
+   "checked": "2026-12-29"
+  },
+  "kg_mosumi": {
+   "name": "南大隅町空き家バンク",
+   "url": "https://www.town.minamiosumi.lg.jp/kikaku/kurashi/sumai/akiya/akiya.html",
+   "office": "南大隅町企画観光課ふるさと創生係",
+   "tel": "0994-24-3113",
+   "how": "物件番号を伝えて町に問い合わせる",
+   "checked": "2026-12-29"
+  }
+ }
+}

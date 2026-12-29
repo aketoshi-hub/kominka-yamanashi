@@ -1,0 +1,89 @@
+{
+ "pref": "栃木県",
+ "slug": "tochigi",
+ "center": [
+  36.65,
+  139.75
+ ],
+ "zoom": 9,
+ "lead": "栃木の古民家は、県の「とちぎ空き家サイト」と日光市の空き家バンクに出ている。鹿沼市深津には馬屋の残る築144年の農家、日光市滝ヶ原には明治43年の平屋がある。",
+ "muni_intro": "いま古民家・戦前の家が出ている市だけを並べた。物件は県と市の空き家バンクの登録物件で、交渉中のものは載せていない。問い合わせは物件ごとに書かれた担当業者か市の窓口へ。",
+ "extra_note": "栃木県の空き家は、県の「とちぎ空き家サイト」に多くの市町の空き家バンク物件がまとまっている。築年は掲載の「築年数」から逆算した年で、正確な建築年は窓口で確かめてほしい。",
+ "nobank": "{name}の空き家は、県の「とちぎ空き家サイト」か市町の空き家バンクで探してください。",
+ "nobank_url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/search/",
+ "nobank_label": "とちぎ空き家サイト",
+ "desc": "栃木県で買える・借りられる古民家を市別に。とちぎ空き家サイトと日光市の空き家バンクから、明治・大正・昭和初期の家を整理。",
+ "refs": [],
+ "regions": [
+  {
+   "name": "県央",
+   "desc": "鹿沼市。日光への入口の町",
+   "munis": [
+    "鹿沼市"
+   ]
+  },
+  {
+   "name": "県北",
+   "desc": "日光市・矢板市。山あいと里山",
+   "munis": [
+    "日光市",
+    "矢板市"
+   ]
+  }
+ ],
+ "munis": {
+  "鹿沼市": {
+   "slug": "kanuma",
+   "bank": "鹿沼市空き家バンク",
+   "office": "物件ごとの担当業者",
+   "tel": "",
+   "url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/search/",
+   "url_label": "とちぎ空き家サイト",
+   "note": ""
+  },
+  "矢板市": {
+   "slug": "yaita",
+   "bank": "矢板市空き家バンク",
+   "office": "物件ごとの担当業者",
+   "tel": "",
+   "url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/search/",
+   "url_label": "とちぎ空き家サイト",
+   "note": ""
+  },
+  "日光市": {
+   "slug": "nikko",
+   "bank": "日光市空き家バンク",
+   "office": "日光市建築住宅課",
+   "tel": "0288-21-5164",
+   "url": "https://www.city.nikko.lg.jp/cgi-bin/recruit.php/3/list",
+   "url_label": "日光市空き家バンク",
+   "note": ""
+  }
+ },
+ "sources": {
+  "tg_pref_old": {
+   "name": "とちぎ空き家サイト（栃木県）",
+   "url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/search/",
+   "office": "物件ごとの担当業者",
+   "tel": "",
+   "how": "物件番号を伝えて担当業者に問い合わせる",
+   "checked": "2026-12-29"
+  },
+  "tg_nikko": {
+   "name": "日光市空き家バンク",
+   "url": "https://www.city.nikko.lg.jp/cgi-bin/recruit.php/3/list",
+   "office": "日光市建築住宅課",
+   "tel": "0288-21-5164",
+   "how": "物件番号を伝えて担当業者か市に問い合わせる",
+   "checked": "2026-12-29"
+  },
+  "tg_nikko2": {
+   "name": "日光市空き家バンク",
+   "url": "https://www.city.nikko.lg.jp/cgi-bin/recruit.php/3/list",
+   "office": "日光市建築住宅課",
+   "tel": "0288-21-5164",
+   "how": "物件番号を伝えて担当業者か市に問い合わせる",
+   "checked": "2026-12-29"
+  }
+ }
+}
