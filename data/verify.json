@@ -5668,5 +5668,147 @@
    "place": true
   },
   "status": "ok"
+ },
+ "kagoshima-izumi-126": {
+  "url": "https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/166/SpcDocumentDetail_166141_file.pdf",
+  "checked": "2026-12-29 13:57",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kagoshima-izumi-124": {
+  "url": "https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/144/SpcDocumentDetail_144493_file.pdf",
+  "checked": "2026-12-29 13:57",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kagoshima-izumi-123": {
+  "url": "https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/144/SpcDocumentDetail_144483_file.pdf",
+  "checked": "2026-12-29 13:57",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kagoshima-izumi-092": {
+  "url": "https://www.city.kagoshima-izumi.lg.jp/files/SpcDocumentDetail/102/SpcDocumentDetail_102952_file.pdf",
+  "checked": "2026-12-29 13:57",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "kagoshima-minamiosumi-277": {
+  "url": "https://www.town.minamiosumi.lg.jp/kikaku/kurashi/sumai/akiya/documents/akiya277.pdf",
+  "checked": "2026-12-29 13:58",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "tochigi-kanuma-092053028": {
+  "url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/detail/7ece78c9-6e67-41a0-afd1-39fb0e5d8b5e",
+  "checked": "2026-12-29 13:58",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "tochigi-yaita-0921180004": {
+  "url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/detail/323a4d52-7aea-4d6e-ad36-a2d90aaeddfb",
+  "checked": "2026-12-29 13:58",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "tochigi-kanuma-092053148": {
+  "url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/detail/0b34f2f2-80f3-402c-9192-3787526d8539",
+  "checked": "2026-12-29 13:58",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "tochigi-kanuma-092053084": {
+  "url": "https://tochigi-akiya.pref.tochigi.lg.jp/bank/detail/c3b1df50-304c-4697-ba38-5cc260ef12c4",
+  "checked": "2026-12-29 13:58",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "tochigi-nikko-174": {
+  "url": "https://www.city.nikko.lg.jp/cgi-bin/recruit.php/3/detail/646?ck=1",
+  "checked": "2026-12-29 13:58",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "tochigi-nikko-123": {
+  "url": "https://www.city.nikko.lg.jp/cgi-bin/recruit.php/3/detail/581?ck=1",
+  "checked": "2026-12-29 13:58",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
  }
 }
