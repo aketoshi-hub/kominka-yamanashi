@@ -165,6 +165,7 @@ SITES = {
     "tg_sano": (["https://www.city.sano.lg.jp/cgi-bin/recruit.php/2/list"], r"recruit\.php/2/list\?page_no=\d+$", r"recruit\.php/2/detail/\d+"),
     "tg_nikko": (["https://www.city.nikko.lg.jp/cgi-bin/recruit.php/3/list"], r"recruit\.php/3/list\?page_no=\d+$", r"recruit\.php/3/detail/\d+"),
     "tg_karasuyama": (["https://www.city.nasukarasuyama.lg.jp/teiju/akiya.php"], r"^$", r"nasukarasuyama\.lg\.jp/teiju/akiya\.php\?mode=detail&code=\d+$"),
+    "tg_pref": (["https://tochigi-akiya.pref.tochigi.lg.jp/bank/search/"], r"tochigi-akiya\.pref\.tochigi\.lg\.jp/bank/search/\?.*page=\d+", r"tochigi-akiya\.pref\.tochigi\.lg\.jp/bank/detail/[0-9a-f-]{36}$"),
     "km360": (["https://kumamoto-akiya360.jp/list/"] + [f"https://kumamoto-akiya360.jp/list/page/{i}/" for i in range(2, 32)], r"^$", r"kumamoto-akiya360\.jp/property/p\d+/?$"),
     "sg_taku": (["https://yururitaku.jp/property/"] + [f"https://yururitaku.jp/property/page/{i}/" for i in range(2, 8)], r"^$", r"yururitaku\.jp/property/\d+/?$"),
     "kg_shodo": (["https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/list"] + [f"https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/list?page={i}" for i in range(2, 6)], r"^$", r"shodoshima\.lg\.jp/cgi-bin/recruit\.php/2/detail/\d+"),
