@@ -1,0 +1,9 @@
+581 0 (500, 500) https://www.city.nikko.lg.jp/theme/base/img_top/chatbot.png
+581 1 (26, 26) https://www.city.nikko.lg.jp/theme/base/img_top/chatbot_close.png
+581 2 (1000, 170) https://www.city.nikko.lg.jp/theme/base/img_sub/vacant_house/akiya_title.png
+581 3 (667, 500) https://www.city.nikko.lg.jp/material/recruit/3/581/20240523134315877.JPG
+581 4 (667, 500) https://www.city.nikko.lg.jp/material/recruit/3/581/20240523134327608.JPG
+581 5 (667, 500) https://www.city.nikko.lg.jp/material/recruit/3/581/20240523140931780.JPG
+581 6 (667, 500) https://www.city.nikko.lg.jp/material/recruit/3/581/20240523141245240.JPG
+581 7 (667, 500) https://www.city.nikko.lg.jp/material/recruit/3/581/20240523141344533.JPG
+581 8 (667, 500) https://www.city.nikko.lg.jp/material/recruit/3/581/20240523141704948.JPG
