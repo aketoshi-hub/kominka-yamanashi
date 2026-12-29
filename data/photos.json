@@ -34438,13 +34438,6 @@
      "h": 449
     },
     {
-     "file": "photos/kagoshima-izumi-126/06.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 902,
-     "h": 579
-    },
-    {
      "file": "photos/kagoshima-izumi-126/07.jpg",
      "caption": "",
      "plan": false,
@@ -34487,11 +34480,11 @@
      "h": 450
     },
     {
-     "file": "photos/kagoshima-izumi-126/51.jpg",
-     "caption": "間取り図（元の掲載のPDF）",
+     "file": "photos/kagoshima-izumi-126/06.jpg",
+     "caption": "間取り図（元の掲載）",
      "plan": true,
-     "w": 1241,
-     "h": 1755
+     "w": 902,
+     "h": 579
     }
    ]
   },
@@ -34499,13 +34492,6 @@
    "credit": "写真：出水市空き家バンクの掲載",
    "credit_url": "https://www.city.kagoshima-izumi.lg.jp/page/page_011105.html",
    "images": [
-    {
-     "file": "photos/kagoshima-izumi-124/01.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 384,
-     "h": 289
-    },
     {
      "file": "photos/kagoshima-izumi-124/02.jpg",
      "caption": "",
@@ -34556,11 +34542,11 @@
      "h": 768
     },
     {
-     "file": "photos/kagoshima-izumi-124/51.jpg",
-     "caption": "間取り図（元の掲載のPDF）",
+     "file": "photos/kagoshima-izumi-124/01.jpg",
+     "caption": "間取り図（元の掲載）",
      "plan": true,
-     "w": 1400,
-     "h": 1979
+     "w": 384,
+     "h": 289
     }
    ]
   },
@@ -34568,13 +34554,6 @@
    "credit": "写真：出水市空き家バンクの掲載",
    "credit_url": "https://www.city.kagoshima-izumi.lg.jp/page/page_011104.html",
    "images": [
-    {
-     "file": "photos/kagoshima-izumi-123/01.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 663,
-     "h": 467
-    },
     {
      "file": "photos/kagoshima-izumi-123/02.jpg",
      "caption": "",
@@ -34639,11 +34618,11 @@
      "h": 449
     },
     {
-     "file": "photos/kagoshima-izumi-123/51.jpg",
-     "caption": "間取り図（元の掲載のPDF）",
+     "file": "photos/kagoshima-izumi-123/01.jpg",
+     "caption": "間取り図（元の掲載）",
      "plan": true,
-     "w": 1241,
-     "h": 1755
+     "w": 663,
+     "h": 467
     }
    ]
   },
@@ -34688,17 +34667,10 @@
     },
     {
      "file": "photos/kagoshima-izumi-092/06.jpg",
-     "caption": "",
+     "caption": "間取り図（元の掲載）",
      "plan": true,
      "w": 883,
      "h": 565
-    },
-    {
-     "file": "photos/kagoshima-izumi-092/51.jpg",
-     "caption": "間取り図（元の掲載のPDF）",
-     "plan": true,
-     "w": 1241,
-     "h": 1755
     }
    ]
   },
@@ -34706,13 +34678,6 @@
    "credit": "写真：南大隅町空き家バンクの掲載",
    "credit_url": "https://www.town.minamiosumi.lg.jp/kikaku/kurashi/sumai/akiya/documents/akiya277.pdf",
    "images": [
-    {
-     "file": "photos/kagoshima-minamiosumi-277/01.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 949,
-     "h": 549
-    },
     {
      "file": "photos/kagoshima-minamiosumi-277/02.jpg",
      "caption": "",
@@ -34733,13 +34698,6 @@
      "plan": false,
      "w": 878,
      "h": 714
-    },
-    {
-     "file": "photos/kagoshima-minamiosumi-277/05.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 852,
-     "h": 623
     },
     {
      "file": "photos/kagoshima-minamiosumi-277/06.jpg",
@@ -34805,11 +34763,11 @@
      "h": 720
     },
     {
-     "file": "photos/kagoshima-minamiosumi-277/51.jpg",
-     "caption": "間取り図（元の掲載のPDF）",
+     "file": "photos/kagoshima-minamiosumi-277/05.jpg",
+     "caption": "間取り図（元の掲載）",
      "plan": true,
-     "w": 1241,
-     "h": 1754
+     "w": 852,
+     "h": 623
     }
    ]
   },

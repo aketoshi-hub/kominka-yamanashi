@@ -137,11 +137,11 @@ def main():
         if q["src"] == "kg_izumi":
             url = f"https://www.city.kagoshima-izumi.lg.jp/page/{q['page']}.html"
             check(q, pdf_text("izumi", q["pdf"]))
-            ps = {"pdf": q["pdf"], "pdf_min": [200, 150], "plan_pages": [q["pdf"]], "plan_page_nums": [0]}
+            ps = {"pdf": q["pdf"], "pdf_min": [200, 150]}
         elif q["src"] == "kg_mosumi":
             url = "https://www.town.minamiosumi.lg.jp/kikaku/kurashi/sumai/akiya/documents/" + q["key"]
             check(q, pdf_text("mosumi", url))
-            ps = {"pdf": url, "pdf_min": [200, 150], "plan_pages": [url], "plan_page_nums": [1]}
+            ps = {"pdf": url, "pdf_min": [200, 150]}
         else:
             r = next(x for x in bank(q["src"]) if re.search(r"/" + re.escape(q["key"]) + r"(\?|$)", x["url"]))
             url = r["url"]

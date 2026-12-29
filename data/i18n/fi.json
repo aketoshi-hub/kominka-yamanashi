@@ -340,7 +340,14 @@
   "杵築市": "Kitsuki",
   "国東市": "Kunisaki",
   "国富町": "Kunitomi",
-  "川南町": "Kawaminami"
+  "川南町": "Kawaminami",
+  "鹿児島県": "Kagoshima",
+  "栃木県": "Tochigi",
+  "出水市": "Izumi",
+  "南大隅町": "Minamiosumi",
+  "鹿沼市": "Kanuma",
+  "矢板市": "Yaita",
+  "日光市": "Nikko"
  },
  "props": {
   "hokuto-sudama-anadaira": {
@@ -8328,6 +8335,204 @@
    "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
    "office": "Ilmoituksen yhteystaho (vain japaniksi)",
    "access": "1,1 km Toriyaman ala-asteelle, 2,9 km Kokkobarun yläasteelle"
+  },
+  "kagoshima-izumi-126": {
+   "place": "Noda-cho Kamimyo",
+   "title": "Vuoden 1930 yksikerroksinen talo peltoineen 1 800 000 jenillä",
+   "price": "1 800 000 jeniä (pelto mukana, hinnasta voi neuvotella)",
+   "built": "1930",
+   "eye": "Vuonna 1930 rakennettu yksikerroksinen talo myydään peltoineen 1 800 000 jenillä, ja hinnasta voi neuvotella. Keittiö ja tatamihuoneet ovat selkeässä ruudukossa, ja mukaan tulevat varasto ja kasvimaa.",
+   "features": [
+    "Yksikerroksinen talo vuodelta 1930",
+    "1 800 000 jeniä peltoineen",
+    "Varasto ja kasvimaa"
+   ],
+   "setting_note": "Noda-cho Kamimyo, Izumi. Kylä kukkuloilla",
+   "cond_note": "Pieniä korjauksia tarvitaan (ilmoituksen mukaan).",
+   "utilities": "Kunnallinen vesi, saostussäiliö, länsimainen WC, kerosiinikylpy, propaani",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "Ei mainittu asiakirjassa"
+  },
+  "kagoshima-izumi-124": {
+   "place": "Shimochishiki-cho",
+   "title": "Vuoden 1929 yksikerroksinen talo vuokralle 37 000 jenillä kuussa",
+   "price": "37 000 jeniä / kk (vuokra, sis. hoitomaksu 2 000 jeniä)",
+   "built": "1929",
+   "eye": "Pieni yksikerroksinen talo vuodelta 1929 vuokrattavana 37 000 jenillä kuussa. Talo on vain 52 m², mutta tontti on laaja 1 363 m². WC on vesivessa.",
+   "features": [
+    "Yksikerroksinen talo vuodelta 1929",
+    "37 000 jeniä kuussa",
+    "1 363 m² tontti"
+   ],
+   "setting_note": "Shimochishiki-cho, Izumi. Asuinalue lähellä keskustaa",
+   "cond_note": "Pieniä korjauksia tarvitaan (ilmoituksen mukaan).",
+   "utilities": "Kunnallinen vesi, saostussäiliö ja vesivessa, propaani",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "Ei mainittu asiakirjassa"
+  },
+  "kagoshima-izumi-123": {
+   "place": "Kamisabafuchi",
+   "title": "Kaksikerroksinen talo vuodelta 1945 peltoineen ja metsineen 700 000 jenillä",
+   "price": "700 000 jeniä",
+   "built": "1945",
+   "eye": "Kaksikerroksinen talo vuodelta 1945 hintaan 700 000 jeniä. Tontti on 4 016 m², josta 2 505 m² peltoa ja 596 m² metsää. Talon takana on noin 5 metrin jyrkänne, ja remontista tulee iso.",
+   "features": [
+    "Kaksikerroksinen talo vuodelta 1945",
+    "700 000 jeniä",
+    "4 016 m² peltoineen ja metsineen"
+   ],
+   "setting_note": "Kamisabafuchi, Izumi. Peltojen ja metsän ympäröimä talo",
+   "cond_note": "Suuri remontti tarvitaan (ilmoituksen mukaan).",
+   "utilities": "Kunnallinen vesi ja viemäri, japanilainen WC, kerosiinikylpy, propaani",
+   "hazard": "Talon takana on noin 5 metrin jyrkänne (ilmoituksen mukaan). Tarkista myös vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "Ei mainittu asiakirjassa"
+  },
+  "kagoshima-izumi-092": {
+   "place": "Noda-cho Kamimyo",
+   "title": "Vuoden 1950 yksikerroksinen talo 1 200 m² tontilla 4 000 000 jenillä",
+   "price": "4 000 000 jeniä",
+   "built": "1950",
+   "eye": "Yksikerroksinen talo vuodelta 1950, jossa tatamihuoneet avautuvat toisiinsa. Tontti on 1 200 m², ja siinä on kasvimaa ja vaja. Vesikalusteet ovat vesivessaa myöten kunnossa; iso työ on lattioissa ja sisustuksessa.",
+   "features": [
+    "Yksikerroksinen talo vuodelta 1950",
+    "1 200 m² tontti",
+    "Toisiinsa avautuvat tatamihuoneet"
+   ],
+   "setting_note": "Noda-cho Kamimyo, Izumi",
+   "cond_note": "Suuri remontti tarvitaan (ilmoituksen mukaan).",
+   "utilities": "Kunnallinen vesi, saostussäiliö ja vesivessa, kaasukylpy, propaani",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "Ei mainittu asiakirjassa"
+  },
+  "kagoshima-minamiosumi-277": {
+   "place": "Sata Izashiki",
+   "title": "Vuoden 1929 yksikerroksinen talo Satassa, ostettavana tai vuokrattavana",
+   "price": "2 000 000 jeniä tai 30 000 jeniä / kk vuokralla",
+   "built": "1929",
+   "eye": "Yksikerroksinen talo vuodelta 1929 Satan kylässä, Japanin pääsaarten eteläisimmässä kärjessä. Huoneita on kuusi, ja tavarat on tyhjennetty. Talon voi ostaa 2 000 000 jenillä tai vuokrata 30 000 jenillä kuussa.",
+   "features": [
+    "Yksikerroksinen talo vuodelta 1929",
+    "Kuusi huonetta",
+    "Osta tai vuokraa"
+   ],
+   "setting_note": "Sata Izashiki, Minamiosumi. Kylä pääsaarten eteläkärjessä",
+   "cond_note": "Tavarat tyhjennetty. Tarkista kunto näytössä (ilmoituksen mukaan).",
+   "utilities": "Vesivessa",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "Ei mainittu asiakirjassa"
+  },
+  "tochigi-kanuma-092053028": {
+   "place": "Fukatsu",
+   "title": "144 vuotta vanha maatalo hevostalleineen 22 260 000 jenillä",
+   "price": "22 260 000 jeniä",
+   "built": "1882",
+   "eye": "Meiji-kauden maatalo, 144 vuotta vanha. Suuri savilattiainen doma, eteisen doma ja hevostalli ovat jäljellä, ja olohuoneessa on lautalattia. Tekniikka on asennettava uudelleen sähköstä alkaen, mutta tällaista runkoa ei enää rakenneta uutena.",
+   "features": [
+    "144 vuotta vanha maatalo",
+    "Doma ja hevostalli jäljellä",
+    "2 452 m² tontti"
+   ],
+   "setting_note": "Fukatsu, Kanuma. Maatalo 2 452 m² tontilla",
+   "cond_note": "Ilmoituksen mukaan sähköä, vettä ja WC:tä ei ole. Tekniikka on asennettava uudelleen.",
+   "utilities": "Saostussäiliö, kylpy. Sähkö, kaasu, vesi ja WC ilmoitettu puuttuviksi",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "Noin 0,4 km alakouluun, noin 4,4 km asemalle (ilmoituksen mukaan)"
+  },
+  "tochigi-yaita-0921180004": {
+   "place": "Higashiizumi",
+   "title": "100 vuotta vanha talo, yli kuusi huonetta, 7 000 000 jenillä",
+   "price": "7 000 000 jeniä",
+   "built": "1926",
+   "eye": "100 vuotta sitten rakennettu talo, jossa on enemmän huoneita kuin 6LDK. WC on länsimainen vesivessa, ja alakoulu ja sairaala ovat kävelymatkan päässä. Tilaa riittää perheelle.",
+   "features": [
+    "100 vuotta vanha talo",
+    "Yli kuusi huonetta",
+    "Vesivessa"
+   ],
+   "setting_note": "Higashiizumi, Yaita. Lähellä sairaalaa ja alakoulua",
+   "cond_note": "Ilmoituksessa ei mainita korjauksia. Tarkista näytössä.",
+   "utilities": "Sähkö, vesi, saostussäiliö, länsimainen WC, kylpy",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "Noin 0,5 km alakouluun, noin 0,4 km sairaalaan (ilmoituksen mukaan)"
+  },
+  "tochigi-kanuma-092053148": {
+   "place": "Sanko-cho",
+   "title": "81 vuotta vanha talo 400 m asemalta 3 000 000 jenillä",
+   "price": "3 000 000 jeniä",
+   "built": "1945",
+   "eye": "81 vuotta vanha talo kaupungissa, 400 metrin päässä asemalta, hintaan 3 000 000 jeniä. Kaupat ja sairaala ovat lähellä, joten autoa ei tarvita. Pysäköintipaikkaa ei ole.",
+   "features": [
+    "81 vuotta vanha talo",
+    "400 m asemalle",
+    "3 000 000 jeniä"
+   ],
+   "setting_note": "Sanko-cho, Kanuma. Kaupungissa kävelymatkan päässä asemalta",
+   "cond_note": "Ilmoituksessa ei mainita korjauksia. Tarkista näytössä.",
+   "utilities": "Sähkö, kunnallinen vesi, viemäri, japanilainen WC, propaani, kylpy",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "Noin 0,4 km asemalle, noin 0,5 km supermarketiin (ilmoituksen mukaan)"
+  },
+  "tochigi-kanuma-092053084": {
+   "place": "Fudokoro-honcho",
+   "title": "76 vuotta vanha talo Kanuman vanhassa kaupungissa 5 400 000 jenillä",
+   "price": "5 400 000 jeniä",
+   "built": "1950",
+   "eye": "76 vuotta vanha talo Kanuman vanhassa kaupungissa, lähikauppa-alueella. Paikka sopii myös liikkeelle, ja asemalle on 700 metriä. Tekniikka kannattaa suunnitella asennettavaksi uudelleen.",
+   "features": [
+    "76 vuotta vanha talo",
+    "Lähikauppa-alue",
+    "700 m asemalle"
+   ],
+   "setting_note": "Fudokoro-honcho, Kanuma. Vanhan kaupungin liikealue",
+   "cond_note": "Tekniikka ilmoitettu puuttuvaksi. Tarkista näytössä.",
+   "utilities": "Sähkö, kaasu, vesi ja viemäri kaikki ilmoitettu puuttuviksi",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "Noin 0,7 km asemalle, noin 0,1 km bussipysäkille (ilmoituksen mukaan)"
+  },
+  "tochigi-nikko-174": {
+   "place": "Takigahara",
+   "title": "Suuri yksikerroksinen talo vuodelta 1910 ja kura-varasto 8 500 000 jenillä",
+   "price": "8 500 000 jeniä",
+   "built": "1910",
+   "eye": "Suuri yksikerroksinen talo vuodelta 1910, jossa on kura-varasto ja vaja. Se on hiljaisessa paikassa syvällä vuorilla, juuri sopiva kakkoskodiksi tai harrastusten tukikohdaksi. WC on vesivessa.",
+   "features": [
+    "Suuri yksikerroksinen talo vuodelta 1910",
+    "Kura ja varasto",
+    "Hiljainen vuoristopaikka"
+   ],
+   "setting_note": "Takigahara, Nikko. Syvällä Okorogawan kukkuloilla",
+   "cond_note": "Jonkin verran korjauksia, asukkaan kustannuksella (ilmoituksen mukaan).",
+   "utilities": "Pienvesilaitos, saostussäiliö ja vesivessa, kerosiinikylpy, propaani",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "18 km Imaichin asemalle, 6,8 km Okorogawan aluekeskukseen (ilmoituksen mukaan)"
+  },
+  "tochigi-nikko-123": {
+   "place": "Nagahata",
+   "title": "Vuoden 1897 yksikerroksinen talo irori-tulisijalla vuokralle 70 000 jenillä kuussa",
+   "price": "70 000 jeniä / kk (vuokra)",
+   "built": "1897",
+   "eye": "Yksikerroksinen talo vuodelta 1897 vuokrattavana 70 000 jenillä kuussa. Lautalattiaisia huoneita on viisi, yhdessä irori-tulisija, ja tatamihuoneita viisi. Omistaja maksaa korjaukset, joten vanhan talon elämään pääsee heti.",
+   "features": [
+    "Yksikerroksinen talo vuodelta 1897",
+    "Lautalattiahuone irorilla",
+    "Omistaja maksaa korjaukset"
+   ],
+   "setting_note": "Nagahata, Nikko. Maaseutua Imaichin lähellä",
+   "cond_note": "Jonkin verran korjauksia, omistajan kustannuksella (ilmoituksen mukaan).",
+   "utilities": "Kaivovesi, länsimainen vesivessa, kerosiinikylpy, propaani",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "5,8 km Shimotsuke-Osawan asemalle, 1,3 km Inokuran alakouluun (ilmoituksen mukaan)"
   }
  }
 }

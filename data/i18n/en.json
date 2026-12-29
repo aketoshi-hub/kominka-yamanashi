@@ -340,7 +340,14 @@
   "杵築市": "Kitsuki City",
   "国東市": "Kunisaki City",
   "国富町": "Kunitomi Town",
-  "川南町": "Kawaminami Town"
+  "川南町": "Kawaminami Town",
+  "鹿児島県": "Kagoshima",
+  "栃木県": "Tochigi",
+  "出水市": "Izumi City",
+  "南大隅町": "Minamiosumi Town",
+  "鹿沼市": "Kanuma City",
+  "矢板市": "Yaita City",
+  "日光市": "Nikko City"
  },
  "props": {
   "hokuto-sudama-anadaira": {
@@ -8328,6 +8335,204 @@
    "hazard": "Not stated in the document. Check the hazard map.",
    "office": "Listing office (Japanese only)",
    "access": "1.1 km to Toriyama Elementary School, 2.9 km to Kokkobaru Junior High School"
+  },
+  "kagoshima-izumi-126": {
+   "place": "Noda-cho Kamimyo",
+   "title": "A 1930 single-storey house with farmland for 1.8 million yen",
+   "price": "¥1,800,000 (farmland included, price negotiable)",
+   "built": "1930",
+   "eye": "A single-storey house built in 1930, sold with farmland for 1.8 million yen, and the price is open to negotiation. The kitchen and tatami rooms sit in a plain grid, and a storehouse and vegetable plot come with it.",
+   "features": [
+    "Single-storey house from 1930",
+    "1.8 million yen with farmland",
+    "Storehouse and vegetable plot"
+   ],
+   "setting_note": "Noda-cho Kamimyo, Izumi. A village in the hills",
+   "cond_note": "Small repairs needed (per the listing).",
+   "utilities": "Town water, septic tank, Western-style toilet, kerosene bath, propane gas",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Not stated in the document"
+  },
+  "kagoshima-izumi-124": {
+   "place": "Shimochishiki-cho",
+   "title": "A 1929 single-storey house for rent at 37,000 yen a month",
+   "price": "¥37,000 / month (rent, incl. ¥2,000 service fee)",
+   "built": "1929",
+   "eye": "A small single-storey house from 1929 for rent at 37,000 yen a month. The house is a compact 52 m², but the plot is a wide 1,363 m². The toilet is flushing.",
+   "features": [
+    "Single-storey house from 1929",
+    "37,000 yen a month",
+    "1,363 m² plot"
+   ],
+   "setting_note": "Shimochishiki-cho, Izumi. A residential area near the town centre",
+   "cond_note": "Small repairs needed (per the listing).",
+   "utilities": "Town water, septic tank with flush toilet, propane gas",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Not stated in the document"
+  },
+  "kagoshima-izumi-123": {
+   "place": "Kamisabafuchi",
+   "title": "A two-storey house from 1945 with farmland and woods for 700,000 yen",
+   "price": "¥700,000",
+   "built": "1945",
+   "eye": "A two-storey house from 1945 for 700,000 yen. The plot is 4,016 m², of which 2,505 m² is farmland and 596 m² woodland. There is a cliff about 5 m high behind the house, and the renovation will be a big one.",
+   "features": [
+    "Two-storey house from 1945",
+    "700,000 yen",
+    "4,016 m² with farmland and woods"
+   ],
+   "setting_note": "Kamisabafuchi, Izumi. A house surrounded by fields and woods",
+   "cond_note": "Major renovation needed (per the listing).",
+   "utilities": "Town water and sewer, Japanese-style toilet, kerosene bath, propane gas",
+   "hazard": "There is a cliff about 5 m high behind the house (per the listing). Check the hazard map too.",
+   "office": "Listing office (Japanese only)",
+   "access": "Not stated in the document"
+  },
+  "kagoshima-izumi-092": {
+   "place": "Noda-cho Kamimyo",
+   "title": "A 1950 single-storey house on a 1,200 m² plot for 4 million yen",
+   "price": "¥4,000,000",
+   "built": "1950",
+   "eye": "A single-storey house from 1950 with tatami rooms opening into one another. The plot is 1,200 m², with a field and a shed. The plumbing is flushing; the big work is floors and interiors.",
+   "features": [
+    "Single-storey house from 1950",
+    "1,200 m² plot",
+    "Connected tatami rooms"
+   ],
+   "setting_note": "Noda-cho Kamimyo, Izumi",
+   "cond_note": "Major renovation needed (per the listing).",
+   "utilities": "Town water, septic tank with flush toilet, gas bath, propane gas",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Not stated in the document"
+  },
+  "kagoshima-minamiosumi-277": {
+   "place": "Sata Izashiki",
+   "title": "A 1929 single-storey house in Sata, to buy or to rent",
+   "price": "¥2,000,000, or ¥30,000 / month to rent",
+   "built": "1929",
+   "eye": "A single-storey house from 1929 in a village of Sata, the southern tip of mainland Japan. It has six rooms and has been cleared of belongings. You can buy it for 2 million yen or rent it for 30,000 yen a month.",
+   "features": [
+    "Single-storey house from 1929",
+    "Six rooms",
+    "Buy or rent"
+   ],
+   "setting_note": "Sata Izashiki, Minamiosumi. A village at the southern tip of mainland Japan",
+   "cond_note": "Cleared of belongings. Check the condition at a viewing (per the listing).",
+   "utilities": "Flush toilet",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Not stated in the document"
+  },
+  "tochigi-kanuma-092053028": {
+   "place": "Fukatsu",
+   "title": "A 144-year-old farmhouse with a horse stable for 22.26 million yen",
+   "price": "¥22,260,000",
+   "built": "1882",
+   "eye": "A Meiji-era farmhouse, 144 years old. The large earthen-floored doma, entrance doma and horse stable remain, and the living room is boarded. The services must be put in again from the electricity up, but a frame like this is no longer built new.",
+   "features": [
+    "144-year-old farmhouse",
+    "Doma and horse stable remain",
+    "2,452 m² plot"
+   ],
+   "setting_note": "Fukatsu, Kanuma. A farmhouse on a 2,452 m² plot",
+   "cond_note": "The listing says there is no electricity, water or toilet. Services must be put in again to live here.",
+   "utilities": "Septic tank, bath. Electricity, gas, water and toilet listed as none",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "About 0.4 km to the elementary school, about 4.4 km to the station (per the listing)"
+  },
+  "tochigi-yaita-0921180004": {
+   "place": "Higashiizumi",
+   "title": "A 100-year-old house with more than six rooms for 7 million yen",
+   "price": "¥7,000,000",
+   "built": "1926",
+   "eye": "A house built 100 years ago, with more rooms than a 6LDK. The toilet is a Western-style flushing one, and the elementary school and hospital are within walking distance. The space suits a family.",
+   "features": [
+    "100-year-old house",
+    "More than six rooms",
+    "Flush toilet"
+   ],
+   "setting_note": "Higashiizumi, Yaita. Close to a hospital and an elementary school",
+   "cond_note": "No repairs noted in the listing. Check at a viewing.",
+   "utilities": "Electricity, water, septic tank, Western-style toilet, bath",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "About 0.5 km to the elementary school, about 0.4 km to the hospital (per the listing)"
+  },
+  "tochigi-kanuma-092053148": {
+   "place": "Sanko-cho",
+   "title": "An 81-year-old town house 400 m from the station for 3 million yen",
+   "price": "¥3,000,000",
+   "built": "1945",
+   "eye": "An 81-year-old house in town, 400 m from the station, for 3 million yen. Shops and the hospital are close, so you can live without a car. There is no parking.",
+   "features": [
+    "81-year-old house",
+    "400 m to the station",
+    "3 million yen"
+   ],
+   "setting_note": "Sanko-cho, Kanuma. In town, walking distance to the station",
+   "cond_note": "No repairs noted in the listing. Check at a viewing.",
+   "utilities": "Electricity, public water, sewer, Japanese-style toilet, propane gas, bath",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "About 0.4 km to the station, about 0.5 km to a supermarket (per the listing)"
+  },
+  "tochigi-kanuma-092053084": {
+   "place": "Fudokoro-honcho",
+   "title": "A 76-year-old house in Kanuma's old town for 5.4 million yen",
+   "price": "¥5,400,000",
+   "built": "1950",
+   "eye": "A 76-year-old house in Kanuma's old town, in a neighbourhood commercial zone. You could open a shop here, and the station is 700 m away. Plan on putting in new services.",
+   "features": [
+    "76-year-old house",
+    "Neighbourhood commercial zone",
+    "700 m to the station"
+   ],
+   "setting_note": "Fudokoro-honcho, Kanuma. The commercial district of the old town",
+   "cond_note": "Services listed as none. Check at a viewing.",
+   "utilities": "Electricity, gas, water and sewer all listed as none",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "About 0.7 km to the station, about 0.1 km to a bus stop (per the listing)"
+  },
+  "tochigi-nikko-174": {
+   "place": "Takigahara",
+   "title": "A large 1910 single-storey house with a kura for 8.5 million yen",
+   "price": "¥8,500,000",
+   "built": "1910",
+   "eye": "A large single-storey house from 1910, with a kura storehouse and a shed. It is in a quiet spot deep in the mountains, just right for a second home or a base for hobbies. The toilet is flushing.",
+   "features": [
+    "Large single-storey house from 1910",
+    "Kura and storehouse",
+    "Quiet mountain spot"
+   ],
+   "setting_note": "Takigahara, Nikko. Deep in the Okorogawa hills",
+   "cond_note": "Some repairs needed, at the tenant's or buyer's cost (per the listing).",
+   "utilities": "Small-scale water supply, septic tank with flush toilet, kerosene bath, propane gas",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "18 km to Imaichi Station, 6.8 km to the Okorogawa community centre (per the listing)"
+  },
+  "tochigi-nikko-123": {
+   "place": "Nagahata",
+   "title": "An 1897 single-storey house with an irori room for rent at 70,000 yen a month",
+   "price": "¥70,000 / month (rent)",
+   "built": "1897",
+   "eye": "A single-storey house from 1897 for rent at 70,000 yen a month. There are five boarded rooms, one with an irori hearth, and five tatami rooms. The owner pays for repairs, so you can move straight into old-house life.",
+   "features": [
+    "Single-storey house from 1897",
+    "Boarded room with an irori",
+    "Repairs paid by the owner"
+   ],
+   "setting_note": "Nagahata, Nikko. Countryside near Imaichi",
+   "cond_note": "Some repairs needed, paid by the owner (per the listing).",
+   "utilities": "Well water, Western-style flush toilet, kerosene bath, propane gas",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "5.8 km to Shimotsuke-Osawa Station, 1.3 km to Inokura Elementary School (per the listing)"
   }
  }
 }
