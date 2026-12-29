@@ -1,0 +1,9 @@
+646 0 (500, 500) https://www.city.nikko.lg.jp/theme/base/img_top/chatbot.png
+646 1 (26, 26) https://www.city.nikko.lg.jp/theme/base/img_top/chatbot_close.png
+646 2 (1000, 170) https://www.city.nikko.lg.jp/theme/base/img_sub/vacant_house/akiya_title.png
+646 3 (750, 394) https://www.city.nikko.lg.jp/material/recruit/3/646/20261125121436082.JPG
+646 4 (653, 500) https://www.city.nikko.lg.jp/material/recruit/3/646/20261125121712649.jpeg
+646 5 (750, 500) https://www.city.nikko.lg.jp/material/recruit/3/646/20261125122006382.JPG
+646 6 (750, 500) https://www.city.nikko.lg.jp/material/recruit/3/646/20261125122526823.JPG
+646 7 (750, 500) https://www.city.nikko.lg.jp/material/recruit/3/646/20261125122933841.JPG
+646 8 (750, 500) https://www.city.nikko.lg.jp/material/recruit/3/646/20261125122616944.JPG
