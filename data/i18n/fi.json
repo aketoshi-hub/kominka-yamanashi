@@ -347,7 +347,14 @@
   "南大隅町": "Minamiosumi",
   "鹿沼市": "Kanuma",
   "矢板市": "Yaita",
-  "日光市": "Nikko"
+  "日光市": "Nikko",
+  "茨城県": "Ibaraki",
+  "福島県": "Fukushima",
+  "常陸太田市": "Hitachiota",
+  "北茨城市": "Kitaibaraki",
+  "桜川市": "Sakuragawa",
+  "八千代町": "Yachiyo",
+  "会津坂下町": "Aizubange"
  },
  "props": {
   "hokuto-sudama-anadaira": {
@@ -8556,6 +8563,168 @@
    "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
    "office": "Ilmoituksen yhteystaho (vain japaniksi)",
    "access": "5,8 km Shimotsuke-Osawan asemalle, 1,3 km Inokuran alakouluun (ilmoituksen mukaan)"
+  },
+  "ibaraki-hitachiota-278": {
+   "place": "Nakazome-cho",
+   "title": "Kaksikerroksinen talo vuodelta 1941, kahdeksan huonetta, 1 300 000 jenillä",
+   "price": "1 300 000 jeniä",
+   "built": "1941",
+   "eye": "Kaksikerroksinen talo vuodelta 1941, jossa on paljon huoneita: kahdeksan sekä keittiö. Toisiinsa avautuvissa tatamihuoneissa ovat yhä nageshi-listat ja veistetyt ranma-ylikappaleet. 1 300 000 jeniä, korjaukset omalla kustannuksella.",
+   "features": [
+    "Kaksikerroksinen talo vuodelta 1941",
+    "Kahdeksan huonetta ja keittiö",
+    "1 300 000 jeniä"
+   ],
+   "setting_note": "Nakazome-cho, Hitachiota. Entisen Suifun kylän kukkuloilla",
+   "cond_note": "Korjauksia tarvitaan, ostajan kustannuksella (ilmoituksen mukaan).",
+   "utilities": "Sähkö, kunnallinen vesi, propaani, kylpy ja WC",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "0,6 km Suifun palvelupisteeseen, 1,1 km ala- ja yläkouluun, 100 m bussipysäkille (ilmoituksen mukaan)"
+  },
+  "ibaraki-hitachiota-257": {
+   "place": "Kamigawai-cho",
+   "title": "Yksikerroksinen talo vuodelta 1948, 10 minuuttia asemalta, 3 700 000 jenillä",
+   "price": "3 700 000 jeniä",
+   "built": "1948",
+   "eye": "Tiilikattoinen yksikerroksinen talo vuodelta 1948. Tatamihuoneet ovat rivissä, ja keittiön ja olohuoneen kanssa niistä tulee 6DK. Pihaa ja pysäköintiä on, ja asemalle kävelee 10 minuuttia.",
+   "features": [
+    "Yksikerroksinen talo vuodelta 1948",
+    "6DK",
+    "10 minuutin kävely Kawain asemalle"
+   ],
+   "setting_note": "Kamigawai-cho, Hitachiota. Peltoja kävelymatkan päässä asemalta",
+   "cond_note": "Korjauksia tarvitaan, ostajan kustannuksella (ilmoituksen mukaan).",
+   "utilities": "Sähkö, kunnallinen vesi, propaani, kylpy ja WC",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "10 minuutin kävely Kawain asemalle, 0,7 km päiväkotiin (ilmoituksen mukaan)"
+  },
+  "ibaraki-hitachiota-174": {
+   "place": "Higashi-nicho",
+   "title": "Vuoden 1918 yksikerroksinen talo vuokralle 45 000 jenillä kuussa",
+   "price": "45 000 jeniä / kk (vuokra)",
+   "built": "1918",
+   "eye": "Yksikerroksinen talo vuodelta 1918 vuokrattavana 45 000 jenillä kuussa. Toisiinsa avautuvat tatamihuoneet tokonoma-syvennyksineen, lautalattiahuone ja savilattiainen keittiö. Vanhan ostoskadun varrella, kävelymatkan päässä asemalta ja kaupungintalolta.",
+   "features": [
+    "Yksikerroksinen talo vuodelta 1918",
+    "45 000 jeniä kuussa",
+    "Ei korjauskuluja vuokralaiselle"
+   ],
+   "setting_note": "Higashi-nicho, Hitachiota. Vanha ostoskatu retrorakennuksineen",
+   "cond_note": "Korjauksia tarvitaan, ei kuluja vuokralaiselle (ilmoituksen mukaan).",
+   "utilities": "Sähkö, kunnallinen vesi, viemäri, propaani, kylpy ja WC",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "17 minuutin kävely Hitachi-Otan asemalle, 0,8 km kaupungintalolle (ilmoituksen mukaan)"
+  },
+  "ibaraki-sakuragawa-50": {
+   "place": "Makabe-machi Makabe",
+   "title": "Vuoden 1925 liiketalo Makaben suojellussa vanhassa kaupungissa 1 200 000 jenillä",
+   "price": "1 200 000 jeniä",
+   "built": "1925",
+   "eye": "Liike- ja asuintalo vuodelta 1925 Makaben vanhassa kaupunkikuvassa, hintaan 1 200 000 jeniä. Osa rakennuksesta on nimetty perinteiseksi rakennukseksi, joten kunnostukseen saa suojelualueen avustuksia. Myös liikkeen avaamisen avustukset koskevat sitä.",
+   "features": [
+    "Liike ja koti vuodelta 1925",
+    "Perinteisten rakennusten suojelualue",
+    "1 200 000 jeniä"
+   ],
+   "setting_note": "Makabe-machi Makabe, Sakuragawa. Suojelualue, jossa vanhat varastokaupat reunustavat katuja",
+   "cond_note": "Korjauksia tarvitaan, ostajan kustannuksella. Vanha maanjäristysstandardi (ilmoituksen mukaan).",
+   "utilities": "Sähkö, kunnallinen vesi, propaani, kylpy ja WC",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "Ei mainittu asiakirjassa"
+  },
+  "ibaraki-kitaibaraki-118": {
+   "place": "Hanakawa-cho Azukihata",
+   "title": "Vuoden 1949 yksikerroksinen talo kukkuloilla 3 000 000 jenillä",
+   "price": "3 000 000 jeniä",
+   "built": "1949",
+   "eye": "Yksikerroksinen talo vuodelta 1949, valmis muuttaa. Kolme tatamihuonetta rivissä ja pohjoispuolella iso varastohuone. Hiljainen kylä kukkuloilla peltojen ja metsän keskellä.",
+   "features": [
+    "Yksikerroksinen talo vuodelta 1949",
+    "Kolme tatamihuonetta ja iso varasto",
+    "3 000 000 jeniä"
+   ],
+   "setting_note": "Hanakawa-cho Azukihata, Kitaibaraki. Kylä kukkuloilla",
+   "cond_note": "Korjauksia tarvitaan, ostajan kustannuksella. Valmis muuttaa (ilmoituksen mukaan).",
+   "utilities": "Kylpy, WC ja pesuhuone (kysy tekniikan tiedot toimistolta)",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "1,5 km Hanakawan alakouluun, 80 minuutin kävely Isoharan asemalle (ilmoituksen mukaan)"
+  },
+  "ibaraki-yachiyo-24": {
+   "place": "Shiomoto",
+   "title": "Pieni vuoden 1945 yksikerroksinen talo verannalla 3 800 000 jenillä",
+   "price": "3 800 000 jeniä",
+   "built": "1945",
+   "eye": "Pieni yksikerroksinen talo vuodelta 1945, jossa kahden tatamihuoneen edessä on veranta. 42 m² sopii yksin asumiseen tai viikonloppukodiksi. Vesi tulee kaivosta.",
+   "features": [
+    "Yksikerroksinen talo vuodelta 1945",
+    "3DK verannalla",
+    "3 800 000 jeniä"
+   ],
+   "setting_note": "Shiomoto, Yachiyo. Hiljainen ja aurinkoinen maalaiskylä",
+   "cond_note": "Korjauksia tarvitaan, kustannuksista sovitaan (ilmoituksen mukaan). Vanha maanjäristysstandardi",
+   "utilities": "Sähkö, kaivovesi, propaani, kylpy ja WC",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "Ei mainittu asiakirjassa"
+  },
+  "fukushima-aizubange-47": {
+   "place": "Aoki",
+   "title": "Vuonna 1912 rakennettu olkikattoinen talo ja ulkorakennus 3 500 000 jenillä",
+   "price": "3 500 000 jeniä",
+   "built": "1912",
+   "eye": "Vuonna 1912 rakennettu olkikattoinen talo, jota laajennettiin 1974. Ulkoa olkikatto ei näy, mutta runko on Meiji-kauden lopulta. Ulkorakennuksen kanssa 3 500 000 jeniä.",
+   "features": [
+    "Olkikattoinen talo vuodelta 1912",
+    "Ulkorakennus",
+    "3 500 000 jeniä"
+   ],
+   "setting_note": "Aoki, Aizubange. Kylä lähellä Kitakatan tietä",
+   "cond_note": "Vesikalusteet ja lämminvesikattila on korjattava (ilmoituksen mukaan).",
+   "utilities": "Sähkö, kunnallinen vesi, propaani, yksinkertainen (kuoppa-)WC, valokuitu saatavilla",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "Koulukyyti alakouluun (ilmoituksen mukaan)"
+  },
+  "fukushima-aizubange-88": {
+   "place": "Tabanematsu",
+   "title": "Vuoden 1949 kaksikerroksinen talo kura-varastolla ja pellolla 1 500 000 jenillä",
+   "price": "1 500 000 jeniä",
+   "built": "1949",
+   "eye": "Kaksikerroksinen talo vuodelta 1949, jonka vesikalusteet on jo uusittu. Mukana kura-varasto, autotalli ja pelto, hiljaisessa paikassa kukkuloilla. 1 500 000 jeniä, ja asumaan pääsee heti kun huonekalut ovat sisällä.",
+   "features": [
+    "Kaksikerroksinen talo vuodelta 1949",
+    "Kura ja pelto",
+    "Vesikalusteet uusittu"
+   ],
+   "setting_note": "Tabanematsu, Aizubange. Yksinäinen talo kukkuloilla",
+   "cond_note": "Remontoitu; vesikalusteisiin ei tarvita korjauksia (ilmoituksen mukaan).",
+   "utilities": "Sähkö, kaasu, kunnallinen vesi, länsimainen WC (saostussäiliö)",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "5 minuuttia autolla Aizubangen liittymään ja Suhashirin kuumalle lähteelle (ilmoituksen mukaan)"
+  },
+  "fukushima-aizubange-51": {
+   "place": "Oikeda",
+   "title": "Vuoden 1950 yksikerroksinen talo, seitsemän huonetta ja ulkorakennus, 4 000 000 jenillä",
+   "price": "4 000 000 jeniä",
+   "built": "1950",
+   "eye": "Yksikerroksinen talo vuodelta 1950 paanukatolla. Seitsemän huonetta eikä portaita. Ulkorakennuksen ansiosta sopii myös liikkeeksi tai työtilaksi.",
+   "features": [
+    "Yksikerroksinen talo vuodelta 1950",
+    "Seitsemän huonetta ja keittiö",
+    "Ulkorakennus"
+   ],
+   "setting_note": "Oikeda, Aizubange. Helppo yhteys Kitakataan ja Aizuwakamatsuun",
+   "cond_note": "Osa ulkoseinästä ja vedenlämmitin on korjattava. Myyjä tyhjentää tavarat (ilmoituksen mukaan).",
+   "utilities": "Sähkö, kaivovesi, propaani, yksinkertainen vesivessa",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "Lähellä Aga-joen varren tietä (ilmoituksen mukaan)"
   }
  }
 }

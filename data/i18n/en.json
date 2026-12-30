@@ -347,7 +347,14 @@
   "南大隅町": "Minamiosumi Town",
   "鹿沼市": "Kanuma City",
   "矢板市": "Yaita City",
-  "日光市": "Nikko City"
+  "日光市": "Nikko City",
+  "茨城県": "Ibaraki",
+  "福島県": "Fukushima",
+  "常陸太田市": "Hitachiota City",
+  "北茨城市": "Kitaibaraki City",
+  "桜川市": "Sakuragawa City",
+  "八千代町": "Yachiyo Town",
+  "会津坂下町": "Aizubange Town"
  },
  "props": {
   "hokuto-sudama-anadaira": {
@@ -8556,6 +8563,168 @@
    "hazard": "Not stated in the document. Check the hazard map.",
    "office": "Listing office (Japanese only)",
    "access": "5.8 km to Shimotsuke-Osawa Station, 1.3 km to Inokura Elementary School (per the listing)"
+  },
+  "ibaraki-hitachiota-278": {
+   "place": "Nakazome-cho",
+   "title": "A two-storey house from 1941 with eight rooms for 1.3 million yen",
+   "price": "¥1,300,000",
+   "built": "1941",
+   "eye": "A two-storey house from 1941 with many rooms, eight plus a kitchen-dining room. The connected tatami rooms still have their nageshi rails and carved ranma transoms. 1.3 million yen, with repairs at your own cost.",
+   "features": [
+    "Two-storey house from 1941",
+    "Eight rooms plus kitchen",
+    "1.3 million yen"
+   ],
+   "setting_note": "Nakazome-cho, Hitachiota. In the hills of the former Suifu village",
+   "cond_note": "Repairs needed, at the buyer's cost (per the listing).",
+   "utilities": "Electricity, public water, propane gas, bath and toilet",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "0.6 km to the Suifu branch office, 1.1 km to Suifu elementary and junior high schools, 100 m to a bus stop (per the listing)"
+  },
+  "ibaraki-hitachiota-257": {
+   "place": "Kamigawai-cho",
+   "title": "A single-storey house from 1948, 10 minutes' walk from the station, for 3.7 million yen",
+   "price": "¥3,700,000",
+   "built": "1948",
+   "eye": "A tiled-roof single-storey house from 1948. The tatami rooms run in a line, making a 6DK with the kitchen and living room. It has a garden and parking, and the station is a 10-minute walk.",
+   "features": [
+    "Single-storey house from 1948",
+    "6DK",
+    "10 minutes' walk to Kawai Station"
+   ],
+   "setting_note": "Kamigawai-cho, Hitachiota. Farmland within walking distance of the station",
+   "cond_note": "Repairs needed, at the buyer's cost (per the listing).",
+   "utilities": "Electricity, public water, propane gas, bath and toilet",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "10 minutes' walk to Kawai Station on the Suigun Line, 0.7 km to a kindergarten (per the listing)"
+  },
+  "ibaraki-hitachiota-174": {
+   "place": "Higashi-nicho",
+   "title": "A 1918 single-storey house for rent at 45,000 yen a month",
+   "price": "¥45,000 / month (rent)",
+   "built": "1918",
+   "eye": "A single-storey house from 1918 for rent at 45,000 yen a month. Connected tatami rooms with a tokonoma, a boarded room and a kitchen with an earthen floor. It sits in an old shopping street, within walking distance of the station and city hall.",
+   "features": [
+    "Single-storey house from 1918",
+    "45,000 yen a month",
+    "No repair cost for the tenant"
+   ],
+   "setting_note": "Higashi-nicho, Hitachiota. In an old shopping street with retro buildings",
+   "cond_note": "Repairs needed, with no cost to the tenant (per the listing).",
+   "utilities": "Electricity, public water, public sewer, propane gas, bath and toilet",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "17 minutes' walk to Hitachi-Ota Station, 0.8 km to city hall (per the listing)"
+  },
+  "ibaraki-sakuragawa-50": {
+   "place": "Makabe-machi Makabe",
+   "title": "A 1925 shop-house in Makabe's preserved old town for 1.2 million yen",
+   "price": "¥1,200,000",
+   "built": "1925",
+   "eye": "A shop-house from 1925 in Makabe's old townscape, for 1.2 million yen. Part of the building is designated as a traditional structure, so restoration can use the preservation district's subsidies. Subsidies for opening a shop also apply.",
+   "features": [
+    "Shop and home from 1925",
+    "Preservation district for traditional buildings",
+    "1.2 million yen"
+   ],
+   "setting_note": "Makabe-machi Makabe, Sakuragawa. A preservation district lined with old storehouse shops",
+   "cond_note": "Repairs needed, at the buyer's cost. Built to the old earthquake standard (per the listing).",
+   "utilities": "Electricity, public water, propane gas, bath and toilet",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Not stated in the document"
+  },
+  "ibaraki-kitaibaraki-118": {
+   "place": "Hanakawa-cho Azukihata",
+   "title": "A 1949 single-storey house in the hills for 3 million yen",
+   "price": "¥3,000,000",
+   "built": "1949",
+   "eye": "A single-storey house from 1949, ready to move into. Three tatami rooms in a row, with a large storeroom on the north side. A quiet hamlet in the hills, surrounded by fields and woods.",
+   "features": [
+    "Single-storey house from 1949",
+    "Three tatami rooms and a big storeroom",
+    "3 million yen"
+   ],
+   "setting_note": "Hanakawa-cho Azukihata, Kitaibaraki. A hamlet in the hills",
+   "cond_note": "Repairs needed, at the buyer's cost. Ready to move in (per the listing).",
+   "utilities": "Bath, toilet and washroom (ask the office for details of services)",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "1.5 km to Hanakawa Elementary School, 80 minutes' walk to Isohara Station (per the listing)"
+  },
+  "ibaraki-yachiyo-24": {
+   "place": "Shiomoto",
+   "title": "A small 1945 single-storey house with a veranda for 3.8 million yen",
+   "price": "¥3,800,000",
+   "built": "1945",
+   "eye": "A small single-storey house from 1945, with a veranda in front of two tatami rooms. At 42 m² it suits living alone or a weekend house. Water comes from a well.",
+   "features": [
+    "Single-storey house from 1945",
+    "3DK with a veranda",
+    "3.8 million yen"
+   ],
+   "setting_note": "Shiomoto, Yachiyo. A quiet, sunny farming village",
+   "cond_note": "Repairs needed, cost to be discussed (per the listing). Old earthquake standard",
+   "utilities": "Electricity, well water, propane gas, bath and toilet",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Not stated in the document"
+  },
+  "fukushima-aizubange-47": {
+   "place": "Aoki",
+   "title": "A thatched house built in 1912 with an outbuilding for 3.5 million yen",
+   "price": "¥3,500,000",
+   "built": "1912",
+   "eye": "A thatched house built in 1912 and extended in 1974. From outside the thatch is hidden, but the frame dates from the end of the Meiji era. With an outbuilding, 3.5 million yen.",
+   "features": [
+    "Thatched house from 1912",
+    "Outbuilding",
+    "3.5 million yen"
+   ],
+   "setting_note": "Aoki, Aizubange. A hamlet near the road to Kitakata",
+   "cond_note": "Plumbing and boiler need repair (per the listing).",
+   "utilities": "Electricity, town water, propane gas, simple (pit) toilet, fibre internet available",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "School bus to the elementary school (per the listing)"
+  },
+  "fukushima-aizubange-88": {
+   "place": "Tabanematsu",
+   "title": "A 1949 two-storey house with a kura and a field for 1.5 million yen",
+   "price": "¥1,500,000",
+   "built": "1949",
+   "eye": "A two-storey house from 1949 whose plumbing has already been redone. A kura storehouse, a garage and a field come with it, in a quiet spot in the hills. 1.5 million yen, and you can live there as soon as the furniture is in.",
+   "features": [
+    "Two-storey house from 1949",
+    "Kura and field",
+    "Plumbing already redone"
+   ],
+   "setting_note": "Tabanematsu, Aizubange. A house alone in the hills",
+   "cond_note": "Renovated; no plumbing repairs needed (per the listing).",
+   "utilities": "Electricity, gas, town water, Western-style toilet (septic tank)",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "5 minutes by car to Aizubange IC and to Suhashiri hot spring (per the listing)"
+  },
+  "fukushima-aizubange-51": {
+   "place": "Oikeda",
+   "title": "A 1950 single-storey house with seven rooms and an outbuilding for 4 million yen",
+   "price": "¥4,000,000",
+   "built": "1950",
+   "eye": "A single-storey house from 1950 with a shingle roof. Seven rooms and no stairs. The outbuilding makes it usable as a shop or workplace too.",
+   "features": [
+    "Single-storey house from 1950",
+    "Seven rooms plus kitchen",
+    "Outbuilding"
+   ],
+   "setting_note": "Oikeda, Aizubange. Easy access to Kitakata and Aizuwakamatsu",
+   "cond_note": "Part of the outer wall and the water heater need repair. The seller will clear the belongings (per the listing).",
+   "utilities": "Electricity, well water, propane gas, simple flush toilet",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Close to the town road along the Aga River (per the listing)"
   }
  }
 }
