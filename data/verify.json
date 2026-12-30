@@ -5810,5 +5810,122 @@
    "place": true
   },
   "status": "ok"
+ },
+ "ibaraki-hitachiota-278": {
+  "url": "https://iju-ibaraki.jp/residence/akiya/34282.html",
+  "checked": "2026-12-30 14:00",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "ibaraki-hitachiota-257": {
+  "url": "https://iju-ibaraki.jp/residence/akiya/30518.html",
+  "checked": "2026-12-30 14:00",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "ibaraki-hitachiota-174": {
+  "url": "https://iju-ibaraki.jp/residence/akiya/15749.html",
+  "checked": "2026-12-30 14:00",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "ibaraki-sakuragawa-50": {
+  "url": "https://iju-ibaraki.jp/residence/akiya/32057.html",
+  "checked": "2026-12-30 14:00",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "ibaraki-kitaibaraki-118": {
+  "url": "https://iju-ibaraki.jp/residence/akiya/30915.html",
+  "checked": "2026-12-30 14:00",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "ibaraki-yachiyo-24": {
+  "url": "https://iju-ibaraki.jp/residence/akiya/25119.html",
+  "checked": "2026-12-30 14:00",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "fukushima-aizubange-47": {
+  "url": "https://www.town.aizubange.fukushima.jp/site/akiya-bank/14824.html",
+  "checked": "2026-12-30 14:01",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "fukushima-aizubange-88": {
+  "url": "https://www.town.aizubange.fukushima.jp/site/akiya-bank/19636.html",
+  "checked": "2026-12-30 14:01",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "fukushima-aizubange-51": {
+  "url": "https://www.town.aizubange.fukushima.jp/site/akiya-bank/15004.html",
+  "checked": "2026-12-30 14:01",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
  }
 }
