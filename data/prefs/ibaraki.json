@@ -1,0 +1,83 @@
+{
+ "pref": "茨城県",
+ "slug": "ibaraki",
+ "center": [
+  36.45,
+  140.3
+ ],
+ "zoom": 9,
+ "lead": "茨城の古民家は、県北の常陸太田市・北茨城市と、筑波山の北の桜川市、県西の八千代町に出ている。真壁の古い町並みには大正14年の店舗付き住宅が120万円。",
+ "muni_intro": "いま古民家・戦前の家が出ている市町だけを並べた。物件は県の「茨城県空き家バンク情報検索システム」に載った市町の空き家バンク物件で、交渉中のものは載せていない。問い合わせは物件ごとの市町の窓口へ。",
+ "extra_note": "茨城県の空き家バンクは市町村ごとに運営され、県のポータル Re:BARAKI にまとめて載っている。常陸太田市の物件は、地図の位置が町の中心で、実際の所在地とは違う。",
+ "nobank": "{name}の空き家は、県の空き家バンク情報検索システムか市町村の空き家バンクで探してください。",
+ "nobank_url": "https://iju-ibaraki.jp/residence/",
+ "nobank_label": "茨城県空き家バンク情報検索システム（Re:BARAKI）",
+ "desc": "茨城県で買える・借りられる古民家を市町別に。県の空き家バンク情報検索システムから、大正・昭和初期の家を整理。",
+ "refs": [],
+ "regions": [
+  {
+   "name": "県北",
+   "desc": "常陸太田市・北茨城市。阿武隈の山すそ",
+   "munis": [
+    "常陸太田市",
+    "北茨城市"
+   ]
+  },
+  {
+   "name": "県西",
+   "desc": "桜川市・八千代町。筑波山の北と鬼怒川の東",
+   "munis": [
+    "桜川市",
+    "八千代町"
+   ]
+  }
+ ],
+ "munis": {
+  "常陸太田市": {
+   "slug": "hitachiota",
+   "bank": "常陸太田市空き家・空き地バンク（じょうづるホーム）",
+   "office": "常陸太田市役所",
+   "tel": "0294-72-3110",
+   "url": "https://www.city.hitachiota.ibaraki.jp/kurashi/sumai-traffic/akiya-bank/page002895.html",
+   "url_label": "常陸太田市 じょうづるホーム",
+   "note": ""
+  },
+  "北茨城市": {
+   "slug": "kitaibaraki",
+   "bank": "北茨城市空き家バンク",
+   "office": "北茨城市 都市計画課",
+   "tel": "0293-43-1111",
+   "url": "https://iju-ibaraki.jp/residence/",
+   "url_label": "茨城県空き家バンク情報検索システム",
+   "note": ""
+  },
+  "桜川市": {
+   "slug": "sakuragawa",
+   "bank": "桜川市空き家バンク",
+   "office": "桜川市役所",
+   "tel": "0296-58-5111",
+   "url": "https://iju-ibaraki.jp/residence/",
+   "url_label": "茨城県空き家バンク情報検索システム",
+   "note": ""
+  },
+  "八千代町": {
+   "slug": "yachiyo",
+   "bank": "八千代町空き家バンク",
+   "office": "八千代町役場",
+   "tel": "0296-49-3945",
+   "url": "https://iju-ibaraki.jp/residence/",
+   "url_label": "茨城県空き家バンク情報検索システム",
+   "note": ""
+  }
+ },
+ "sources": {
+  "ib_pref": {
+   "name": "茨城県空き家バンク情報検索システム（いばらき移住定住ポータル Re:BARAKI）",
+   "url": "https://iju-ibaraki.jp/residence/",
+   "office": "物件ごとの市町の窓口",
+   "tel": "",
+   "how": "物件番号を伝えて物件ページの市町に問い合わせる",
+   "checked": "2026-12-30"
+  }
+ }
+}
