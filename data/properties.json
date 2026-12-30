@@ -20836,8 +20836,8 @@
   "land_note": "都市計画区域外。地図の位置は町の中心で、実際の所在地とは違う（掲載による）",
   "law": "",
   "checked": "2026-12-30",
-  "lat": null,
-  "lng": null
+  "lat": 36.635715,
+  "lng": 140.491608
  },
  {
   "id": "ibaraki-hitachiota-257",
@@ -20881,8 +20881,8 @@
   "land_note": "市街化調整区域。地図の位置は町の中心で、実際の所在地とは違う（掲載による）",
   "law": "",
   "checked": "2026-12-30",
-  "lat": null,
-  "lng": null
+  "lat": 36.509811,
+  "lng": 140.513474
  },
  {
   "id": "ibaraki-hitachiota-174",
@@ -20926,8 +20926,8 @@
   "land_note": "市街化区域。地図の位置は町の中心で、実際の所在地とは違う（掲載による）",
   "law": "",
   "checked": "2026-12-30",
-  "lat": null,
-  "lng": null
+  "lat": 36.539742,
+  "lng": 140.524246
  },
  {
   "id": "ibaraki-sakuragawa-50",
@@ -20971,8 +20971,8 @@
   "land_note": "真壁の伝統的建造物群保存地区の中。建物の一部が伝統的建造物なので、買う前に市に確認を。保存地区の補助金や改修・創業の補助の対象（掲載による）",
   "law": "",
   "checked": "2026-12-30",
-  "lat": null,
-  "lng": null
+  "lat": 36.276833,
+  "lng": 140.100647
  },
  {
   "id": "ibaraki-kitaibaraki-118",
@@ -21016,8 +21016,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-30",
-  "lat": null,
-  "lng": null
+  "lat": 36.827927,
+  "lng": 140.693359
  },
  {
   "id": "ibaraki-yachiyo-24",
@@ -21061,8 +21061,8 @@
   "land_note": "市街化調整区域（掲載による）",
   "law": "",
   "checked": "2026-12-30",
-  "lat": null,
-  "lng": null
+  "lat": 36.212303,
+  "lng": 139.860397
  },
  {
   "id": "fukushima-aizubange-47",
@@ -21106,8 +21106,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-30",
-  "lat": null,
-  "lng": null
+  "lat": 37.592072,
+  "lng": 139.838623
  },
  {
   "id": "fukushima-aizubange-88",
@@ -21151,8 +21151,8 @@
   "land_note": "定期的に管理されている（掲載による）",
   "law": "",
   "checked": "2026-12-30",
-  "lat": null,
-  "lng": null
+  "lat": 37.582077,
+  "lng": 139.741379
  },
  {
   "id": "fukushima-aizubange-51",
@@ -21196,7 +21196,7 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-30",
-  "lat": null,
-  "lng": null
+  "lat": 37.57618,
+  "lng": 139.844559
  }
 ]

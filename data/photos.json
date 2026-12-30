@@ -35002,6 +35002,655 @@
      "h": 500
     }
    ]
+  },
+  "ibaraki-hitachiota-278": {
+   "credit": "写真：茨城県空き家バンク情報検索システム（いばらき移住定住ポータル Re:BARAKI）の掲載",
+   "credit_url": "https://iju-ibaraki.jp/residence/akiya/34282.html",
+   "images": [
+    {
+     "file": "photos/ibaraki-hitachiota-278/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 731,
+     "h": 548
+    },
+    {
+     "file": "photos/ibaraki-hitachiota-278/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 624,
+     "h": 468
+    },
+    {
+     "file": "photos/ibaraki-hitachiota-278/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 623,
+     "h": 468
+    },
+    {
+     "file": "photos/ibaraki-hitachiota-278/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 624,
+     "h": 467
+    },
+    {
+     "file": "photos/ibaraki-hitachiota-278/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 624,
+     "h": 467
+    },
+    {
+     "file": "photos/ibaraki-hitachiota-278/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 623,
+     "h": 467
+    },
+    {
+     "file": "photos/ibaraki-hitachiota-278/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 623,
+     "h": 467
+    },
+    {
+     "file": "photos/ibaraki-hitachiota-278/08.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 566,
+     "h": 204
+    }
+   ]
+  },
+  "ibaraki-hitachiota-257": {
+   "credit": "写真：茨城県空き家バンク情報検索システム（いばらき移住定住ポータル Re:BARAKI）の掲載",
+   "credit_url": "https://iju-ibaraki.jp/residence/akiya/30518.html",
+   "images": [
+    {
+     "file": "photos/ibaraki-hitachiota-257/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 731,
+     "h": 549
+    },
+    {
+     "file": "photos/ibaraki-hitachiota-257/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 624,
+     "h": 468
+    },
+    {
+     "file": "photos/ibaraki-hitachiota-257/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 624,
+     "h": 468
+    },
+    {
+     "file": "photos/ibaraki-hitachiota-257/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 624,
+     "h": 468
+    },
+    {
+     "file": "photos/ibaraki-hitachiota-257/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 624,
+     "h": 467
+    },
+    {
+     "file": "photos/ibaraki-hitachiota-257/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 624,
+     "h": 468
+    },
+    {
+     "file": "photos/ibaraki-hitachiota-257/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 624,
+     "h": 468
+    },
+    {
+     "file": "photos/ibaraki-hitachiota-257/08.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 161,
+     "h": 219
+    }
+   ]
+  },
+  "ibaraki-hitachiota-174": {
+   "credit": "写真：茨城県空き家バンク情報検索システム（いばらき移住定住ポータル Re:BARAKI）の掲載",
+   "credit_url": "https://iju-ibaraki.jp/residence/akiya/15749.html",
+   "images": [
+    {
+     "file": "photos/ibaraki-hitachiota-174/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1296,
+     "h": 972
+    },
+    {
+     "file": "photos/ibaraki-hitachiota-174/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1296,
+     "h": 972
+    },
+    {
+     "file": "photos/ibaraki-hitachiota-174/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1296,
+     "h": 972
+    },
+    {
+     "file": "photos/ibaraki-hitachiota-174/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1296,
+     "h": 972
+    },
+    {
+     "file": "photos/ibaraki-hitachiota-174/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1296,
+     "h": 972
+    },
+    {
+     "file": "photos/ibaraki-hitachiota-174/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1296,
+     "h": 972
+    },
+    {
+     "file": "photos/ibaraki-hitachiota-174/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1296,
+     "h": 972
+    },
+    {
+     "file": "photos/ibaraki-hitachiota-174/08.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 366,
+     "h": 284
+    }
+   ]
+  },
+  "ibaraki-sakuragawa-50": {
+   "credit": "写真：茨城県空き家バンク情報検索システム（いばらき移住定住ポータル Re:BARAKI）の掲載",
+   "credit_url": "https://iju-ibaraki.jp/residence/akiya/32057.html",
+   "images": [
+    {
+     "file": "photos/ibaraki-sakuragawa-50/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1288,
+     "h": 966
+    },
+    {
+     "file": "photos/ibaraki-sakuragawa-50/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1288,
+     "h": 966
+    },
+    {
+     "file": "photos/ibaraki-sakuragawa-50/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1288,
+     "h": 966
+    },
+    {
+     "file": "photos/ibaraki-sakuragawa-50/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1288,
+     "h": 966
+    },
+    {
+     "file": "photos/ibaraki-sakuragawa-50/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1288,
+     "h": 966
+    },
+    {
+     "file": "photos/ibaraki-sakuragawa-50/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1288,
+     "h": 966
+    },
+    {
+     "file": "photos/ibaraki-sakuragawa-50/07.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 1400,
+     "h": 990
+    }
+   ]
+  },
+  "ibaraki-kitaibaraki-118": {
+   "credit": "写真：茨城県空き家バンク情報検索システム（いばらき移住定住ポータル Re:BARAKI）の掲載",
+   "credit_url": "https://iju-ibaraki.jp/residence/akiya/30915.html",
+   "images": [
+    {
+     "file": "photos/ibaraki-kitaibaraki-118/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/ibaraki-kitaibaraki-118/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/ibaraki-kitaibaraki-118/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/ibaraki-kitaibaraki-118/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/ibaraki-kitaibaraki-118/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/ibaraki-kitaibaraki-118/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/ibaraki-kitaibaraki-118/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/ibaraki-kitaibaraki-118/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/ibaraki-kitaibaraki-118/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/ibaraki-kitaibaraki-118/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/ibaraki-kitaibaraki-118/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/ibaraki-kitaibaraki-118/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/ibaraki-kitaibaraki-118/13.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/ibaraki-kitaibaraki-118/14.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 640,
+     "h": 480
+    },
+    {
+     "file": "photos/ibaraki-kitaibaraki-118/15.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 1400,
+     "h": 1019
+    }
+   ]
+  },
+  "ibaraki-yachiyo-24": {
+   "credit": "写真：茨城県空き家バンク情報検索システム（いばらき移住定住ポータル Re:BARAKI）の掲載",
+   "credit_url": "https://iju-ibaraki.jp/residence/akiya/25119.html",
+   "images": [
+    {
+     "file": "photos/ibaraki-yachiyo-24/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "file": "photos/ibaraki-yachiyo-24/02.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 403,
+     "h": 271
+    }
+   ]
+  },
+  "fukushima-aizubange-47": {
+   "credit": "写真：会津坂下町空き家バンクの掲載",
+   "credit_url": "https://www.town.aizubange.fukushima.jp/site/akiya-bank/14824.html",
+   "images": [
+    {
+     "file": "photos/fukushima-aizubange-47/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-47/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-47/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-47/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-47/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-47/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-47/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-47/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-47/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-47/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-47/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1240,
+     "h": 1754
+    }
+   ]
+  },
+  "fukushima-aizubange-88": {
+   "credit": "写真：会津坂下町空き家バンクの掲載",
+   "credit_url": "https://www.town.aizubange.fukushima.jp/site/akiya-bank/19636.html",
+   "images": [
+    {
+     "file": "photos/fukushima-aizubange-88/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-88/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-88/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-88/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 303
+    },
+    {
+     "file": "photos/fukushima-aizubange-88/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 277
+    },
+    {
+     "file": "photos/fukushima-aizubange-88/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-88/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-88/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-88/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-88/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-88/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-88/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-88/13.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-88/14.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-88/15.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-88/16.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 300,
+     "h": 225
+    },
+    {
+     "file": "photos/fukushima-aizubange-88/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1400,
+     "h": 990
+    }
+   ]
+  },
+  "fukushima-aizubange-51": {
+   "credit": "写真：会津坂下町空き家バンクの掲載",
+   "credit_url": "https://www.town.aizubange.fukushima.jp/site/akiya-bank/15004.html",
+   "images": [
+    {
+     "file": "photos/fukushima-aizubange-51/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 320,
+     "h": 240
+    },
+    {
+     "file": "photos/fukushima-aizubange-51/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 320,
+     "h": 240
+    },
+    {
+     "file": "photos/fukushima-aizubange-51/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 320,
+     "h": 240
+    },
+    {
+     "file": "photos/fukushima-aizubange-51/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 320,
+     "h": 240
+    },
+    {
+     "file": "photos/fukushima-aizubange-51/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 320,
+     "h": 240
+    },
+    {
+     "file": "photos/fukushima-aizubange-51/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 320,
+     "h": 240
+    },
+    {
+     "file": "photos/fukushima-aizubange-51/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 320,
+     "h": 240
+    },
+    {
+     "file": "photos/fukushima-aizubange-51/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 320,
+     "h": 240
+    },
+    {
+     "file": "photos/fukushima-aizubange-51/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1400,
+     "h": 990
+    }
+   ]
   }
  }
 }
