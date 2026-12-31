@@ -1,0 +1,71 @@
+{
+ "pref": "山形県",
+ "slug": "yamagata",
+ "center": [
+  38.6,
+  140.0
+ ],
+ "zoom": 9,
+ "lead": "山形の古民家は、新庄の市街地と、鳥海山のふもとの遊佐町に出ている。新庄には明治3年の平屋、遊佐には昭和8年の古民家部分を持つ家が260万円。",
+ "muni_intro": "いま古民家・戦前の家が出ている市町だけを並べた。物件は市町の空き家バンクと、最上地域の協議会の登録物件で、交渉中のものは載せていない。問い合わせは各窓口へ。",
+ "extra_note": "山形県の空き家バンクは市町村ごとに運営されている。鶴岡などにも昭和初めの家が登録されているが、間取りが出ていないものや土砂災害の特別警戒区域にあるものはここには載せていない。",
+ "nobank": "{name}の空き家は、市町村の空き家バンクか窓口で探してください。",
+ "nobank_url": "https://mogami.akiyanomori.jp/propertylist",
+ "nobank_label": "もがみ空き家の杜（最上地域の空き家バンク）",
+ "desc": "山形県で買える・借りられる古民家を市町別に。新庄市の明治3年の平屋、遊佐町の昭和初めの家を整理。",
+ "refs": [],
+ "regions": [
+  {
+   "name": "最上",
+   "desc": "新庄市。最上地域の中心の町",
+   "munis": [
+    "新庄市"
+   ]
+  },
+  {
+   "name": "庄内",
+   "desc": "遊佐町。鳥海山と日本海のあいだ",
+   "munis": [
+    "遊佐町"
+   ]
+  }
+ ],
+ "munis": {
+  "新庄市": {
+   "slug": "shinjo",
+   "bank": "もがみ空き家の杜",
+   "office": "一般社団法人温故知新（最上地域空き家活用促進協議会）",
+   "tel": "",
+   "url": "https://mogami.akiyanomori.jp/propertylist",
+   "url_label": "もがみ空き家の杜",
+   "note": ""
+  },
+  "遊佐町": {
+   "slug": "yuza",
+   "bank": "遊佐町空き家バンク",
+   "office": "遊佐町 空き家移住支援員",
+   "tel": "0234-72-3981",
+   "url": "https://www.yuza-iju.com/category/akiyabank/buy/",
+   "url_label": "遊佐町空き家バンク（売買物件一覧）",
+   "note": ""
+  }
+ },
+ "sources": {
+  "ym_mogami": {
+   "name": "もがみ空き家の杜",
+   "url": "https://mogami.akiyanomori.jp/propertylist",
+   "office": "一般社団法人温故知新",
+   "tel": "",
+   "how": "物件番号を伝えてサイトのお問い合わせから",
+   "checked": "2026-12-31"
+  },
+  "ym_yuza": {
+   "name": "遊佐町空き家バンク",
+   "url": "https://www.yuza-iju.com/category/akiyabank/buy/",
+   "office": "遊佐町 空き家移住支援員",
+   "tel": "0234-72-3981",
+   "how": "物件番号を伝えて町に問い合わせる",
+   "checked": "2026-12-31"
+  }
+ }
+}

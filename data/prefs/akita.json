@@ -1,0 +1,71 @@
+{
+ "pref": "秋田県",
+ "slug": "akita",
+ "center": [
+  39.9,
+  140.3
+ ],
+ "zoom": 8,
+ "lead": "秋田の古民家は、大仙市の角間川と能代市に出ている。角間川には黒塀に囲まれた大正7年の家が245万円、能代には昭和24年の家が180万円。",
+ "muni_intro": "いま古民家・戦前の家が出ている市だけを並べた。物件は市の空き家バンクの登録物件で、交渉中のものは載せていない。問い合わせは物件ごとの取扱業者へ。",
+ "extra_note": "秋田県の空き家バンクは市町村ごとに運営されている。ほかの市町は築年が出ていないか、戦前の家が見当たらなかった。",
+ "nobank": "{name}の空き家は、市町村の空き家バンクか窓口で探してください。",
+ "nobank_url": "https://www.city.daisen.lg.jp/archive/p20260630102350",
+ "nobank_label": "大仙市空き家バンク",
+ "desc": "秋田県で買える古民家を市別に。大仙市角間川の大正7年の家、能代市の昭和24年の家を整理。",
+ "refs": [],
+ "regions": [
+  {
+   "name": "県南",
+   "desc": "大仙市。雄物川沿いの角間川",
+   "munis": [
+    "大仙市"
+   ]
+  },
+  {
+   "name": "県北",
+   "desc": "能代市。米代川の河口の町",
+   "munis": [
+    "能代市"
+   ]
+  }
+ ],
+ "munis": {
+  "大仙市": {
+   "slug": "daisen",
+   "bank": "大仙市空き家バンク",
+   "office": "（株）カシータ大曲店（取扱業者）",
+   "tel": "0187-88-8567",
+   "url": "https://www.city.daisen.lg.jp/archive/p20260630102350",
+   "url_label": "大仙市空き家バンク 物件一覧",
+   "note": ""
+  },
+  "能代市": {
+   "slug": "noshiro",
+   "bank": "能代市空き家バンク",
+   "office": "ノーベル不動産 能代店（媒介業者）",
+   "tel": "0185-74-8163",
+   "url": "https://www.city.noshiro.lg.jp/sangyo/iju-teiju/akiya-bank/11098",
+   "url_label": "能代市空き家バンク 売買物件",
+   "note": ""
+  }
+ },
+ "sources": {
+  "ak_daisen": {
+   "name": "大仙市空き家バンク",
+   "url": "https://www.city.daisen.lg.jp/archive/p20260630102350",
+   "office": "物件ごとの取扱業者",
+   "tel": "",
+   "how": "管理番号を伝えて取扱業者に問い合わせる",
+   "checked": "2026-12-31"
+  },
+  "ak_noshiro": {
+   "name": "能代市空き家バンク",
+   "url": "https://www.city.noshiro.lg.jp/sangyo/iju-teiju/akiya-bank/11098",
+   "office": "物件ごとの媒介業者",
+   "tel": "",
+   "how": "登録番号を伝えて媒介業者に問い合わせる",
+   "checked": "2026-12-31"
+  }
+ }
+}
