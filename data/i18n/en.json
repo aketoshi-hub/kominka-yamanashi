@@ -354,7 +354,17 @@
   "北茨城市": "Kitaibaraki City",
   "桜川市": "Sakuragawa City",
   "八千代町": "Yachiyo Town",
-  "会津坂下町": "Aizubange Town"
+  "会津坂下町": "Aizubange Town",
+  "山形県": "Yamagata",
+  "秋田県": "Akita",
+  "新庄市": "Shinjo City",
+  "遊佐町": "Yuza Town",
+  "大仙市": "Daisen City",
+  "能代市": "Noshiro City",
+  "最上": "Mogami",
+  "庄内": "Shonai",
+  "県南": "Southern Akita",
+  "県北": "Northern Akita"
  },
  "props": {
   "hokuto-sudama-anadaira": {
@@ -8725,6 +8735,96 @@
    "hazard": "Not stated in the document. Check the hazard map.",
    "office": "Listing office (Japanese only)",
    "access": "Close to the town road along the Aga River (per the listing)"
+  },
+  "yamagata-shinjo-25007": {
+   "place": "Numatamachi",
+   "title": "An 1870 single-storey house with a garden in central Shinjo for 6 million yen",
+   "price": "¥6,000,000",
+   "built": "1870",
+   "eye": "A single-storey house built in 1870, still standing in the middle of Shinjo. The tatami rooms open into one another and the garden is wide. The station is a 15-minute walk. 6 million yen, on the understanding that it needs major repairs.",
+   "features": [
+    "Single-storey house from 1870",
+    "Connected tatami rooms",
+    "Garden and shed"
+   ],
+   "setting_note": "Numatamachi, Shinjo. A walkable town centre near the station and city hall",
+   "cond_note": "Major repairs needed (per the listing).",
+   "utilities": "Electricity, gas, town water, sewer, flush toilet",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "About 180 m to Yokomachi bus stop, about 1.1 km to Shinjo Station (per the listing)"
+  },
+  "yamagata-yuza-205": {
+   "place": "Fukura",
+   "title": "A 1933 farmhouse with an extension and a field in Yuza for 2.6 million yen",
+   "price": "¥2,600,000",
+   "built": "1933",
+   "eye": "An old 1933 farmhouse section joined to an extension from 1976. Seven tatami rooms on a 774 m² plot. The neighbouring field is included, all for 2.6 million yen.",
+   "features": [
+    "Kominka section from 1933",
+    "Seven tatami rooms",
+    "Field included, 2.6 million yen"
+   ],
+   "setting_note": "Fukura, Yuza. A village at the foot of Mt Chokai near the Sea of Japan",
+   "cond_note": "Part old farmhouse, part renovated extension (per the listing).",
+   "utilities": "Electricity, town water, public sewer, propane gas, flush toilet",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "About 400 m to a supermarket, about 6.7 km to Yuza Elementary School (per the listing)"
+  },
+  "yamagata-yuza-212": {
+   "place": "Suganosato",
+   "title": "A 1947 two-storey house in Yuza, 4 million yen or ¥25,000 a month",
+   "price": "¥4,000,000 to buy, or ¥25,000 a month to rent",
+   "built": "1947",
+   "eye": "A small two-storey house from 1947: 4 million yen to buy, or 25,000 yen a month to rent. On Route 7, ten minutes by car to Sakata. A field comes with it.",
+   "features": [
+    "Two-storey house from 1947",
+    "Buy or rent",
+    "Field included"
+   ],
+   "setting_note": "Suganosato, Yuza. A village along Route 7",
+   "cond_note": "If rented, repair costs are paid by the tenant (per the listing).",
+   "utilities": "Electricity, town water, public sewer, propane gas, flush toilet",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "10 minutes by car to Sakata, on Route 7 (per the listing)"
+  },
+  "akita-daisen-114": {
+   "place": "Kakumagawamachi",
+   "title": "A 1918 house behind a black fence in Daisen for 2.45 million yen",
+   "price": "¥2,450,000",
+   "built": "1918",
+   "eye": "A house from 1918 surrounded by a black wooden fence. Inside, thick pillars and beams and connected tatami rooms remain as they were. 7LDK, large enough for a shop or studio. 2.45 million yen.",
+   "features": [
+    "Two-storey house from 1918",
+    "Thick pillars and beams, connected rooms",
+    "2.45 million yen"
+   ],
+   "setting_note": "Kakumagawa, Daisen. An old merchant town on the Omono River",
+   "cond_note": "No repair information in the document. Check at a viewing.",
+   "utilities": "Town water, gas, pit toilet",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "About 0.7 km to Kakumagawa Elementary School, 4.3 km to Iizume Station, bus stop in front (per the listing)"
+  },
+  "akita-noshiro-7-129": {
+   "place": "Ochiai",
+   "title": "A 1949 two-storey house with six bedrooms in Noshiro for 1.8 million yen",
+   "price": "¥1,800,000",
+   "built": "1949",
+   "eye": "A two-storey house built in 1949 and extended in 1965, with plenty of rooms (6LDK). It needs major repairs, and the price of 1.8 million yen reflects that.",
+   "features": [
+    "Two-storey house from 1949",
+    "6LDK",
+    "1.8 million yen"
+   ],
+   "setting_note": "Ochiai, Noshiro. A village north of the Yoneshiro River",
+   "cond_note": "Major repairs needed; costs paid by the buyer (per the listing).",
+   "utilities": "Town water, LP gas",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "0.9 km to Mukainoshiro Elementary School (per the listing)"
   }
  }
 }

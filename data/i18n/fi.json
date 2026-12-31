@@ -354,7 +354,17 @@
   "北茨城市": "Kitaibaraki",
   "桜川市": "Sakuragawa",
   "八千代町": "Yachiyo",
-  "会津坂下町": "Aizubange"
+  "会津坂下町": "Aizubange",
+  "山形県": "Yamagata",
+  "秋田県": "Akita",
+  "新庄市": "Shinjo",
+  "遊佐町": "Yuza",
+  "大仙市": "Daisen",
+  "能代市": "Noshiro",
+  "最上": "Mogami",
+  "庄内": "Shonai",
+  "県南": "Etelä-Akita",
+  "県北": "Pohjois-Akita"
  },
  "props": {
   "hokuto-sudama-anadaira": {
@@ -8725,6 +8735,96 @@
    "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
    "office": "Ilmoituksen yhteystaho (vain japaniksi)",
    "access": "Lähellä Aga-joen varren tietä (ilmoituksen mukaan)"
+  },
+  "yamagata-shinjo-25007": {
+   "place": "Numatamachi",
+   "title": "Yksikerroksinen talo vuodelta 1870 puutarhalla Shinjon keskustassa 6 000 000 jenillä",
+   "price": "6 000 000 jeniä",
+   "built": "1870",
+   "eye": "Vuonna 1870 rakennettu yksikerroksinen talo keskellä Shinjoa. Tatamihuoneet aukeavat toisiinsa ja puutarha on laaja. Asemalle on 15 minuutin kävely. 6 000 000 jeniä, kun lähtökohtana on suuri korjaus.",
+   "features": [
+    "Yksikerroksinen talo vuodelta 1870",
+    "Toisiinsa avautuvat tatamihuoneet",
+    "Puutarha ja vaja"
+   ],
+   "setting_note": "Numatamachi, Shinjo. Kävelyetäisyydellä asemasta ja kaupungintalosta",
+   "cond_note": "Vaatii suuria korjauksia (ilmoituksen mukaan).",
+   "utilities": "Sähkö, kaasu, kunnallinen vesi, viemäri, vesi-WC",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "Noin 180 m Yokomachin bussipysäkille, noin 1,1 km Shinjon asemalle (ilmoituksen mukaan)"
+  },
+  "yamagata-yuza-205": {
+   "place": "Fukura",
+   "title": "Vuoden 1933 maalaistalo laajennuksella ja pellolla Yuzassa 2 600 000 jenillä",
+   "price": "2 600 000 jeniä",
+   "built": "1933",
+   "eye": "Vanha maalaistalon osa vuodelta 1933, johon liittyy vuoden 1976 laajennus. Seitsemän tatamihuonetta 774 m²:n tontilla. Viereinen pelto kuuluu kauppaan, kaikki 2 600 000 jenillä.",
+   "features": [
+    "Kominka-osa vuodelta 1933",
+    "Seitsemän tatamihuonetta",
+    "Pelto mukana, 2 600 000 jeniä"
+   ],
+   "setting_note": "Fukura, Yuza. Kylä Chokai-vuoren juurella lähellä Japaninmerta",
+   "cond_note": "Osittain vanha maalaistalo, osittain remontoitu laajennus (ilmoituksen mukaan).",
+   "utilities": "Sähkö, kunnallinen vesi, viemäri, nestekaasu, vesi-WC",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "Noin 400 m kauppaan, noin 6,7 km Yuzan alakouluun (ilmoituksen mukaan)"
+  },
+  "yamagata-yuza-212": {
+   "place": "Suganosato",
+   "title": "Kaksikerroksinen talo vuodelta 1947 Yuzassa, 4 000 000 jeniä tai 25 000 jeniä / kk",
+   "price": "4 000 000 jeniä ostaen tai 25 000 jeniä / kk vuokralla",
+   "built": "1947",
+   "eye": "Pieni kaksikerroksinen talo vuodelta 1947: ostaen 4 000 000 jeniä, vuokralla 25 000 jeniä kuussa. Tien 7 varrella, autolla kymmenen minuuttia Sakataan. Mukana pelto.",
+   "features": [
+    "Kaksikerroksinen talo vuodelta 1947",
+    "Osta tai vuokraa",
+    "Pelto mukana"
+   ],
+   "setting_note": "Suganosato, Yuza. Kylä tien 7 varrella",
+   "cond_note": "Vuokralla korjauskulut maksaa vuokralainen (ilmoituksen mukaan).",
+   "utilities": "Sähkö, kunnallinen vesi, viemäri, nestekaasu, vesi-WC",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "10 minuuttia autolla Sakataan, tien 7 varrella (ilmoituksen mukaan)"
+  },
+  "akita-daisen-114": {
+   "place": "Kakumagawamachi",
+   "title": "Vuoden 1918 talo mustan aidan takana Daisenissa 2 450 000 jenillä",
+   "price": "2 450 000 jeniä",
+   "built": "1918",
+   "eye": "Vuoden 1918 talo mustan puuaidan ympäröimänä. Sisällä paksut pilarit ja palkit sekä toisiinsa avautuvat tatamihuoneet ovat ennallaan. 7LDK, tarpeeksi iso myös kaupalle tai ateljeelle. 2 450 000 jeniä.",
+   "features": [
+    "Kaksikerroksinen talo vuodelta 1918",
+    "Paksut pilarit ja palkit",
+    "2 450 000 jeniä"
+   ],
+   "setting_note": "Kakumagawa, Daisen. Vanha kauppiaskaupunki Omono-joen varrella",
+   "cond_note": "Aineistossa ei korjaustietoja. Tarkista näytössä.",
+   "utilities": "Kunnallinen vesi, kaasu, kuivakäymälä",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "Noin 0,7 km Kakumagawan alakouluun, 4,3 km Iizumen asemalle, bussipysäkki talon edessä (ilmoituksen mukaan)"
+  },
+  "akita-noshiro-7-129": {
+   "place": "Ochiai",
+   "title": "Kaksikerroksinen talo vuodelta 1949 Noshirossa 1 800 000 jenillä",
+   "price": "1 800 000 jeniä",
+   "built": "1949",
+   "eye": "Vuonna 1949 rakennettu ja 1965 laajennettu kaksikerroksinen talo, jossa on paljon huoneita (6LDK). Se vaatii suuria korjauksia, ja hinta 1 800 000 jeniä kertoo sen.",
+   "features": [
+    "Kaksikerroksinen talo vuodelta 1949",
+    "6LDK",
+    "1 800 000 jeniä"
+   ],
+   "setting_note": "Ochiai, Noshiro. Kylä Yoneshiro-joen pohjoispuolella",
+   "cond_note": "Vaatii suuria korjauksia; kulut maksaa ostaja (ilmoituksen mukaan).",
+   "utilities": "Kunnallinen vesi, nestekaasu",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "0,9 km Mukainoshiron alakouluun (ilmoituksen mukaan)"
   }
  }
 }
