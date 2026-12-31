@@ -36045,10 +36045,10 @@
    "credit_url": "https://www.city.noshiro.lg.jp/up/files/www/sangyo/iju-teiju/akiya-bank/7-129%284%29.pdf",
    "images": [
     {
-     "file": "photos/akita-noshiro-7-129/01.jpg",
+     "file": "photos/akita-noshiro-7-129/04.jpg",
      "caption": "",
      "plan": false,
-     "w": 555,
+     "w": 543,
      "h": 405
     },
     {
@@ -36064,13 +36064,6 @@
      "plan": false,
      "w": 300,
      "h": 225
-    },
-    {
-     "file": "photos/akita-noshiro-7-129/04.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 543,
-     "h": 405
     },
     {
      "file": "photos/akita-noshiro-7-129/05.jpg",
@@ -36099,6 +36092,13 @@
      "plan": false,
      "w": 314,
      "h": 233
+    },
+    {
+     "file": "photos/akita-noshiro-7-129/01.jpg",
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
+     "w": 555,
+     "h": 405
     }
    ]
   }
