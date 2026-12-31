@@ -1,0 +1,2 @@
+=== https://www.town.misato.akita.jp/uploads/public/archive_0000000673_00/空き家一覧_20261225時点.pdf
+NG 'ascii' codec can't encode characters in position 42-46: ordinal not in range(128)
