@@ -21241,8 +21241,8 @@
   "land_note": "市街地の中（掲載による）",
   "law": "",
   "checked": "2026-12-31",
-  "lat": null,
-  "lng": null
+  "lat": 38.770451,
+  "lng": 140.299133
  },
  {
   "id": "yamagata-yuza-205",
@@ -21286,8 +21286,8 @@
   "land_note": "",
   "law": "",
   "checked": "2026-12-31",
-  "lat": null,
-  "lng": null
+  "lat": 39.089108,
+  "lng": 139.94339
  },
  {
   "id": "yamagata-yuza-212",
@@ -21331,8 +21331,8 @@
   "land_note": "ほかに農地9,040㎡も相談で買える（掲載による）",
   "law": "",
   "checked": "2026-12-31",
-  "lat": null,
-  "lng": null
+  "lat": 39.049381,
+  "lng": 139.873627
  },
  {
   "id": "akita-daisen-114",
@@ -21377,8 +21377,8 @@
   "law": "",
   "checked": "2026-12-31",
   "pdf": "https://www.city.daisen.lg.jp/uploads/public/archive_0000006686_00/114.pdf",
-  "lat": null,
-  "lng": null
+  "lat": 39.400883,
+  "lng": 140.478561
  },
  {
   "id": "akita-noshiro-7-129",
@@ -21423,7 +21423,7 @@
   "law": "",
   "checked": "2026-12-31",
   "pdf": "https://www.city.noshiro.lg.jp/up/files/www/sangyo/iju-teiju/akiya-bank/7-129%284%29.pdf",
-  "lat": null,
-  "lng": null
+  "lat": 40.224247,
+  "lng": 140.033844
  }
 ]
