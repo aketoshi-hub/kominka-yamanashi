@@ -5927,5 +5927,70 @@
    "place": true
   },
   "status": "ok"
+ },
+ "yamagata-shinjo-25007": {
+  "url": "https://mogami.akiyanomori.jp/archives/property/shinjo-25007",
+  "checked": "2026-12-31 14:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "yamagata-yuza-205": {
+  "url": "https://www.yuza-iju.com/no-205-fukura/",
+  "checked": "2026-12-31 14:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "yamagata-yuza-212": {
+  "url": "https://www.yuza-iju.com/no-212-takase/",
+  "checked": "2026-12-31 14:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "akita-daisen-114": {
+  "url": "https://www.city.daisen.lg.jp/uploads/public/archive_0000006686_00/114.pdf",
+  "checked": "2026-12-31 14:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "akita-noshiro-7-129": {
+  "url": "https://www.city.noshiro.lg.jp/up/files/www/sangyo/iju-teiju/akiya-bank/7-129%284%29.pdf",
+  "checked": "2026-12-31 14:06",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
  }
 }
