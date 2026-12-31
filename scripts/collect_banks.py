@@ -177,6 +177,8 @@ SITES = {
     "ym_nishikawa": (["https://www.town.nishikawa.yamagata.jp/site/iju/list18-49.html"], r"site/iju/list18-49(-\d+)?\.html$", r"nishikawa\.yamagata\.jp/site/iju/\d{4,5}\.html$"),
     "ak_daisen": (["https://www.city.daisen.lg.jp/genre/machizukuri/akiyabank"], r"genre/machizukuri/akiyabank(/[^/]+)?/?(\?.*)?$", r"daisen\.lg\.jp/(archive|docs)/[^ ]+$"),
     "ak_noshiro": (["https://www.city.noshiro.lg.jp/sangyo/iju-teiju/akiya-bank/10074"], r"akiya-bank/?$", r"noshiro\.lg\.jp/sangyo/iju-teiju/akiya-bank/\d+$"),
+    "ym_shirataka": (["https://shirataka-iju.jp/house/index.html"], r"shirataka-iju\.jp/house/index--[0-9a-f]+\.html$", r"shirataka-iju\.jp/log/index--[^/]+\.html$"),
+    "ym_yuza": (["https://www.yuza-iju.com/category/akiyabank/buy/", "https://www.yuza-iju.com/category/akiyabank/rent/"], r"yuza-iju\.com/category/akiyabank/(buy|rent)/page/\d+/?$", r"yuza-iju\.com/no-\d+[^/]*/?$"),
     "km360": (["https://kumamoto-akiya360.jp/list/"] + [f"https://kumamoto-akiya360.jp/list/page/{i}/" for i in range(2, 32)], r"^$", r"kumamoto-akiya360\.jp/property/p\d+/?$"),
     "sg_taku": (["https://yururitaku.jp/property/"] + [f"https://yururitaku.jp/property/page/{i}/" for i in range(2, 8)], r"^$", r"yururitaku\.jp/property/\d+/?$"),
     "kg_shodo": (["https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/list"] + [f"https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/list?page={i}" for i in range(2, 6)], r"^$", r"shodoshima\.lg\.jp/cgi-bin/recruit\.php/2/detail/\d+"),
