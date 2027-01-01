@@ -82,8 +82,9 @@ def fetch_pdf(key, url, limit=14, mn=(400, 280)):
     return out
 
 
-def fetch_plan_pages(key, urls, start, nums=None):
-    """間取り図だけのPDF（長南町の「物件間取り」など）を、ページごと画像にして間取り図として足す。"""
+def fetch_plan_pages(key, urls, start, nums=None, clip=None):
+    """間取り図だけのPDF（長南町の「物件間取り」など）を、ページごと画像にして間取り図として足す。
+    clip=[x0, y0, x1, y1]（ページの幅・高さに対する割合）を渡すと、資料ページの中の間取り図の部分だけを切り出す。"""
     import fitz
     out, n = [], start
     for u in urls:
@@ -91,7 +92,13 @@ def fetch_plan_pages(key, urls, start, nums=None):
             doc = fitz.open(stream=get(u), filetype="pdf")
             for page in ([doc[i] for i in nums if i < len(doc)] if nums else list(doc)[:4]):
                 n += 1
-                size = save(page.get_pixmap(dpi=150).tobytes("png"), OUT / key / f"{n:02d}.jpg", small_ok=True)
+                if clip:
+                    r = page.rect
+                    rc = fitz.Rect(r.x0 + r.width * clip[0], r.y0 + r.height * clip[1], r.x0 + r.width * clip[2], r.y0 + r.height * clip[3])
+                    pix = page.get_pixmap(dpi=220, clip=rc)
+                else:
+                    pix = page.get_pixmap(dpi=150)
+                size = save(pix.tobytes("png"), OUT / key / f"{n:02d}.jpg", small_ok=True)
                 if size:
                     out.append({"file": f"photos/{key}/{n:02d}.jpg", "caption": "間取り図（元の掲載のPDF）", "plan": True, "w": size[0], "h": size[1]})
         except Exception as ex:
@@ -111,7 +118,7 @@ def main():
         try:
             imgs = fetch_pdf(key, s["pdf"], mn=tuple(s.get("pdf_min", (400, 280)))) if s.get("pdf") else fetch_list(key, s["images"])
             if s.get("plan_pages"):
-                imgs += fetch_plan_pages(key, s["plan_pages"], 50, s.get("plan_page_nums"))
+                imgs += fetch_plan_pages(key, s["plan_pages"], 50, s.get("plan_page_nums"), s.get("plan_clip"))
         except Exception as ex:
             print("fail", key, ex, file=sys.stderr)
             imgs = []

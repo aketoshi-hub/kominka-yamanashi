@@ -1,0 +1,71 @@
+{
+ "pref": "宮城県",
+ "slug": "miyagi",
+ "center": [
+  38.4,
+  140.9
+ ],
+ "zoom": 8,
+ "lead": "宮城の古民家は、北の登米市と、蔵王の南の七ヶ宿町に出ている。どちらにも明治20年頃の平屋があり、七ヶ宿の家は200万円、登米の家は敷地が710坪ある。",
+ "muni_intro": "いま古民家・戦前の家が出ている市町だけを並べた。物件は市町の空き家バンクの登録物件で、交渉中のものは載せていない。問い合わせは市町の窓口へ。",
+ "extra_note": "宮城県の空き家バンクは市町村ごとに運営されている。ほかの市町は築年が出ていないか、戦前の家が見当たらなかった。",
+ "nobank": "{name}の空き家は、市町村の空き家バンクか窓口で探してください。",
+ "nobank_url": "https://www.pref.miyagi.jp/soshiki/juutaku/akiyataisakusityouson.html",
+ "nobank_label": "宮城県の市町村の空き家対策・空き家バンク一覧",
+ "desc": "宮城県で買える古民家を市町別に。登米市と七ヶ宿町の空き家バンクから、明治20年頃から昭和24年の家を整理。",
+ "refs": [],
+ "regions": [
+  {
+   "name": "県北",
+   "desc": "登米市。北上川沿いの田園",
+   "munis": [
+    "登米市"
+   ]
+  },
+  {
+   "name": "県南",
+   "desc": "七ヶ宿町。蔵王の南の山あい",
+   "munis": [
+    "七ヶ宿町"
+   ]
+  }
+ ],
+ "munis": {
+  "登米市": {
+   "slug": "tome",
+   "bank": "登米市空き家情報バンク",
+   "office": "登米市 建設部 住宅都市整備課 住宅係",
+   "tel": "0220-34-2316",
+   "url": "https://www.city.tome.miyagi.jp/jyutakutoshi/shisejoho/ijuteju/bank/akiyabank/index.html",
+   "url_label": "登米市空き家情報バンク",
+   "note": ""
+  },
+  "七ヶ宿町": {
+   "slug": "shichikashuku",
+   "bank": "七ヶ宿町空き家バンク",
+   "office": "七ヶ宿町 ふるさと振興課 企画係",
+   "tel": "0224-37-2194",
+   "url": "https://www.town.shichikashuku.miyagi.jp/its/news.cgi?act=house",
+   "url_label": "七ヶ宿町 空き家バンク物件情報",
+   "note": "利用には町への利用者登録が要る。"
+  }
+ },
+ "sources": {
+  "mg_tome": {
+   "name": "登米市空き家情報バンク",
+   "url": "https://www.city.tome.miyagi.jp/jyutakutoshi/shisejoho/ijuteju/bank/akiyabank/index.html",
+   "office": "登米市 住宅都市整備課 住宅係",
+   "tel": "0220-34-2316",
+   "how": "物件番号を伝えて市に問い合わせる",
+   "checked": "2027-01-01"
+  },
+  "mg_shichi": {
+   "name": "七ヶ宿町空き家バンク",
+   "url": "https://www.town.shichikashuku.miyagi.jp/its/news.cgi?act=house",
+   "office": "七ヶ宿町 ふるさと振興課 企画係",
+   "tel": "0224-37-2194",
+   "how": "登録番号を伝えて町に問い合わせる",
+   "checked": "2027-01-01"
+  }
+ }
+}

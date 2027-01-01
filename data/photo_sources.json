@@ -20364,6 +20364,160 @@
    "credit": "写真：能代市空き家バンクの掲載",
    "credit_url": "https://www.city.noshiro.lg.jp/up/files/www/sangyo/iju-teiju/akiya-bank/7-129%284%29.pdf",
    "geo_q": "秋田県能代市落合字下大野"
+  },
+  "miyagi-tome-110": {
+   "pdf": "https://www.city.tome.miyagi.jp/jyutakutoshi/shisejoho/ijuteju/bank/akiyabank/documents/no110_gaiyou202608.pdf",
+   "pdf_min": [
+    240,
+    160
+   ],
+   "plan_pages": [
+    "https://www.city.tome.miyagi.jp/jyutakutoshi/shisejoho/ijuteju/bank/akiyabank/documents/no110_gaiyou202608.pdf"
+   ],
+   "plan_page_nums": [
+    1
+   ],
+   "plan_clip": [
+    0.05,
+    0.26,
+    0.45,
+    0.6
+   ],
+   "credit": "写真：登米市空き家情報バンクの掲載",
+   "credit_url": "https://www.city.tome.miyagi.jp/jyutakutoshi/shisejoho/ijuteju/bank/akiyabank/documents/no110_gaiyou202608.pdf",
+   "geo_q": "宮城県登米市中田町上沼字新田"
+  },
+  "miyagi-tome-14": {
+   "pdf": "https://www.city.tome.miyagi.jp/jyutakutoshi/shisejoho/ijuteju/bank/akiyabank/documents/no14_gaiyou202608_1.pdf",
+   "pdf_min": [
+    240,
+    160
+   ],
+   "plan_pages": [
+    "https://www.city.tome.miyagi.jp/jyutakutoshi/shisejoho/ijuteju/bank/akiyabank/documents/no14_gaiyou202608_1.pdf"
+   ],
+   "plan_page_nums": [
+    1
+   ],
+   "plan_clip": [
+    0.05,
+    0.03,
+    0.46,
+    0.57
+   ],
+   "credit": "写真：登米市空き家情報バンクの掲載",
+   "credit_url": "https://www.city.tome.miyagi.jp/jyutakutoshi/shisejoho/ijuteju/bank/akiyabank/documents/no14_gaiyou202608_1.pdf",
+   "geo_q": "宮城県登米市南方町大袋浦"
+  },
+  "miyagi-tome-41": {
+   "pdf": "https://www.city.tome.miyagi.jp/jyutakutoshi/shisejoho/ijuteju/bank/akiyabank/documents/no41_gaiyou202608.pdf",
+   "pdf_min": [
+    240,
+    160
+   ],
+   "plan_pages": [
+    "https://www.city.tome.miyagi.jp/jyutakutoshi/shisejoho/ijuteju/bank/akiyabank/documents/no41_gaiyou202608.pdf"
+   ],
+   "plan_page_nums": [
+    0
+   ],
+   "plan_clip": [
+    0.1,
+    0.6,
+    0.74,
+    0.84
+   ],
+   "credit": "写真：登米市空き家情報バンクの掲載",
+   "credit_url": "https://www.city.tome.miyagi.jp/jyutakutoshi/shisejoho/ijuteju/bank/akiyabank/documents/no41_gaiyou202608.pdf",
+   "geo_q": "宮城県登米市津山町横山"
+  },
+  "miyagi-shichikashuku-06-3": {
+   "pdf": "https://www.town.shichikashuku.miyagi.jp/its/files/1779261701.pdf",
+   "pdf_min": [
+    240,
+    160
+   ],
+   "plan_pages": [
+    "https://www.town.shichikashuku.miyagi.jp/its/files/1779261701.pdf"
+   ],
+   "plan_page_nums": [
+    0
+   ],
+   "plan_clip": [
+    0.08,
+    0.29,
+    1.0,
+    0.52
+   ],
+   "credit": "写真：七ヶ宿町空き家バンク（しちかしゅ暮らし）の掲載",
+   "credit_url": "https://www.town.shichikashuku.miyagi.jp/its/files/1779261701.pdf",
+   "geo_q": "宮城県刈田郡七ヶ宿町関"
+  },
+  "miyagi-shichikashuku-07-1": {
+   "pdf": "https://www.town.shichikashuku.miyagi.jp/its/files/1748226280.pdf",
+   "pdf_min": [
+    240,
+    160
+   ],
+   "plan_pages": [
+    "https://www.town.shichikashuku.miyagi.jp/its/files/1748226280.pdf"
+   ],
+   "plan_page_nums": [
+    0
+   ],
+   "plan_clip": [
+    0.08,
+    0.29,
+    1.0,
+    0.52
+   ],
+   "credit": "写真：七ヶ宿町空き家バンク（しちかしゅ暮らし）の掲載",
+   "credit_url": "https://www.town.shichikashuku.miyagi.jp/its/files/1748226280.pdf",
+   "geo_q": "宮城県刈田郡七ヶ宿町関"
+  },
+  "iwate-sumita-26": {
+   "pdf": "https://www.town.sumita.iwate.jp/docs/2015022400439/files/akiya26-2.pdf",
+   "pdf_min": [
+    240,
+    160
+   ],
+   "plan_pages": [
+    "https://www.town.sumita.iwate.jp/docs/2015022400439/files/akiya26-2.pdf"
+   ],
+   "plan_page_nums": [
+    0
+   ],
+   "plan_clip": [
+    0.02,
+    0.66,
+    0.99,
+    0.93
+   ],
+   "credit": "写真：住田町空き家バンクの掲載",
+   "credit_url": "https://www.town.sumita.iwate.jp/docs/2015022400439/files/akiya26-2.pdf",
+   "geo_q": "岩手県気仙郡住田町上有住字西野"
+  },
+  "iwate-hachimantai-25006": {
+   "pdf": "https://www.city.hachimantai.lg.jp/uploaded/attachment/25715.pdf",
+   "pdf_min": [
+    200,
+    140
+   ],
+   "plan_pages": [
+    "https://www.city.hachimantai.lg.jp/uploaded/attachment/25715.pdf"
+   ],
+   "plan_page_nums": [
+    1
+   ],
+   "plan_clip": [
+    0.02,
+    0.06,
+    0.98,
+    0.5
+   ],
+   "credit": "写真：八幡平市空き家バンクの掲載",
+   "credit_url": "https://www.city.hachimantai.lg.jp/uploaded/attachment/25715.pdf",
+   "geo_q": "岩手県八幡平市松尾寄木"
   }
  }
 }
