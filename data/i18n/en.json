@@ -364,7 +364,14 @@
   "最上": "Mogami",
   "庄内": "Shonai",
   "県南": "Southern Akita",
-  "県北": "Northern Akita"
+  "県北": "Northern Akita",
+  "宮城県": "Miyagi",
+  "岩手県": "Iwate",
+  "登米市": "Tome City",
+  "七ヶ宿町": "Shichikashuku Town",
+  "住田町": "Sumita Town",
+  "八幡平市": "Hachimantai City",
+  "気仙": "Kesen"
  },
  "props": {
   "hokuto-sudama-anadaira": {
@@ -8825,6 +8832,132 @@
    "hazard": "Not stated in the document. Check the hazard map.",
    "office": "Listing office (Japanese only)",
    "access": "0.9 km to Mukainoshiro Elementary School (per the listing)"
+  },
+  "miyagi-tome-110": {
+   "place": "Nakadamachi Kaminuma",
+   "title": "A single-storey farmhouse from around 1887 on a 2,348 m² plot in Tome for 8.9 million yen",
+   "price": "¥8,900,000",
+   "built": "c. 1887",
+   "eye": "A single-storey house built around 1887, with five tatami rooms in a row. The plot is about 2,300 m², with a field next door. The roof and ceilings need repair. 8.9 million yen.",
+   "features": [
+    "Single-storey house from c. 1887",
+    "Plot of 2,348 m²",
+    "Five tatami rooms"
+   ],
+   "setting_note": "Kaminuma, Nakada, Tome. Farmland along the Kitakami River",
+   "cond_note": "Roof, ceilings and toilet need repair. The building is unregistered. Sold as is (per the listing).",
+   "utilities": "Town water and sewer, flush toilet, kerosene",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "About 3 minutes by car to the Nakada branch office, about 9 minutes to Kaminuma Elementary School (per the listing)"
+  },
+  "miyagi-tome-14": {
+   "place": "Minamikatamachi Obukuro-ura",
+   "title": "A 1949 single-storey house with a storehouse and field in Tome for 4 million yen",
+   "price": "¥4,000,000",
+   "built": "1949",
+   "eye": "A single-storey house from 1949 with a 75 m² storehouse and a 475 m² field. Plenty of rooms (6K). It needs work before you can live in it.",
+   "features": [
+    "Single-storey house from 1949",
+    "Storehouse and field",
+    "4 million yen"
+   ],
+   "setting_note": "Minamikata, Tome. A village among rice fields",
+   "cond_note": "Repairs needed before moving in. The building is unregistered. Sold as is (per the listing).",
+   "utilities": "Electricity, town water, propane gas, pit toilet (plus an outdoor toilet)",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "About 5 minutes by car to Minamikata Elementary School, about 13 minutes to Semine Station (per the listing)"
+  },
+  "miyagi-tome-41": {
+   "place": "Tsuyamachi Yokoyama",
+   "title": "A cedar-bark-roofed house from around 1945 in Tome, price negotiable",
+   "price": "Negotiable (¥500,000 to ¥1,000,000)",
+   "built": "c. 1945",
+   "eye": "A single-storey house roofed with cedar bark, from around 1945. A room that was once a shop remains. Parts are worn out, and the price is negotiable between 500,000 and 1 million yen.",
+   "features": [
+    "Cedar-bark-roofed single-storey house",
+    "Former shop room",
+    "Negotiable, ¥0.5–1 million"
+   ],
+   "setting_note": "Yokoyama, Tsuyama, Tome. A village surrounded by cedar hills",
+   "cond_note": "Ceilings and floors need work; part of the house is unusable due to age (per the listing).",
+   "utilities": "Electricity, town water, propane gas, pit toilet (connection to sewer required)",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "About 7 minutes by car to Michi-no-Eki Tsuyama Mokumoku Land (per the listing)"
+  },
+  "miyagi-shichikashuku-06-3": {
+   "place": "Seki",
+   "title": "A single-storey house from around 1887 on Route 113 in Shichikashuku for 2 million yen",
+   "price": "¥2,000,000 (negotiable)",
+   "built": "c. 1887",
+   "eye": "A single-storey house from around 1887 whose big roof is now clad in sheet metal. Four tatami rooms, with a storehouse, garage and field. 2 million yen, and the price is open to negotiation.",
+   "features": [
+    "Single-storey house from c. 1887",
+    "On Route 113",
+    "2 million yen"
+   ],
+   "setting_note": "Seki, Shichikashuku. A mountain village on the old highway south of Zao",
+   "cond_note": "Some repairs needed (per the listing).",
+   "utilities": "Electricity, simple water supply, LP gas, flush toilet (sewer)",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "Faces Route 113 (per the listing)"
+  },
+  "miyagi-shichikashuku-07-1": {
+   "place": "Seki",
+   "title": "A 1935 two-storey shop and house in Shichikashuku for 2.5 million yen",
+   "price": "¥2,500,000 (negotiable)",
+   "built": "1935",
+   "eye": "A two-storey house from 1935 with a shop space still on the ground floor. The listing says no repairs are needed. On the old highway, a good place to open a shop.",
+   "features": [
+    "Shop and house from 1935",
+    "No repairs needed",
+    "2.5 million yen"
+   ],
+   "setting_note": "Seki, Shichikashuku. On the highway in the town centre",
+   "cond_note": "No repairs needed (per the listing). The seller will clear the furniture.",
+   "utilities": "Electricity, simple water supply and well, LP gas, flush toilet (sewer)",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "No distances given in the listing"
+  },
+  "iwate-sumita-26": {
+   "place": "Kamiarisu Nishino",
+   "title": "A 1909 farmhouse with rice paddies in Sumita for 1 million yen",
+   "price": "¥1,000,000 (land and building)",
+   "built": "1909",
+   "eye": "A kominka built in 1909 that keeps its big roof. Wide tatami rooms, including one of 15 mats, open into each other, and there is an attic. Rice paddies and a field come with it, for 1 million yen.",
+   "features": [
+    "Kominka from 1909",
+    "Paddies and field included",
+    "1 million yen"
+   ],
+   "setting_note": "Kamiarisu, Sumita. A mountain village near Tono",
+   "cond_note": "Indoor water pipes, floors and sliding doors need repair, at the applicant's cost (per the listing).",
+   "utilities": "Private water supply, propane gas, pit toilet, town fibre-optic internet",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "About 0.1 km to Nishino bus stop, about 16 km to Tono City Hall (per the listing)"
+  },
+  "iwate-hachimantai-25006": {
+   "place": "Matsuo Yorogi",
+   "title": "A 1950 single-storey house with farmland in Hachimantai for 1.8 million yen",
+   "price": "¥1,800,000",
+   "built": "1950",
+   "eye": "A single-storey house from 1950 on a 1,100 m² plot, with farmland included. The elementary school is right in front. A lot needs fixing, from the roof to the bath. 1.8 million yen.",
+   "features": [
+    "Single-storey house from 1950",
+    "1,102 m² plot and farmland",
+    "1.8 million yen"
+   ],
+   "setting_note": "Matsuo Yorogi, Hachimantai. A highland village north of Mt Iwate",
+   "cond_note": "Roof, outer walls, tatami, ceilings, bath and boiler need repair. Sold as is (per the listing).",
+   "utilities": "Electricity, town water, propane gas, kerosene, pit toilet",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "89 m to Yorogi Elementary School, 4.6 km to Kitamori Station on the JR Hanawa Line (per the listing)"
   }
  }
 }

@@ -364,7 +364,14 @@
   "最上": "Mogami",
   "庄内": "Shonai",
   "県南": "Etelä-Akita",
-  "県北": "Pohjois-Akita"
+  "県北": "Pohjois-Akita",
+  "宮城県": "Miyagi",
+  "岩手県": "Iwate",
+  "登米市": "Tome",
+  "七ヶ宿町": "Shichikashuku",
+  "住田町": "Sumita",
+  "八幡平市": "Hachimantai",
+  "気仙": "Kesen"
  },
  "props": {
   "hokuto-sudama-anadaira": {
@@ -8825,6 +8832,132 @@
    "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
    "office": "Ilmoituksen yhteystaho (vain japaniksi)",
    "access": "0,9 km Mukainoshiron alakouluun (ilmoituksen mukaan)"
+  },
+  "miyagi-tome-110": {
+   "place": "Nakadamachi Kaminuma",
+   "title": "Yksikerroksinen talo noin vuodelta 1887 2 348 m²:n tontilla Tomessa 8 900 000 jenillä",
+   "price": "8 900 000 jeniä",
+   "built": "n. 1887",
+   "eye": "Noin vuonna 1887 rakennettu yksikerroksinen talo, jossa viisi tatamihuonetta rivissä. Tontti on noin 2 300 m², ja vieressä on pelto. Katto ja sisäkatot vaativat korjausta. 8 900 000 jeniä.",
+   "features": [
+    "Yksikerroksinen talo n. vuodelta 1887",
+    "Tontti 2 348 m²",
+    "Viisi tatamihuonetta"
+   ],
+   "setting_note": "Kaminuma, Nakada, Tome. Viljelymaita Kitakami-joen varrella",
+   "cond_note": "Katto, sisäkatot ja WC vaativat korjausta. Rakennus on rekisteröimätön. Myydään sellaisenaan (ilmoituksen mukaan).",
+   "utilities": "Kunnallinen vesi ja viemäri, vesi-WC, lämmitysöljy",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "Noin 3 minuuttia autolla Nakadan toimipisteeseen, noin 9 minuuttia Kaminuman alakouluun (ilmoituksen mukaan)"
+  },
+  "miyagi-tome-14": {
+   "place": "Minamikatamachi Obukuro-ura",
+   "title": "Vuoden 1949 yksikerroksinen talo varastolla ja pellolla Tomessa 4 000 000 jenillä",
+   "price": "4 000 000 jeniä",
+   "built": "1949",
+   "eye": "Yksikerroksinen talo vuodelta 1949, mukana 75 m²:n varasto ja 475 m²:n pelto. Huoneita on paljon (6K). Ennen asumista taloa täytyy korjata.",
+   "features": [
+    "Yksikerroksinen talo vuodelta 1949",
+    "Varasto ja pelto",
+    "4 000 000 jeniä"
+   ],
+   "setting_note": "Minamikata, Tome. Kylä riisipeltojen keskellä",
+   "cond_note": "Korjauksia tarvitaan ennen muuttoa. Rakennus on rekisteröimätön. Myydään sellaisenaan (ilmoituksen mukaan).",
+   "utilities": "Sähkö, kunnallinen vesi, nestekaasu, kuivakäymälä (lisäksi ulkokäymälä)",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "Noin 5 minuuttia autolla Minamikatan alakouluun, noin 13 minuuttia Semineen asemalle (ilmoituksen mukaan)"
+  },
+  "miyagi-tome-41": {
+   "place": "Tsuyamachi Yokoyama",
+   "title": "Setrinkuorikattoinen talo noin vuodelta 1945 Tomessa, hinta neuvoteltavissa",
+   "price": "Neuvoteltavissa (500 000 jeniä – 1 000 000 jeniä)",
+   "built": "n. 1945",
+   "eye": "Setrinkuorella katettu yksikerroksinen talo noin vuodelta 1945. Entinen kauppahuone on jäljellä. Osa talosta on kulunut, ja hinnasta voi neuvotella 500 000 ja 1 000 000 jenin välillä.",
+   "features": [
+    "Setrinkuorikattoinen talo",
+    "Entinen kauppahuone",
+    "Neuvoteltavissa"
+   ],
+   "setting_note": "Yokoyama, Tsuyama, Tome. Setrimetsäisten kukkuloiden ympäröimä kylä",
+   "cond_note": "Sisäkatot ja lattiat vaativat korjausta; osa talosta on käyttökelvoton iän vuoksi (ilmoituksen mukaan).",
+   "utilities": "Sähkö, kunnallinen vesi, nestekaasu, kuivakäymälä (viemäriliitos tarvitaan)",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "Noin 7 minuuttia autolla Tsuyama Mokumoku Land -tienvarsiasemalle (ilmoituksen mukaan)"
+  },
+  "miyagi-shichikashuku-06-3": {
+   "place": "Seki",
+   "title": "Yksikerroksinen talo noin vuodelta 1887 tien 113 varrella Shichikashukussa 2 000 000 jenillä",
+   "price": "2 000 000 jeniä (neuvoteltavissa)",
+   "built": "n. 1887",
+   "eye": "Noin vuodelta 1887 oleva yksikerroksinen talo, jonka iso katto on nyt peltikatteinen. Neljä tatamihuonetta sekä varasto, autotalli ja pelto. 2 000 000 jeniä, ja hinnasta voi neuvotella.",
+   "features": [
+    "Yksikerroksinen talo n. vuodelta 1887",
+    "Tien 113 varrella",
+    "2 000 000 jeniä"
+   ],
+   "setting_note": "Seki, Shichikashuku. Vuoristokylä vanhan maantien varrella Zaon eteläpuolella",
+   "cond_note": "Vaatii jonkin verran korjauksia (ilmoituksen mukaan).",
+   "utilities": "Sähkö, yksinkertainen vesijohto, nestekaasu, vesi-WC (viemäri)",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "Tien 113 varrella (ilmoituksen mukaan)"
+  },
+  "miyagi-shichikashuku-07-1": {
+   "place": "Seki",
+   "title": "Vuoden 1935 kaksikerroksinen kauppa ja koti Shichikashukussa 2 500 000 jenillä",
+   "price": "2 500 000 jeniä (neuvoteltavissa)",
+   "built": "1935",
+   "eye": "Kaksikerroksinen talo vuodelta 1935, jonka alakerrassa on yhä kauppatila. Ilmoituksen mukaan korjauksia ei tarvita. Vanhan maantien varrella, sopii kaupan avaamiseen.",
+   "features": [
+    "Kauppa ja koti vuodelta 1935",
+    "Ei korjaustarvetta",
+    "2 500 000 jeniä"
+   ],
+   "setting_note": "Seki, Shichikashuku. Maantien varrella keskustassa",
+   "cond_note": "Korjauksia ei tarvita (ilmoituksen mukaan). Myyjä tyhjentää huonekalut.",
+   "utilities": "Sähkö, yksinkertainen vesijohto ja kaivo, nestekaasu, vesi-WC (viemäri)",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "Ilmoituksessa ei etäisyyksiä"
+  },
+  "iwate-sumita-26": {
+   "place": "Kamiarisu Nishino",
+   "title": "Vuoden 1909 maalaistalo riisipelloilla Sumitassa 1 000 000 jenillä",
+   "price": "1 000 000 jeniä (tontti ja rakennus)",
+   "built": "1909",
+   "eye": "Vuonna 1909 rakennettu kominka, jonka iso katto on säilynyt. Laajat tatamihuoneet, yksi 15 maton kokoinen, avautuvat toisiinsa, ja talossa on ullakko. Riisipellot ja pelto kuuluvat kauppaan, 1 000 000 jeniä.",
+   "features": [
+    "Kominka vuodelta 1909",
+    "Riisipellot ja pelto mukana",
+    "1 000 000 jeniä"
+   ],
+   "setting_note": "Kamiarisu, Sumita. Vuoristokylä lähellä Tonoa",
+   "cond_note": "Sisävesiputket, lattiat ja liukuovet vaativat korjausta hakijan kustannuksella (ilmoituksen mukaan).",
+   "utilities": "Oma vedenotto, nestekaasu, kuivakäymälä, kunnan valokuitu",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "Noin 0,1 km Nishinon bussipysäkille, noin 16 km Tonon kaupungintalolle (ilmoituksen mukaan)"
+  },
+  "iwate-hachimantai-25006": {
+   "place": "Matsuo Yorogi",
+   "title": "Vuoden 1950 yksikerroksinen talo viljelymaalla Hachimantaissa 1 800 000 jenillä",
+   "price": "1 800 000 jeniä",
+   "built": "1950",
+   "eye": "Yksikerroksinen talo vuodelta 1950 noin 1 100 m²:n tontilla, mukana viljelymaata. Alakoulu on aivan edessä. Korjattavaa on paljon katosta kylpyhuoneeseen. 1 800 000 jeniä.",
+   "features": [
+    "Yksikerroksinen talo vuodelta 1950",
+    "Tontti 1 102 m² ja viljelymaa",
+    "1 800 000 jeniä"
+   ],
+   "setting_note": "Matsuo Yorogi, Hachimantai. Ylänkökylä Iwate-vuoren pohjoispuolella",
+   "cond_note": "Katto, ulkoseinät, tatamit, sisäkatot, kylpyhuone ja kattila vaativat korjausta. Myydään sellaisenaan (ilmoituksen mukaan).",
+   "utilities": "Sähkö, kunnallinen vesi, nestekaasu, lämmitysöljy, kuivakäymälä",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "89 m Yorogin alakouluun, 4,6 km JR Hanawa -linjan Kitamorin asemalle (ilmoituksen mukaan)"
   }
  }
 }
