@@ -5992,5 +5992,95 @@
    "place": true
   },
   "status": "ok"
+ },
+ "miyagi-tome-110": {
+  "url": "https://www.city.tome.miyagi.jp/jyutakutoshi/shisejoho/ijuteju/bank/akiyabank/documents/no110_gaiyou202608.pdf",
+  "checked": "2027-01-01 13:52",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "miyagi-tome-14": {
+  "url": "https://www.city.tome.miyagi.jp/jyutakutoshi/shisejoho/ijuteju/bank/akiyabank/documents/no14_gaiyou202608_1.pdf",
+  "checked": "2027-01-01 13:52",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "miyagi-tome-41": {
+  "url": "https://www.city.tome.miyagi.jp/jyutakutoshi/shisejoho/ijuteju/bank/akiyabank/documents/no41_gaiyou202608.pdf",
+  "checked": "2027-01-01 13:52",
+  "checks": {
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "miyagi-shichikashuku-06-3": {
+  "url": "https://www.town.shichikashuku.miyagi.jp/its/files/1779261701.pdf",
+  "checked": "2027-01-01 13:52",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "miyagi-shichikashuku-07-1": {
+  "url": "https://www.town.shichikashuku.miyagi.jp/its/files/1748226280.pdf",
+  "checked": "2027-01-01 13:52",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "iwate-sumita-26": {
+  "url": "https://www.town.sumita.iwate.jp/docs/2015022400439/files/akiya26-2.pdf",
+  "checked": "2027-01-01 13:52",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "iwate-hachimantai-25006": {
+  "url": "https://www.city.hachimantai.lg.jp/uploaded/attachment/25715.pdf",
+  "checked": "2027-01-01 13:52",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
  }
 }
