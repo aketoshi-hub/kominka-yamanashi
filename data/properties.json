@@ -21469,8 +21469,8 @@
   "land_note": "非線引区域・無指定。敷地は約710坪（掲載による）",
   "law": "",
   "checked": "2027-01-01",
-  "lat": null,
-  "lng": null
+  "lat": 38.710815,
+  "lng": 141.234329
  },
  {
   "id": "miyagi-tome-14",
@@ -21515,8 +21515,8 @@
   "land_note": "",
   "law": "",
   "checked": "2027-01-01",
-  "lat": null,
-  "lng": null
+  "lat": 38.648857,
+  "lng": 141.146683
  },
  {
   "id": "miyagi-tome-41",
@@ -21561,8 +21561,8 @@
   "land_note": "",
   "law": "",
   "checked": "2027-01-01",
-  "lat": null,
-  "lng": null
+  "lat": 38.633156,
+  "lng": 141.366272
  },
  {
   "id": "miyagi-shichikashuku-06-3",
@@ -21607,8 +21607,8 @@
   "land_note": "",
   "law": "",
   "checked": "2027-01-01",
-  "lat": null,
-  "lng": null
+  "lat": 37.994301,
+  "lng": 140.442444
  },
  {
   "id": "miyagi-shichikashuku-07-1",
@@ -21653,8 +21653,8 @@
   "land_note": "",
   "law": "",
   "checked": "2027-01-01",
-  "lat": null,
-  "lng": null
+  "lat": 37.994301,
+  "lng": 140.442444
  },
  {
   "id": "iwate-sumita-26",
@@ -21699,8 +21699,8 @@
   "land_note": "面積は約（掲載による）",
   "law": "",
   "checked": "2027-01-01",
-  "lat": null,
-  "lng": null
+  "lat": 39.218929,
+  "lng": 141.6315
  },
  {
   "id": "iwate-hachimantai-25006",
@@ -21745,7 +21745,7 @@
   "land_note": "都市計画区域外。農地は仲介者か農業委員会に確認（掲載による）",
   "law": "",
   "checked": "2027-01-01",
-  "lat": null,
-  "lng": null
+  "lat": 39.918625,
+  "lng": 141.013443
  }
 ]
