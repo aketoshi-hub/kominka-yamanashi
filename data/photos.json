@@ -36203,13 +36203,6 @@
      "plan": false,
      "w": 531,
      "h": 357
-    },
-    {
-     "file": "photos/miyagi-tome-110/51.jpg",
-     "caption": "間取り図（元の掲載のPDF）",
-     "plan": true,
-     "w": 1030,
-     "h": 620
     }
    ]
   },
@@ -36217,6 +36210,13 @@
    "credit": "写真：登米市空き家情報バンクの掲載",
    "credit_url": "https://www.city.tome.miyagi.jp/jyutakutoshi/shisejoho/ijuteju/bank/akiyabank/documents/no14_gaiyou202608_1.pdf",
    "images": [
+    {
+     "file": "photos/miyagi-tome-14/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 494,
+     "h": 373
+    },
     {
      "file": "photos/miyagi-tome-14/01.jpg",
      "caption": "",
@@ -36246,25 +36246,11 @@
      "h": 480
     },
     {
-     "file": "photos/miyagi-tome-14/05.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 494,
-     "h": 373
-    },
-    {
      "file": "photos/miyagi-tome-14/06.jpg",
      "caption": "",
      "plan": false,
      "w": 493,
      "h": 373
-    },
-    {
-     "file": "photos/miyagi-tome-14/07.jpg",
-     "caption": "",
-     "plan": true,
-     "w": 519,
-     "h": 382
     },
     {
      "file": "photos/miyagi-tome-14/08.jpg",
@@ -36286,20 +36272,6 @@
      "plan": true,
      "w": 867,
      "h": 711
-    },
-    {
-     "file": "photos/miyagi-tome-14/11.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 824,
-     "h": 500
-    },
-    {
-     "file": "photos/miyagi-tome-14/51.jpg",
-     "caption": "間取り図（元の掲載のPDF）",
-     "plan": true,
-     "w": 1056,
-     "h": 983
     }
    ]
   },
@@ -36462,17 +36434,10 @@
     },
     {
      "file": "photos/miyagi-shichikashuku-06-3/08.jpg",
-     "caption": "",
-     "plan": false,
+     "caption": "間取り図（元の掲載）",
+     "plan": true,
      "w": 769,
      "h": 464
-    },
-    {
-     "file": "photos/miyagi-shichikashuku-06-3/51.jpg",
-     "caption": "間取り図（元の掲載のPDF）",
-     "plan": true,
-     "w": 1400,
-     "h": 495
     }
    ]
   },
@@ -36480,6 +36445,13 @@
    "credit": "写真：七ヶ宿町空き家バンク（しちかしゅ暮らし）の掲載",
    "credit_url": "https://www.town.shichikashuku.miyagi.jp/its/files/1748226280.pdf",
    "images": [
+    {
+     "file": "photos/miyagi-shichikashuku-07-1/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 657,
+     "h": 402
+    },
     {
      "file": "photos/miyagi-shichikashuku-07-1/01.jpg",
      "caption": "",
@@ -36493,13 +36465,6 @@
      "plan": false,
      "w": 524,
      "h": 393
-    },
-    {
-     "file": "photos/miyagi-shichikashuku-07-1/03.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 657,
-     "h": 402
     },
     {
      "file": "photos/miyagi-shichikashuku-07-1/04.jpg",
@@ -36620,13 +36585,6 @@
      "h": 404
     },
     {
-     "file": "photos/iwate-sumita-26/08.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 627,
-     "h": 418
-    },
-    {
      "file": "photos/iwate-sumita-26/51.jpg",
      "caption": "間取り図（元の掲載のPDF）",
      "plan": true,
@@ -36690,17 +36648,10 @@
     },
     {
      "file": "photos/iwate-hachimantai-25006/08.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 1400,
-     "h": 864
-    },
-    {
-     "file": "photos/iwate-hachimantai-25006/51.jpg",
-     "caption": "間取り図（元の掲載のPDF）",
+     "caption": "間取り図（元の掲載）",
      "plan": true,
      "w": 1400,
-     "h": 907
+     "h": 864
     }
    ]
   }
