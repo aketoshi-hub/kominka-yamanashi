@@ -2413,7 +2413,30 @@
    "utilities": "Sähkö, nestekaasu, ei vesijohtoa (vuoristovesi), oma saostusjärjestelmä ja vesivessa, kerosiinikylpy",
    "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
    "office": "Ilmoituksen yhteystaho (vain japaniksi)",
-   "access": "Nishi-Aganon asema (Seibu Ikebukuro -linja) 4,4 km, kaupungintalo 23 km"
+   "access": "Nishi-Aganon asema (Seibu Ikebukuro -linja) 4,4 km, kaupungintalo 23 km",
+   "reno": {
+    "title": "Rinnetalo saa poltetun setrin ja puiset ovet ja ikkunat",
+    "sub": "Ulkoasun remonttiehdotus, joka siistii satavuotiaan talon Oku-Musashin Kitagawassa muotoa muuttamatta",
+    "intro": "Katon muoto, ulkoneva yläkerta sekä pylväiden, ovien ja ikkunoiden paikat säilyvät ennallaan. Ulkoseinät vaihdetaan poltetun setrin tyyliseen lautaverhoukseen, ikkunat ja ovet puisiin, ja alakerran edustalle tulee veranta. Oikeanpuoleinen lisärakennus verhoillaan samalla puulla, ja sorapihaan asetetaan astinkivet.",
+    "use": "Suunniteltu käyttö: perheen koti, koko talon vuokramajoitus vuoristonäkymin, viikonlopputukikohta",
+    "points": [
+     {
+      "title": "Muoto säilyy",
+      "text": "Ulkoneva yläkerta ja kerroksittaiset katot ovat muoto, jonka talo on rakentanut rinteeseen. Mitään ei lisätä eikä poisteta; vain ulkokuori vaihtuu."
+     },
+     {
+      "title": "Musta poltettu setri, vaalea puu",
+      "text": "Peltiseinät vaihtuvat mustaan poltetun setrin tyyliseen lautaan. Ikkunankehykset, säleiköt ja liukuva etuovi ovat vaaleaa puuta, ja kontrasti korostaa talon ääriviivoja."
+     },
+     {
+      "title": "Veranta ja astinkivet",
+      "text": "Alakerran edustalle tulee veranta, paikka istua ja katsella vuoria. Sorapihaan asetetaan astinkivet, ja pihan kivet ja matalat istutukset jäävät."
+     }
+    ],
+    "caps": {
+     "reno-1-exterior.jpg": "Eteläpuoli. Muoto, yläkerta, pylväät, ovet ja ikkunat alkuperäisillä paikoillaan; seinissä poltetun setrin tyylinen lautaverhous, puiset ovet ja ikkunat sekä veranta"
+    }
+   }
   },
   "saitama-hanno-s5-19": {
    "place": "Inoue",

@@ -2413,7 +2413,30 @@
    "utilities": "Electricity, propane gas, no mains water (mountain water), private septic tank with flush toilet, kerosene bath",
    "hazard": "Not stated in the document. Check the hazard map.",
    "office": "Listing office (Japanese only)",
-   "access": "Nishi-Agano Station (Seibu Ikebukuro Line) 4.4 km, city hall 23 km"
+   "access": "Nishi-Agano Station (Seibu Ikebukuro Line) 4.4 km, city hall 23 km",
+   "reno": {
+    "title": "Re-dress the hillside house in charred cedar and wooden fittings",
+    "sub": "An exterior renovation proposal that tidies up a century-old house in Kitagawa, Oku-Musashi, without changing its shape",
+    "intro": "The roof shape, the projecting upper floor and the positions of the pillars and fittings stay as they are. The outer walls become charred-cedar-style boarding, the windows and doors become wooden fittings, and a veranda runs along the ground floor. The lean-to on the right is clad in matching timber, and stepping stones are laid in the gravel garden.",
+    "use": "Intended uses: a family home, a whole-house rental with mountain views, a weekend base",
+    "points": [
+     {
+      "title": "The shape stays",
+      "text": "The projecting upper floor and layered roofs are the shape this house built up on the slope. Nothing is added or removed; only the outer skin changes."
+     },
+     {
+      "title": "Black charred cedar, bright timber",
+      "text": "The sheet-metal walls become black charred-cedar-style boards. Window frames, lattices and the sliding front door are light wood, so the contrast brings out the outline of the house."
+     },
+     {
+      "title": "A veranda and stepping stones",
+      "text": "A veranda runs along the ground floor, a place to sit and look at the mountains. Stepping stones go into the gravel garden, and the garden rocks and low planting stay."
+     }
+    ],
+    "caps": {
+     "reno-1-exterior.jpg": "South side. Shape, upper floor, pillars and fittings in their original positions; walls in charred-cedar-style boarding, with wooden fittings and a veranda"
+    }
+   }
   },
   "saitama-hanno-s5-19": {
    "place": "Inoue",
