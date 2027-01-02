@@ -36654,6 +36654,228 @@
      "h": 864
     }
    ]
+  },
+  "aomori-goshogawara-240": {
+   "credit": "写真：五所川原圏域空き家バンクの掲載",
+   "credit_url": "https://www.city.goshogawara.lg.jp/ijuu/akiya/files/240.pdf",
+   "images": [
+    {
+     "file": "photos/aomori-goshogawara-240/01.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 97
+    },
+    {
+     "file": "photos/aomori-goshogawara-240/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 100
+    },
+    {
+     "file": "photos/aomori-goshogawara-240/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 100
+    },
+    {
+     "file": "photos/aomori-goshogawara-240/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 100
+    },
+    {
+     "file": "photos/aomori-goshogawara-240/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 100
+    },
+    {
+     "file": "photos/aomori-goshogawara-240/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 100
+    },
+    {
+     "file": "photos/aomori-goshogawara-240/07.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1400,
+     "h": 99
+    },
+    {
+     "file": "photos/aomori-goshogawara-240/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 97
+    },
+    {
+     "file": "photos/aomori-goshogawara-240/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 97
+    },
+    {
+     "file": "photos/aomori-goshogawara-240/10.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 97
+    },
+    {
+     "file": "photos/aomori-goshogawara-240/11.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 97
+    },
+    {
+     "file": "photos/aomori-goshogawara-240/12.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 97
+    },
+    {
+     "file": "photos/aomori-goshogawara-240/13.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 95
+    },
+    {
+     "file": "photos/aomori-goshogawara-240/14.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1400,
+     "h": 100
+    },
+    {
+     "file": "photos/aomori-goshogawara-240/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1400,
+     "h": 880
+    }
+   ]
+  },
+  "aomori-tsugaru-262": {
+   "credit": "写真：五所川原圏域空き家バンクの掲載",
+   "credit_url": "https://www.city.goshogawara.lg.jp/ijuu/akiya/files/262.pdf",
+   "images": [
+    {
+     "file": "photos/aomori-tsugaru-262/01.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1400,
+     "h": 96
+    },
+    {
+     "file": "photos/aomori-tsugaru-262/02.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 98
+    },
+    {
+     "file": "photos/aomori-tsugaru-262/03.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 98
+    },
+    {
+     "file": "photos/aomori-tsugaru-262/04.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 98
+    },
+    {
+     "file": "photos/aomori-tsugaru-262/05.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 98
+    },
+    {
+     "file": "photos/aomori-tsugaru-262/06.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 98
+    },
+    {
+     "file": "photos/aomori-tsugaru-262/07.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 98
+    },
+    {
+     "file": "photos/aomori-tsugaru-262/08.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 98
+    },
+    {
+     "file": "photos/aomori-tsugaru-262/09.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1400,
+     "h": 98
+    },
+    {
+     "file": "photos/aomori-tsugaru-262/10.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1400,
+     "h": 98
+    },
+    {
+     "file": "photos/aomori-tsugaru-262/11.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1400,
+     "h": 95
+    },
+    {
+     "file": "photos/aomori-tsugaru-262/12.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1400,
+     "h": 96
+    },
+    {
+     "file": "photos/aomori-tsugaru-262/13.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1400,
+     "h": 96
+    },
+    {
+     "file": "photos/aomori-tsugaru-262/14.jpg",
+     "caption": "",
+     "plan": true,
+     "w": 1400,
+     "h": 96
+    },
+    {
+     "file": "photos/aomori-tsugaru-262/51.jpg",
+     "caption": "間取り図（元の掲載のPDF）",
+     "plan": true,
+     "w": 1400,
+     "h": 946
+    }
+   ]
   }
  }
 }
