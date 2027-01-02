@@ -1,0 +1,57 @@
+{
+ "pref": "青森県",
+ "slug": "aomori",
+ "center": [
+  40.85,
+  140.35
+ ],
+ "zoom": 10,
+ "lead": "青森の古民家は、津軽平野の五所川原市とつがる市に出ている。つがるには明治12年の平屋が畑つきで150万円、五所川原には昭和5年の大きな平屋が180万円。",
+ "muni_intro": "いま古民家・戦前の家が出ている市だけを並べた。物件は五所川原圏域空き家バンク（五所川原市・つがる市・鰺ヶ沢町・深浦町・鶴田町・中泊町）の登録物件で、交渉中のものは載せていない。問い合わせは物件ごとの担当事業者へ。",
+ "extra_note": "青森県の空き家バンクは市町村や圏域ごとに運営されている。十和田市や南部町などのバンクには、築年が戦前と読める家が見当たらなかった。",
+ "nobank": "{name}の空き家は、市町村の空き家バンクか窓口で探してください。",
+ "nobank_url": "https://www.city.goshogawara.lg.jp/ijuu/akiya/index.html",
+ "nobank_label": "五所川原圏域空き家バンク",
+ "desc": "青森県で買える古民家を市別に。五所川原圏域空き家バンクから、明治12年と昭和5年の平屋を整理。",
+ "refs": [],
+ "regions": [
+  {
+   "name": "津軽",
+   "desc": "五所川原市・つがる市。岩木川の流れる津軽平野",
+   "munis": [
+    "五所川原市",
+    "つがる市"
+   ]
+  }
+ ],
+ "munis": {
+  "五所川原市": {
+   "slug": "goshogawara",
+   "bank": "五所川原圏域空き家バンク",
+   "office": "物件ごとの担当事業者",
+   "tel": "",
+   "url": "https://www.city.goshogawara.lg.jp/ijuu/akiya/goshoakiya.html",
+   "url_label": "空き家一覧（五所川原市）",
+   "note": ""
+  },
+  "つがる市": {
+   "slug": "tsugaru",
+   "bank": "五所川原圏域空き家バンク",
+   "office": "物件ごとの担当事業者",
+   "tel": "",
+   "url": "https://www.city.goshogawara.lg.jp/ijuu/akiya/tsugaruakiya.html",
+   "url_label": "空き家一覧（つがる市）",
+   "note": ""
+  }
+ },
+ "sources": {
+  "ao_gosho": {
+   "name": "五所川原圏域空き家バンク",
+   "url": "https://www.city.goshogawara.lg.jp/ijuu/akiya/index.html",
+   "office": "物件ごとの担当事業者",
+   "tel": "",
+   "how": "登録番号を伝えて担当事業者に問い合わせる",
+   "checked": "2027-01-02"
+  }
+ }
+}

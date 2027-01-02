@@ -20518,6 +20518,50 @@
    "credit": "写真：八幡平市空き家バンクの掲載",
    "credit_url": "https://www.city.hachimantai.lg.jp/uploaded/attachment/25715.pdf",
    "geo_q": "岩手県八幡平市松尾寄木"
+  },
+  "aomori-goshogawara-240": {
+   "pdf": "https://www.city.goshogawara.lg.jp/ijuu/akiya/files/240.pdf",
+   "pdf_min": [
+    240,
+    160
+   ],
+   "plan_pages": [
+    "https://www.city.goshogawara.lg.jp/ijuu/akiya/files/240.pdf"
+   ],
+   "plan_page_nums": [
+    1
+   ],
+   "plan_clip": [
+    0.08,
+    0.07,
+    0.98,
+    0.47
+   ],
+   "credit": "写真：五所川原圏域空き家バンクの掲載",
+   "credit_url": "https://www.city.goshogawara.lg.jp/ijuu/akiya/files/240.pdf",
+   "geo_q": "青森県五所川原市高瀬"
+  },
+  "aomori-tsugaru-262": {
+   "pdf": "https://www.city.goshogawara.lg.jp/ijuu/akiya/files/262.pdf",
+   "pdf_min": [
+    240,
+    160
+   ],
+   "plan_pages": [
+    "https://www.city.goshogawara.lg.jp/ijuu/akiya/files/262.pdf"
+   ],
+   "plan_page_nums": [
+    1
+   ],
+   "plan_clip": [
+    0.08,
+    0.06,
+    0.98,
+    0.49
+   ],
+   "credit": "写真：五所川原圏域空き家バンクの掲載",
+   "credit_url": "https://www.city.goshogawara.lg.jp/ijuu/akiya/files/262.pdf",
+   "geo_q": "青森県つがる市豊富町千貫"
   }
  }
 }
