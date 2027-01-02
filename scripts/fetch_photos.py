@@ -71,6 +71,8 @@ def fetch_pdf(key, url, limit=14, mn=(400, 280)):
                     pix = fitz.Pixmap(fitz.csRGB, pix)
                 if pix.width < mn[0] or pix.height < mn[1]:  # 太良町のPDFは写真が小さいので pdf_min で下げる
                     continue
+                if pix.width > pix.height * 4 or pix.height > pix.width * 4:  # 五所川原圏域のPDFは地図・間取りを細い帯に割って入れている。帯は写真でないので外す
+                    continue
                 n += 1
                 size = save(pix.tobytes("png"), OUT / key / f"{n:02d}.jpg")
                 if size:
