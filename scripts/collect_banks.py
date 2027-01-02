@@ -187,6 +187,7 @@ SITES = {
     "mg_shiroishi": (["https://www.city.shiroishi.miyagi.jp/site/tju/list33-134.html"], r"site/tju/list33-134(_\d+)?\.html$", r"shiroishi\.miyagi\.jp/site/tju/\d{5}\.html$"),
     "iw_sumita": (["https://www.town.sumita.iwate.jp/docs/2015022400439/"], r"^$", r"docs/2015022400439/files/(akiya26-2|202408akiya27)\.pdf$"),
     "iw_hachi": (["https://www.city.hachimantai.lg.jp/site/ijyu-4/1816.html"], r"^$", r"hachimantai\.lg\.jp/uploaded/attachment/25715\.pdf$"),
+    "ao_gosho": (["https://www.city.goshogawara.lg.jp/ijuu/akiya/goshoakiya.html", "https://www.city.goshogawara.lg.jp/ijuu/akiya/tsugaruakiya.html"], r"^$", r"goshogawara\.lg\.jp/ijuu/akiya/files/(240|262)\.pdf$"),
     "km360": (["https://kumamoto-akiya360.jp/list/"] + [f"https://kumamoto-akiya360.jp/list/page/{i}/" for i in range(2, 32)], r"^$", r"kumamoto-akiya360\.jp/property/p\d+/?$"),
     "sg_taku": (["https://yururitaku.jp/property/"] + [f"https://yururitaku.jp/property/page/{i}/" for i in range(2, 8)], r"^$", r"yururitaku\.jp/property/\d+/?$"),
     "kg_shodo": (["https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/list"] + [f"https://www.town.shodoshima.lg.jp/cgi-bin/recruit.php/2/list?page={i}" for i in range(2, 6)], r"^$", r"shodoshima\.lg\.jp/cgi-bin/recruit\.php/2/detail/\d+"),
