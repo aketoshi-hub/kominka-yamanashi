@@ -6082,5 +6082,31 @@
    "place": true
   },
   "status": "ok"
+ },
+ "aomori-goshogawara-240": {
+  "url": "https://www.city.goshogawara.lg.jp/ijuu/akiya/files/240.pdf",
+  "checked": "2027-01-02 13:49",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
+ },
+ "aomori-tsugaru-262": {
+  "url": "https://www.city.goshogawara.lg.jp/ijuu/akiya/files/262.pdf",
+  "checked": "2027-01-02 13:49",
+  "checks": {
+   "price": true,
+   "floor_area": true,
+   "land_area": true,
+   "year": true,
+   "src_no": true,
+   "place": true
+  },
+  "status": "ok"
  }
 }
