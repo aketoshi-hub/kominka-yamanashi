@@ -36660,6 +36660,13 @@
    "credit_url": "https://www.city.goshogawara.lg.jp/ijuu/akiya/files/240.pdf",
    "images": [
     {
+     "file": "photos/aomori-goshogawara-240/14.jpg",
+     "caption": "",
+     "plan": false,
+     "w": 1214,
+     "h": 776
+    },
+    {
      "file": "photos/aomori-goshogawara-240/01.jpg",
      "caption": "",
      "plan": false,
@@ -36751,31 +36758,11 @@
      "h": 438
     },
     {
-     "file": "photos/aomori-goshogawara-240/14.jpg",
-     "caption": "",
-     "plan": false,
-     "w": 1214,
-     "h": 776
-    },
-    {
      "file": "photos/aomori-goshogawara-240/51.jpg",
      "caption": "間取り図（元の掲載のPDF）",
      "plan": true,
      "w": 1400,
      "h": 880
-    }
-   ]
-  },
-  "aomori-tsugaru-262": {
-   "credit": "写真：五所川原圏域空き家バンクの掲載",
-   "credit_url": "https://www.city.goshogawara.lg.jp/ijuu/akiya/files/262.pdf",
-   "images": [
-    {
-     "file": "photos/aomori-tsugaru-262/51.jpg",
-     "caption": "間取り図（元の掲載のPDF）",
-     "plan": true,
-     "w": 1400,
-     "h": 946
     }
    ]
   }

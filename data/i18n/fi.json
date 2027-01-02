@@ -371,7 +371,12 @@
   "七ヶ宿町": "Shichikashuku",
   "住田町": "Sumita",
   "八幡平市": "Hachimantai",
-  "気仙": "Kesen"
+  "気仙": "Kesen",
+  "五所川原市": "Goshogawara",
+  "つがる市": "Tsugaru",
+  "高瀬": "Takase",
+  "豊富町千貫": "Tomitomachi Sengan",
+  "青森県": "Aomori"
  },
  "props": {
   "hokuto-sudama-anadaira": {
@@ -8981,6 +8986,42 @@
    "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
    "office": "Ilmoituksen yhteystaho (vain japaniksi)",
    "access": "89 m Yorogin alakouluun, 4,6 km JR Hanawa -linjan Kitamorin asemalle (ilmoituksen mukaan)"
+  },
+  "aomori-goshogawara-240": {
+   "place": "Takase",
+   "title": "Suuri yksikerroksinen talo vuodelta 1930 1 315 m²:n tontilla Goshogawarassa 1 800 000 jenillä",
+   "price": "1 800 000 jeniä",
+   "built": "1930",
+   "eye": "Yksikerroksinen talo vuodelta 1930, lattiapinta-alaa 189 m². Mukana ullakkohuone ja kaksikerroksinen varasto noin 1 300 m²:n tontilla. Korjattavaa on vain vähän. 1 800 000 jeniä.",
+   "features": [
+    "Yksikerroksinen talo vuodelta 1930",
+    "Tontti 1 315 m²",
+    "1 800 000 jeniä"
+   ],
+   "setting_note": "Takase, Goshogawara. Maatalouskylä Iwaki-joen varrella",
+   "cond_note": "Vaatii jonkin verran korjauksia ostajan kustannuksella. Myyjä tyhjentää jäljelle jääneet tavarat (ilmoituksen mukaan).",
+   "utilities": "Sähkö, kunnallinen vesi, nestekaasu, öljylämmitteinen kylpy, vesi-WC (saostussäiliö)",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "0,3 km bussipysäkille, 4,5 km asemalle, 3,0 km alakouluun (ilmoituksen mukaan)"
+  },
+  "aomori-tsugaru-262": {
+   "place": "Tomitomachi Sengan",
+   "title": "Vuoden 1879 yksikerroksinen maalaistalo pellolla Tsugarussa 1 500 000 jenillä",
+   "price": "1 500 000 jeniä",
+   "built": "1879",
+   "eye": "Vuonna 1879 rakennettu yksikerroksinen talo, lattiapinta-alaa 247 m². Tontti peltoineen on noin 3 000 m². Talo on ollut pitkään tyhjillään, ja 1 500 000 jenin hinta olettaa suuret korjaukset.",
+   "features": [
+    "Yksikerroksinen talo vuodelta 1879",
+    "3 038 m²:n tontti ja pelto",
+    "1 500 000 jeniä"
+   ],
+   "setting_note": "Tomitomachi, Tsugaru. Kylä Tsugarun tasangolla Iwaki-vuoren edessä",
+   "cond_note": "Vaatii suuria korjauksia ostajan kustannuksella. Myydään sellaisenaan; myyjä ei vastaa virheistä (ilmoituksen mukaan).",
+   "utilities": "Sähkö, kaivovesi, nestekaasu, öljylämmitteinen kylpy, kuivakäymälä",
+   "hazard": "Ei mainita aineistossa. Tarkista vaarakartta.",
+   "office": "Ilmoituksen yhteystaho (vain japaniksi)",
+   "access": "0,5 km bussipysäkille, 1,0 km kaupungintalolle, 9,0 km asemalle (ilmoituksen mukaan)"
   }
  }
 }

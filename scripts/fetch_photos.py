@@ -84,6 +84,42 @@ def fetch_pdf(key, url, limit=14, mn=(400, 280)):
     return out
 
 
+def fetch_pdf_rects(key, url, pages, start=0, limit=14):
+    """写真を細い帯に割って入れているPDF（五所川原圏域空き家バンク）向け。ページ上の画像の置き場所を、接する帯どうしでまとめて1枚の写真の枠にし、その枠を描いて写真にする。"""
+    import fitz
+    out, n = [], start
+    doc = fitz.open(stream=get(url), filetype="pdf")
+    for i in pages:
+        if i >= len(doc):
+            continue
+        page = doc[i]
+        rects = [fitz.Rect(x["bbox"]) for x in page.get_image_info() if fitz.Rect(x["bbox"]).width > 2 and fitz.Rect(x["bbox"]).height > 0.5]
+        merged = True
+        while merged:
+            merged = False
+            for a in range(len(rects)):
+                for b in range(a + 1, len(rects)):
+                    ra, rb = rects[a], rects[b]
+                    if ra.x0 - 2 <= rb.x1 and rb.x0 - 2 <= ra.x1 and ra.y0 - 2 <= rb.y1 and rb.y0 - 2 <= ra.y1:
+                        rects[a] = ra | rb
+                        del rects[b]
+                        merged = True
+                        break
+                if merged:
+                    break
+        rects = [r for r in rects if r.width >= 80 and r.height >= 50 and r.width < r.height * 4 and r.height < r.width * 4]
+        rects.sort(key=lambda r: (round(r.y0 / 20), r.x0))
+        for r in rects:
+            n += 1
+            pix = page.get_pixmap(dpi=200, clip=r)
+            size = save(pix.tobytes("png"), OUT / key / f"{n:02d}.jpg")
+            if size:
+                out.append({"file": f"photos/{key}/{n:02d}.jpg", "caption": "", "plan": False, "w": size[0], "h": size[1]})
+            if len(out) >= limit:
+                return out
+    return out
+
+
 def fetch_plan_pages(key, urls, start, nums=None, clip=None):
     """間取り図だけのPDF（長南町の「物件間取り」など）を、ページごと画像にして間取り図として足す。
     clip=[x0, y0, x1, y1]（ページの幅・高さに対する割合）を渡すと、資料ページの中の間取り図の部分だけを切り出す。"""
@@ -119,6 +155,8 @@ def main():
             continue
         try:
             imgs = fetch_pdf(key, s["pdf"], mn=tuple(s.get("pdf_min", (400, 280)))) if s.get("pdf") else fetch_list(key, s["images"])
+            if s.get("pdf_rect_pages"):
+                imgs += fetch_pdf_rects(key, s["pdf"], s["pdf_rect_pages"], start=len(imgs))
             if s.get("plan_pages"):
                 imgs += fetch_plan_pages(key, s["plan_pages"], 50, s.get("plan_page_nums"), s.get("plan_clip"))
         except Exception as ex:

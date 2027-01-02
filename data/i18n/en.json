@@ -371,7 +371,12 @@
   "七ヶ宿町": "Shichikashuku Town",
   "住田町": "Sumita Town",
   "八幡平市": "Hachimantai City",
-  "気仙": "Kesen"
+  "気仙": "Kesen",
+  "五所川原市": "Goshogawara City",
+  "つがる市": "Tsugaru City",
+  "高瀬": "Takase",
+  "豊富町千貫": "Tomitomachi Sengan",
+  "青森県": "Aomori"
  },
  "props": {
   "hokuto-sudama-anadaira": {
@@ -8981,6 +8986,42 @@
    "hazard": "Not stated in the document. Check the hazard map.",
    "office": "Listing office (Japanese only)",
    "access": "89 m to Yorogi Elementary School, 4.6 km to Kitamori Station on the JR Hanawa Line (per the listing)"
+  },
+  "aomori-goshogawara-240": {
+   "place": "Takase",
+   "title": "A large 1930 single-storey house on a 1,315 m² plot in Goshogawara for 1.8 million yen",
+   "price": "¥1,800,000",
+   "built": "1930",
+   "eye": "A single-storey house from 1930 with 189 m² of floor space. An attic room and a two-storey storehouse come with it, on a plot of about 1,300 m². It needs only some work. 1.8 million yen.",
+   "features": [
+    "Single-storey house from 1930",
+    "Plot of 1,315 m²",
+    "1.8 million yen"
+   ],
+   "setting_note": "Takase, Goshogawara. A farming village along the Iwaki River",
+   "cond_note": "Some repairs needed, at the buyer's cost. The seller will clear remaining belongings (per the listing).",
+   "utilities": "Electricity, town water, propane gas, kerosene bath, flush toilet (septic tank)",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "0.3 km to a bus stop, 4.5 km to the station, 3.0 km to the elementary school (per the listing)"
+  },
+  "aomori-tsugaru-262": {
+   "place": "Tomitomachi Sengan",
+   "title": "An 1879 single-storey farmhouse with a field in Tsugaru for 1.5 million yen",
+   "price": "¥1,500,000",
+   "built": "1879",
+   "eye": "A single-storey house built in 1879, with 247 m² of floor space. The plot, field included, is about 3,000 m². It has stood empty a long time, and the price of 1.5 million yen assumes major repairs.",
+   "features": [
+    "Single-storey house from 1879",
+    "3,038 m² plot with field",
+    "1.5 million yen"
+   ],
+   "setting_note": "Tomitomachi, Tsugaru. A village on the Tsugaru Plain facing Mt Iwaki",
+   "cond_note": "Major repairs needed, at the buyer's cost. Sold as is; the seller bears no liability for defects (per the listing).",
+   "utilities": "Electricity, well water, propane gas, kerosene bath, pit toilet",
+   "hazard": "Not stated in the document. Check the hazard map.",
+   "office": "Listing office (Japanese only)",
+   "access": "0.5 km to a bus stop, 1.0 km to City Hall, 9.0 km to the station (per the listing)"
   }
  }
 }
